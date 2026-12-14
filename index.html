@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谁站出来了 · Who Stood Up</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>谁站出来了 <span>Who Stood Up</span></h1>
+  <p class="lede">亚裔遭受严重暴力袭击后，负有责任的官员说了什么、做了什么。<br>
+  同一套规则适用于每一位官员，<strong>党派不进入任何公式</strong>。</p>
+</header>
+
+<main>
+  <section id="incident"></section>
+
+  <div class="controls">
+    <label><input type="checkbox" id="showParty"> 显示党派</label>
+  </div>
+
+  <table id="board">
+    <thead><tr><th>官员</th><th>职位</th><th>言辞</th><th>到场</th><th>行动</th><th>扣分</th><th>总分</th><th>评级</th></tr></thead>
+    <tbody></tbody>
+  </table>
+
+  <section id="balance" hidden>
+    <h2>对称性自检</h2>
+    <p class="muted">按党派分组的平均分，供任何人检查评分是否系统性偏向一方。</p>
+    <ul></ul>
+  </section>
+
+  <section class="method">
+    <h2>怎么评分</h2>
+    <ul>
+      <li><b>名单</b>由事发地和受害人住址的选区机械决定，不论党派，录入人不能挑人。</li>
+      <li><b>言辞</b>只取最高的一条：泛泛哀悼 4 分，称其为犯罪 8 分，明确谴责施暴者并要求追责 14 分，再加具体诉求 20 分。</li>
+      <li><b>行动</b>必须在本人职权内：正式程序 15、资源投入 15、可验证结果 20。只是"承诺"不计分。</li>
+      <li><b>职位越高，空话越不值钱</b>：市长、州长、检察官等直接责任人的言辞和到场只算一半，沉默扣 20 分。</li>
+      <li><b>扣分</b>：指责受害人或淡化事件 −30；散布不实信息 −15；只借机攻击对立党派、自己毫无行动 −10。</li>
+    </ul>
+    <p><a href="METHODOLOGY.md">完整方法说明 →</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>所有数据和改动都在 GitHub 公开，欢迎提 Issue 补充来源或申诉。</p>
+</footer>
+
+<script src="assets/score.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

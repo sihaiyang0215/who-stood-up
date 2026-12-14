@@ -1,0 +1,27 @@
+{
+  "id": "example",
+  "example": true,
+  "title": "示例事件（虚构数据，仅用于演示评分）",
+  "date": "2026-01-01",
+  "day0": "2026-01-02",
+  "location": "示例地点",
+  "summary": "这是一份虚构的演示数据，人名均为占位符。上线前请替换为真实、已核实的事件。",
+  "officials": [
+    { "id": "a1", "name": "官员甲", "role": "市长", "tier": "A", "party": "D" },
+    { "id": "a2", "name": "官员乙", "role": "地区检察官", "tier": "A", "party": "D" },
+    { "id": "b1", "name": "官员丙", "role": "联邦众议员", "tier": "B", "party": "R" },
+    { "id": "b2", "name": "官员丁", "role": "州参议员", "tier": "B", "party": "D" },
+    { "id": "b3", "name": "官员戊", "role": "市议员", "tier": "B", "party": "R" }
+  ],
+  "records": [
+    { "official": "a1", "type": "W", "level": 1, "date": "2026-01-06", "summary": "发帖表示哀悼", "source": "https://example.com", "status": "verified" },
+    { "official": "a2", "type": "A", "kind": "formal", "date": "2026-01-10", "summary": "提起指控", "source": "https://example.com", "status": "verified" },
+    { "official": "a2", "type": "W", "level": 3, "date": "2026-01-03", "summary": "谴责施暴者，承诺追责", "source": "https://example.com", "status": "verified" },
+    { "official": "b1", "type": "W", "level": 4, "date": "2026-01-03", "summary": "谴责施暴者并要求联邦调查", "source": "https://example.com", "status": "verified" },
+    { "official": "b1", "type": "A", "kind": "formal", "date": "2026-01-05", "summary": "致信司法部要求调查", "source": "https://example.com", "status": "verified" },
+    { "official": "b2", "type": "P", "date": "2026-01-04", "summary": "出席守夜", "source": "https://example.com", "status": "verified" },
+    { "official": "b2", "type": "W", "level": 2, "date": "2026-01-04", "summary": "称其为暴力犯罪", "source": "https://example.com", "status": "verified" },
+    { "official": "b3", "type": "D", "kind": "exploit", "date": "2026-01-05", "summary": "仅攻击对立党派，无任何行动", "source": "https://example.com", "status": "verified" }
+  ],
+  "silence_checked": ["a1", "a2", "b1", "b2", "b3"]
+}

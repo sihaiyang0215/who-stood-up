@@ -1,0 +1,21 @@
+:root { --fg: #1d1d1f; --muted: #6e6e73; --line: #e5e5ea; --accent: #b4232a; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 -apple-system, "PingFang SC", "Noto Sans SC", sans-serif; color: var(--fg); }
+header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 48px; }
+h1 { font-size: 2.2rem; margin: 0; }
+h1 span { font-size: 1rem; color: var(--muted); font-weight: 400; margin-left: 8px; }
+.lede { color: var(--muted); }
+.muted { color: var(--muted); }
+.warn { background: #fff4e5; border-left: 4px solid #f0a030; padding: 8px 12px; }
+.controls { margin: 16px 0; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+th { font-size: .85rem; color: var(--muted); font-weight: 500; }
+.total { font-weight: 700; }
+.tier { font-size: .75rem; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; color: var(--muted); }
+.party { font-size: .75rem; color: var(--muted); }
+.band { font-size: .85rem; }
+.method { margin-top: 48px; }
+footer { color: var(--muted); font-size: .85rem; padding: 48px 20px; }
+a { color: var(--accent); }
