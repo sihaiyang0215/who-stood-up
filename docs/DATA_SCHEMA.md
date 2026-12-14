@@ -75,5 +75,5 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 | `published`, `title`, `outlet`, `url`, `snippet` | From the news source. |
 | `via`, `query` | Which index and search term found it. |
 | `mentions` | Ids of listed people named in the title or snippet. |
-| `status` | `new`, `done` (became a record), or `skip`. |
+| `status` | `new`, `done` (became a record), `skip`, or `manual` (Google News redirect; open by hand). |
 | `note` | Why it was skipped, or which record it became. |
