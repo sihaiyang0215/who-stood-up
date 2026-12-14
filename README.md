@@ -11,7 +11,7 @@ A static site that tracks what politicians and public figures **said and did** a
 - UI and data in Chinese, English, Spanish, French, Korean, Japanese, and Vietnamese.
 - Click a person to open a side panel with every report about them, key quotes, and source links.
 
-Scoring rules: [METHODOLOGY.md](METHODOLOGY.md). Data format: [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
+Scoring rules: [METHODOLOGY.md](METHODOLOGY.md). Data format: [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md). Project status and open items: [docs/HANDOFF.md](docs/HANDOFF.md).
 
 ## Project layout
 
