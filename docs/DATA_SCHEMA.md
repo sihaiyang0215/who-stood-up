@@ -1,0 +1,56 @@
+# Data schema
+
+One JSON file per incident in `data/incidents/`. See `example.json` for a complete file.
+
+## Localized text
+
+Any field marked *text* is either a plain string or an object keyed by language:
+
+```json
+{ "zh": "…", "en": "…", "es": "…", "fr": "…" }
+```
+
+Missing languages fall back to `en`, then to the first value.
+
+## Incident
+
+| Field | Type | Notes |
+|---|---|---|
+| `id` | string | Same as the file name. |
+| `example` | bool | `true` shows the "fictional data" banner. Never set on real incidents. |
+| `title`, `location`, `summary` | text | |
+| `date` | `YYYY-MM-DD` | Date of the attack. |
+| `day0` | `YYYY-MM-DD` | First public report identifying the victim. All timeliness is measured from here. |
+| `victim` | Person | Optional. `name` and optional `photo`. |
+| `officials` | Person[] | Everyone scored: politicians and public figures. |
+| `records` | Record[] | |
+| `silence_checked` | string[] | Ids whose silence a reviewer has confirmed. Silence penalties apply only to these. |
+
+## Person
+
+| Field | Type | Notes |
+|---|---|---|
+| `id` | string | Unique within the incident. |
+| `name` | text | |
+| `role` | string | A key from `ROLES` in `assets/i18n.js` (e.g. `mayor`, `us_rep`, `athlete`), or free text. |
+| `tier` | `A` \| `B` \| `C` \| `P` | `A`/`B`/`C` are politicians, `P` is a public figure. See METHODOLOGY §1. |
+| `party` | string | Politicians only: `D`, `R`, `I`, or another code. Display only; never used in scoring. |
+| `district_source` | url | Tier A/B: proof that the person's jurisdiction covers the site or the victim's home. |
+| `photo` | object | `{ src, source, author, license }`. `src` is a path under `assets/photos/` or an https URL. Leave out when no licensed photo exists. |
+
+## Record
+
+| Field | Type | Notes |
+|---|---|---|
+| `official` | string | Person id. |
+| `type` | `W` \| `P` \| `A` \| `D` | Words, showed up, action, deduction. |
+| `level` | 1–4 | `W` only. See METHODOLOGY §2.1. |
+| `light` | bool | `P` only. Photo-op without contact with the family or community. |
+| `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `outcome`. `D`: `blame` \| `false_claim` \| `exploit`. |
+| `date` | `YYYY-MM-DD` | When it happened publicly. |
+| `summary` | text | One neutral sentence. |
+| `source` | url | Primary source or a mainstream report. |
+| `archive` | url | archive.org snapshot of `source`. |
+| `status` | `verified` \| `unverified` \| `claim` | Only `verified` is scored. |
+| `reviewers` | string[] | At least two for `verified`. |
+| `review_note` | string | Disagreements, edge cases. |

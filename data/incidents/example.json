@@ -1,27 +1,57 @@
 {
   "id": "example",
   "example": true,
-  "title": "示例事件（虚构数据，仅用于演示评分）",
+  "title": { "zh": "示例事件", "en": "Example incident", "es": "Incidente de ejemplo", "fr": "Incident d'exemple" },
   "date": "2026-01-01",
   "day0": "2026-01-02",
-  "location": "示例地点",
-  "summary": "这是一份虚构的演示数据，人名均为占位符。上线前请替换为真实、已核实的事件。",
+  "location": { "zh": "示例地点", "en": "Example location", "es": "Lugar de ejemplo", "fr": "Lieu d'exemple" },
+  "summary": {
+    "zh": "虚构的演示数据，人名均为占位符。上线前请替换为真实、已核实的事件。",
+    "en": "Fictional demo data with placeholder names. Replace it with a real, verified incident before launch.",
+    "es": "Datos ficticios de demostración con nombres de relleno. Sustitúyalos por un incidente real y verificado antes del lanzamiento.",
+    "fr": "Données fictives de démonstration avec des noms fictifs. À remplacer par un incident réel et vérifié avant la mise en ligne."
+  },
+  "victim": {
+    "name": { "zh": "受害人（示例）", "en": "Victim (example)", "es": "Víctima (ejemplo)", "fr": "Victime (exemple)" },
+    "photo": { "src": "assets/photos/example-placeholder.svg", "source": "", "author": "Who Stood Up", "license": "CC0" }
+  },
   "officials": [
-    { "id": "a1", "name": "官员甲", "role": "市长", "tier": "A", "party": "D" },
-    { "id": "a2", "name": "官员乙", "role": "地区检察官", "tier": "A", "party": "D" },
-    { "id": "b1", "name": "官员丙", "role": "联邦众议员", "tier": "B", "party": "R" },
-    { "id": "b2", "name": "官员丁", "role": "州参议员", "tier": "B", "party": "D" },
-    { "id": "b3", "name": "官员戊", "role": "市议员", "tier": "B", "party": "R" }
+    { "id": "a1", "name": "Official A", "role": "mayor", "tier": "A", "party": "D" },
+    { "id": "a2", "name": "Official B", "role": "district_attorney", "tier": "A", "party": "D" },
+    { "id": "b1", "name": "Official C", "role": "us_rep", "tier": "B", "party": "R" },
+    { "id": "b2", "name": "Official D", "role": "state_senator", "tier": "B", "party": "D" },
+    { "id": "b3", "name": "Official E", "role": "council_member", "tier": "B", "party": "R" },
+    { "id": "p1", "name": "Public Figure F", "role": "athlete", "tier": "P" },
+    { "id": "p2", "name": "Public Figure G", "role": "actor", "tier": "P" },
+    { "id": "p3", "name": "Public Figure H", "role": "creator", "tier": "P" }
   ],
   "records": [
-    { "official": "a1", "type": "W", "level": 1, "date": "2026-01-06", "summary": "发帖表示哀悼", "source": "https://example.com", "status": "verified" },
-    { "official": "a2", "type": "A", "kind": "formal", "date": "2026-01-10", "summary": "提起指控", "source": "https://example.com", "status": "verified" },
-    { "official": "a2", "type": "W", "level": 3, "date": "2026-01-03", "summary": "谴责施暴者，承诺追责", "source": "https://example.com", "status": "verified" },
-    { "official": "b1", "type": "W", "level": 4, "date": "2026-01-03", "summary": "谴责施暴者并要求联邦调查", "source": "https://example.com", "status": "verified" },
-    { "official": "b1", "type": "A", "kind": "formal", "date": "2026-01-05", "summary": "致信司法部要求调查", "source": "https://example.com", "status": "verified" },
-    { "official": "b2", "type": "P", "date": "2026-01-04", "summary": "出席守夜", "source": "https://example.com", "status": "verified" },
-    { "official": "b2", "type": "W", "level": 2, "date": "2026-01-04", "summary": "称其为暴力犯罪", "source": "https://example.com", "status": "verified" },
-    { "official": "b3", "type": "D", "kind": "exploit", "date": "2026-01-05", "summary": "仅攻击对立党派，无任何行动", "source": "https://example.com", "status": "verified" }
+    { "official": "a1", "type": "W", "level": 1, "date": "2026-01-06", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "发帖表示哀悼", "en": "Posted condolences", "es": "Publicó condolencias", "fr": "A publié des condoléances" } },
+    { "official": "a2", "type": "W", "level": 3, "date": "2026-01-03", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "谴责施暴者，承诺追责", "en": "Condemned the attacker and promised accountability", "es": "Condenó al agresor y prometió responsabilidades", "fr": "A condamné l'agresseur et promis des poursuites" } },
+    { "official": "a2", "type": "A", "kind": "formal", "date": "2026-01-10", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "提起指控", "en": "Filed charges", "es": "Presentó cargos", "fr": "A engagé des poursuites" } },
+    { "official": "b1", "type": "W", "level": 4, "date": "2026-01-03", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "谴责施暴者并要求联邦调查", "en": "Condemned the attacker and called for a federal investigation", "es": "Condenó al agresor y pidió una investigación federal", "fr": "A condamné l'agresseur et demandé une enquête fédérale" } },
+    { "official": "b1", "type": "A", "kind": "formal", "date": "2026-01-05", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "致信司法部要求调查", "en": "Wrote to the Justice Department asking for an investigation", "es": "Escribió al Departamento de Justicia pidiendo una investigación", "fr": "A écrit au ministère de la Justice pour demander une enquête" } },
+    { "official": "b2", "type": "P", "date": "2026-01-04", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "出席守夜", "en": "Attended the vigil", "es": "Asistió a la vigilia", "fr": "A assisté à la veillée" } },
+    { "official": "b2", "type": "W", "level": 2, "date": "2026-01-04", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "称其为暴力犯罪", "en": "Called it a violent crime", "es": "Lo calificó de crimen violento", "fr": "A qualifié les faits de crime violent" } },
+    { "official": "b3", "type": "D", "kind": "exploit", "date": "2026-01-05", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "只攻击对立党派，无任何行动", "en": "Only attacked the other party, took no action", "es": "Solo atacó al otro partido, sin ninguna acción", "fr": "S'est contenté d'attaquer l'autre parti, sans agir" } },
+    { "official": "p1", "type": "W", "level": 3, "date": "2026-01-02", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "公开谴责施暴者", "en": "Publicly condemned the attacker", "es": "Condenó públicamente al agresor", "fr": "A publiquement condamné l'agresseur" } },
+    { "official": "p1", "type": "A", "kind": "organize", "date": "2026-01-04", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "发起为家属筹款", "en": "Started a fundraiser for the family", "es": "Lanzó una recaudación para la familia", "fr": "A lancé une collecte pour la famille" } },
+    { "official": "p1", "type": "A", "kind": "resource", "date": "2026-01-04", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "个人捐款", "en": "Donated personally", "es": "Donó personalmente", "fr": "A fait un don personnel" } },
+    { "official": "p2", "type": "W", "level": 1, "date": "2026-01-08", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "转发哀悼帖", "en": "Reposted a condolence message", "es": "Compartió un mensaje de condolencias", "fr": "A partagé un message de condoléances" } },
+    { "official": "p3", "type": "D", "kind": "blame", "date": "2026-01-03", "status": "verified", "source": "https://example.com",
+      "summary": { "zh": "暗示受害人自己有责任", "en": "Suggested the victim was partly to blame", "es": "Insinuó que la víctima tenía parte de culpa", "fr": "A laissé entendre que la victime était en partie responsable" } }
   ],
   "silence_checked": ["a1", "a2", "b1", "b2", "b3"]
 }

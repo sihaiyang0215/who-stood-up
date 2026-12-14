@@ -1,100 +1,126 @@
-# 评分方法 · Methodology v0.1
+# Methodology (v0.2)
 
-本项目衡量的是：**一起针对亚裔的严重暴力事件发生后，民选官员和执法负责人做了什么**。
-它不衡量政策立场、投票记录或党派。**党派不进入任何公式。**
+Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
+It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
+
+The implementation is [`assets/score.js`](assets/score.js). If this document and the code disagree, that is a bug: open an issue.
 
 ---
 
-## 1. 谁必须被评分（名单规则，与党派无关）
+## 1. Who is listed
 
-名单由**地理和职权**机械决定，录入人不能挑人：
+### Politicians: listed mechanically, by jurisdiction
 
-| 层级 | 规则 |
-|---|---|
-| A 直接责任 | 对案件有直接执行权的人：市长、州长（地铁/MTA 归州管）、事发地检察官（DA）、州总检察长、警察局长、总统/联邦司法部长（仅当联邦介入或涉嫌仇恨犯罪） |
-| B 区域代表 | 事发地 **和** 受害人住址所在选区的：市议员、州众议员、州参议员、联邦众议员；区长；联邦参议员 |
-| C 自愿回应 | 不在上述范围、但公开回应了的任何官员（只计正分，不因沉默扣分） |
-
-- A、B 层的每个人都列出，**不论党派**；若某选区的代表是共和党/民主党/其他，一样列。
-- 选区归属必须有地图或官方选区查询的截图/链接作为依据。
-
-## 2. 分项与分值（单起事件，满分 100）
-
-### 2.1 言辞质量 W（上限 20）—— 只取**最高的一条**，多发不叠加
-
-| 等级 | 标准 | 分 |
+| Tier | Rule | Silence penalty |
 |---|---|---|
-| W0 | 没有公开表态 | 0 |
-| W1 | 泛泛的哀悼（"心系受害者家属"），不提犯罪性质 | 4 |
-| W2 | 点名受害人，明确称其为**犯罪/暴力** | 8 |
-| W3 | **明确谴责施暴者/行为本身**，要求追责 | 14 |
-| W4 | W3 + 具体诉求（全面起诉、依据事实调查仇恨动机、具体安全措施）| 20 |
+| **A**, direct authority | People with direct power over the case: mayor, governor (who controls the transit authority), the DA for the attack location, the state attorney general, the police commissioner. The President or U.S. Attorney General only if there is federal involvement or a possible federal hate crime. | yes |
+| **B**, local representative | Representatives whose district covers **the attack site or the victim's home**: council member, state assembly member, state senator, U.S. representative, borough president, and both U.S. senators. | yes |
+| **C**, voluntary | Any other politician who responded publicly. | no |
 
-"不痛不痒"的表态最多只能拿 W1。谴责的对象必须是**施暴者或行为**；把矛头转向与案件无关的政治对手不算谴责。
+- Everyone who meets an A or B rule is listed **whatever their party**. Contributors cannot add or drop people by choice.
+- Every district assignment needs a link to an official district lookup or map.
 
-### 2.2 到场 P（上限 15）
+### Public figures: listed when they respond
 
-探望家属、出席守夜/集会、到事发地 —— 每次 8 分，上限 15。只拍照发帖、未与家属或社区互动的，记 4 分。
+Tier **P**: athletes, actors, musicians, business leaders, journalists, online creators, community leaders.
+They hold no office and have no duty to respond, so:
 
-### 2.3 实际行动 A（上限 50）—— 必须在**本人职权范围内**
+- They are listed only once there is a verified public response.
+- They are **never** penalized for silence.
+- They are scored on the same rules and the same 100-point scale as politicians, so a **combined ranking** is meaningful.
 
-| 类型 | 例子 | 分 |
+## 2. Points (per incident, max 100)
+
+### 2.1 Words, W (max 20). Only the single best statement counts.
+
+| Level | Standard | Points |
 |---|---|---|
-| 正式程序 | 提起诉讼/指控、要求联邦调查的正式信函、召开听证、提出法案 | 15 |
-| 资源投入 | 增派警力/巡逻、拨款、开设援助通道 | 15 |
-| 可验证结果 | 起诉仇恨罪、法案通过、措施落地并有数据 | 20 |
+| 0 | No public statement | 0 |
+| 1 | General sympathy ("thinking of the family") without naming the act as a crime | 4 |
+| 2 | Names the victim and calls the act a **crime / violence** | 8 |
+| 3 | **Clearly condemns the attacker or the act** and demands accountability | 14 |
+| 4 | Level 3 plus a concrete demand: full prosecution, a fact-based bias investigation, a specific safety measure | 20 |
 
-每类各计一次（同类多次不叠加），合计上限 50。只说"我会推动"而没有可查文件的，记在"承诺"里，**不计分**，30 天后复查兑现情况。
+A vague statement can earn at most level 1. Condemnation must target the attacker or the act. Turning the statement into an attack on unrelated political opponents is not condemnation.
 
-### 2.4 及时性系数 T（作用于 W 和 P）
+### 2.2 Showed up, P (max 15)
 
-以受害人身份首次公开报道为第 0 天：
+Visiting the family, attending a vigil or rally, going to the site: 8 each.
+A photo-op without contact with the family or community counts as `light`: 4.
 
-| 时间 | ≤3 天 | ≤7 天 | ≤14 天 | 之后 |
+### 2.3 Action, A (max 50)
+
+| Kind | Examples | Points |
+|---|---|---|
+| `formal` | Filing charges, a formal letter requesting an investigation, a hearing, introducing a bill | 15 |
+| `organize` | Organizing a rally, campaign, or fundraiser | 15 |
+| `resource` | Deploying patrols, allocating funds, a personal donation, setting up a victim-aid channel | 15 |
+| `outcome` | A verifiable result: hate-crime charges, a bill passed, a measure in place with data, funds delivered | 20 |
+
+Each kind counts once (the best record). For politicians the action must be within their own powers.
+Promises without a document to check are recorded as claims and **not scored**. They are rechecked after 30 days.
+
+### 2.4 Timeliness, T
+
+Day 0 is the first public report identifying the victim.
+
+| Applies to | ≤ 3 days | ≤ 7 days | ≤ 14 days | later |
 |---|---|---|---|---|
-| 系数 | 1.0 | 0.8 | 0.5 | 0.3 |
+| Words, showed up | 1.0 | 0.8 | 0.5 | 0.3 |
 
-行动 A 需要时间，宽限更长：≤30 天 1.0，之后 0.7。
+Action takes time, so it gets a longer window: 1.0 up to day 30, 0.7 after.
 
-### 2.5 职位权重 R —— 权力越大，空话越不值钱
+### 2.5 Position weight, R: more power, less credit for talk
 
-| 层级 | 言辞/到场系数 | 沉默扣分（第 14 天仍无任何已核实回应） |
+| Tier | Multiplier on W + P | Silence penalty (no verified response by day 14) |
 |---|---|---|
-| A 直接责任 | 0.5 | −20 |
-| B 区域代表 | 1.0 | −8 |
-| C 自愿回应 | 1.0 | 0 |
+| A | 0.5 | −20 (−10 if the first response came after day 14) |
+| B | 1.0 | −8 (−4 if late) |
+| C | 1.0 | 0 |
+| P | 1.0 | 0 |
 
-行动 A **不打折**：谁真正动用了权力，就拿满分。这样手握权力的人只靠说话最多拿 17.5 分，必须真正做事才能及格；而没有执行权的议员，用表态 + 到场 + 写信/提案，同样可以拿到高分。
+Action is **never discounted**. An official with direct authority who only talks can reach at most 17.5 points.
+To pass, they have to use their power. A legislator with no executive power can still score high with words, showing up, and formal steps.
 
-### 2.6 扣分 D
+The silence penalty is applied only after a reviewer confirms that the search came up empty (`silence_checked`).
 
-| 情形 | 分 |
-|---|---|
-| 指责受害人、淡化事件（"只是个别事件""别过度解读"） | −30 |
-| 散布已被证伪的事实 | −15 |
-| **借题发挥**：表态的主要内容是攻击对立党派，而本人在职权内无任何行动 | −10 |
-| 沉默（见 2.5） | −20 / −8 |
+### 2.6 Deductions, D
 
-对施暴者的严厉谴责**不扣分**；但对未成年嫌犯使用非人化称呼的，W 最高只能记到 W3。
+| `kind` | Situation | Points |
+|---|---|---|
+| `blame` | Blaming the victim, or downplaying the attack ("an isolated incident", "don't read too much into it") | −30 |
+| `false_claim` | Spreading claims about the case that have been shown false | −15 |
+| `exploit` | The statement is mainly an attack on the other party, and the person took no action of their own | −10 (dropped if A > 0) |
 
-### 2.7 总分
+Harsh condemnation of the attacker is **not** penalized. Dehumanizing language about a minor suspect caps Words at level 3; reviewers enter the lower level.
+
+### 2.7 Total and rating
 
 ```
-总分 = clamp( R × T × (W + P) + A − D , −50, 100 )
+total = clamp( R × (W + P) + A − D − silence , −50, 100 )
 ```
 
-| 区间 | 评级 |
+W, P, and A already include their timeliness factor (§2.4), applied per record.
+
+| Score | Rating |
 |---|---|
-| ≥ 60 | 尽责 |
-| 30–59 | 有所作为 |
-| 1–29 | 表面功夫 |
-| ≤ 0 | 失职 / 有害 |
-| — | 待核查 |
+| ≥ 60 | Stood up |
+| 30–59 | Some action |
+| 1–29 | Token gesture |
+| ≤ 0 | Failed / harmful |
+| no verified search | Not yet checked |
 
-## 3. 防偏见的流程
+## 3. Process safeguards
 
-1. **盲审录入**：录入记录和评级时界面不显示党派；党派字段在评分锁定后才合并展示。
-2. **双人复核**：每条记录需两位不同的审核者确认才计分；分歧记入 `review_note`。
-3. **来源要求**：官方网站/社交账号原文，或至少一家主流媒体报道；左、中、右媒体都接受，评论文章不算。每个来源保存 archive.org 快照。
-4. **对称性自检**：首页公开按党派分组的平均分和样本数，任何人都可以检查是否系统性偏向一方。
-5. **公开更正**：所有改动通过 GitHub 提交，`CHANGELOG.md` 记录每次评分规则变化和更正。任何人可以提 Issue 补充来源或申诉。
+1. **Blind entry.** Reviewers enter and level records without seeing party. Party is joined for display only.
+2. **Two reviewers.** A record becomes `verified` only after two different reviewers confirm it. Disagreements go in `review_note`.
+3. **Sources.** Accepted: the person's own website or official account, or at least one mainstream outlet. Left, center, and right outlets are all accepted. Opinion pieces and Wikipedia are not. Archive every source on archive.org.
+4. **Symmetry check.** With "Show party" on, the site shows the average politician score per party with the sample size, so anyone can check for one-sided scoring.
+5. **Public corrections.** Every change goes through a Git commit. Rule changes bump the version here and are logged in `CHANGELOG.md`. Anyone can open an issue to add a source or dispute a score.
+
+## 4. Photos
+
+- Prefer Wikimedia Commons or official government portraits (public domain for many U.S. federal works).
+- Every photo needs `source`, `author`, and `license`. They are listed under "Photo credits" on the page.
+- If there is no clearly licensed photo, leave `photo` out. The page shows initials instead.
+- For victims, use a photo only with the family's consent or as published by the family.

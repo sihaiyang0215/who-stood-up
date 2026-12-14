@@ -1,0 +1,78 @@
+const test = require("node:test");
+const assert = require("node:assert");
+const fs = require("node:fs");
+const path = require("node:path");
+const S = require("../assets/score.js");
+
+const inc = (officials, records, silence = []) => ({ day0: "2026-01-01", officials, records, silence_checked: silence });
+const rec = (o) => ({ status: "verified", source: "https://example.com", ...o });
+const score = (o, i) => S.scoreOfficial(o, i);
+
+test("party never changes the score", () => {
+  const records = [rec({ official: "x", type: "W", level: 3, date: "2026-01-02" })];
+  const d = score({ id: "x", tier: "B", party: "D" }, inc([], records));
+  const r = score({ id: "x", tier: "B", party: "R" }, inc([], records));
+  assert.deepStrictEqual(d, r);
+});
+
+test("only the best statement counts", () => {
+  const i = inc([], [
+    rec({ official: "x", type: "W", level: 1, date: "2026-01-02" }),
+    rec({ official: "x", type: "W", level: 3, date: "2026-01-02" }),
+  ]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 14);
+});
+
+test("tier A gets half credit for words, full for action", () => {
+  const i = inc([], [
+    rec({ official: "x", type: "W", level: 4, date: "2026-01-02" }),
+    rec({ official: "x", type: "A", kind: "formal", date: "2026-01-05" }),
+  ]);
+  assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 10 + 15);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 20 + 15);
+});
+
+test("silence penalty only for confirmed politicians, never public figures", () => {
+  const i = inc([], [], ["a", "p"]);
+  assert.strictEqual(score({ id: "a", tier: "A" }, i).total, -20);
+  assert.strictEqual(score({ id: "p", tier: "P" }, i).total, 0);
+  assert.strictEqual(score({ id: "u", tier: "A" }, i).checked, false);
+});
+
+test("exploit deduction dropped when the person acted", () => {
+  const base = [rec({ official: "x", type: "D", kind: "exploit", date: "2026-01-02" })];
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], base)).total, -10);
+  const acted = [...base, rec({ official: "x", type: "A", kind: "formal", date: "2026-01-02" })];
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], acted)).total, 15);
+});
+
+test("unverified records are ignored", () => {
+  const i = inc([], [{ official: "x", type: "W", level: 4, date: "2026-01-02", status: "claim" }]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 0);
+});
+
+test("action cap and timeliness", () => {
+  const kinds = ["formal", "organize", "resource", "outcome"];
+  const i = inc([], kinds.map((kind) => rec({ official: "x", type: "A", kind, date: "2026-01-02" })));
+  assert.strictEqual(score({ id: "x", tier: "P" }, i).A, 50);
+  const late = inc([], [rec({ official: "x", type: "W", level: 4, date: "2026-02-01" })]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, late).W, 6);
+});
+
+test("all data files are valid", () => {
+  const dir = path.join(__dirname, "../data");
+  const { incidents } = JSON.parse(fs.readFileSync(path.join(dir, "index.json")));
+  for (const id of incidents) {
+    const d = JSON.parse(fs.readFileSync(path.join(dir, "incidents", `${id}.json`)));
+    const ids = new Set(d.officials.map((o) => o.id));
+    assert.strictEqual(ids.size, d.officials.length, `${id}: duplicate person id`);
+    for (const r of d.records) {
+      assert.ok(ids.has(r.official), `${id}: record for unknown person ${r.official}`);
+      assert.ok(/^https?:\/\//.test(r.source || ""), `${id}: record without source`);
+    }
+    for (const o of d.officials) {
+      if (o.photo) assert.ok(o.photo.src && o.photo.license, `${id}/${o.id}: photo needs src and license`);
+      S.scoreOfficial(o, d); // throws on bad tier or kind
+    }
+  }
+});

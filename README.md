@@ -1,26 +1,59 @@
-# 谁站出来了 · Who Stood Up
+# Who Stood Up
 
-追踪亚裔遭受严重暴力袭击后，负有责任的官员**说了什么、做了什么**。
+谁站出来了 · Quién Dio la Cara · Qui S'est Levé
 
-- 名单按选区和职权机械决定，**不论党派**
-- 区分"不痛不痒的哀悼"和"明确谴责施暴者、要求追责"
-- 职位越高、权力越大，越需要真正动用权力才能拿分
-- 规则详见 [METHODOLOGY.md](METHODOLOGY.md)
+A static site that tracks what politicians and public figures **said and did** after serious violent attacks on Asian Americans, scored by one set of party-blind rules.
 
-## 本地预览
+- Politicians are listed mechanically by jurisdiction, whatever their party.
+- Vague sympathy scores far less than clearly condemning the attacker and demanding accountability.
+- The more power someone has over the case, the less credit they get for words alone.
+- Politicians and public figures share one 100-point scale, so they can be ranked separately or together.
+- UI in Chinese, English, Spanish, and French.
+
+Scoring rules: [METHODOLOGY.md](METHODOLOGY.md). Data format: [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
+
+## Project layout
+
+```
+index.html               page shell
+assets/score.js          scoring engine (pure, also runs in Node)
+assets/i18n.js           UI strings and role names for zh / en / es / fr
+assets/app.js            rendering: tabs, language switch, photos, record details
+assets/style.css
+assets/photos/           locally hosted photos
+data/index.json          list of incident ids; the first is the default
+data/incidents/<id>.json one file per incident
+test/score.test.js       engine tests
+```
+
+No build step and no dependencies.
+
+## Run locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-然后打开 http://localhost:8000
+Open http://localhost:8000. Switch incident with `?i=<id>` and language with `?lang=zh|en|es|fr`.
 
-## 添加事件
+## Tests
 
-1. 在 `data/incidents/` 新建 `<id>.json`（格式参考 `example.json`）
-2. 把 id 加到 `data/index.json`
-3. 每条记录必须附来源链接，`status` 为 `verified` 才计分
+```bash
+node --test
+```
 
-## 部署
+## Add an incident
 
-GitHub Pages：Settings → Pages → Deploy from branch → `main` / root。
+1. Create `data/incidents/<id>.json` following [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
+2. Add the id to `data/index.json`.
+3. Every record needs a source URL. Only records with `"status": "verified"` are scored.
+4. Run the tests and check the page locally before opening a pull request.
+
+## Add a language
+
+Add a code to `LANGS` in `assets/i18n.js`, add a block to `UI`, and add the language to every entry in `ROLES`.
+Text in data files is a `{ "zh": ..., "en": ..., ... }` object; missing languages fall back to English.
+
+## Deploy
+
+GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
