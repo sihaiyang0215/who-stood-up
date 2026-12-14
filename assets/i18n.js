@@ -3,6 +3,7 @@ const LANGS = { zh: "中文", en: "English", es: "Español", fr: "Français" };
 
 const UI = {
   zh: {
+    condemn: { 1: "轻描淡写", 2: "承认是暴力", 3: "明确谴责", 4: "强烈谴责、点明责任" }, demand: { 1: "一般诉求", 2: "具体诉求" },
     pressure: "压力之下",
     prelim: "含待复核记录（初步）", prelimBanner: "初步分数：包含尚未经人工复核的记录，可能有误，不代表最终评级。", incidentSources: "事件来源",
     siteName: "谁站出来了",
@@ -18,7 +19,7 @@ const UI = {
     methodTitle: "怎么评分",
     method: [
       "<b>名单</b>：政治人物按事发地和受害人住址的选区机械决定，不论党派。公众人物只要公开回应就会收录，但不会因沉默扣分。",
-      "<b>言辞</b>只取最好的一条：泛泛哀悼 4 分，称其为犯罪 8 分，明确谴责施暴者并要求追责 14 分，再加具体诉求 20 分。",
+      "<b>言辞</b>分两项打分：<b>谴责力度</b>（轻描淡写、不提暴力 2 分；承认是暴力 5 分；明确谴责、称之为犯罪 9 分；强烈谴责并点明行凶者责任 12 分），加上<b>具体诉求</b>（一般性要求公正 4 分；具体可执行的要求，如仇恨罪调查、具体安全措施 8 分）。",
       "<b>到场</b>：探望家属、出席守夜或到事发地，每次 8 分，上限 15。",
       "<b>行动</b>：正式程序、组织动员、资源投入各 15 分，可验证的结果 20 分，上限 50。只是承诺不计分。",
       "<b>职位越高，空话越不值钱</b>：对案件有直接权力的官员，言辞和到场只算一半，沉默扣 20 分。",
@@ -34,6 +35,7 @@ const UI = {
     party: { D: "民主党", R: "共和党", I: "无党派" },
   },
   en: {
+    condemn: { 1: "Glosses over it", 2: "Acknowledges violence", 3: "Clear condemnation", 4: "Strong condemnation, names responsibility" }, demand: { 1: "General demand", 2: "Specific demand" },
     pressure: "under pressure",
     prelim: "Include pending records (preliminary)", prelimBanner: "Preliminary scores: they include records not yet reviewed by a person, may contain errors, and are not final ratings.", incidentSources: "Sources for the incident",
     siteName: "Who Stood Up",
@@ -49,7 +51,7 @@ const UI = {
     methodTitle: "How scoring works",
     method: [
       "<b>Who is listed</b>: politicians are set by the districts covering the attack site and the victim's home, whatever their party. Public figures are listed once they respond publicly, and are never penalized for silence.",
-      "<b>Words</b>: only the best statement counts. General sympathy 4, calling it a crime 8, clearly condemning the attacker and demanding accountability 14, plus a concrete demand 20.",
+      "<b>Words</b> are graded on two axes. <b>Condemnation strength</b>: glossing over it without naming the violence 2, acknowledging the violence 5, clearly condemning it as a crime 9, strongly condemning it and naming the attackers' responsibility 12. Plus a <b>concrete demand</b>: a general call for justice 4, a specific, actionable demand such as a hate-crime investigation or a named safety measure 8.",
       "<b>Showed up</b>: visiting the family, a vigil or the site, 8 each, up to 15.",
       "<b>Action</b>: a formal step, organizing, or committing resources 15 each; a verifiable outcome 20; up to 50. Promises alone score nothing.",
       "<b>More power, less credit for talk</b>: officials with direct authority over the case get half credit for words and showing up, and lose 20 for silence.",
@@ -65,6 +67,7 @@ const UI = {
     party: { D: "Democrat", R: "Republican", I: "Independent" },
   },
   es: {
+    condemn: { 1: "Lo minimiza", 2: "Reconoce la violencia", 3: "Condena clara", 4: "Condena firme, señala responsables" }, demand: { 1: "Exigencia general", 2: "Exigencia concreta" },
     pressure: "bajo presión",
     prelim: "Incluir registros pendientes (preliminar)", prelimBanner: "Puntuaciones preliminares: incluyen registros aún no revisados por una persona, pueden contener errores y no son definitivas.", incidentSources: "Fuentes del incidente",
     siteName: "Quién Dio la Cara",
@@ -80,7 +83,7 @@ const UI = {
     methodTitle: "Cómo se puntúa",
     method: [
       "<b>Quién aparece</b>: los políticos se determinan por los distritos del lugar del ataque y del domicilio de la víctima, sea cual sea su partido. Las figuras públicas aparecen cuando responden públicamente y nunca se penalizan por guardar silencio.",
-      "<b>Palabras</b>: solo cuenta la mejor declaración. Condolencias generales 4, llamarlo delito 8, condenar claramente al agresor y exigir responsabilidades 14, más una exigencia concreta 20.",
+      "<b>Palabras</b> se valoran en dos ejes. <b>Fuerza de la condena</b>: minimizarlo sin nombrar la violencia 2, reconocer la violencia 5, condenarlo claramente como delito 9, condenarlo con firmeza señalando la responsabilidad de los agresores 12. Más una <b>exigencia concreta</b>: un llamado general a la justicia 4, una exigencia concreta y viable, como una investigación por delito de odio o una medida de seguridad específica, 8.",
       "<b>Presencia</b>: visitar a la familia, una vigilia o el lugar, 8 cada vez, hasta 15.",
       "<b>Acción</b>: un paso formal, organizar o aportar recursos, 15 cada uno; un resultado verificable 20; hasta 50. Las promesas por sí solas no suman.",
       "<b>Más poder, menos mérito por hablar</b>: los cargos con autoridad directa sobre el caso reciben la mitad por palabras y presencia, y pierden 20 si guardan silencio.",
@@ -96,6 +99,7 @@ const UI = {
     party: { D: "Demócrata", R: "Republicano", I: "Independiente" },
   },
   fr: {
+    condemn: { 1: "Édulcore les faits", 2: "Reconnaît la violence", 3: "Condamnation claire", 4: "Condamnation ferme, désigne les responsables" }, demand: { 1: "Demande générale", 2: "Demande concrète" },
     pressure: "sous la pression",
     prelim: "Inclure les faits en attente (provisoire)", prelimBanner: "Scores provisoires : ils incluent des faits pas encore vérifiés par une personne, peuvent contenir des erreurs et ne sont pas définitifs.", incidentSources: "Sources sur l'incident",
     siteName: "Qui S'est Levé",
@@ -111,7 +115,7 @@ const UI = {
     methodTitle: "Comment la note est calculée",
     method: [
       "<b>Qui figure</b> : les responsables politiques sont déterminés par les circonscriptions du lieu de l'agression et du domicile de la victime, quel que soit leur parti. Les personnalités publiques figurent dès qu'elles réagissent publiquement et ne sont jamais pénalisées pour leur silence.",
-      "<b>Paroles</b> : seule la meilleure déclaration compte. Condoléances générales 4, qualifier les faits de crime 8, condamner clairement l'agresseur et exiger des comptes 14, avec une demande concrète 20.",
+      "<b>Paroles</b> : deux critères. <b>Force de la condamnation</b> : édulcorer sans nommer la violence 2, reconnaître la violence 5, condamner clairement un crime 9, condamner fermement en désignant la responsabilité des agresseurs 12. Plus une <b>demande concrète</b> : un appel général à la justice 4, une demande précise et réalisable, comme une enquête pour crime de haine ou une mesure de sécurité nommée, 8.",
       "<b>Présence</b> : rendre visite à la famille, assister à une veillée ou se rendre sur les lieux, 8 à chaque fois, jusqu'à 15.",
       "<b>Action</b> : une démarche officielle, une mobilisation ou un engagement de moyens, 15 chacun ; un résultat vérifiable 20 ; jusqu'à 50. Les promesses seules ne rapportent rien.",
       "<b>Plus de pouvoir, moins de crédit pour les paroles</b> : les responsables ayant une autorité directe sur l'affaire ne reçoivent que la moitié des points pour les paroles et la présence, et perdent 20 points en cas de silence.",

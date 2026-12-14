@@ -9,23 +9,32 @@ const rec = (o) => ({ status: "verified", source: "https://example.com", ...o })
 const score = (o, i) => S.scoreOfficial(o, i);
 
 test("party never changes the score", () => {
-  const records = [rec({ official: "x", type: "W", level: 3, date: "2026-01-02" })];
+  const records = [rec({ official: "x", type: "W", condemn: 3, demand: 1, date: "2026-01-02" })];
   const d = score({ id: "x", tier: "B", party: "D" }, inc([], records));
   const r = score({ id: "x", tier: "B", party: "R" }, inc([], records));
   assert.deepStrictEqual(d, r);
 });
 
-test("only the best statement counts", () => {
+test("condemnation and demand each take their best statement", () => {
   const i = inc([], [
-    rec({ official: "x", type: "W", level: 1, date: "2026-01-02" }),
-    rec({ official: "x", type: "W", level: 3, date: "2026-01-02" }),
+    rec({ official: "x", type: "W", condemn: 1, date: "2026-01-02" }),
+    rec({ official: "x", type: "W", condemn: 3, date: "2026-01-02" }),
+    rec({ official: "x", type: "W", condemn: 1, demand: 2, date: "2026-01-02" }),
   ]);
-  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 14);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 9 + 8);
+});
+
+test("glossing over scores far below condemnation", () => {
+  const gloss = inc([], [rec({ official: "x", type: "W", condemn: 1, date: "2026-01-02" })]);
+  const strong = inc([], [rec({ official: "x", type: "W", condemn: 4, date: "2026-01-02" })]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, gloss).total, 2);
+  assert.strictEqual(score({ id: "x", tier: "B" }, strong).total, 12);
+  assert.strictEqual(score({ id: "x", tier: "A" }, gloss).total, 1);
 });
 
 test("tier A gets half credit for words, full for action", () => {
   const i = inc([], [
-    rec({ official: "x", type: "W", level: 4, date: "2026-01-02" }),
+    rec({ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02" }),
     rec({ official: "x", type: "A", kind: "formal", date: "2026-01-05" }),
   ]);
   assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 10 + 15);
@@ -47,7 +56,7 @@ test("exploit deduction dropped when the person acted", () => {
 });
 
 test("unverified records are ignored", () => {
-  const i = inc([], [{ official: "x", type: "W", level: 4, date: "2026-01-02", status: "claim" }]);
+  const i = inc([], [{ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02", status: "claim" }]);
   assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 0);
 });
 
@@ -55,13 +64,13 @@ test("action cap and timeliness", () => {
   const kinds = ["formal", "organize", "resource", "outcome"];
   const i = inc([], kinds.map((kind) => rec({ official: "x", type: "A", kind, date: "2026-01-02" })));
   assert.strictEqual(score({ id: "x", tier: "P" }, i).A, 50);
-  const late = inc([], [rec({ official: "x", type: "W", level: 4, date: "2026-02-01" })]);
+  const late = inc([], [rec({ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-02-01" })]);
   assert.strictEqual(score({ id: "x", tier: "B" }, late).W, 6);
 });
 
 test("under pressure discounts words and action", () => {
   const i = inc([], [
-    rec({ official: "x", type: "W", level: 4, date: "2026-01-02", under_pressure: true, pressure_source: "https://example.com" }),
+    rec({ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02", under_pressure: true, pressure_source: "https://example.com" }),
     rec({ official: "x", type: "A", kind: "outcome", date: "2026-01-02", under_pressure: true, pressure_source: "https://example.com" }),
   ]);
   const s = score({ id: "x", tier: "B" }, i);

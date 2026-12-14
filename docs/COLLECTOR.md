@@ -19,12 +19,12 @@ This file is the job's full instruction set. The scheduled task only says "follo
    - `status: "unverified"`, `collected_by: "auto"`, `retrieved: <today>`.
    - `summary` in zh, en, es, fr: one neutral sentence, no adjectives about the person.
    - `quote`: the exact words, under 30 words, for statements.
-   - `level` for statements and `kind` for actions and deductions are **suggestions** for the reviewer. Follow METHODOLOGY §2.
+   - `condemn` and `demand` for statements, and `kind` for actions and deductions are **suggestions** for the reviewer. Follow METHODOLOGY §2.
    - If a documented pressure event aimed at that person by name came before the record (METHODOLOGY §2.5a), suggest `under_pressure: true` with `pressure_source`. Apply the same test to every person, whatever their party.
    - Skip anything whose `source` URL is already in the file.
 5. Never change or delete an existing record, never set `status` to `verified`, never edit `silence_checked`, never record or change a person's `party` from anything but an official source, and never touch scoring code or the methodology.
 6. Set `last_collected` to today. Run `node --test`; it must pass.
-7. If anything was added, push a branch `auto/collect-YYYY-MM-DD` and open a pull request against `main`. Title: `Collector: N new records (YYYY-MM-DD)`. Body: a table of the new records (person, date, type, suggested level/kind, source) and anything uncertain the reviewer should check. If nothing new was found, do not open a pull request.
+7. If anything was added, push a branch `auto/collect-YYYY-MM-DD` and open a pull request against `main`. Title: `Collector: N new records (YYYY-MM-DD)`. Body: a table of the new records (person, date, type, suggested condemn/demand/kind, source) and anything uncertain the reviewer should check. If nothing new was found, do not open a pull request.
 
 ## Fairness rules for the collector
 

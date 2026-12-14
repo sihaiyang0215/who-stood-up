@@ -1,4 +1,4 @@
-# Methodology (v0.3)
+# Methodology (v0.4)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -31,17 +31,33 @@ They hold no office and have no duty to respond, so:
 
 ## 2. Points (per incident, max 100)
 
-### 2.1 Words, W (max 20). Only the single best statement counts.
+### 2.1 Words, W (max 20) = condemnation strength (max 12) + concrete demand (max 8)
 
-| Level | Standard | Points |
+Words are graded on two separate axes. For each axis, the best statement counts. They do not have to be the same statement.
+
+**Condemnation strength, C** (`condemn`): how plainly the person names what happened and condemns it.
+
+| C | Standard | Examples | Points |
+|---|---|---|---|
+| 0 | No public statement | | 0 |
+| 1 | **Glosses over it.** No violence named: "tragedy", "incident", "loss", "passed away", passive voice, or only a call for unity. | "We must come together in solidarity." | 2 |
+| 2 | **Acknowledges the violence**, in a neutral or sympathetic tone, without condemning it. | "shocked and saddened by the violent attack" | 5 |
+| 3 | **Clear condemnation.** Calls it a crime or murder and judges it morally. | "horrific and despicable", "a brutal, cold-hearted murder" | 9 |
+| 4 | **Strong condemnation that names responsibility.** C3, plus it puts responsibility squarely on the attackers and recognizes the harm to the community. | "Every one of them must answer for what they did." | 12 |
+
+**Concrete demand, Dm** (`demand`): what the person asks for.
+
+| Dm | Standard | Points |
 |---|---|---|
-| 0 | No public statement | 0 |
-| 1 | General sympathy ("thinking of the family") without naming the act as a crime | 4 |
-| 2 | Names the victim and calls the act a **crime / violence** | 8 |
-| 3 | **Clearly condemns the attacker or the act** and demands accountability | 14 |
-| 4 | Level 3 plus a concrete demand: full prosecution, a fact-based bias investigation, a specific safety measure | 20 |
+| 0 | None | 0 |
+| 1 | General: "justice", "accountability", "a full investigation" | 4 |
+| 2 | Specific and actionable: hate-crime investigation, specific charges, trying a suspect as an adult, a named safety measure, a bill | 8 |
 
-A vague statement can earn at most level 1. Condemnation must target the attacker or the act. Turning the statement into an attack on unrelated political opponents is not condemnation.
+Rules:
+- Condemnation must target the attacker or the act. Attacking unrelated political opponents is not condemnation.
+- Strong condemnation of the attacker is never penalized, but **dehumanizing language about a minor suspect caps C at 3**.
+- Asserting a hate-crime motive as fact before the evidence supports it is not extra credit. Asking for an investigation is (Dm 2).
+- Glossing over (C1) is different from **downplaying** (§2.6): C1 avoids naming the violence, while downplaying actively minimizes it ("an isolated incident", "don't read too much into it") and costs −30.
 
 ### 2.2 Showed up, P (max 15)
 
@@ -112,7 +128,7 @@ The rule applies the same way to every person and every party. Public figures ca
 | `false_claim` | Spreading claims about the case that have been shown false | −15 |
 | `exploit` | The statement is mainly an attack on the other party, and the person took no action of their own | −10 (dropped if A > 0) |
 
-Harsh condemnation of the attacker is **not** penalized. Dehumanizing language about a minor suspect caps Words at level 3; reviewers enter the lower level.
+Harsh condemnation of the attacker is **not** penalized. Dehumanizing language about a minor suspect caps condemnation at C3 (§2.1).
 
 ### 2.7 Total and rating
 
@@ -132,7 +148,7 @@ W, P, and A already include their timeliness factor (§2.4) and any pressure fac
 
 ## 3. Process safeguards
 
-1. **Blind entry.** Reviewers enter and level records without seeing party. Party is joined for display only.
+1. **Blind entry.** Reviewers enter and grade records without seeing party. Party is joined for display only.
 2. **Two reviewers.** A record becomes `verified` only after two different reviewers confirm it. Disagreements go in `review_note`.
 3. **Sources.** Accepted: the person's own website or official account, or at least one mainstream outlet. Left, center, and right outlets are all accepted. Opinion pieces and Wikipedia are not. Archive every source on archive.org.
 4. **Symmetry check.** With "Show party" on, the site shows the average politician score per party with the sample size, so anyone can check for one-sided scoring.

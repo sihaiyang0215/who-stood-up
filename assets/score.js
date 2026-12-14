@@ -1,8 +1,10 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.3",
-    wordPts: [0, 4, 8, 14, 20],
+    version: "0.4",
+    // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
+    condemnPts: [0, 2, 5, 9, 12],
+    demandPts: [0, 4, 8],
     presencePts: 8, presenceLight: 4, presenceCap: 15,
     // Each action kind counts once; total capped.
     actionPts: { formal: 15, organize: 15, resource: 15, outcome: 20 }, actionCap: 50,
@@ -34,10 +36,16 @@
     const recs = incident.records.filter((r) => r.official === o.id && counted(r));
     const out = { W: 0, P: 0, A: 0, D: 0, silence: 0, first: null, total: 0 };
 
-    // Words: best single statement after the timeliness factor.
+    // Words: best condemnation and best demand, each after timeliness and pressure factors.
+    let c = 0, d = 0;
     for (const r of recs.filter((r) => r.type === "W")) {
-      out.W = Math.max(out.W, RULES.wordPts[r.level] * tWords(days(r.date, incident.day0)) * pw(r));
+      const f = tWords(days(r.date, incident.day0)) * pw(r);
+      const cp = RULES.condemnPts[r.condemn ?? 0], dp = RULES.demandPts[r.demand ?? 0];
+      if (cp === undefined || dp === undefined) throw new Error(`Bad condemn/demand on a ${o.id} record`);
+      c = Math.max(c, cp * f);
+      d = Math.max(d, dp * f);
     }
+    out.W = c + d;
     // Showed up: each appearance adds, capped.
     for (const r of recs.filter((r) => r.type === "P")) {
       out.P += (r.light ? RULES.presenceLight : RULES.presencePts) * tWords(days(r.date, incident.day0)) * pw(r);

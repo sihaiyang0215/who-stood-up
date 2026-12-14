@@ -1,6 +1,6 @@
 # Data schema
 
-One JSON file per incident in `data/incidents/`. See `example.json` for a complete file.
+One JSON file per incident in `data/incidents/`. See `jacky-liang-2026.json` for a complete file.
 
 ## Localized text
 
@@ -47,7 +47,8 @@ Missing languages fall back to `en`, then to the first value.
 |---|---|---|
 | `official` | string | Person id. |
 | `type` | `W` \| `P` \| `A` \| `D` | Words, showed up, action, deduction. |
-| `level` | 1–4 | `W` only. See METHODOLOGY §2.1. |
+| `condemn` | 0–4 | `W` only. Condemnation strength, METHODOLOGY §2.1. 1 = glosses over it. |
+| `demand` | 0–2 | `W` only. Concrete demand, METHODOLOGY §2.1. |
 | `light` | bool | `P` only. Photo-op without contact with the family or community. |
 | `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `outcome`. `D`: `blame` \| `false_claim` \| `exploit`. |
 | `date` | `YYYY-MM-DD` | When it happened publicly. |
