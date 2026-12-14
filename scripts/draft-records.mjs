@@ -1,0 +1,253 @@
+#!/usr/bin/env node
+// Drafts *unverified* records from new leads with Google's Gemini API (free tier works).
+//
+// For each lead with a direct article link it fetches the article text, asks Gemini what
+// listed people said or did according to the article, and keeps a draft only if it passes
+// strict checks: known person, valid grades, and (for statements) a quote that appears
+// word for word in the article. Every record is "unverified": a person reviews the PR.
+//
+// Usage: GEMINI_API_KEY=... node scripts/draft-records.mjs [--max N] [--report path]
+// Testing without a key: --fake reply.json uses that file as Gemini's reply for every lead.
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const args = process.argv.slice(2);
+const opt = (name, dflt) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : dflt; };
+const MAX = Number(opt("--max", 40));
+const REPORT = opt("--report", null);
+const FAKE = opt("--fake", null);
+const KEY = process.env.GEMINI_API_KEY;
+const MODELS = (process.env.GEMINI_MODEL || "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",");
+const UA = "Mozilla/5.0 (compatible; WhoStoodUpBot/1.0; +https://github.com/sihaiyang0215/who-stood-up)";
+const LANGS = ["zh", "en", "es", "fr", "ko", "ja", "vi"];
+const today = new Date().toISOString().slice(0, 10);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
+
+if (!KEY && !FAKE) { console.error("GEMINI_API_KEY is not set."); process.exit(1); }
+
+// ---------- article text ----------
+const decodeEntities = (s) => s
+  .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+  .replace(/&nbsp;/g, " ").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+  .replace(/&rsquo;|&lsquo;/g, "'").replace(/&ldquo;|&rdquo;/g, '"').replace(/&mdash;/g, "—").replace(/&ndash;/g, "–").replace(/&amp;/g, "&");
+const clean = (s) => decodeEntities(s.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+
+async function articleText(url) {
+  try {
+    const res = await fetch(url, { headers: { "User-Agent": UA, "Accept-Language": "en,zh;q=0.8" }, redirect: "follow", signal: AbortSignal.timeout(20000) });
+    if (!res.ok) return { error: `HTTP ${res.status}` };
+    const html = (await res.text()).replace(/<(script|style|noscript|svg|nav|footer|header)[\s\S]*?<\/\1>/gi, " ");
+    const paras = [...html.matchAll(/<p[\s>][\s\S]*?<\/p>/gi)].map((m) => clean(m[0])).filter((p) => p.length > 30);
+    let text = paras.join("\n");
+    if (text.length < 400) text = clean(html);
+    if (text.length < 200) return { error: "no article text" };
+    return { text: text.slice(0, 24000), finalUrl: res.url };
+  } catch (e) { return { error: e.name === "TimeoutError" ? "timeout" : e.message }; }
+}
+
+// ---------- Gemini ----------
+let modelIdx = 0;
+async function gemini(prompt) {
+  if (FAKE) return readJSON(FAKE);
+  while (modelIdx < MODELS.length) {
+    const model = MODELS[modelIdx].trim();
+    for (let attempt = 0; attempt < 4; attempt++) {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": KEY },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: prompt }] }],
+          generationConfig: { temperature: 0.1, responseMimeType: "application/json" },
+        }),
+      });
+      if (res.status === 404) {
+        console.warn(`  model ${model} unavailable, trying the next one`); break;
+      }
+      if (res.status === 429 || res.status >= 500) {
+        const body = await res.text();
+        if (res.status === 429 && /per day|PerDay/i.test(body)) { console.warn(`  daily quota reached for ${model}`); break; }
+        await sleep(15000 * (attempt + 1)); continue;
+      }
+      if (!res.ok) throw new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+      const data = await res.json();
+      const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "";
+      try { return { ...JSON.parse(text), _model: model }; } catch { return { items: [], _model: model, _error: "unparseable reply" }; }
+    }
+    modelIdx++;
+  }
+  throw new Error("QUOTA");
+}
+
+function methodologyRules() {
+  const md = fs.readFileSync(path.join(ROOT, "METHODOLOGY.md"), "utf8");
+  const a = md.indexOf("### 2.1"), b = md.indexOf("### 2.7");
+  return a >= 0 && b > a ? md.slice(a, b) : "";
+}
+
+function buildPrompt(inc, lead, text, rules) {
+  const people = inc.officials.map((o) => {
+    const name = typeof o.name === "string" ? o.name : o.name.en;
+    return `${o.id}: ${name} (${o.role}, tier ${o.tier})`;
+  }).join("\n");
+  const incSummary = typeof inc.summary === "string" ? inc.summary : inc.summary.en;
+  return `You extract public responses to a violent incident from one news article, for a non-partisan accountability site. Party never matters.
+
+INCIDENT (${inc.date}): ${incSummary}
+
+LISTED PEOPLE (id: name):
+${people}
+
+SCORING RULES (from the site's methodology):
+${rules}
+
+TASK
+Find every response to this incident that the article attributes to a specific person or organization: statements, showing up (visits, vigils, rallies), actions (formal steps, organizing, resources, outcomes), or harmful conduct (blaming the victim, downplaying, false claims, only attacking the other party).
+- Only what that person said or did, as reported here. Not the journalist's words, not paraphrases presented as quotes, not other incidents.
+- "quote": copy the person's words EXACTLY as printed in the article (max 40 words), in the article's language. Empty string if the article has no direct quote of them.
+- Statements (type W) need a quote; grade condemn 0–4 and demand 0–2 strictly by the rules above, using only that quote and what the article says they asked for.
+- type P: set "light" true for a photo-op without contact with the family or community.
+- type A: kind is formal | organize | resource | outcome. Promises are not actions.
+- type D: kind is blame | false_claim | exploit.
+- If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person".
+- "pressure": true if the article says this person was publicly criticized or pressured by name before responding.
+- "summary": one neutral sentence describing what they said or did, no adjectives about the person, in all of: ${LANGS.join(", ")}.
+- "date": when it happened publicly (YYYY-MM-DD); use the article date ${lead.published} if unclear.
+- If the article has no such responses, return {"items": []}.
+
+Return JSON only:
+{"items":[{"person_id":"id or null","new_person":{"name":"","role":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}
+
+ARTICLE (${lead.outlet || ""}, ${lead.published}): ${lead.title}
+${text}`;
+}
+
+// ---------- validation ----------
+const norm = (s) => s.normalize("NFKC").toLowerCase()
+  .replace(/[‘’‛′`´]/g, "'").replace(/[“”‟″«»「」『』]/g, '"')
+  .replace(/[–—−]/g, "-").replace(/…/g, "...").replace(/\s+/g, " ").trim();
+const stripQuotes = (s) => s.replace(/^["'“”‘’「『\s]+|[,，"'“”‘’」』\s]+$/g, "");
+const inRange = (d, lo, hi) => /^\d{4}-\d{2}-\d{2}$/.test(d) && d >= lo && d <= hi;
+
+function validate(item, ids, inc, lead, text) {
+  const t = item.type;
+  if (!["W", "P", "A", "D"].includes(t)) return "bad type";
+  const quote = stripQuotes(String(item.quote || ""));
+  const quoteOk = quote.length >= 8 && norm(text).includes(norm(quote));
+  if (t === "W") {
+    if (!quoteOk) return "quote not found word for word in the article";
+    if (![0, 1, 2, 3, 4].includes(item.condemn) || ![0, 1, 2].includes(item.demand)) return "bad grade";
+    if (item.condemn === 0 && item.demand === 0) return "statement with no grade";
+  }
+  if (t === "A" && !["formal", "organize", "resource", "outcome"].includes(item.kind)) return "bad action kind";
+  if (t === "D" && !["blame", "false_claim", "exploit"].includes(item.kind)) return "bad deduction kind";
+  if (!item.summary || !item.summary.en) return "no summary";
+  if (item.person_id && !ids.has(item.person_id)) return `unknown person ${item.person_id}`;
+  item._quote = quoteOk ? quote : "";
+  item._date = inRange(item.date, inc.date, today) ? item.date : lead.published;
+  return null;
+}
+
+function toRecord(item, lead, model) {
+  const summary = {};
+  for (const l of LANGS) summary[l] = String(item.summary[l] || item.summary.en).trim();
+  const r = { official: item.person_id, type: item.type, date: item._date, summary, source: lead.url };
+  if (item._quote) r.quote = item._quote;
+  if (item.type === "W") { r.condemn = item.condemn; if (item.demand) r.demand = item.demand; }
+  if (item.type === "P" && item.light) r.light = true;
+  if (item.type === "A" || item.type === "D") r.kind = item.kind;
+  r.status = "unverified";
+  r.collected_by = "auto";
+  r.retrieved = today;
+  r.review_note = `Drafted by ${model}${item.pressure ? "; article reports public pressure before this response, check under_pressure" : ""}. ${String(item.reason || "").slice(0, 200)}`.trim();
+  return r;
+}
+
+// ---------- main ----------
+const isDirect = (l) => !/^https?:\/\/news\.google\.com\//.test(l.url);
+const rules = methodologyRules();
+const { incidents } = readJSON(path.join(ROOT, "data/index.json"));
+const report = { records: [], people: [], rejected: [], manual: [], failed: [] };
+let handled = 0, quotaHit = false;
+
+for (const id of incidents) {
+  const incFile = path.join(ROOT, "data/incidents", `${id}.json`);
+  const leadsFile = path.join(ROOT, "data/leads", `${id}.json`);
+  const inc = readJSON(incFile);
+  if (!inc.tracking || !fs.existsSync(leadsFile)) continue;
+  const leads = readJSON(leadsFile);
+  const ids = new Set(inc.officials.map((o) => o.id));
+  const nameOf = (pid) => { const o = inc.officials.find((x) => x.id === pid); return !o ? pid : typeof o.name === "string" ? o.name : o.name.en; };
+  const existing = new Set(inc.records.map((r) => `${r.official}|${r.type}|${r.source}`));
+  const existingQuotes = new Set(inc.records.filter((r) => r.quote).map((r) => `${r.official}|${norm(r.quote)}`));
+
+  // Google News links are JavaScript redirects a script cannot follow: hand those to a person.
+  for (const l of leads.filter((l) => l.status === "new" && !isDirect(l))) {
+    l.status = "manual"; l.note = "Google News link; open by hand";
+    if (l.mentions?.length) report.manual.push({ id, ...l, who: l.mentions.map(nameOf).join(", ") });
+  }
+
+  const queue = leads.filter((l) => l.status === "new" && isDirect(l))
+    .sort((a, b) => (b.mentions?.length > 0) - (a.mentions?.length > 0) || b.published.localeCompare(a.published));
+
+  for (const lead of queue) {
+    if (handled >= MAX || quotaHit) break;
+    handled++;
+    console.log(`${id}: ${lead.title.slice(0, 80)}`);
+    const art = await articleText(lead.url);
+    if (art.error) { lead.status = "skip"; lead.note = `could not read article: ${art.error}`; report.failed.push({ id, ...lead }); continue; }
+    let reply;
+    try { reply = await gemini(buildPrompt(inc, lead, art.text, rules)); }
+    catch (e) { if (e.message === "QUOTA") { quotaHit = true; handled--; break; } throw e; }
+    const added = [];
+    for (const item of reply.items || []) {
+      const why = validate(item, ids, inc, lead, art.text);
+      const who = item.person_id ? nameOf(item.person_id) || item.person_id : item.new_person?.name || "?";
+      if (why) { report.rejected.push({ id, who, type: item.type, why, url: lead.url }); continue; }
+      if (!item.person_id) { if (item.new_person?.name) report.people.push({ id, ...item.new_person, type: item.type, quote: item._quote, url: lead.url }); continue; }
+      const key = `${item.person_id}|${item.type}|${lead.url}`;
+      if (existing.has(key) || (item._quote && existingQuotes.has(`${item.person_id}|${norm(item._quote)}`))) continue;
+      const r = toRecord(item, lead, reply._model);
+      inc.records.push(r); existing.add(key); if (r.quote) existingQuotes.add(`${r.official}|${norm(r.quote)}`);
+      added.push(r.official);
+      report.records.push({ id, who, ...r });
+    }
+    lead.status = added.length ? "done" : "skip";
+    lead.note = added.length ? `records: ${added.join(", ")}` : reply._error || "no attributable response";
+    await sleep(4500); // stay under free-tier requests per minute
+  }
+
+  inc.last_collected = today;
+  fs.writeFileSync(incFile, JSON.stringify(inc, null, 1) + "\n");
+  fs.writeFileSync(leadsFile, JSON.stringify(leads, null, 1) + "\n");
+}
+
+// ---------- PR report ----------
+const esc = (s) => String(s || "").replace(/\|/g, "\\|").replace(/\n/g, " ");
+let md = `## Drafted records (${today}): ${report.records.length}\n\n`;
+md += `Drafted by Gemini from news articles and checked by script: known person, valid grades, and every statement's quote appears word for word in the article. All are **unverified**: open each source, fix the grade if needed, and check \`under_pressure\` where the note says so.\n`;
+if (report.records.length) {
+  md += `\n| Person | Type | Grade | Date | Quote / summary | Source |\n|---|---|---|---|---|---|\n`;
+  for (const r of report.records) {
+    const grade = r.type === "W" ? `C${r.condemn} Dm${r.demand || 0}` : r.kind || (r.light ? "light" : "");
+    md += `| ${esc(r.who)} | ${r.type} | ${grade} | ${r.date} | ${esc(r.quote ? `“${r.quote}”` : r.summary.en)} | [link](${r.source}) |\n`;
+  }
+}
+if (report.people.length) {
+  md += `\n### Responses by people not on the list (${report.people.length})\n\nAdd them by hand if they meet METHODOLOGY §1.\n\n| Name | Role | Type | Quote | Source |\n|---|---|---|---|---|\n`;
+  for (const p of report.people) md += `| ${esc(p.name)} | ${esc(p.role)} | ${p.type} | ${esc(p.quote)} | [link](${p.url}) |\n`;
+}
+if (report.manual.length) {
+  md += `\n### Google News leads naming listed people (${report.manual.length}): open by hand\n\n| Date | Names | Title |\n|---|---|---|\n`;
+  for (const l of report.manual) md += `| ${l.published} | ${esc(l.who)} | [${esc(l.title.slice(0, 120))}](${l.url}) |\n`;
+}
+if (report.rejected.length) {
+  md += `\n<details><summary>Drafts rejected by the checks (${report.rejected.length})</summary>\n\n| Person | Type | Reason | Source |\n|---|---|---|---|\n`;
+  for (const x of report.rejected) md += `| ${esc(x.who)} | ${x.type} | ${esc(x.why)} | [link](${x.url}) |\n`;
+  md += `\n</details>\n`;
+}
+if (report.failed.length) md += `\n${report.failed.length} article(s) could not be read (paywall or blocked); they are marked \`skip\` in data/leads.\n`;
+if (quotaHit) md += `\nGemini's daily free quota ran out; remaining leads stay \`new\` for the next run.\n`;
+if (REPORT) fs.writeFileSync(REPORT, md);
+console.log(`Drafted ${report.records.length} records from ${handled} articles; ${report.people.length} new people, ${report.rejected.length} rejected, ${report.manual.length} manual.`);

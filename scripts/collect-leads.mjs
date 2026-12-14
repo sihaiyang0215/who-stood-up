@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 // Daily lead collector. No API keys: uses Google News RSS and the GDELT DOC API.
+// GDELT leads carry direct article links (scripts/draft-records.mjs reads them);
+// Google News links are redirects, so those leads are left for a person to open.
 // For each tracked incident it finds new news items about the case, notes which listed
 // people they mention, skips anything already recorded, and appends the rest to
 // data/leads/<incident>.json for a human reviewer. It never touches scores or records.
@@ -71,6 +73,7 @@ async function googleNews(term) {
 // GDELT DOC 2.0: worldwide news index, free, no key. Latin-script terms only.
 async function gdelt(term) {
   if (!/^[\x00-\x7F"]+$/.test(term)) return [];
+  await sleep(6000); // GDELT allows one request every 5 seconds
   const q = encodeURIComponent(term);
   const txt = await get(`https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&mode=artlist&format=json&maxrecords=75&timespan=${DAYS}d&sort=datedesc`);
   if (!txt) return [];
