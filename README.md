@@ -58,7 +58,7 @@ Text in data files is a `{ "zh": ..., "en": ..., ... }` object; missing language
 ## Daily collector
 
 `.github/workflows/collector.yml` runs every day at 15:00 UTC, and on demand from the Actions tab ("Run workflow").
-It collects news leads without any key, uses Google's Gemini API (free tier) to draft **unverified** records whose quotes are checked word for word against the article, and opens a pull request.
+It collects news leads without any key, uses Google's Gemini API (free tier) to draft **unverified** records whose quotes are checked word for word against the article, and commits them straight to `main` (no pull request). The run's report is on its Actions summary page.
 Details: [docs/COLLECTOR.md](docs/COLLECTOR.md).
 
 One-time setup:
@@ -66,7 +66,7 @@ One-time setup:
 1. Create a free key at https://aistudio.google.com/apikey (no billing needed).
 2. Settings → Secrets and variables → Actions → New repository secret: name `GEMINI_API_KEY`, value the key.
    Or: `gh secret set GEMINI_API_KEY --repo sihaiyang0215/who-stood-up` (it prompts for the value).
-3. Settings → Actions → General → Workflow permissions: "Read and write permissions", and tick "Allow GitHub Actions to create and approve pull requests".
+3. Settings → Actions → General → Workflow permissions: "Read and write permissions" (the workflow pushes to `main`, so `main` must not require pull requests).
 
 Optional: set the repository variable `GEMINI_MODEL` (comma-separated model ids, tried in order) to change the model.
 Without a key, the workflow still collects leads.

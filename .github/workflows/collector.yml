@@ -4,8 +4,9 @@
 # 2. scripts/draft-records.mjs (needs the GEMINI_API_KEY secret; the free tier is enough)
 #    reads each article and drafts *unverified* records; statements are kept only if the
 #    quote appears word for word in the article.
-# 3. If anything changed, the workflow opens a pull request. Nothing is pushed to main or
-#    merged automatically; a person reviews every PR.
+# 3. If anything changed, the workflow commits straight to main (no pull request). Drafted
+#    records stay `unverified`, so default scores do not change until a person verifies them.
+#    The run's report (drafts, rejects, manual leads) is in the run's summary page.
 #
 # Setup: see README "Daily collector".
 name: Daily collector
@@ -24,7 +25,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: collector
@@ -59,23 +59,25 @@ jobs:
       - name: Check data
         run: node --test
 
-      - name: Open a pull request
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Commit to main
         run: |
-          cat drafted.md leads-summary.md > pr-body.md
-          cat pr-body.md >> "$GITHUB_STEP_SUMMARY"
+          cat drafted.md leads-summary.md >> "$GITHUB_STEP_SUMMARY"
           if git diff --quiet -- data && [ -z "$(git ls-files --others --exclude-standard data)" ]; then
             echo "Nothing new."; exit 0
           fi
-          branch="auto/collect-$(date -u +%F)-${GITHUB_RUN_ID}"
           git config user.name "who-stood-up-collector"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
-          git add data
-          git commit -q -m "Collector: new leads and drafted records ($(date -u +%F))"
-          git push -q origin "$branch"
           n=$(grep -m1 -o "Drafted records ([0-9-]*): [0-9]*" drafted.md | grep -o "[0-9]*$" || echo 0)
-          gh pr create --base main --head "$branch" \
-            --title "Collector: ${n:-0} drafted records ($(date -u +%F))" \
-            --body-file pr-body.md
+          git add data
+          git commit -q -m "Collector: ${n:-0} drafted records ($(date -u +%F))" \
+            -m "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          # main may have moved during the run; rebase and retry a few times.
+          for i in 1 2 3; do
+            if git pull -q --rebase origin main; then
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((i * 10))
+          done
+          echo "::error::Could not push to main."; exit 1

@@ -7,25 +7,26 @@ It never publishes a score: everything it adds is `unverified`, and a person dec
 
 1. **Leads** (`scripts/collect-leads.mjs`, no key). For each incident with `"tracking": true`, it searches Google News (English, Traditional and Simplified Chinese) and GDELT for the incident's `search_terms`, skips anything already recorded, and appends new items to `data/leads/<incident>.json` with `"status": "new"` and the listed people named in the headline (`mentions`).
 2. **Drafts** (`scripts/draft-records.mjs`, needs `GEMINI_API_KEY`; the free tier is enough).
-   - Google News links are redirects a script cannot follow. Those leads become `"manual"`, and the ones that name a listed person go into the PR for a person to open.
+   - Google News links are redirects a script cannot follow. Those leads become `"manual"`, and the ones that name a listed person go into the run report for a person to open.
    - For leads with a direct link (GDELT), it reads the article and asks Gemini what people said or did according to it, with METHODOLOGY §2.1–2.6 in the prompt. At most 40 articles a run; leads naming listed people first.
    - A draft is kept only if:
      - the person is on the list;
      - the type and grades are valid;
      - for a statement, the quote appears **word for word** in the article.
-     Anything else is listed in the PR as rejected. Responses by people who are not listed go into the PR as suggestions and are never added automatically.
+     Anything else is listed in the run report as rejected. Responses by people who are not listed go into the report as suggestions and are never added automatically.
    - Each kept draft becomes a record with `status: "unverified"`, `collected_by: "auto"`, today's `retrieved`, a summary in all seven languages, and a `review_note` naming the model and its reason for the grade.
    - It never sets `under_pressure` (that needs a `pressure_source` a person must check). When the article mentions prior pressure, the `review_note` says so.
    - It sets the lead to `done` or `skip` with a note, and sets the incident's `last_collected`.
-3. **Check and PR.** `node --test` must pass. If `data/` changed, the workflow pushes a branch `auto/collect-YYYY-MM-DD-<run>` and opens a pull request with tables of the drafts, new people, manual leads, rejected drafts, and all new leads. It never pushes to `main` and never merges.
+3. **Check and commit.** `node --test` must pass. If `data/` changed, the workflow commits `data/` straight to `main` (rebasing first if `main` moved) with a link to the run. There is no pull request. The run's summary page (Actions → the run) has tables of the drafts, new people, manual leads, rejected drafts, and all new leads.
 
-## Reviewing a collector PR
+## Reviewing collector commits
 
+- Find new drafts with `git log --author=who-stood-up-collector`, or filter records by `collected_by: "auto"` and `status: "unverified"`. The run link in each commit message leads to its report.
 - Open each source. Check the quote, the date, and the grade against METHODOLOGY §2.1. Gemini's grades are suggestions.
 - Set `under_pressure` and `pressure_source` where a documented pressure event came first. Apply the same test to every person, whatever their party.
 - Open the manual Google News leads that name listed people, and add records by hand where they show a response.
 - To promote a record to `verified`, add two `reviewers`.
-- Merging a collector PR also merges its leads file, so the next run will not find the same items again. If you leave PRs unmerged, later PRs may repeat leads.
+- Fix or delete a bad draft with a normal commit on `main`. Since the leads file is committed too, the next run will not draft the same items again.
 
 ## Limits
 
