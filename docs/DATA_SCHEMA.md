@@ -27,6 +27,7 @@ Missing languages fall back to `en`, then to the first value.
 | `silence_checked` | string[] | Ids whose silence a reviewer has confirmed. Silence penalties apply only to these. |
 | `tracking` | bool | `true` makes the automated collector (docs/COLLECTOR.md) look for new records. |
 | `last_collected` | `YYYY-MM-DD` | Set by the collector. |
+| `search_terms` | string[] | News search terms for the lead collector, e.g. `"\"Jacky Liang\""`, `"梁杰财"`. |
 | `sources` | object[] | Sources for the incident facts: `{ url, outlet, date }`. |
 
 ## Person
@@ -63,3 +64,16 @@ Missing languages fall back to `en`, then to the first value.
 | `review_note` | string | Disagreements, edge cases. |
 | `collected_by` | string | `auto` for the collector, otherwise the contributor's handle. |
 | `retrieved` | `YYYY-MM-DD` | When the source was last opened and confirmed. |
+
+## Leads (`data/leads/<incident>.json`)
+
+Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
+
+| Field | Notes |
+|---|---|
+| `found` | Date the collector found it. |
+| `published`, `title`, `outlet`, `url`, `snippet` | From the news source. |
+| `via`, `query` | Which index and search term found it. |
+| `mentions` | Ids of listed people named in the title or snippet. |
+| `status` | `new`, `done` (became a record), or `skip`. |
+| `note` | Why it was skipped, or which record it became. |
