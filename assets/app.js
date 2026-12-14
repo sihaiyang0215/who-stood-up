@@ -1,14 +1,17 @@
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmt = (n) => (n ? String(Math.round(n * 10) / 10) : "–");
 const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+const link = (u, text, cls = "") => `<a class="${cls}" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${text}</a>`;
 
-const state = { inc: null, cat: "all", party: false, prelim: false, open: new Set() };
+const state = { inc: null, cat: "all", party: false, prelim: false, sel: null };
 
 async function load() {
   I18n.init();
-  const idx = await (await fetch("data/index.json")).json();
+  const idx = await (await fetch("data/index.json", { cache: "no-cache" })).json();
   const id = new URLSearchParams(location.search).get("i") || idx.incidents[0];
-  state.inc = await (await fetch(`data/incidents/${encodeURIComponent(id)}.json`)).json();
+  state.inc = await (await fetch(`data/incidents/${encodeURIComponent(id)}.json`, { cache: "no-cache" })).json();
+  state.sel = new URLSearchParams(location.hash.slice(1)).get("p");
 
   document.getElementById("tabs").onclick = (e) => {
     const cat = e.target.dataset?.cat;
@@ -18,17 +21,29 @@ async function load() {
   document.getElementById("prelim").onchange = (e) => { state.prelim = e.target.checked; render(); };
   document.querySelector("#board tbody").onclick = (e) => {
     const tr = e.target.closest("tr[data-id]");
-    if (!tr) return;
-    state.open.has(tr.dataset.id) ? state.open.delete(tr.dataset.id) : state.open.add(tr.dataset.id);
-    render();
+    if (tr) select(tr.dataset.id === state.sel ? null : tr.dataset.id);
   };
+  document.querySelector("#board tbody").onkeydown = (e) => {
+    const tr = e.target.closest("tr[data-id]");
+    if (tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(tr.dataset.id); }
+  };
+  document.getElementById("scrim").onclick = () => select(null);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && state.sel) select(null); });
   render();
+}
+
+// Selecting a person opens the side panel; the id goes in the URL hash so the view can be shared.
+function select(id) {
+  state.sel = id;
+  history.replaceState(null, "", id ? `#p=${encodeURIComponent(id)}` : location.pathname + location.search);
+  render();
+  if (id) document.querySelector("#panel .close")?.focus();
 }
 
 // Photo with initials fallback. Missing or broken images never leave a hole.
 function initials(name) {
   const n = name.trim();
-  if (/[㐀-鿿]/.test(n[0])) return n[0];
+  if (/[぀-ヿ㐀-鿿가-힯]/.test(n[0])) return n[0];
   return n.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 }
 function avatar(p, size = "sm") {
@@ -54,6 +69,7 @@ function renderStatic() {
 }
 
 const pending = (o) => state.inc.records.filter((r) => r.official === o.id && r.status !== "verified").length;
+const scoreOf = (o) => Score.scoreOfficial(o, state.inc, { prelim: state.prelim });
 
 function render() {
   renderStatic();
@@ -70,47 +86,32 @@ function render() {
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>
         ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
-          `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.outlet)}</a> <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
+          `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
       </div>
     </div>`;
 
   const rows = inc.officials
-    .map((o) => ({ o, s: Score.scoreOfficial(o, inc, { prelim: state.prelim }), cat: Score.category(o) }))
+    .map((o) => ({ o, s: scoreOf(o), cat: Score.category(o) }))
     .filter((r) => state.cat === "all" || r.cat === state.cat)
     .sort((a, b) => (b.s.checked - a.s.checked) || (b.s.total - a.s.total));
 
-  const tbody = document.querySelector("#board tbody");
-  tbody.innerHTML = rows.map(({ o, s, cat }, i) => {
-    const name = I18n.pick(o.name);
-    const party = state.party && o.party ? `<span class="party">${esc(I18n.t("party")[o.party] || o.party)}</span>` : "";
+  document.querySelector("#board tbody").innerHTML = rows.map(({ o, s, cat }, i) => {
+    const party = state.party && o.party ? `<span class="party">${esc(t("party")[o.party] || o.party)}</span>` : "";
+    const r = Score.RULES.tier[o.tier].r;
     const ded = s.D + s.silence;
-    const main = `
-      <tr data-id="${esc(o.id)}" class="row ${state.open.has(o.id) ? "open" : ""}">
+    return `
+      <tr data-id="${esc(o.id)}" tabindex="0" class="row ${state.sel === o.id ? "open" : ""}">
         <td class="rank">${s.checked ? i + 1 : ""}</td>
-        <td class="who">${avatar(o)}<span>${esc(name)} ${party}</span></td>
-        <td>${esc(I18n.role(o.role))}<br><span class="tag ${cat}">${esc(I18n.t("tier")[o.tier])}</span></td>
-        <td class="num">${fmt(s.W * Score.RULES.tier[o.tier].r)}</td><td class="num">${fmt(s.P * Score.RULES.tier[o.tier].r)}</td><td class="num">${fmt(s.A)}</td>
+        <td class="who">${avatar(o)}<span>${esc(I18n.pick(o.name))} ${party}</span></td>
+        <td>${esc(I18n.role(o.role))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
+        <td class="num">${fmt(s.W * r)}</td><td class="num">${fmt(s.P * r)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
         <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}</td>
         <td><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span>${pending(o) ? `<br><span class="status">+${pending(o)} ${esc(t("status").unverified)}</span>` : ""}</td>
       </tr>`;
-    if (!state.open.has(o.id)) return main;
-    const recs = inc.records.filter((r) => r.official === o.id)
-      .sort((a, b) => a.date.localeCompare(b.date));
-    const typeLabel = { W: t("colW"), P: t("colP"), A: t("colA"), D: t("colD") };
-    const list = recs.length
-      ? recs.map((r) => `<li class="${r.status === "verified" ? "" : "pending"}"><span class="muted">${esc(r.date)}</span>
-          <b>${esc(typeLabel[r.type] || r.type)}</b> ${esc(I18n.pick(r.summary))}
-          ${r.type === "W" && r.condemn ? `<span class="grade c${r.condemn}">${esc(t("condemn")[r.condemn])}</span>` : ""}
-          ${r.type === "W" && r.demand ? `<span class="grade">${esc(t("demand")[r.demand])}</span>` : ""}
-          ${r.quote ? `<q>${esc(r.quote)}</q>` : ""}
-          ${r.status === "verified" ? "" : `<span class="status">${esc(t("status")[r.status] || r.status)}</span>`}
-          ${r.under_pressure ? `<a class="pressure" href="${esc(safeUrl(r.pressure_source))}" target="_blank" rel="noopener">${esc(t("pressure"))}</a>` : ""}
-          <a href="${esc(safeUrl(r.source))}" target="_blank" rel="noopener">${esc(t("source"))}</a></li>`).join("")
-      : `<li class="muted">${esc(t("noRecords"))}</li>`;
-    const note = o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : "";
-    return main + `<tr class="detail"><td></td><td colspan="8">${note}<b>${esc(t("records"))}</b><ul>${list}</ul></td></tr>`;
   }).join("");
+
+  renderPanel();
 
   // Symmetry check: politicians only (public figures have no party affiliation to compare).
   const bal = document.getElementById("balance");
@@ -119,7 +120,7 @@ function render() {
     const g = {};
     for (const o of inc.officials) {
       if (Score.category(o) !== "politician" || !o.party) continue;
-      const s = Score.scoreOfficial(o, inc, { prelim: state.prelim });
+      const s = scoreOf(o);
       if (s.checked) (g[o.party] ||= []).push(s.total);
     }
     bal.querySelector("ul").innerHTML = Object.entries(g).map(([p, v]) =>
@@ -130,9 +131,62 @@ function render() {
   document.querySelector(".credits").hidden = people.length === 0;
   document.getElementById("credits").innerHTML = people.map((p) => {
     const ph = p.photo;
-    const src = ph.source ? `<a href="${esc(safeUrl(ph.source))}" target="_blank" rel="noopener">${esc(ph.author || ph.source)}</a>` : esc(ph.author || "");
+    const src = ph.source ? link(ph.source, esc(ph.author || ph.source)) : esc(ph.author || "");
     return `<li>${esc(I18n.pick(p.name))}: ${src}${ph.license ? ` · ${esc(ph.license)}` : ""}</li>`;
   }).join("");
+}
+
+// Side panel: everything recorded about one person, quotes first, every item linked to its source.
+function renderPanel() {
+  const panel = document.getElementById("panel");
+  const o = state.inc.officials.find((x) => x.id === state.sel);
+  document.body.classList.toggle("panel-open", !!o);
+  panel.hidden = !o;
+  document.getElementById("scrim").hidden = !o;
+  if (!o) { panel.innerHTML = ""; return; }
+
+  const t = (k) => I18n.t(k);
+  const s = scoreOf(o);
+  const r = Score.RULES.tier[o.tier].r;
+  const typeLabel = { W: t("colW"), P: t("colP"), A: t("colA"), D: t("colD") };
+  const recs = state.inc.records.filter((x) => x.official === o.id).sort((a, b) => a.date.localeCompare(b.date));
+  const party = state.party && o.party ? ` · ${esc(t("party")[o.party] || o.party)}` : "";
+  const stat = (label, v, neg) => `<div><span class="muted">${esc(label)}</span><b>${v ? (neg ? "−" : "") + fmt(v) : "–"}</b></div>`;
+
+  const items = recs.map((x) => `
+    <li class="rec ${x.status === "verified" ? "" : "pending"} t${x.type}">
+      <div class="rec-head">
+        <span class="muted">${esc(x.date)}</span>
+        <b>${esc(typeLabel[x.type] || x.type)}</b>
+        ${x.type === "W" && x.condemn ? `<span class="grade c${x.condemn}">${esc(t("condemn")[x.condemn])}</span>` : ""}
+        ${x.type === "W" && x.demand ? `<span class="grade">${esc(t("demand")[x.demand])}</span>` : ""}
+        ${x.status === "verified" ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
+        ${x.under_pressure ? link(x.pressure_source, esc(t("pressure")), "pressure") : ""}
+      </div>
+      ${x.quote ? `<blockquote>${esc(x.quote)}</blockquote>` : ""}
+      <p>${esc(I18n.pick(x.summary))}</p>
+      <p class="src">${link(x.source, `${esc(t("readSource"))} · ${esc(host(x.source))} ↗`)}</p>
+    </li>`).join("");
+
+  panel.innerHTML = `
+    <button class="close" aria-label="${esc(t("close"))}">×</button>
+    <div class="p-head">
+      ${avatar(o, "lg")}
+      <div>
+        <h2>${esc(I18n.pick(o.name))}</h2>
+        <p class="muted">${esc(I18n.role(o.role))}${party}</p>
+        <span class="tag ${Score.category(o)}">${esc(t("tier")[o.tier])}</span>
+      </div>
+    </div>
+    <div class="p-score">
+      <div class="big"><b>${s.checked ? String(s.total).replace("-", "−") : "—"}</b><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span></div>
+      ${stat(t("colW"), s.W * r)}${stat(t("colP"), s.P * r)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
+    </div>
+    ${o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : ""}
+    <h3>${esc(t("records"))} <span class="muted">(${recs.length})</span></h3>
+    <ol class="recs">${items || `<li class="muted">${esc(t("noRecords"))}</li>`}</ol>
+    ${o.district_source ? `<p class="muted small">${link(o.district_source, esc(t("districtSource")))}</p>` : ""}`;
+  panel.querySelector(".close").onclick = () => select(null);
 }
 
 load();

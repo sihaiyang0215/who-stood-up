@@ -10,14 +10,14 @@ This file is the job's full instruction set. The scheduled task only says "follo
 1. Check out `main`. Read `METHODOLOGY.md`, `docs/DATA_SCHEMA.md`, and every incident listed in `data/index.json` whose file has `"tracking": true`.
 2. For each tracked incident, search for public responses published since the incident's `last_collected` date (or `day0` if unset):
    - Every person already in `officials`: new statements, appearances, actions, or possible deductions.
-   - Officials who should be listed under METHODOLOGY §1 (tier A/B) but are missing. Add them with a `district_source` link.
+   - Officials who should be listed under METHODOLOGY §1 (tier A/B: direct authority, or any elected representative whose district is within 400 m of the attack site or includes the victim's home) but are missing. Add them with a `district_source` link.
    - Public figures (tier P) who responded publicly and are notable in their own right.
    - Case developments: charges, hate-crime findings, vigils, and rallies. Put these in `summary` or `timeline` only, not in scores.
    Search in English and Chinese. Accepted sources: the person's own site or verified account, and mainstream outlets of any political leaning, including Chinese-language outlets. Not accepted: Wikipedia, blogs, opinion pieces, other scoring sites.
 3. Open every source and confirm the item is really there before you record it.
 4. Add each new item as a record:
    - `status: "unverified"`, `collected_by: "auto"`, `retrieved: <today>`.
-   - `summary` in zh, en, es, fr: one neutral sentence, no adjectives about the person.
+   - `summary` in zh, en, es, fr, ko, ja, vi: one neutral sentence, no adjectives about the person.
    - `quote`: the exact words, under 30 words, for statements.
    - `condemn` and `demand` for statements, and `kind` for actions and deductions are **suggestions** for the reviewer. Follow METHODOLOGY §2.
    - If a documented pressure event aimed at that person by name came before the record (METHODOLOGY §2.5a), suggest `under_pressure: true` with `pressure_source`. Apply the same test to every person, whatever their party.

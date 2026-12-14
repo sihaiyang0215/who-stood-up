@@ -1,6 +1,6 @@
 # Who Stood Up
 
-谁站出来了 · Quién Dio la Cara · Qui S'est Levé
+谁站出来了 · Quién Dio la Cara · Qui S'est Levé · 누가 나섰나 · 誰が立ち上がったか · Ai Đã Lên Tiếng
 
 A static site that tracks what politicians and public figures **said and did** after serious violent attacks on Asian Americans, scored by one set of party-blind rules.
 
@@ -8,7 +8,8 @@ A static site that tracks what politicians and public figures **said and did** a
 - Vague sympathy scores far less than clearly condemning the attacker and demanding accountability.
 - The more power someone has over the case, the less credit they get for words alone.
 - Politicians and public figures share one 100-point scale, so they can be ranked separately or together.
-- UI in Chinese, English, Spanish, and French.
+- UI and data in Chinese, English, Spanish, French, Korean, Japanese, and Vietnamese.
+- Click a person to open a side panel with every report about them, key quotes, and source links.
 
 Scoring rules: [METHODOLOGY.md](METHODOLOGY.md). Data format: [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
 
@@ -17,7 +18,7 @@ Scoring rules: [METHODOLOGY.md](METHODOLOGY.md). Data format: [docs/DATA_SCHEMA.
 ```
 index.html               page shell
 assets/score.js          scoring engine (pure, also runs in Node)
-assets/i18n.js           UI strings and role names for zh / en / es / fr
+assets/i18n.js           UI strings and role names for zh / en / es / fr / ko / ja / vi
 assets/app.js            rendering: tabs, language switch, photos, record details
 assets/style.css
 assets/photos/           locally hosted photos
@@ -34,7 +35,7 @@ No build step and no dependencies.
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. Switch incident with `?i=<id>` and language with `?lang=zh|en|es|fr`.
+Open http://localhost:8000. Switch incident with `?i=<id>` and language with `?lang=zh|en|es|fr|ko|ja|vi`.
 
 ## Tests
 
