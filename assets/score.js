@@ -23,10 +23,12 @@
   const tAction = (d) => (d <= 30 ? 1 : 0.7);
   const category = (o) => (o.tier === "P" ? "public" : "politician");
 
-  function scoreOfficial(o, incident) {
+  function scoreOfficial(o, incident, opts = {}) {
     const tier = RULES.tier[o.tier];
     if (!tier) throw new Error(`Unknown tier "${o.tier}" for ${o.id}`);
-    const recs = incident.records.filter((r) => r.official === o.id && r.status === "verified");
+    // Preliminary mode also counts records still pending review. Claims never count.
+    const counted = (r) => r.status === "verified" || (opts.prelim && r.status === "unverified");
+    const recs = incident.records.filter((r) => r.official === o.id && counted(r));
     const out = { W: 0, P: 0, A: 0, D: 0, silence: 0, first: null, total: 0 };
 
     // Words: best single statement after the timeliness factor.

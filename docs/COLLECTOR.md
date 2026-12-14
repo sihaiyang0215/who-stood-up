@@ -1,0 +1,33 @@
+# Automated collector
+
+A scheduled Claude job looks for new public responses to tracked incidents and proposes them as **unverified** records in a pull request.
+It never publishes a score: a human reviewer decides what becomes `verified`.
+
+This file is the job's full instruction set. The scheduled task only says "follow docs/COLLECTOR.md".
+
+## What a run does
+
+1. Check out `main`. Read `METHODOLOGY.md`, `docs/DATA_SCHEMA.md`, and every incident listed in `data/index.json` whose file has `"tracking": true`.
+2. For each tracked incident, search for public responses published since the incident's `last_collected` date (or `day0` if unset):
+   - Every person already in `officials`: new statements, appearances, actions, or possible deductions.
+   - Officials who should be listed under METHODOLOGY §1 (tier A/B) but are missing. Add them with a `district_source` link.
+   - Public figures (tier P) who responded publicly and are notable in their own right.
+   - Case developments: charges, hate-crime findings, vigils, and rallies. Put these in `summary` or `timeline` only, not in scores.
+   Search in English and Chinese. Accepted sources: the person's own site or verified account, and mainstream outlets of any political leaning, including Chinese-language outlets. Not accepted: Wikipedia, blogs, opinion pieces, other scoring sites.
+3. Open every source and confirm the item is really there before you record it.
+4. Add each new item as a record:
+   - `status: "unverified"`, `collected_by: "auto"`, `retrieved: <today>`.
+   - `summary` in zh, en, es, fr: one neutral sentence, no adjectives about the person.
+   - `quote`: the exact words, under 30 words, for statements.
+   - `level` for statements and `kind` for actions and deductions are **suggestions** for the reviewer. Follow METHODOLOGY §2.
+   - Skip anything whose `source` URL is already in the file.
+5. Never change or delete an existing record, never set `status` to `verified`, never edit `silence_checked`, never record or change a person's `party` from anything but an official source, and never touch scoring code or the methodology.
+6. Set `last_collected` to today. Run `node --test`; it must pass.
+7. If anything was added, push a branch `auto/collect-YYYY-MM-DD` and open a pull request against `main`. Title: `Collector: N new records (YYYY-MM-DD)`. Body: a table of the new records (person, date, type, suggested level/kind, source) and anything uncertain the reviewer should check. If nothing new was found, do not open a pull request.
+
+## Fairness rules for the collector
+
+- Search every listed person with the same effort, whatever their party. Log the queries used per person in the PR body.
+- Report deductions with the same care as positive items, for every party.
+- If sources disagree on what someone said or did, add the record with `review_note` explaining the disagreement.
+- Do not infer silence. Silence is recorded only by a human reviewer through `silence_checked`.

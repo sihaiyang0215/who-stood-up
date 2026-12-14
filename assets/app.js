@@ -2,7 +2,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const fmt = (n) => (n ? String(Math.round(n * 10) / 10) : "–");
 const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 
-const state = { inc: null, cat: "all", party: false, open: new Set() };
+const state = { inc: null, cat: "all", party: false, prelim: false, open: new Set() };
 
 async function load() {
   I18n.init();
@@ -15,6 +15,7 @@ async function load() {
     if (cat) { state.cat = cat; render(); }
   };
   document.getElementById("showParty").onchange = (e) => { state.party = e.target.checked; render(); };
+  document.getElementById("prelim").onchange = (e) => { state.prelim = e.target.checked; render(); };
   document.querySelector("#board tbody").onclick = (e) => {
     const tr = e.target.closest("tr[data-id]");
     if (!tr) return;
@@ -52,6 +53,8 @@ function renderStatic() {
   document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.cat === state.cat));
 }
 
+const pending = (o) => state.inc.records.filter((r) => r.official === o.id && r.status !== "verified").length;
+
 function render() {
   renderStatic();
   const inc = state.inc;
@@ -59,17 +62,20 @@ function render() {
 
   document.getElementById("incident").innerHTML = `
     ${inc.example ? `<p class="warn">⚠️ ${esc(t("exampleBanner"))}</p>` : ""}
+    ${state.prelim ? `<p class="warn">⚠️ ${esc(t("prelimBanner"))}</p>` : ""}
     <div class="victim">
       ${inc.victim ? avatar(inc.victim, "lg") : ""}
       <div>
         <h2>${esc(I18n.pick(inc.title))}</h2>
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>
+        ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
+          `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.outlet)}</a> <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
       </div>
     </div>`;
 
   const rows = inc.officials
-    .map((o) => ({ o, s: Score.scoreOfficial(o, inc), cat: Score.category(o) }))
+    .map((o) => ({ o, s: Score.scoreOfficial(o, inc, { prelim: state.prelim }), cat: Score.category(o) }))
     .filter((r) => state.cat === "all" || r.cat === state.cat)
     .sort((a, b) => (b.s.checked - a.s.checked) || (b.s.total - a.s.total));
 
@@ -86,16 +92,20 @@ function render() {
         <td class="num">${fmt(s.W * Score.RULES.tier[o.tier].r)}</td><td class="num">${fmt(s.P * Score.RULES.tier[o.tier].r)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
         <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}</td>
-        <td><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span></td>
+        <td><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span>${pending(o) ? `<br><span class="status">+${pending(o)} ${esc(t("status").unverified)}</span>` : ""}</td>
       </tr>`;
     if (!state.open.has(o.id)) return main;
-    const recs = inc.records.filter((r) => r.official === o.id && r.status === "verified")
+    const recs = inc.records.filter((r) => r.official === o.id)
       .sort((a, b) => a.date.localeCompare(b.date));
+    const typeLabel = { W: t("colW"), P: t("colP"), A: t("colA"), D: t("colD") };
     const list = recs.length
-      ? recs.map((r) => `<li><span class="muted">${esc(r.date)}</span> <b>${esc(r.type)}</b> ${esc(I18n.pick(r.summary))}
+      ? recs.map((r) => `<li class="${r.status === "verified" ? "" : "pending"}"><span class="muted">${esc(r.date)}</span>
+          <b>${esc(typeLabel[r.type] || r.type)}</b> ${esc(I18n.pick(r.summary))}
+          ${r.status === "verified" ? "" : `<span class="status">${esc(t("status")[r.status] || r.status)}</span>`}
           <a href="${esc(safeUrl(r.source))}" target="_blank" rel="noopener">${esc(t("source"))}</a></li>`).join("")
       : `<li class="muted">${esc(t("noRecords"))}</li>`;
-    return main + `<tr class="detail"><td></td><td colspan="8"><b>${esc(t("records"))}</b><ul>${list}</ul></td></tr>`;
+    const note = o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : "";
+    return main + `<tr class="detail"><td></td><td colspan="8">${note}<b>${esc(t("records"))}</b><ul>${list}</ul></td></tr>`;
   }).join("");
 
   // Symmetry check: politicians only (public figures have no party affiliation to compare).
@@ -105,7 +115,7 @@ function render() {
     const g = {};
     for (const o of inc.officials) {
       if (Score.category(o) !== "politician" || !o.party) continue;
-      const s = Score.scoreOfficial(o, inc);
+      const s = Score.scoreOfficial(o, inc, { prelim: state.prelim });
       if (s.checked) (g[o.party] ||= []).push(s.total);
     }
     bal.querySelector("ul").innerHTML = Object.entries(g).map(([p, v]) =>

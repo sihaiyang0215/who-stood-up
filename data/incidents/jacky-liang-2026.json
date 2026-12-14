@@ -1,0 +1,2090 @@
+{
+ "id": "jacky-liang-2026",
+ "title": {
+  "zh": "梁杰财地铁遇袭身亡案",
+  "en": "Jie Cai \"Jacky\" Liang, killed in a Brooklyn subway attack",
+  "es": "Jie Cai «Jacky» Liang, asesinado en un ataque en el metro de Brooklyn",
+  "fr": "Jie Cai « Jacky » Liang, tué dans une agression dans le métro de Brooklyn"
+ },
+ "date": "2026-11-25",
+ "day0": "2026-12-01",
+ "location": {
+  "zh": "纽约布鲁克林 D 线 Fort Hamilton Parkway 站",
+  "en": "Fort Hamilton Parkway station (D line), Brooklyn, New York",
+  "es": "Estación Fort Hamilton Parkway (línea D), Brooklyn, Nueva York",
+  "fr": "Station Fort Hamilton Parkway (ligne D), Brooklyn, New York"
+ },
+ "summary": {
+  "zh": "2026 年 11 月 25 日晚，42 岁的厨师梁杰财在布鲁克林 D 线 Fort Hamilton Parkway 站站台遭一群青少年殴打，重伤昏迷，12 月 4 日不治。三名未成年人被捕，其中 17 岁嫌犯已被以谋杀罪起诉。截至 12 月 14 日，没有仇恨罪指控。",
+  "en": "On the night of Nov. 25, 2026, Liang, a 42-year-old chef, was beaten by a group of teenagers on the platform of the D-line Fort Hamilton Parkway station in Brooklyn. He died of his injuries on Dec. 4. Three minors were arrested; the 17-year-old has been indicted for murder. As of Dec. 14 there are no hate-crime charges.",
+  "es": "La noche del 25 de noviembre de 2026, Liang, cocinero de 42 años, fue golpeado por un grupo de adolescentes en el andén de la estación Fort Hamilton Parkway (línea D) en Brooklyn. Murió el 4 de diciembre. Tres menores fueron detenidos; el de 17 años fue acusado de asesinato. Al 14 de diciembre no hay cargos por delito de odio.",
+  "fr": "Le soir du 25 novembre 2026, Liang, cuisinier de 42 ans, a été frappé par un groupe d'adolescents sur le quai de la station Fort Hamilton Parkway (ligne D) à Brooklyn. Il est mort le 4 décembre. Trois mineurs ont été arrêtés ; celui de 17 ans a été inculpé de meurtre. Au 14 décembre, aucune inculpation pour crime de haine."
+ },
+ "victim": {
+  "name": {
+   "zh": "梁杰财",
+   "en": "Jie Cai \"Jacky\" Liang",
+   "es": "Jie Cai «Jacky» Liang",
+   "fr": "Jie Cai « Jacky » Liang"
+  }
+ },
+ "sources": [
+  {
+   "url": "https://fox5ny.com/news/brooklyn-subway-attack-12-year-old-charged-second-suspect-arrested",
+   "outlet": "Fox 5 NY",
+   "date": "2026-12-01",
+   "note": "Earliest report found naming the victim (day 0)."
+  },
+  {
+   "url": "https://amny.com/police-fire/chef-beaten-dead-brooklyn-subway-teens",
+   "outlet": "amNY",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://goodmorningamerica.com/news/story/chef-assaulted-new-york-city-subway-platform-dies-138670549",
+   "outlet": "Good Morning America",
+   "date": "2026-12-04"
+  },
+  {
+   "url": "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+   "outlet": "CBS New York",
+   "date": "2026-12-14"
+  },
+  {
+   "url": "https://data.ny.gov/resource/39hk-dx4f.json",
+   "outlet": "MTA open data (station location)",
+   "date": "2026-12-14"
+  },
+  {
+   "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/NYC_City_Council_Districts/FeatureServer/0/query?geometry=-73.994304,40.640914&geometryType=esriGeometryPoint&inSR=4326&outFields=*&f=json",
+   "outlet": "NYC Dept. of City Planning (district lookup)",
+   "date": "2026-12-14"
+  }
+ ],
+ "tracking": true,
+ "last_collected": "2026-12-14",
+ "officials": [
+  {
+   "id": "mamdani",
+   "name": "Zohran Mamdani",
+   "role": "mayor",
+   "tier": "A",
+   "party": "D",
+   "note": {
+    "zh": "据 Fox News 报道，未出席 12 月 5 日约万人的游行，游行者高喊“Mamdani 在哪里”。12 月 9 日私下向亚裔领袖为回应迟缓道歉。",
+    "en": "Fox News reported he was absent from the ~10,000-person Dec. 5 march, where marchers chanted \"Where is Mamdani?\". On Dec. 9 he privately apologized to Asian American leaders for responding late.",
+    "es": "Según Fox News, no asistió a la marcha del 5 de diciembre (unas 10.000 personas), donde se coreó «¿Dónde está Mamdani?». El 9 de diciembre se disculpó en privado ante líderes asiático-estadounidenses por su respuesta tardía.",
+    "fr": "Selon Fox News, il était absent de la marche du 5 décembre (environ 10 000 personnes), où l'on scandait « Où est Mamdani ? ». Le 9 décembre, il s'est excusé en privé auprès de responsables américains d'origine asiatique pour sa réaction tardive."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/250px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+    "author": "Dmitryshein",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "hochul",
+   "name": "Kathy Hochul",
+   "role": "governor",
+   "tier": "A",
+   "party": "D",
+   "note": {
+    "zh": "有批评者称她的帖子没有点明行凶者（来源未经核实）。",
+    "en": "Critics said her post did not name who committed the killing (source not verified).",
+    "es": "Críticos señalaron que su publicación no nombraba a los autores (fuente no verificada).",
+    "fr": "Des critiques ont relevé que son message ne nommait pas les auteurs (source non vérifiée)."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kathy_Hochul_2026.jpg/250px-Kathy_Hochul_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
+    "author": "Colleen Sturtevant",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "gonzalez",
+   "name": "Eric Gonzalez",
+   "role": "district_attorney",
+   "tier": "A",
+   "party": "D",
+   "note": {
+    "zh": "截至 12 月 14 日未以仇恨罪起诉；检察官称目前偏见证据不足，但会审查新证据。",
+    "en": "No hate-crime charges as of Dec. 14; he said evidence of bias is insufficient so far but will review new evidence.",
+    "es": "Sin cargos por delito de odio al 14 de diciembre; afirmó que por ahora no hay pruebas suficientes de sesgo, pero revisará nuevas pruebas.",
+    "fr": "Aucune inculpation pour crime de haine au 14 décembre ; il a dit manquer de preuves de motif haineux pour l'instant, mais examinera tout nouvel élément."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Eric_Gonzalez%2C_2023_%28cropped%29.jpg/250px-Eric_Gonzalez%2C_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Eric_Gonzalez,_2023_(cropped).jpg",
+    "author": "NYC Mayor's Office",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "james",
+   "name": "Letitia James",
+   "role": "attorney_general",
+   "tier": "A",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Swearing-In_of_the_119th_Congressional_Black_Caucus_%2854244749826%29_%28cropped%29.jpg/250px-Swearing-In_of_the_119th_Congressional_Black_Caucus_%2854244749826%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Swearing-In_of_the_119th_Congressional_Black_Caucus_(54244749826)_(cropped).jpg",
+    "author": "Maryland GovPics",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "tisch",
+   "name": "Jessica Tisch",
+   "role": "police_commissioner",
+   "tier": "A",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Subway_Crime_on_Track_to_Reach_Lowest_Levels_in_a_Generation_%28cropped%29.jpg/250px-Subway_Crime_on_Track_to_Reach_Lowest_Levels_in_a_Generation_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Subway_Crime_on_Track_to_Reach_Lowest_Levels_in_a_Generation_(cropped).jpg",
+    "author": "Metropolitan Transportation Authority",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "trump",
+   "name": "Donald Trump",
+   "role": "president",
+   "tier": "A",
+   "party": "R",
+   "note": {
+    "zh": "因联邦政府介入（签证、行政令）按直接责任层级评分。",
+    "en": "Scored as direct authority because of federal involvement (visas, executive order).",
+    "es": "Puntuado como autoridad directa por la intervención federal (visados, orden ejecutiva).",
+    "fr": "Noté comme autorité directe en raison de l'intervention fédérale (visas, décret)."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/250px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "author": "Daniel Torok",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "blanche",
+   "name": "Todd Blanche",
+   "role": {
+    "zh": "美国司法部长",
+    "en": "U.S. Attorney General",
+    "es": "Fiscal general de EE. UU.",
+    "fr": "Procureur général des États-Unis"
+   },
+   "tier": "A",
+   "party": "R",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/AG_Todd_Blanche_Official_Portrait.jpg/250px-AG_Todd_Blanche_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:AG_Todd_Blanche_Official_Portrait.jpg",
+    "author": "Ryan M. Biller",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "aviles",
+   "name": "Alexa Avilés",
+   "role": "council_member",
+   "tier": "B",
+   "party": "D",
+   "district_source": "https://council.nyc.gov/district-38/",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/187_Alexa_Avil%C3%A9s_%28cropped%29.jpg/250px-187_Alexa_Avil%C3%A9s_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:187_Alexa_Avil%C3%A9s_(cropped).jpg",
+    "author": "Felton Davis",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "felder",
+   "name": "Simcha Felder",
+   "role": "council_member",
+   "tier": "B",
+   "party": "D",
+   "district_source": "https://council.nyc.gov/district-44/",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%2803-20-19%29_NY_State_Senator_Simcha_Felder_during_Senate_Session_at_the_NY_State_Capitol%2C_Albany_NY_%28cropped%29.jpg/250px-%2803-20-19%29_NY_State_Senator_Simcha_Felder_during_Senate_Session_at_the_NY_State_Capitol%2C_Albany_NY_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:(03-20-19)_NY_State_Senator_Simcha_Felder_during_Senate_Session_at_the_NY_State_Capitol,_Albany_NY_(cropped).jpg",
+    "author": "New York Senate Photo",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "mitaynes",
+   "name": "Marcela Mitaynes",
+   "role": "state_assembly",
+   "tier": "B",
+   "party": "D",
+   "district_source": "https://nyassembly.gov/mem/?ad=051",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Railcar_Acceptance_%26_Testing_Facility_Marcela_Mitaynes_%28cropped%29.jpg/250px-Railcar_Acceptance_%26_Testing_Facility_Marcela_Mitaynes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Railcar_Acceptance_%26_Testing_Facility_Marcela_Mitaynes_(cropped).jpg",
+    "author": "Metropolitan Transportation Authority",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "eichenstein",
+   "name": "Simcha Eichenstein",
+   "role": "state_assembly",
+   "tier": "B",
+   "party": "D",
+   "district_source": "https://nyassembly.gov/mem/?ad=048",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Antonio_Delgado_and_Simcha_Eichenstein_%28cropped%29.jpg/250px-Antonio_Delgado_and_Simcha_Eichenstein_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Antonio_Delgado_and_Simcha_Eichenstein_(cropped).jpg",
+    "author": "Lieutenant Governor Antonio Delgado",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "sutton",
+   "name": "Sam Sutton",
+   "role": "state_senator",
+   "tier": "B",
+   "party": "D",
+   "district_source": "https://www.nysenate.gov/district/22",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%2805-27-25%29_NYS_Senator_Sam_Sutton_%28cropped%29.jpg/250px-%2805-27-25%29_NYS_Senator_Sam_Sutton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:(05-27-25)_NYS_Senator_Sam_Sutton_(cropped).jpg",
+    "author": "NY Senate Photo",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "goldman",
+   "name": "Dan Goldman",
+   "role": "us_rep",
+   "tier": "B",
+   "party": "D",
+   "district_source": "https://geocoding.geo.census.gov/geocoder/geographies/coordinates?x=-73.9943&y=40.6409&benchmark=Public_AR_Current&vintage=Current_Current&layers=all",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Dan_Goldman%2C_official_portrait_%28119th_Congress%29_%281%29.jpg/250px-Dan_Goldman%2C_official_portrait_%28119th_Congress%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Dan_Goldman,_official_portrait_(119th_Congress)_(1).jpg",
+    "author": "Brendan O'Hara",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "reynoso",
+   "name": "Antonio Reynoso",
+   "role": "borough_president",
+   "tier": "B",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Antonio_Reynoso.jpg/250px-Antonio_Reynoso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Antonio_Reynoso.jpg",
+    "author": "Regional Plan Association",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "schumer",
+   "name": "Chuck Schumer",
+   "role": "us_senator",
+   "tier": "B",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chuck_Schumer_official_photo.jpg/250px-Chuck_Schumer_official_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+    "author": "U.S. Senate Photographic Studio/Jeff McEvoy",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "gillibrand",
+   "name": "Kirsten Gillibrand",
+   "role": "us_senator",
+   "tier": "B",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kirsten_Gillibrand%2C_official_photo%2C_116th_Congress.jpg/250px-Kirsten_Gillibrand%2C_official_photo%2C_116th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirsten_Gillibrand,_official_photo,_116th_Congress.jpg",
+    "author": "US Senate Photography",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "zhuang",
+   "name": "Susan Zhuang",
+   "role": "council_member",
+   "tier": "C",
+   "party": "D",
+   "note": {
+    "zh": "市议会第 43 区，紧邻车站。有说法称受害人住在她的选区，但尚无可接受的来源证实；若证实则改为区域代表。",
+    "en": "Council District 43, next to the station. Some reports say the victim lived in her district, but no accepted source confirms it yet; if confirmed she moves to Local representative.",
+    "es": "Distrito 43, junto a la estación. Se ha dicho que la víctima vivía en su distrito, pero ninguna fuente aceptada lo confirma; si se confirma, pasa a Representante local.",
+    "fr": "Circonscription 43, voisine de la station. La victime aurait vécu dans sa circonscription, mais aucune source acceptée ne le confirme ; si c'est confirmé, elle passe en Élu·e local·e."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Interborough_Express_Advancing_from_Planning_to_Active_Phase_%2854693464068%29_%28Susan_Zhuang%29.jpg/250px-Interborough_Express_Advancing_from_Planning_to_Active_Phase_%2854693464068%29_%28Susan_Zhuang%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Interborough_Express_Advancing_from_Planning_to_Active_Phase_(54693464068)_(Susan_Zhuang).jpg",
+    "author": "Metropolitan Transportation Authority",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "chan",
+   "name": "Stephen Chan",
+   "role": "state_senator",
+   "tier": "C",
+   "party": "R",
+   "note": {
+    "zh": "州参议会第 17 区，紧邻车站。",
+    "en": "State Senate District 17, next to the station.",
+    "es": "Distrito 17 del Senado estatal, junto a la estación.",
+    "fr": "Circonscription 17 du Sénat de l'État, voisine de la station."
+   }
+  },
+  {
+   "id": "chang",
+   "name": "Lester Chang",
+   "role": "state_assembly",
+   "tier": "C",
+   "party": "R",
+   "note": {
+    "zh": "州众议会第 49 区，紧邻车站。同时敦促市长接受总统派国民警卫队的提议。",
+    "en": "Assembly District 49, next to the station. Also urged the mayor to accept the President's National Guard offer.",
+    "es": "Distrito 49 de la Asamblea, junto a la estación. También instó al alcalde a aceptar la oferta de la Guardia Nacional.",
+    "fr": "Circonscription 49 de l'Assemblée, voisine de la station. A aussi pressé le maire d'accepter l'offre de la Garde nationale."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lester_Chang_speaks_at_COVID-19_Briefing_%28cropped%29.jpg/250px-Lester_Chang_speaks_at_COVID-19_Briefing_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Lester_Chang_speaks_at_COVID-19_Briefing_(cropped).jpg",
+    "author": "Sgt. Sebastian Rothwyn",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "malliotakis",
+   "name": "Nicole Malliotakis",
+   "role": "us_rep",
+   "tier": "C",
+   "party": "R",
+   "note": {
+    "zh": "NY-11，不覆盖车站。",
+    "en": "NY-11, which does not cover the station.",
+    "es": "NY-11, que no incluye la estación.",
+    "fr": "NY-11, qui ne couvre pas la station."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Congresswoman_Nicole_Malliotakis.jpg/250px-Congresswoman_Nicole_Malliotakis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Congresswoman_Nicole_Malliotakis.jpg",
+    "author": "Office of Congresswoman Nicole Malliotakis ‎",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "lander",
+   "name": "Brad Lander",
+   "role": {
+    "zh": "联邦众议员当选人（NY-10）",
+    "en": "U.S. Representative-elect (NY-10)",
+    "es": "Representante federal electo (NY-10)",
+    "fr": "Représentant fédéral élu (NY-10)"
+   },
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Brad_Lander.jpg/250px-Brad_Lander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg",
+    "author": "Tessa Bury",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "andykim",
+   "name": "Andy Kim",
+   "role": {
+    "zh": "联邦参议员（新泽西）",
+    "en": "U.S. Senator (New Jersey)",
+    "es": "Senador federal (Nueva Jersey)",
+    "fr": "Sénateur fédéral (New Jersey)"
+   },
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sen_Andy_Kim_118th_Congress.jpg/250px-Sen_Andy_Kim_118th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Sen_Andy_Kim_118th_Congress.jpg",
+    "author": "U.S. Senate Photographic Studio",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wu",
+   "name": "Michelle Wu",
+   "role": {
+    "zh": "波士顿市长",
+    "en": "Mayor of Boston",
+    "es": "Alcaldesa de Boston",
+    "fr": "Maire de Boston"
+   },
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Michelle_Wu_at_Roxbury_Community_College_in_January_2024_%285435592%29.jpg/250px-Michelle_Wu_at_Roxbury_Community_College_in_January_2024_%285435592%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Michelle_Wu_at_Roxbury_Community_College_in_January_2024_(5435592).jpg",
+    "author": "Joshua Qualls (Governor's Press Office)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "gu",
+   "name": "Eileen Gu",
+   "role": "athlete",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%E8%B0%B7%E7%88%B1%E5%87%8C%E4%BA%8E2023-24%E8%B5%9B%E5%AD%A3%E5%9B%BD%E9%99%85%E9%9B%AA%E8%81%94U%E5%9E%8B%E5%9C%BA%E5%9C%B0%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%91%E9%A1%B6%E7%AB%99%E6%AF%94%E8%B5%9B%E5%A4%BA%E5%86%A0.png/250px-%E8%B0%B7%E7%88%B1%E5%87%8C%E4%BA%8E2023-24%E8%B5%9B%E5%AD%A3%E5%9B%BD%E9%99%85%E9%9B%AA%E8%81%94U%E5%9E%8B%E5%9C%BA%E5%9C%B0%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%91%E9%A1%B6%E7%AB%99%E6%AF%94%E8%B5%9B%E5%A4%BA%E5%86%A0.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%B0%B7%E7%88%B1%E5%87%8C%E4%BA%8E2023-24%E8%B5%9B%E5%AD%A3%E5%9B%BD%E9%99%85%E9%9B%AA%E8%81%94U%E5%9E%8B%E5%9C%BA%E5%9C%B0%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%91%E9%A1%B6%E7%AB%99%E6%AF%94%E8%B5%9B%E5%A4%BA%E5%86%A0.png",
+    "author": "中国新闻社",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "jwang",
+   "name": "Jackson Wang",
+   "role": "musician",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Jackson_Wang_interviewed_for_POVJOV_02.png/250px-Jackson_Wang_interviewed_for_POVJOV_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Jackson_Wang_interviewed_for_POVJOV_02.png",
+    "author": "Narasi",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "liuyifei",
+   "name": {
+    "zh": "刘亦菲",
+    "en": "Liu Yifei",
+    "es": "Liu Yifei",
+    "fr": "Liu Yifei"
+   },
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Liu_Yifei_attended_the_brand_event.jpg/250px-Liu_Yifei_attended_the_brand_event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Liu_Yifei_attended_the_brand_event.jpg",
+    "author": "刘亦菲吧官方",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "yeoh",
+   "name": "Michelle Yeoh",
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Michelle_Yeoh-2268.jpg/250px-Michelle_Yeoh-2268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh-2268.jpg",
+    "author": "Harald Krichel",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "yin",
+   "name": {
+    "zh": "殷若宁",
+    "en": "Ruoning Yin",
+    "es": "Ruoning Yin",
+    "fr": "Ruoning Yin"
+   },
+   "role": "athlete",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Yin_Ruoning_%282023%29.jpg/250px-Yin_Ruoning_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Yin_Ruoning_(2023).jpg",
+    "author": "Suziibang",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "jeong",
+   "name": "Ken Jeong",
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ken_Jeong_March_2015.jpg/250px-Ken_Jeong_March_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Ken_Jeong_March_2015.jpg",
+    "author": "Nan Palmero",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "ddkim",
+   "name": "Daniel Dae Kim",
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Daniel_Dae_Kim_2025_%28cropped%29.jpg/250px-Daniel_Dae_Kim_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Dae_Kim_2025_(cropped).jpg",
+    "author": "PhilipRomanoPhoto",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "dwu",
+   "name": {
+    "zh": "吴彦祖",
+    "en": "Daniel Wu",
+    "es": "Daniel Wu",
+    "fr": "Daniel Wu"
+   },
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Daniel_Wu_by_Gage_Skidmore.jpg/250px-Daniel_Wu_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel_Wu_by_Gage_Skidmore.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "simu",
+   "name": "Simu Liu",
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Simu_Liu_by_Gage_Skidmore_2.jpg/250px-Simu_Liu_by_Gage_Skidmore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Simu_Liu_by_Gage_Skidmore_2.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "quan",
+   "name": "Ke Huy Quan",
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ke_Huy_Quan_GalaxyCon_Raleigh_July%2C_24%2C_2026_724.jpg/250px-Ke_Huy_Quan_GalaxyCon_Raleigh_July%2C_24%2C_2026_724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Ke_Huy_Quan_GalaxyCon_Raleigh_July,_24,_2026_724.jpg",
+    "author": "John Manard",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "yen",
+   "name": {
+    "zh": "甄子丹",
+    "en": "Donnie Yen",
+    "es": "Donnie Yen",
+    "fr": "Donnie Yen"
+   },
+   "role": "actor",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Donnie_Yen_20250323.jpg/250px-Donnie_Yen_20250323.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Donnie_Yen_20250323.jpg",
+    "author": "Will629",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "rm",
+   "name": "RM (BTS)",
+   "role": "musician",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg/250px-RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W,_November_2023.jpg",
+    "author": "K-POPIT 케이팝잇",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "jaychou",
+   "name": {
+    "zh": "周杰伦",
+    "en": "Jay Chou",
+    "es": "Jay Chou",
+    "fr": "Jay Chou"
+   },
+   "role": "musician",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%E5%91%A8%E6%9D%B0%E5%80%AB_Jay_Chou_in_2026.jpg/250px-%E5%91%A8%E6%9D%B0%E5%80%AB_Jay_Chou_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%91%A8%E6%9D%B0%E5%80%AB_Jay_Chou_in_2026.jpg",
+    "author": "娛樂星聞",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "lin",
+   "name": {
+    "zh": "林书豪",
+    "en": "Jeremy Lin",
+    "es": "Jeremy Lin",
+    "fr": "Jeremy Lin"
+   },
+   "role": "athlete",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Jeremy_Lin_Adidas_%28cropped%29.jpg/250px-Jeremy_Lin_Adidas_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeremy_Lin_Adidas_(cropped).jpg",
+    "author": "Gene Wang",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "wang",
+   "name": {
+    "zh": "王力宏",
+    "en": "Wang Leehom",
+    "es": "Wang Leehom",
+    "fr": "Wang Leehom"
+   },
+   "role": "musician",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wang_Leehom_-_2018_Golden_Lotus_Awards_for_Best_Actor_.jpg/250px-Wang_Leehom_-_2018_Golden_Lotus_Awards_for_Best_Actor_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Wang_Leehom_-_2018_Golden_Lotus_Awards_for_Best_Actor_.jpg",
+    "author": "Hongsheng Culture, Inc. 宏聲音樂有限公司",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "mcjin",
+   "name": {
+    "zh": "欧阳靖",
+    "en": "MC Jin",
+    "es": "MC Jin",
+    "fr": "MC Jin"
+   },
+   "role": "musician",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Jin_the_MC_%28cropped%29.jpg/250px-Jin_the_MC_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Jin_the_MC_(cropped).jpg",
+    "author": "photo taken by flickr user photoren",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "elee",
+   "name": "Edward Lee",
+   "role": {
+    "zh": "厨师",
+    "en": "Chef",
+    "es": "Chef",
+    "fr": "Chef"
+   },
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Edward_Lee_%28cropped%29_%28cropped%29.jpg/250px-Edward_Lee_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Edward_Lee_(cropped)_(cropped).jpg",
+    "author": "Zachariah Chou",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "sun",
+   "name": {
+    "zh": "孙宇晨",
+    "en": "Justin Sun",
+    "es": "Justin Sun",
+    "fr": "Justin Sun"
+   },
+   "role": "business_leader",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Head_of_the_Grenadian_Delegation_to_the_12th_World_Trade_Organization_Ministerial_Conference_Justin_Sun.jpg/250px-Head_of_the_Grenadian_Delegation_to_the_12th_World_Trade_Organization_Ministerial_Conference_Justin_Sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Head_of_the_Grenadian_Delegation_to_the_12th_World_Trade_Organization_Ministerial_Conference_Justin_Sun.jpg",
+    "author": "World Trade Organization",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "ywong",
+   "name": "Yishan Wong",
+   "role": "business_leader",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/YishanWong2019.jpg/250px-YishanWong2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:YishanWong2019.jpg",
+    "author": "Tasshin Fogleman",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "yuan",
+   "name": "Eric Yuan",
+   "role": "business_leader",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Eric_Yuan_2025_%28cropped%29.jpg/250px-Eric_Yuan_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Eric_Yuan_2025_(cropped).jpg",
+    "author": "TechCrunch",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "ackman",
+   "name": "Bill Ackman",
+   "role": "business_leader",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Valeant_Pharmaceuticals%27_Business_Model_%28headshot%29.jpg/250px-Valeant_Pharmaceuticals%27_Business_Model_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Valeant_Pharmaceuticals%27_Business_Model_(headshot).jpg",
+    "author": "Senate Democrats",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "lisasu",
+   "name": "Lisa Su",
+   "role": "business_leader",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/SXSW-2024-alih-OB7A0861-Lisa_Su_%28cropped_2%29.jpg/250px-SXSW-2024-alih-OB7A0861-Lisa_Su_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:SXSW-2024-alih-OB7A0861-Lisa_Su_(cropped_2).jpg",
+    "author": "Fuzheado",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "cz",
+   "name": {
+    "zh": "赵长鹏",
+    "en": "Changpeng Zhao",
+    "es": "Changpeng Zhao",
+    "fr": "Changpeng Zhao"
+   },
+   "role": "business_leader",
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Changpeng_Zhao_in_2022.jpg/250px-Changpeng_Zhao_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Changpeng_Zhao_in_2022.jpg",
+    "author": "Aevozer",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "musk",
+   "name": "Elon Musk",
+   "role": "business_leader",
+   "tier": "P"
+  },
+  {
+   "id": "soo",
+   "name": "Stephanie Soo",
+   "role": "creator",
+   "tier": "P"
+  },
+  {
+   "id": "aabany",
+   "name": {
+    "zh": "纽约亚裔律师协会（AABANY）",
+    "en": "Asian American Bar Association of New York",
+    "es": "Asociación de Abogados Asiático-Estadounidenses de Nueva York",
+    "fr": "Association des avocats américains d'origine asiatique de New York"
+   },
+   "role": "organization",
+   "tier": "P"
+  },
+  {
+   "id": "stopaapi",
+   "name": "Stop AAPI Hate",
+   "role": "organization",
+   "tier": "P"
+  },
+  {
+   "id": "coalition",
+   "name": {
+    "zh": "亚裔与非裔民权组织联合声明",
+    "en": "Asian and Black civil rights groups (joint)",
+    "es": "Organizaciones de derechos civiles asiáticas y afroamericanas (conjunto)",
+    "fr": "Organisations de défense des droits civiques asiatiques et noires (commun)"
+   },
+   "role": "organization",
+   "tier": "P"
+  }
+ ],
+ "records": [
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "称袭击“可怕且卑劣”",
+    "en": "Called the assault \"horrific and despicable\"",
+    "es": "Calificó la agresión de «horrible y despreciable»",
+    "fr": "A qualifié l'agression d'« horrible et méprisable »"
+   },
+   "source": "https://political.org/2026/12/10/nyc-mayor-zohran-mamdani-apologizes-for-delayed-response-to-subway-killing-of-jie-cai-liang/",
+   "quote": "horrific and despicable",
+   "level": 2,
+   "review_note": "Single, partisan source for the date. Confirm with a mainstream outlet or his own account.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-03",
+   "summary": {
+    "zh": "谴责袭击并要求追责",
+    "en": "Condemned the attack and called for accountability",
+    "es": "Condenó el ataque y exigió responsabilidades",
+    "fr": "A condamné l'agression et exigé des comptes"
+   },
+   "source": "https://political.org/2026/12/05/mayor-zohran-mamdani-visits-family-of-chef-jacky-liang-after-his-death-from-subway-platform-attack/",
+   "quote": "ensure that those who are responsible are held fully accountable",
+   "level": 3,
+   "review_note": "Said at an unrelated press conference. Confirm with a mainstream outlet.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mamdani",
+   "type": "P",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "探望家属",
+    "en": "Visited the family",
+    "es": "Visitó a la familia",
+    "fr": "A rendu visite à la famille"
+   },
+   "source": "https://political.org/2026/12/05/mayor-zohran-mamdani-visits-family-of-chef-jacky-liang-after-his-death-from-subway-platform-attack/",
+   "review_note": "Confirm with a mainstream outlet or his own post.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "为家属申请人道签证，获总统批准",
+    "en": "Requested humanitarian visas for the family, which the President approved",
+    "es": "Solicitó visados humanitarios para la familia, aprobados por el presidente",
+    "fr": "A demandé des visas humanitaires pour la famille, accordés par le président"
+   },
+   "source": "https://www.wfsb.com/2026/12/07/trump-grants-visas-families-subway-attack-brooklyn-building-collapse-victims-mamdani-says/",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "纽约警察局每天在地铁增派 100 名警员",
+    "en": "NYPD added 100 officers a day to the subway",
+    "es": "La policía añadió 100 agentes diarios en el metro",
+    "fr": "La police a ajouté 100 agents par jour dans le métro"
+   },
+   "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "称“梁杰财今天本应还活着”",
+    "en": "Said \"Jacky Liang should be alive today\"",
+    "es": "Dijo que «Jacky Liang debería estar vivo hoy»",
+    "fr": "A déclaré que « Jacky Liang devrait être en vie aujourd'hui »"
+   },
+   "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
+   "quote": "Jacky Liang should be alive today. His family should not have to mourn him.",
+   "level": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "hochul",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "称其为“残忍、冷血的谋杀”",
+    "en": "Called it a \"brutal, callous, cold-hearted murder\"",
+    "es": "Lo calificó de «asesinato brutal, cruel y a sangre fría»",
+    "fr": "A parlé d'un « meurtre brutal, cruel et de sang-froid »"
+   },
+   "source": "https://governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+   "quote": "the brutal, callous, cold-hearted murder of Jacky Liang",
+   "level": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "hochul",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "新增 35 个国民警卫队地铁站点，追加 7700 万美元用于警察地铁巡逻",
+    "en": "Added 35 National Guard subway posts and $77M more for NYPD subway patrols",
+    "es": "Añadió 35 puestos de la Guardia Nacional en el metro y 77 millones de dólares más para patrullas",
+    "fr": "A ajouté 35 postes de la Garde nationale dans le métro et 77 M$ pour les patrouilles"
+   },
+   "source": "https://governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "gonzalez",
+   "type": "A",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "大陪审团以二级谋杀未遂起诉 17 岁嫌犯",
+    "en": "Grand jury indicted the 17-year-old for attempted murder",
+    "es": "Un gran jurado acusó al joven de 17 años de intento de asesinato",
+    "fr": "Un grand jury a inculpé l'adolescent de 17 ans pour tentative de meurtre"
+   },
+   "source": "https://goodmorningamerica.com/news/story/chef-assaulted-new-york-city-subway-platform-dies-138670549",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "gonzalez",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "17 岁嫌犯被以谋杀罪起诉，寻求按成人审理",
+    "en": "The 17-year-old was indicted for murder; prosecutors seek to try him as an adult",
+    "es": "El joven de 17 años fue acusado de asesinato; la fiscalía busca juzgarlo como adulto",
+    "fr": "L'adolescent de 17 ans a été inculpé de meurtre ; le parquet veut le juger comme un adulte"
+   },
+   "source": "https://www.amny.com/news/jacky-liang-teens-charges-upgraded-brooklyn-subway/",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "gonzalez",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "谴责袭击并要求追责",
+    "en": "Condemned the attack and called for accountability",
+    "es": "Condenó el ataque y exigió responsabilidades",
+    "fr": "A condamné l'agression et exigé des comptes"
+   },
+   "source": "https://www.amny.com/news/jacky-liang-teens-charges-upgraded-brooklyn-subway/",
+   "quote": "We will bring justice and accountability on this case.",
+   "level": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "james",
+   "type": "P",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "参加 12 月 5 日跨布鲁克林大桥游行",
+    "en": "Joined the Dec. 5 march across the Brooklyn Bridge",
+    "es": "Participó en la marcha del 5 de diciembre por el puente de Brooklyn",
+    "fr": "A participé à la marche du 5 décembre sur le pont de Brooklyn"
+   },
+   "source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "james",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances"
+   },
+   "source": "https://www.bizpacreview.com/2026/12/08/letitia-james-gets-a-community-notes-reality-check-after-urging-new-yorkers-to-protect-one-another-1670334/",
+   "quote": "We must come together in solidarity to protect one another.",
+   "level": 1,
+   "review_note": "Source returned 403; quote seen only in search results. Find her original post.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "tisch",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "谴责袭击并要求追责",
+    "en": "Condemned the attack and called for accountability",
+    "es": "Condenó el ataque y exigió responsabilidades",
+    "fr": "A condamné l'agression et exigé des comptes"
+   },
+   "source": "https://www.dailywire.com/news/nypd-commish-sounds-off-on-maddening-problem-making-violent-subway-crime-worse",
+   "quote": "My hope is that all those involved and responsible are held fully responsible.",
+   "level": 3,
+   "review_note": "Daily Wire cites a Fox 5 Good Day New York interview; link the original if possible.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "trump",
+   "type": "A",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "批准家属的签证",
+    "en": "Approved visas for the family",
+    "es": "Aprobó visados para la familia",
+    "fr": "A accordé des visas à la famille"
+   },
+   "source": "https://www.wfsb.com/2026/12/07/trump-grants-visas-families-subway-attack-brooklyn-building-collapse-victims-mamdani-says/",
+   "kind": "outcome",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "trump",
+   "type": "D",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "将案件主要表述为对市长的考验（“只要 Mamdani 市长打电话，我们会立即行动”）",
+    "en": "Framed the case mainly as a test of the mayor (\"If Mayor Mamdani would call, we will act, IMMEDIATELY\")",
+    "es": "Presentó el caso sobre todo como una prueba para el alcalde",
+    "fr": "A surtout présenté l'affaire comme un test pour le maire"
+   },
+   "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
+   "quote": "If Mayor Mamdani would call, we will act, IMMEDIATELY.",
+   "kind": "exploit",
+   "review_note": "Per METHODOLOGY 2.6 this is dropped automatically because he took action. Recorded for transparency.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "trump",
+   "type": "A",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "签署行政令，敦促各州将犯暴力罪的未成年人按成人审理，并援引此案",
+    "en": "Signed an executive order urging states to try minors as adults for violent crimes, citing this case",
+    "es": "Firmó una orden ejecutiva que insta a juzgar a menores como adultos por delitos violentos, citando este caso",
+    "fr": "A signé un décret incitant les États à juger les mineurs comme des adultes pour les crimes violents, en citant cette affaire"
+   },
+   "source": "https://www.ktvu.com/news/trump-executive-order-violent-crime-try-minors-as-adults",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "trump",
+   "type": "W",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "谴责行凶者并要求严惩",
+    "en": "Condemned the attackers and called for harsh sentences",
+    "es": "Condenó a los agresores y pidió penas severas",
+    "fr": "A condamné les agresseurs et réclamé des peines sévères"
+   },
+   "source": "https://www.ktvu.com/news/trump-executive-order-violent-crime-try-minors-as-adults",
+   "quote": "lifetime sentences for juvenile thugs and horrible people",
+   "level": 3,
+   "review_note": "Concrete demand would be level 4, but METHODOLOGY 2.6 caps Words at 3 for dehumanizing language about minor suspects (\"thugs\"; also reportedly \"sick, sick kid\"). Reviewer decides.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "blanche",
+   "type": "A",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "致信市长，提供联邦探员和国民警卫队支援",
+    "en": "Wrote to the mayor offering federal agents and National Guard support",
+    "es": "Escribió al alcalde ofreciendo agentes federales y apoyo de la Guardia Nacional",
+    "fr": "A écrit au maire pour proposer des agents fédéraux et la Garde nationale"
+   },
+   "source": "https://townhall.com/news/amy-curtis/2026/12/10/todd-blanche-nyc-subway-murders-n2687836",
+   "kind": "resource",
+   "review_note": "An offer, not a deployment. Reviewer decides whether it counts as resource. Find the letter itself.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "blanche",
+   "type": "D",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "信中主要指责市政府的“失败”",
+    "en": "The letter mainly blamed \"your administration's failures\"",
+    "es": "La carta culpaba sobre todo a los «fracasos» de la administración municipal",
+    "fr": "La lettre accusait surtout les « échecs » de l'administration municipale"
+   },
+   "source": "https://townhall.com/news/amy-curtis/2026/12/10/todd-blanche-nyc-subway-murders-n2687836",
+   "kind": "exploit",
+   "review_note": "Dropped automatically if the action above is verified.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "aviles",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "出席事发车站下的烛光守夜",
+    "en": "Attended the candlelight vigil beneath the station",
+    "es": "Asistió a la vigilia bajo la estación",
+    "fr": "A assisté à la veillée sous la station"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "sutton",
+   "type": "A",
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "被列为 12 月 5 日游行的联合发起人",
+    "en": "Listed as a co-organizer of the Dec. 5 march",
+    "es": "Figuró como coorganizador de la marcha del 5 de diciembre",
+    "fr": "Cité comme co-organisateur de la marche du 5 décembre"
+   },
+   "source": "https://www.qiaobaous.com/article/219565.html",
+   "kind": "organize",
+   "review_note": "Named as a sponsor; attendance and own statement not confirmed.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "reynoso",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances"
+   },
+   "source": "https://www.yahoo.com/news/us/articles/yorkers-demand-accountability-death-chef-223604226.html",
+   "quote": "Brooklyn mourns Jacky (Jie Cai) Liang… He should have made it home.",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "schumer",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "称这次袭击是暴力犯罪",
+    "en": "Called the attack a violent crime",
+    "es": "Calificó el ataque de crimen violento",
+    "fr": "A qualifié l'agression de crime violent"
+   },
+   "source": "https://www.brooklynpaper.com/jacky-jie-cai-liang-killed-subway-beating/",
+   "quote": "I am shocked and saddened by the tragic and violent attack on Liang Jie Cai.",
+   "level": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "schumer",
+   "type": "A",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "办公室协助家属办理签证",
+    "en": "His office worked on visas for the family",
+    "es": "Su oficina gestionó visados para la familia",
+    "fr": "Son bureau s'est occupé des visas de la famille"
+   },
+   "source": "https://www.brooklynpaper.com/jacky-jie-cai-liang-killed-subway-beating/",
+   "kind": "formal",
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "P",
+   "date": "2026-12-01",
+   "summary": {
+    "zh": "到医院探望梁杰财",
+    "en": "Visited Liang in hospital",
+    "es": "Visitó a Liang en el hospital",
+    "fr": "A rendu visite à Liang à l'hôpital"
+   },
+   "source": "https://www.qiaobaous.com/article/219513.html",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "A",
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "发起 12 月 5 日集会游行，13 位官员联署",
+    "en": "Announced the Dec. 5 rally and march, co-sponsored by 13 officials",
+    "es": "Convocó la marcha del 5 de diciembre, copatrocinada por 13 cargos",
+    "fr": "A lancé la marche du 5 décembre, co-parrainée par 13 élus"
+   },
+   "source": "https://www.qiaobaous.com/article/219565.html",
+   "kind": "organize",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "P",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "带领 12 月 5 日游行",
+    "en": "Led the Dec. 5 march",
+    "es": "Encabezó la marcha del 5 de diciembre",
+    "fr": "A mené la marche du 5 décembre"
+   },
+   "source": "https://www.fox29.com/news/community-lawmakers-rally-justice-after-42-year-old-father-dies-brooklyn-subway-beating",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "要求以仇恨罪展开调查",
+    "en": "Called for a hate-crime investigation",
+    "es": "Pidió una investigación por delito de odio",
+    "fr": "A demandé une enquête pour crime de haine"
+   },
+   "source": "https://www.fox29.com/news/community-lawmakers-rally-justice-after-42-year-old-father-dies-brooklyn-subway-beating",
+   "quote": "We don't want anyone to become the next Jackie, and Jackie is one of us.",
+   "level": 4,
+   "review_note": "Level 4 needs explicit condemnation of the attackers plus the concrete demand. Confirm the condemnation; otherwise level 2.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "A",
+   "date": "2026-12-11",
+   "summary": {
+    "zh": "联署致信，要求取消一名说唱歌手的演出，因其发表侮辱梁杰财的言论",
+    "en": "Co-signed a letter asking to cancel a rapper's show over remarks insulting Liang",
+    "es": "Firmó una carta pidiendo cancelar el concierto de una rapera por comentarios ofensivos sobre Liang",
+    "fr": "A cosigné une lettre demandant l'annulation du concert d'une rappeuse pour des propos insultants envers Liang"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121469/9936769",
+   "kind": "formal",
+   "review_note": "Reviewer decides whether this is an action on the case itself.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "出席事发车站下的烛光守夜",
+    "en": "Attended the candlelight vigil beneath the station",
+    "es": "Asistió a la vigilia bajo la estación",
+    "fr": "A assisté à la veillée sous la station"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "chan",
+   "type": "W",
+   "date": "2026-11-26",
+   "summary": {
+    "zh": "谴责袭击者，要求全部归案，并要求仇恨罪调查和增加巡逻",
+    "en": "Condemned the attackers, demanded all be caught, and called for a hate-crime probe and more patrols",
+    "es": "Condenó a los agresores, exigió que todos fueran detenidos y pidió investigar un delito de odio y más patrullas",
+    "fr": "A condamné les agresseurs, exigé qu'ils soient tous retrouvés et demandé une enquête pour crime de haine et plus de patrouilles"
+   },
+   "source": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+   "quote": "Every one of them must be found, and every one of them must answer for what they did.",
+   "level": 4,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "chan",
+   "type": "A",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "联合主办事发车站下的烛光守夜",
+    "en": "Co-hosted the candlelight vigil beneath the station",
+    "es": "Coorganizó la vigilia bajo la estación",
+    "fr": "A co-organisé la veillée sous la station"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "kind": "organize",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "chan",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "出席事发车站下的烛光守夜",
+    "en": "Attended the candlelight vigil beneath the station",
+    "es": "Asistió a la vigilia bajo la estación",
+    "fr": "A assisté à la veillée sous la station"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "chang",
+   "type": "A",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "将法案 A11222 更名为《梁杰财公共安全法》并扩大适用于未成年人",
+    "en": "Renamed bill A11222 the \"Jacky Liang Public Safety Law\" and extended it to minors",
+    "es": "Rebautizó el proyecto A11222 como «Ley de Seguridad Pública Jacky Liang» y lo amplió a menores",
+    "fr": "A renommé le projet A11222 « loi Jacky Liang sur la sécurité publique » et l'a étendu aux mineurs"
+   },
+   "source": "https://worldjournal.com/wj/story/121470/9936799",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "chang",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "出席事发车站下的烛光守夜",
+    "en": "Attended the candlelight vigil beneath the station",
+    "es": "Asistió a la vigilia bajo la estación",
+    "fr": "A assisté à la veillée sous la station"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121470/9936942",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "malliotakis",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "出席事发车站下的烛光守夜",
+    "en": "Attended the candlelight vigil beneath the station",
+    "es": "Asistió a la vigilia bajo la estación",
+    "fr": "A assisté à la veillée sous la station"
+   },
+   "source": "https://www.brooklynpaper.com/jacky-liang-fort-hamilton-parkway-vigil/",
+   "quote": "The state needs to fix the law",
+   "review_note": "AP dates the station vigil Dec. 11, World Journal Dec. 12. Confirm the date.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "malliotakis",
+   "type": "A",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "据报协助家属办理签证",
+    "en": "Reportedly helped with the family's visas",
+    "es": "Según informes, ayudó con los visados de la familia",
+    "fr": "Aurait aidé pour les visas de la famille"
+   },
+   "source": "https://worldjournal.com/wj/story/121470/9936799",
+   "kind": "formal",
+   "review_note": "Credited by Assembly Member Chang, not independently confirmed.",
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "lander",
+   "type": "A",
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "被列为 12 月 5 日游行的联合发起人",
+    "en": "Listed as a co-organizer of the Dec. 5 march",
+    "es": "Figuró como coorganizador de la marcha del 5 de diciembre",
+    "fr": "Cité comme co-organisateur de la marche du 5 décembre"
+   },
+   "source": "https://www.qiaobaous.com/article/219565.html",
+   "kind": "organize",
+   "review_note": "Named as a sponsor; attendance not confirmed.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "andykim",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "称这次袭击是暴力犯罪",
+    "en": "Called the attack a violent crime",
+    "es": "Calificó el ataque de crimen violento",
+    "fr": "A qualifié l'agression de crime violent"
+   },
+   "source": "https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/",
+   "quote": "This killing is horrific and sickening and must be condemned widely",
+   "level": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "wu",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "在波士顿守夜活动上发言",
+    "en": "Spoke at a vigil in Boston",
+    "es": "Habló en una vigilia en Boston",
+    "fr": "A pris la parole lors d'une veillée à Boston"
+   },
+   "source": "https://udn.com/news/story/6813/9934208",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "wu",
+   "type": "W",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "称这次袭击是暴力犯罪",
+    "en": "Called the attack a violent crime",
+    "es": "Calificó el ataque de crimen violento",
+    "fr": "A qualifié l'agression de crime violent"
+   },
+   "source": "https://udn.com/news/story/6813/9934208",
+   "quote": "senseless violence",
+   "level": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "gu",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "称这次袭击是暴力犯罪",
+    "en": "Called the attack a violent crime",
+    "es": "Calificó el ataque de crimen violento",
+    "fr": "A qualifié l'agression de crime violent"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "quote": "abhorrent act of violence",
+   "level": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "gu",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "向家属筹款捐款 111,111 美元",
+    "en": "Donated $111,111 to the family's fundraiser",
+    "es": "Donó 111,111 USD a la recaudación para la familia",
+    "fr": "A donné 111,111 $ à la collecte pour la famille"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "jwang",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "向家属筹款捐款 100,000 美元",
+    "en": "Donated $100,000 to the family's fundraiser",
+    "es": "Donó 100,000 USD a la recaudación para la familia",
+    "fr": "A donné 100,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. World Journal says the donor is only \"said to be\" him.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "liuyifei",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "liuyifei",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "向家属筹款捐款 60,000 美元",
+    "en": "Donated $60,000 to the family's fundraiser",
+    "es": "Donó 60,000 USD a la recaudación para la familia",
+    "fr": "A donné 60,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "yeoh",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "yeoh",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "向家属筹款捐款 25,000 美元",
+    "en": "Donated $25,000 to the family's fundraiser",
+    "es": "Donó 25,000 USD a la recaudación para la familia",
+    "fr": "A donné 25,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "yin",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "向家属筹款捐款 50,000 美元",
+    "en": "Donated $50,000 to the family's fundraiser",
+    "es": "Donó 50,000 USD a la recaudación para la familia",
+    "fr": "A donné 50,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "jeong",
+   "type": "W",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
+   "level": 1,
+   "review_note": "He later edited the caption and apologized, saying he had been drinking when he wrote it.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "jeong",
+   "type": "A",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "向家属筹款捐款 15,000 美元",
+    "en": "Donated $15,000 to the family's fundraiser",
+    "es": "Donó 15,000 USD a la recaudación para la familia",
+    "fr": "A donné 15,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. His representative did not confirm.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "ddkim",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
+   "quote": "Painful echoes of those who met a similar fate rise again from the depths of history.",
+   "level": 1,
+   "review_note": "Also criticized the mayor's response. Not a deduction: he holds no party role.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "dwu",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "quote": "Keeping our heads down does not work for us anymore.",
+   "level": 1,
+   "review_note": "Date approximate.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "simu",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "quote": "should have made it home",
+   "level": 1,
+   "review_note": "Date approximate.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "quan",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "yen",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "rm",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "分享悼念图",
+    "en": "Shared a memorial graphic",
+    "es": "Compartió una imagen en su memoria",
+    "fr": "A partagé un visuel en sa mémoire"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "jaychou",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances"
+   },
+   "source": "https://udn.com/news/story/7331/9929062",
+   "quote": "請別再傷害這些在異鄉努力生活的人。",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "jaychou",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "转发家属筹款链接",
+    "en": "Shared the family's fundraiser link",
+    "es": "Compartió el enlace de la recaudación",
+    "fr": "A partagé le lien de la collecte"
+   },
+   "source": "https://udn.com/news/story/7331/9929062",
+   "kind": "organize",
+   "review_note": "Sharing a link is light; reviewer decides whether it meets 'organize'.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "lin",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "呼吁社区团结与安全",
+    "en": "Called for community unity and safety",
+    "es": "Pidió unidad y seguridad para la comunidad",
+    "fr": "A appelé à l'unité et à la sécurité de la communauté"
+   },
+   "source": "https://udn.com/news/story/7331/9929062",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "wang",
+   "type": "A",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "承诺将 12 月 12 日演唱会收益捐给家属和青少年暴力预防项目",
+    "en": "Pledged proceeds of his Dec. 12 concert to the family and a youth violence-prevention program",
+    "es": "Prometió donar la recaudación de su concierto del 12 de diciembre a la familia y a un programa de prevención",
+    "fr": "A promis les recettes de son concert du 12 décembre à la famille et à un programme de prévention"
+   },
+   "source": "https://udn.com/news/story/6813/9934208",
+   "kind": "resource",
+   "review_note": "Pledge only; no amount reported yet. Recheck after the concert.",
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mcjin",
+   "type": "P",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "参加 12 月 5 日跨布鲁克林大桥游行",
+    "en": "Joined the Dec. 5 march across the Brooklyn Bridge",
+    "es": "Participó en la marcha del 5 de diciembre por el puente de Brooklyn",
+    "fr": "A participé à la marche du 5 décembre sur le pont de Brooklyn"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "review_note": "Originally reported by HK01; link the HK01 article.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mcjin",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "发布悼念单曲",
+    "en": "Released a tribute track",
+    "es": "Publicó una canción en su homenaje",
+    "fr": "A sorti un titre en hommage"
+   },
+   "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "elee",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://biz.heraldcorp.com/article/10964862",
+   "quote": "Jackie, rest easy. We will keep fighting for you here.",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "sun",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "向家属筹款捐款 150,000 美元",
+    "en": "Donated $150,000 to the family's fundraiser",
+    "es": "Donó 150,000 USD a la recaudación para la familia",
+    "fr": "A donné 150,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "ywong",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "向家属筹款捐款 20,000 美元",
+    "en": "Donated $20,000 to the family's fundraiser",
+    "es": "Donó 20,000 USD a la recaudación para la familia",
+    "fr": "A donné 20,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "yuan",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "向家属筹款捐款 10,000 美元",
+    "en": "Donated $10,000 to the family's fundraiser",
+    "es": "Donó 10,000 USD a la recaudación para la familia",
+    "fr": "A donné 10,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "ackman",
+   "type": "A",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "向家属筹款捐款 10,000 美元",
+    "en": "Donated $10,000 to the family's fundraiser",
+    "es": "Donó 10,000 USD a la recaudación para la familia",
+    "fr": "A donné 10,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.ibtimes.co.uk/elon-musk-jacky-liang-scholarship-claim-false-1837480",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. Not independently confirmed.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "lisasu",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "向家属筹款捐款 10,000 美元",
+    "en": "Donated $10,000 to the family's fundraiser",
+    "es": "Donó 10,000 USD a la recaudación para la familia",
+    "fr": "A donné 10,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.ibtimes.co.uk/elon-musk-jacky-liang-scholarship-claim-false-1837480",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. Attributed on X; identity unconfirmed.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "cz",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage"
+   },
+   "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
+   "quote": "should have made it home safely",
+   "level": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "cz",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "向家属筹款捐款 20,000 美元",
+    "en": "Donated $20,000 to the family's fundraiser",
+    "es": "Donó 20,000 USD a la recaudación para la familia",
+    "fr": "A donné 20,000 $ à la collecte pour la famille"
+   },
+   "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
+   "kind": "resource",
+   "review_note": "Donated through his lawyer, per his own post.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "musk",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "回复称“我也会捐”，未披露金额",
+    "en": "Replied \"I will too.\" to a donation post; no amount disclosed",
+    "es": "Respondió «Yo también» a una donación, sin cifra",
+    "fr": "A répondu « Moi aussi » à un don, sans montant"
+   },
+   "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
+   "kind": "resource",
+   "review_note": "A viral claim that he promised the son college and a SpaceX job is false (IBTimes UK). Not his statement.",
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "soo",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "向家属筹款捐款 12,000 美元",
+    "en": "Donated $12,000 to the family's fundraiser",
+    "es": "Donó 12,000 USD a la recaudación para la familia",
+    "fr": "A donné 12,000 $ à la collecte pour la famille"
+   },
+   "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
+   "kind": "resource",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "aabany",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "谴责袭击，要求调查可能的反亚裔偏见并以多语言公布案情进展",
+    "en": "Condemned the attack and urged an inquiry into possible anti-Asian bias and language-accessible case updates",
+    "es": "Condenó el ataque y pidió investigar un posible sesgo antiasiático y dar información en varios idiomas",
+    "fr": "A condamné l'agression et demandé une enquête sur un possible biais anti-asiatique et des informations multilingues"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121470/9921528",
+   "level": 4,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "stopaapi",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "称这次袭击是暴力犯罪",
+    "en": "Called the attack a violent crime",
+    "es": "Calificó el ataque de crimen violento",
+    "fr": "A qualifié l'agression de crime violent"
+   },
+   "source": "https://americanbazaaronline.com/2026/12/08/jacky-liangs-killing-revives-fears-of-anti-asian-hate-stop-aapi-hate-says-494110/",
+   "quote": "The killing of Jacky Liang was senseless and horrific, and we mourn his death.",
+   "level": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "coalition",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "呼吁团结，谴责暴力，反对挑动亚裔与非裔社区对立",
+    "en": "Called for unity, condemned the violence, and opposed pitting Asian and Black communities against each other",
+    "es": "Pidió unidad, condenó la violencia y rechazó enfrentar a las comunidades asiática y afroamericana",
+    "fr": "A appelé à l'unité, condamné la violence et refusé d'opposer les communautés asiatique et noire"
+   },
+   "source": "https://www.naacpldf.org/press-release/asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following-killing-of-jie-cai-jacky-liang/",
+   "level": 2,
+   "review_note": "AALDEF, Advancing Justice-AAJC, Asian Law Caucus, NAACP LDF. Seen in search results only; open the release.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "silence_checked": []
+}

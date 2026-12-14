@@ -3,6 +3,7 @@ const LANGS = { zh: "中文", en: "English", es: "Español", fr: "Français" };
 
 const UI = {
   zh: {
+    prelim: "含待复核记录（初步）", prelimBanner: "初步分数：包含尚未经人工复核的记录，可能有误，不代表最终评级。", incidentSources: "事件来源",
     siteName: "谁站出来了",
     lede: "亚裔遭受严重暴力袭击后，政治人物和公众人物说了什么、做了什么。同一套规则适用于每一个人，党派不进入任何公式。",
     tabAll: "混合排名", tabPolitician: "政治人物", tabPublic: "公众人物",
@@ -11,6 +12,7 @@ const UI = {
     exampleBanner: "示例数据（虚构）—— 仅用于演示评分规则",
     balanceTitle: "对称性自检",
     balanceDesc: "按党派分组的政治人物平均分，供任何人检查评分是否系统性偏向一方。",
+    status: { unverified: "待复核", claim: "本人声称，不计分" },
     avg: "平均", records: "记录与来源", noRecords: "暂无已核实记录", source: "来源",
     methodTitle: "怎么评分",
     method: [
@@ -30,6 +32,7 @@ const UI = {
     party: { D: "民主党", R: "共和党", I: "无党派" },
   },
   en: {
+    prelim: "Include pending records (preliminary)", prelimBanner: "Preliminary scores: they include records not yet reviewed by a person, may contain errors, and are not final ratings.", incidentSources: "Sources for the incident",
     siteName: "Who Stood Up",
     lede: "After a serious violent attack on an Asian American, what did politicians and public figures say and do? One set of rules for everyone. Party is not part of any formula.",
     tabAll: "Combined ranking", tabPolitician: "Politicians", tabPublic: "Public figures",
@@ -38,6 +41,7 @@ const UI = {
     exampleBanner: "Example data (fictional), only to demonstrate the scoring rules",
     balanceTitle: "Symmetry check",
     balanceDesc: "Average politician score by party, so anyone can check whether scoring leans toward one side.",
+    status: { unverified: "pending review", claim: "self-reported claim, not scored" },
     avg: "avg", records: "Records and sources", noRecords: "No verified records yet", source: "Source",
     methodTitle: "How scoring works",
     method: [
@@ -57,6 +61,7 @@ const UI = {
     party: { D: "Democrat", R: "Republican", I: "Independent" },
   },
   es: {
+    prelim: "Incluir registros pendientes (preliminar)", prelimBanner: "Puntuaciones preliminares: incluyen registros aún no revisados por una persona, pueden contener errores y no son definitivas.", incidentSources: "Fuentes del incidente",
     siteName: "Quién Dio la Cara",
     lede: "Tras un ataque violento grave contra una persona asiático-estadounidense, ¿qué dijeron e hicieron los políticos y las figuras públicas? Las mismas reglas para todos. El partido no forma parte de ninguna fórmula.",
     tabAll: "Clasificación conjunta", tabPolitician: "Políticos", tabPublic: "Figuras públicas",
@@ -65,6 +70,7 @@ const UI = {
     exampleBanner: "Datos de ejemplo (ficticios), solo para mostrar las reglas de puntuación",
     balanceTitle: "Control de simetría",
     balanceDesc: "Puntuación media de los políticos por partido, para que cualquiera compruebe si la puntuación favorece a un lado.",
+    status: { unverified: "pendiente de revisión", claim: "declaración propia, no puntúa" },
     avg: "media", records: "Registros y fuentes", noRecords: "Aún no hay registros verificados", source: "Fuente",
     methodTitle: "Cómo se puntúa",
     method: [
@@ -84,6 +90,7 @@ const UI = {
     party: { D: "Demócrata", R: "Republicano", I: "Independiente" },
   },
   fr: {
+    prelim: "Inclure les faits en attente (provisoire)", prelimBanner: "Scores provisoires : ils incluent des faits pas encore vérifiés par une personne, peuvent contenir des erreurs et ne sont pas définitifs.", incidentSources: "Sources sur l'incident",
     siteName: "Qui S'est Levé",
     lede: "Après une agression violente grave contre une personne américaine d'origine asiatique, qu'ont dit et fait les responsables politiques et les personnalités publiques ? Les mêmes règles pour tous. Le parti n'entre dans aucune formule.",
     tabAll: "Classement mixte", tabPolitician: "Responsables politiques", tabPublic: "Personnalités publiques",
@@ -92,6 +99,7 @@ const UI = {
     exampleBanner: "Données d'exemple (fictives), uniquement pour illustrer les règles de notation",
     balanceTitle: "Contrôle de symétrie",
     balanceDesc: "Score moyen des responsables politiques par parti, pour que chacun puisse vérifier si la notation penche d'un côté.",
+    status: { unverified: "en attente de vérification", claim: "déclaration de l'intéressé, non notée" },
     avg: "moy.", records: "Faits et sources", noRecords: "Aucun fait vérifié pour l'instant", source: "Source",
     methodTitle: "Comment la note est calculée",
     method: [
@@ -132,6 +140,7 @@ const ROLES = {
   business_leader:     { zh: "企业家", en: "Business leader", es: "Empresario", fr: "Chef d'entreprise" },
   journalist:          { zh: "记者", en: "Journalist", es: "Periodista", fr: "Journaliste" },
   creator:             { zh: "网络创作者", en: "Online creator", es: "Creador de contenido", fr: "Créateur de contenu" },
+  organization:        { zh: "组织", en: "Organization", es: "Organización", fr: "Organisation" },
   community_leader:    { zh: "社区领袖", en: "Community leader", es: "Líder comunitario", fr: "Responsable associatif" },
 };
 

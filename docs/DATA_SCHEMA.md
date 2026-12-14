@@ -25,6 +25,9 @@ Missing languages fall back to `en`, then to the first value.
 | `officials` | Person[] | Everyone scored: politicians and public figures. |
 | `records` | Record[] | |
 | `silence_checked` | string[] | Ids whose silence a reviewer has confirmed. Silence penalties apply only to these. |
+| `tracking` | bool | `true` makes the automated collector (docs/COLLECTOR.md) look for new records. |
+| `last_collected` | `YYYY-MM-DD` | Set by the collector. |
+| `sources` | object[] | Sources for the incident facts: `{ url, outlet, date }`. |
 
 ## Person
 
@@ -49,8 +52,11 @@ Missing languages fall back to `en`, then to the first value.
 | `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `outcome`. `D`: `blame` \| `false_claim` \| `exploit`. |
 | `date` | `YYYY-MM-DD` | When it happened publicly. |
 | `summary` | text | One neutral sentence. |
+| `quote` | string | Exact words for statements, under 30 words, in the original language. |
 | `source` | url | Primary source or a mainstream report. |
 | `archive` | url | archive.org snapshot of `source`. |
 | `status` | `verified` \| `unverified` \| `claim` | Only `verified` is scored. |
 | `reviewers` | string[] | At least two for `verified`. |
 | `review_note` | string | Disagreements, edge cases. |
+| `collected_by` | string | `auto` for the collector, otherwise the contributor's handle. |
+| `retrieved` | `YYYY-MM-DD` | When the source was last opened and confirmed. |
