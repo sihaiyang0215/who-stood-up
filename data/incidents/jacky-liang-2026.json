@@ -3462,6 +3462,474 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "纽约市长曼达尼表示目前尚无证据表明该袭击构成仇恨犯罪，并称其职责是依法追求司法公正。",
+    "en": "NYC Mayor Mamdani stated there is no evidence the attack was a hate crime, adding his duty is to pursue justice within the law.",
+    "es": "El alcalde de Nueva York, Mamdani, afirmó que no hay pruebas de que el ataque fuera un delito de odio y dijo que su deber es buscar justicia según la ley.",
+    "fr": "Le maire de New York, Mamdani, a déclaré qu'il n'y avait aucune preuve que l'attaque était un crime haineux, ajoutant que son rôle est de poursuivre la justice dans le cadre de la loi.",
+    "ko": "맘다니 뉴욕시장은 해당 공격이 증오범죄라는 증거는 아직 없다며 법이 허용하는 범위 내에서 정의를 추구하는 것이 자신의 책무라고 밝혔습니다.",
+    "ja": "マムダニNY市長は、この襲撃がヘイトクライムである証拠は現時点ではないと述べ、法が認める最大限の正義を追求することが自らの職務だと語った。",
+    "vi": "Thị trưởng NYC Mamdani cho biết hiện không có bằng chứng vụ tấn công là tội ác thù hận, đồng thời nói nhiệm vụ của ông là đòi công lý trong khuôn khổ luật pháp."
+   },
+   "source": "https://www.nbcbayarea.com/news/national-international/nyc-mayor-no-evidence-suggest-subway-attack-chef-hate-crime/4190722/",
+   "quote": "At this time there hasn’t been evidence of specific hate animus in the attack itself, and that you can see that reflected in the charges",
+   "condemn": 2,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Acknowledges the attack in a neutral tone without moral condemnation (C2); notes pursuing justice within the limits of state law (Dm1)."
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "曼达尼市长向纽约市地铁系统增派了100名警力。",
+    "en": "Mayor Mamdani deployed 100 additional police officers to the city's subway system.",
+    "es": "El alcalde Mamdani desplegó 100 agentes de policía adicionales en el sistema de metro de la ciudad.",
+    "fr": "Le maire Mamdani a déployé 100 policiers supplémentaires dans le réseau de métro de la ville.",
+    "ko": "맘다니 시장은 시 지하철 시스템에 경찰관 100명을 추가 배치했습니다.",
+    "ja": "マムダニ市長は市の地下鉄網に警察官100人を追加配備した。",
+    "vi": "Thị trưởng Mamdani đã triển khai thêm 100 cảnh sát vào hệ thống tàu điện ngầm của thành phố."
+   },
+   "source": "https://www.nbcbayarea.com/news/national-international/nyc-mayor-no-evidence-suggest-subway-attack-chef-hate-crime/4190722/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Deployed 100 additional police officers into the city's subway system."
+  },
+  {
+   "official": "trump",
+   "type": "A",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "特朗普总统批准了梁先生在中国的家属赴美参加追悼会的签证。",
+    "en": "President Trump approved visas allowing Liang's family in China to travel to New York City for memorial services.",
+    "es": "El presidente Trump aprobó las visas que permitieron a la familia de Liang en China viajar a Nueva York para los servicios conmemorativos.",
+    "fr": "Le président Trump a approuvé les visas permettant à la famille de Liang en Chine de se rendre à New York pour les cérémonies commémoratives.",
+    "ko": "트럼프 대통령은 중국에 있는 유가족이 추모식 참석을 위해 뉴욕을 방문할 수 있도록 비자를 승인했습니다.",
+    "ja": "トランプ大統領は、追悼式出席のため中国にいる遺族がニューヨークへ渡航できるようビザを承認した。",
+    "vi": "Tổng thống Trump đã phê duyệt thị thực cho gia đình ông Lương ở Trung Quốc sang New York dự lễ tưởng niệm."
+   },
+   "source": "https://www.nbcbayarea.com/news/national-international/nyc-mayor-no-evidence-suggest-subway-attack-chef-hate-crime/4190722/",
+   "kind": "outcome",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Approved emergency visas allowing Liang's family in China to travel to New York City for memorial services."
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "在袭击事件发生后向纽约市地铁系统增派了100名警察。",
+    "en": "Deployed 100 additional police officers into the city's subway system following the attack.",
+    "es": "Desplegó 100 agentes de policía adicionales en el sistema de metro de la ciudad tras el ataque.",
+    "fr": "A déployé 100 policiers supplémentaires dans le métro de la ville à la suite de l'attaque.",
+    "ko": "사건 이후 뉴욕시 지하철 시스템에 경찰관 100명을 추가 배치했습니다.",
+    "ja": "事件を受けて市の地下鉄システムに追加で100人の警察官を配備しました。",
+    "vi": "Đã bố trí thêm 100 cảnh sát vào hệ thống tàu điện ngầm của thành phố sau vụ tấn công."
+   },
+   "source": "https://www.nbcnewyork.com/news/national-international/nyc-mayor-no-evidence-suggest-subway-attack-chef-hate-crime/6584393/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Deployed 100 additional police officers into the city's subway system."
+  },
+  {
+   "official": "trump",
+   "type": "A",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "批准并协助办理了梁先生在华家属赴美参加追悼会的签证。",
+    "en": "Approved and secured visas for Liang's family in China to travel to New York City for memorial services.",
+    "es": "Aprobó y facilitó los visados para que los familiares de Liang en China viajaran a Nueva York para los servicios conmemorativos.",
+    "fr": "A approuvé et facilité l'obtention de visas pour la famille de Liang en Chine afin qu'elle puisse se rendre à New York pour les funérailles.",
+    "ko": "량 씨의 중국 유가족이 추모식 참석을 위해 뉴욕으로 올 수 있도록 비자 발급을 승인하고 지원했습니다.",
+    "ja": "梁氏の中国にいる遺族が追悼式のためにニューヨークへ渡航できるようビザ発給を承認・支援しました。",
+    "vi": "Đã phê duyệt và tạo điều kiện cấp thị thực cho gia đình Liang ở Trung Quốc đến New York dự lễ tưởng niệm."
+   },
+   "source": "https://www.nbcnewyork.com/news/national-international/nyc-mayor-no-evidence-suggest-subway-attack-chef-hate-crime/6584393/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Approved and facilitated visas for Liang's family in China to travel to New York for memorial services."
+  },
+  {
+   "official": "trump",
+   "type": "W",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "在社交媒体上发文抨击嫌疑人，并呼吁立即修改未成年人量刑法规。",
+    "en": "Posted on social media condemning the suspect and demanding immediate changes to juvenile sentencing rules.",
+    "es": "Publicó en redes sociales condenando al sospechoso y exigiendo cambios inmediatos en las leyes de menores.",
+    "fr": "A publié un message sur les réseaux sociaux condamnant le suspect et exigeant une modification immédiate des lois sur les mineurs.",
+    "ko": "소셜 미디어를 통해 용의자를 비난하고 미성년자 처벌 규정의 즉각적인 개정을 촉구했습니다.",
+    "ja": "ソーシャルメディアで容疑者を非難し、未成年者の量刑規則を早急に改正するよう求めました。",
+    "vi": "Đăng trên mạng xã hội lên án nghi phạm và yêu cầu thay đổi ngay lập tức các quy định xét xử trẻ vị thành niên."
+   },
+   "source": "https://www.bbc.com/news/articles/c9n70n1j32m6o",
+   "quote": "Children's rules must be changed, and changed FAST! A pampered one and a half years, as retribution, is being laughed at all over the World",
+   "condemn": 3,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Condemned the attacker as a thug and explicitly demanded immediate changes to juvenile sentencing laws (C3, Dm2)."
+  },
+  {
+   "official": "trump",
+   "type": "A",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "特朗普政府向梁杰的家属发放了前往纽约的签证。",
+    "en": "The Trump administration granted visas for Liang's family members to travel to New York.",
+    "es": "La administración Trump otorgó visas a los familiares de Liang para viajar a Nueva York.",
+    "fr": "L'administration Trump a accordé des visas aux membres de la famille de Liang pour se rendre à New York.",
+    "ko": "트럼프 행정부는 량 씨의 유가족이 뉴욕을 방문할 수 있도록 비자를 발급했습니다.",
+    "ja": "トランプ政権は梁氏の遺族がニューヨークへ渡航するためのビザを発給しました。",
+    "vi": "Chính quyền Trump đã cấp thị thực cho các thành viên gia đình Liang đến New York."
+   },
+   "source": "https://www.bbc.com/news/articles/c9n70n1j32m6o",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Granted travel visas to Liang's family members so they could travel to New York for his funeral."
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "表示将依法寻求最大程度的正义，并指出目前没有证据表明此次袭击属于仇恨犯罪。",
+    "en": "Stated that his job is to pursue justice to the fullest extent of the law and noted there was no evidence of a hate crime.",
+    "es": "Declaró que su labor es procurar la justicia en la mayor medida que la ley permita y señaló que no hay pruebas de un delito de odio.",
+    "fr": "A déclaré que son rôle était de faire respecter la justice dans toute la mesure permise par la loi et a noté qu'il n'y avait aucune preuve de crime de haine.",
+    "ko": "법이 허용하는 최대한의 정의를 추구하는 것이 자신의 책무라고 밝혔으며 증오범죄 증거는 없다고 언급했습니다.",
+    "ja": "法が認める最大限の正義を追求することが自らの職務であると述べ、ヘイトクライムの証拠はないと指摘しました。",
+    "vi": "Tuyên bố nhiệm vụ của mình là theo đuổi công lý trong phạm vi tối đa mà luật pháp cho phép và lưu ý không có bằng chứng về tội ác thù hận."
+   },
+   "source": "https://www.bbc.com/news/articles/c9n70n1j32m6o",
+   "quote": "My job is to ensure that we are pursuing justice to the fullest availability that the law provides us",
+   "condemn": 1,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Spoke generally of pursuing justice within legal limits without naming violence or morally condemning the attackers (C1, Dm1)."
+  },
+  {
+   "official": "hochul",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "纽约州长霍楚宣布增派国民警卫队进驻35个地铁站以加强安保。",
+    "en": "New York Gov. Kathy Hochul announced the deployment of the National Guard to monitor an additional 35 subway stations.",
+    "es": "La gobernadora de Nueva York, Kathy Hochul, anunció el despliegue de la Guardia Nacional para vigilar 35 estaciones de metro adicionales.",
+    "fr": "La gouverneure de New York, Kathy Hochul, a annoncé le déploiement de la Garde nationale pour surveiller 35 stations de métro supplémentaires.",
+    "ko": "캐시 호컬 뉴욕 주지사는 35개 지하철역을 추가로 감시하기 위해 주방위군을 배치한다고 발표했습니다.",
+    "ja": "キャシー・ホークル・ニューヨーク州知事は、地下鉄35駅の警備を強化するため州兵を派遣すると発表した。",
+    "vi": "Thống đốc New York Kathy Hochul thông báo triển khai Vệ binh Quốc gia để giám sát thêm 35 ga tàu điện ngầm."
+   },
+   "source": "https://www.theepochtimes.com/us/girl-charged-in-fatal-subway-attack-case-will-stay-detained-for-now-judge-6136002",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Deployed National Guard members to monitor an additional 35 subway stations."
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "市长佐兰·马姆达尼为梁杰采在中国的亲属申请签证，以便他们赴美参加葬礼。",
+    "en": "Mayor Zohran Mamdani requested visas for Liang's relatives in China so they could attend his funeral.",
+    "es": "El alcalde Zohran Mamdani solicitó visas para los familiares de Liang en China para que pudieran asistir a su funeral.",
+    "fr": "Le maire Zohran Mamdani a demandé des visas pour les proches de Liang en Chine afin qu'ils puissent assister à ses funérailles.",
+    "ko": "조란 맘다니 시장은 중국에 있는 량 씨 유족이 장례식에 참석할 수 있도록 비자 발급을 요청했습니다.",
+    "ja": "ゾーラン・マムダニ市長は、中国にいるリャンさんの遺族が葬儀に参列できるようビザの発給を要請した。",
+    "vi": "Thị trưởng Zohran Mamdani đã yêu cầu cấp thị thực cho người thân của Liang ở Trung Quốc để họ có thể đến dự đám tang."
+   },
+   "source": "https://www.fox5atlanta.com/news/gofundme-brooklyn-subway-victims-family-tops-10m-becoming-largest-2026",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Formally requested emergency visas from the federal government for Liang's family in China to attend his funeral."
+  },
+  {
+   "official": "trump",
+   "type": "A",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "唐纳德·特朗普总统批准了签证，使梁杰采在中国的亲属能够赴美参加葬礼。",
+    "en": "President Donald Trump approved visas allowing Liang's relatives in China to attend his funeral.",
+    "es": "El presidente Donald Trump aprobó las visas para que los familiares de Liang en China pudieran asistir a su funeral.",
+    "fr": "Le président Donald Trump a approuvé des visas permettant aux proches de Liang en Chine d'assister à ses funérailles.",
+    "ko": "도널드 트럼프 대통령은 중국에 있는 량 씨 유족이 장례식에 참석할 수 있도록 비자를 승인했습니다.",
+    "ja": "ドナルド・トランプ大統領は、中国にいるリャンさんの遺族が葬儀に参列できるようビザを承認した。",
+    "vi": "Tổng thống Donald Trump đã phê duyệt thị thực để người thân của Liang ở Trung Quốc có thể đến dự đám tang."
+   },
+   "source": "https://www.fox5atlanta.com/news/gofundme-brooklyn-subway-victims-family-tops-10m-becoming-largest-2026",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Approved visas allowing Liang's mother and son in China to travel to New York for his funeral."
+  },
+  {
+   "official": "gonzalez",
+   "type": "A",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "布鲁克林地区检察官埃里克·冈萨雷斯办公室将针对两名涉案青少年的指控升级为二级谋杀罪。",
+    "en": "Brooklyn District Attorney Eric Gonzalez's office upgraded charges against two teens to second-degree murder.",
+    "es": "La fiscalía del distrito de Brooklyn de Eric Gonzalez elevó los cargos contra dos adolescentes a asesinato en segundo grado.",
+    "fr": "Le bureau du procureur de Brooklyn Eric Gonzalez a requalifié les accusations contre deux adolescents en meurtre au deuxième degré.",
+    "ko": "에릭 곤잘레스 브루클린 지방검찰청은 십대 용의자 2명에 대한 혐의를 2급 살인으로 격상했습니다.",
+    "ja": "エリック・ゴンザレス・ブルックリン地区検事の事務所は、10代の容疑者2名に対する訴因を第2級殺人に引き上げた。",
+    "vi": "Văn phòng Biện lý Quận Brooklyn Eric Gonzalez đã nâng cáo buộc đối với hai thiếu niên lên tội giết người cấp độ hai."
+   },
+   "source": "https://www.fox5atlanta.com/news/gofundme-brooklyn-subway-victims-family-tops-10m-becoming-largest-2026",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. District Attorney's office upgraded charges against two teen suspects to second-degree murder."
+  },
+  {
+   "official": "stopaapi",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "Stop AAPI Hate 发表声明，称该事件勾起了疫情期间针对亚裔暴力事件的痛苦记忆。",
+    "en": "Stop AAPI Hate issued a statement saying the incident revived painful memories of anti-Asian violence during the pandemic.",
+    "es": "Stop AAPI Hate emitió un comunicado diciendo que el incidente revivió dolorosos recuerdos de la violencia antiasiática durante la pandemia.",
+    "fr": "Stop AAPI Hate a publié un communiqué indiquant que l'incident a ravivé de douloureux souvenirs de violence anti-asiatique pendant la pandémie.",
+    "ko": "Stop AAPI Hate는 이 사건이 팬데믹 기간 아시아계 대상 폭력의 고통스러운 기억을 되살렸다는 성명을 발표했습니다.",
+    "ja": "Stop AAPI Hateは、この事件がパンデミック期のアジア系に対する暴力の痛ましい記憶を蘇らせたと声明を発表しました。",
+    "vi": "Stop AAPI Hate đã đưa ra tuyên bố cho biết vụ việc gợi lại những ký ức đau buồn về bạo lực chống người gốc Á trong thời kỳ đại dịch."
+   },
+   "source": "https://www.whec.com/ap-top-news/asian-communities-from-us-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway/",
+   "quote": "This has brought back gut-wrenching memories of when anti-Asian hate and violence surged during the COVID-19 pandemic — when we were afraid to take public transportation, work late, or let our parents walk alone",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Acknowledges the violence and fear in the community in a sympathetic tone without directly condemning the attackers."
+  },
+  {
+   "official": "gu",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "谷爱凌向支持梁家人的 GoFundMe 筹款页面捐赠了大笔款项。",
+    "en": "Eileen Gu made a large donation to the GoFundMe campaign supporting Liang's family.",
+    "es": "Eileen Gu hizo una gran donación a la campaña de GoFundMe en apoyo a la familia de Liang.",
+    "fr": "Eileen Gu a fait un don important à la campagne GoFundMe soutenant la famille de Liang.",
+    "ko": "에일린 구는 량 씨의 유족을 지원하는 GoFundMe 모금에 거액을 기부했습니다.",
+    "ja": "アイリーン・グーは梁氏の遺族を支援するGoFundMeキャンペーンに多額の寄付を行いました。",
+    "vi": "Eileen Gu đã quyên góp một khoản tiền lớn cho chiến dịch GoFundMe hỗ trợ gia đình Liang."
+   },
+   "source": "https://www.whec.com/ap-top-news/asian-communities-from-us-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Made a large personal financial donation to the victim's family via GoFundMe."
+  },
+  {
+   "official": "yeoh",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "杨紫琼向支持梁家人的 GoFundMe 筹款页面捐赠了大笔款项。",
+    "en": "Michelle Yeoh made a large donation to the GoFundMe campaign supporting Liang's family.",
+    "es": "Michelle Yeoh hizo una gran donación a la campaña de GoFundMe en apoyo a la familia de Liang.",
+    "fr": "Michelle Yeoh a fait un don important à la campagne GoFundMe soutenant la famille de Liang.",
+    "ko": "양자경은 량 씨의 유족을 지원하는 GoFundMe 모금에 거액을 기부했습니다.",
+    "ja": "ミシェル・ヨーは梁氏の遺族を支援するGoFundMeキャンペーンに多额の寄付を行いました。",
+    "vi": "Michelle Yeoh đã quyên góp một khoản tiền lớn cho chiến dịch GoFundMe hỗ trợ gia đình Liang."
+   },
+   "source": "https://www.whec.com/ap-top-news/asian-communities-from-us-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Made a large personal financial donation to the victim's family via GoFundMe."
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "纽约市长曼达尼谴责这起袭击事件“可怕且卑劣”。",
+    "en": "NYC Mayor Zohran Mamdani condemned the assault as \"horrific and despicable.\"",
+    "es": "El alcalde de Nueva York, Zohran Mamdani, condenó el ataque calificándolo de \"horrible y despreciable\".",
+    "fr": "Le maire de New York Zohran Mamdani a condamné l'agression en la qualifiant d'« horrible et méprisable ».",
+    "ko": "조란 맘다니 뉴욕시장은 이번 공격을 \"끔찍하고 비열하다\"고 규탄했습니다.",
+    "ja": "ゾーラン・マムダニ・ニューヨーク市長はこの襲撃事件を「恐ろしく卑劣だ」と非難した。",
+    "vi": "Thị trưởng New York Zohran Mamdani lên án vụ tấn công là \"kinh hoàng và đáng khinh\"."
+   },
+   "source": "https://nypost.com/2026/12/09/us-news/mamdani-skips-mention-of-deadly-brooklyn-subway-attack-on-chef-jacky-liang-at-nyc-tax-the-rich-rally/",
+   "quote": "horrific and despicable",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Called the assault 'horrific and despicable', providing clear moral condemnation (C3) without policy demands."
+  },
+  {
+   "official": "mamdani",
+   "type": "P",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "纽约市长曼达尼探访了梁先生的亲属。",
+    "en": "NYC Mayor Zohran Mamdani visited Liang's relatives.",
+    "es": "El alcalde de Nueva York, Zohran Mamdani, visitó a los familiares de Liang.",
+    "fr": "Le maire de New York Zohran Mamdani a rendu visite aux proches de Liang.",
+    "ko": "조란 맘다니 뉴욕시장은 리앙 씨의 유가족을 방문했습니다.",
+    "ja": "ゾーラン・マムダニ・ニューヨーク市長は梁さんの遺族を訪問した。",
+    "vi": "Thị trưởng New York Zohran Mamdani đã đến thăm thân nhân của ông Liang."
+   },
+   "source": "https://nypost.com/2026/12/09/us-news/mamdani-skips-mention-of-deadly-brooklyn-subway-attack-on-chef-jacky-liang-at-nyc-tax-the-rich-rally/",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Visited Liang's relatives."
+  },
+  {
+   "official": "trump",
+   "type": "A",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "特朗普总统批准了为梁先生家属发放紧急签证的请求。",
+    "en": "President Trump granted emergency visas for Liang's family.",
+    "es": "El presidente Trump concedió visados de emergencia a la familia de Liang.",
+    "fr": "Le président Trump a accordé des visas d'urgence pour la famille de Liang.",
+    "ko": "트럼프 대통령은 리앙 씨 유가족을 위한 긴급 비자를 승인했습니다.",
+    "ja": "トランプ大統領は梁さんの遺族に対する緊急ビザの発給を承認した。",
+    "vi": "Tổng thống Trump đã cấp thị thực khẩn cấp cho gia đình ông Liang."
+   },
+   "source": "https://nypost.com/2026/12/09/us-news/mamdani-skips-mention-of-deadly-brooklyn-subway-attack-on-chef-jacky-liang-at-nyc-tax-the-rich-rally/",
+   "kind": "outcome",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Granted emergency visas for Liang's family."
+  },
+  {
+   "official": "gonzalez",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "布鲁克林地区检察官蒋莎乐宣布对17岁嫌疑人升级控以二级谋杀罪，并推动将其作为成年人审判。",
+    "en": "Brooklyn District Attorney Eric Gonzalez announced upgraded second-degree murder charges against the 17-year-old suspect and is pushing to try him as an adult.",
+    "es": "El fiscal de distrito de Brooklyn, Eric Gonzalez, anunció la elevación de los cargos a asesinato en segundo grado contra el sospechoso de 17 años y busca juzgarlo como adulto.",
+    "fr": "Le procureur de Brooklyn Eric Gonzalez a annoncé l'inculpation pour meurtre au deuxième degré du suspect de 17 ans et demande qu'il soit jugé comme un adulte.",
+    "ko": "에릭 곤잘레스 브루클린 지방검사는 17세 용의자에 대해 2급 살인 혐의로 기소하고 성인으로 재판받도록 추진하고 있다고 발표했습니다.",
+    "ja": "エリック・ゴンザレス・ブルックリン地区検事長は、17歳の容疑者を第2級殺人で起訴し、成人として裁判にかけるよう求めていると発表した。",
+    "vi": "Công tố viên quận Brooklyn Eric Gonzalez thông báo nâng mức truy tố lên tội giết người cấp độ hai đối với nghi phạm 17 tuổi và thúc đẩy xét xử đối tượng như người thành niên."
+   },
+   "source": "https://nypost.com/2026/12/09/us-news/mamdani-skips-mention-of-deadly-brooklyn-subway-attack-on-chef-jacky-liang-at-nyc-tax-the-rich-rally/",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Announced upgraded grand jury indictment to second-degree murder for the 17-year-old suspect and pushing to try him as an adult."
+  },
+  {
+   "official": "yeoh",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "杨紫琼以本名向受害者的GoFundMe筹款活动捐款25,000美元。",
+    "en": "Michelle Yeoh contributed $25,000 to the victim's GoFundMe campaign.",
+    "es": "Michelle Yeoh donó 25.000 dólares a la campaña de GoFundMe para la víctima.",
+    "fr": "Michelle Yeoh a fait un don de 25 000 dollars à la campagne GoFundMe pour la victime.",
+    "ko": "양자경은 피해자를 위한 GoFundMe 모금 캠페인에 25,000달러를 기부했습니다.",
+    "ja": "ミシェル・ヨーは被害者のGoFundMeキャンペーンに2万5000ドルを寄付しました。",
+    "vi": "Dương Tử Quỳnh đã quyên góp 25.000 USD cho chiến dịch GoFundMe của gia đình nạn nhân."
+   },
+   "source": "https://www.kbia.org/2026-12-08/chinese-chefs-u-s-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.8-flash. Personal donation of $25,000 to the victim's GoFundMe campaign."
+  },
+  {
+   "official": "hochul",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "霍楚尔表示在纽约人感到地铁安全之前她不会满意。",
+    "en": "Hochul stated she will not be satisfied until New Yorkers feel safe on the subway.",
+    "es": "Hochul afirmó que no estará satisfecha hasta que los neoyorquinos se sientan seguros en el metro.",
+    "fr": "Hochul a déclaré qu'elle ne serait pas satisfaite tant que les Neuf-Yorkais ne se sentiraient pas en sécurité dans le métro.",
+    "ko": "호철 지사는 뉴욕 시민들이 지하철에서 안전함을 느낄 때까지 만족하지 않겠다고 밝혔습니다.",
+    "ja": "ホークル知事は、ニューヨーカーが地下鉄で安全だと感じるまで満足しないと述べました。",
+    "vi": "Hochul tuyên bố bà sẽ không hài lòng cho đến khi người dân New York cảm thấy an toàn trên tàu điện ngầm."
+   },
+   "source": "https://www.news4jax.com/entertainment/2026/12/08/a-chinese-chefs-death-in-the-us-sparks-online-anger-in-china-as-asian-celebrities-pay-tribute/",
+   "quote": "I’m not going to be satisfied until New Yorkers feel safe every time they get on the subway",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.6-flash. Calls for subway safety without explicitly naming or condemning the violent attack itself (C1, Dm0)."
+  },
+  {
+   "official": "hochul",
+   "type": "A",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "霍楚尔宣布增派国民警卫队巡逻额外35个地铁站。",
+    "en": "Hochul announced the deployment of National Guard troops to patrol an additional 35 subway stations.",
+    "es": "Hochul anunció el despliegue de tropas de la Guardia Nacional para patrullar 35 estaciones de metro adicionales.",
+    "fr": "Hochul a annoncé le déploiement de troupes de la Garde nationale pour patrouiller dans 35 stations de métro supplémentaires.",
+    "ko": "호철 지사는 35개 지하철역에 주방위군을 추가 배치하여 순찰하도록 발표했습니다.",
+    "ja": "ホークル知事は、追加の35の地下鉄駅を巡回するために州兵を配備することを発表しました。",
+    "vi": "Hochul thông báo triển khai lực lượng Vệ binh Quốc gia để tuần tra thêm 35 ga tàu điện ngầm."
+   },
+   "source": "https://www.news4jax.com/entertainment/2026/12/08/a-chinese-chefs-death-in-the-us-sparks-online-anger-in-china-as-asian-celebrities-pay-tribute/",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.6-flash. Announced the deployment of National Guard troops to patrol an additional 35 subway stations."
+  },
+  {
+   "official": "gonzalez",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "布鲁克林地区检察官埃里克·冈萨雷斯对17岁嫌疑人提起了谋杀罪大陪审团起诉，将其作为成年人审判。",
+    "en": "Brooklyn DA Eric Gonzalez secured a grand jury murder indictment against the 17-year-old suspect to try him as an adult.",
+    "es": "El fiscal de Brooklyn Eric Gonzalez obtuvo una acusación de gran jurado por homicidio contra el sospechoso de 17 años para juzgarlo como adulto.",
+    "fr": "Le procureur de Brooklyn Eric Gonzalez a obtenu une inculpation pour meurtre par un grand jury contre le suspect de 17 ans afin de le juger comme un adulte.",
+    "ko": "브루클린 지방검사 에릭 곤잘레스는 17세 피의자를 성인으로 재판하기 위해 대배심 살인 기소를 이끌어냈습니다.",
+    "ja": "ブルックリン地区検事のエリック・ゴンザレス氏は、17歳の容疑者を成人として裁判にかけるため、大陪審による殺人罪での起訴を取得しました。",
+    "vi": "Công tố viên Brooklyn Eric Gonzalez đã đạt được bản án truy tố tội giết người từ đại bồi thẩm đoàn đối với nghi phạm 17 tuổi để xét xử như người trưởng thành."
+   },
+   "source": "https://www.wwaytv3.com/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-14",
+   "review_note": "Drafted by gemini-3.6-flash. Secured a grand jury murder indictment against the 17-year-old suspect to try him as an adult."
   }
  ],
  "silence_checked": [],
