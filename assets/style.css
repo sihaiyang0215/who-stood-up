@@ -57,3 +57,4 @@ a { color: var(--accent); }
 .toggles { display: flex; gap: 16px; flex-wrap: wrap; font-size: .9rem; }
 .note { margin: 0 0 8px; color: var(--muted); }
 details summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
+.pressure { font-size: .72rem; color: #fff; background: var(--accent); border-radius: 4px; padding: 0 6px; text-decoration: none; white-space: nowrap; }

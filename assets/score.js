@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.2",
+    version: "0.3",
     wordPts: [0, 4, 8, 14, 20],
     presencePts: 8, presenceLight: 4, presenceCap: 15,
     // Each action kind counts once; total capped.
@@ -14,6 +14,8 @@
       P: { r: 1.0, silence: 0 },  // public figure (no office, no duty to respond)
     },
     deduct: { blame: 30, false_claim: 15, exploit: 10 },
+    // A record made only after documented public pressure on that person is discounted.
+    pressure: { words: 0.5, action: 0.75 },
     silenceDay: 14,
     min: -50, max: 100,
   };
@@ -21,6 +23,7 @@
   const days = (a, b) => Math.round((new Date(a) - new Date(b)) / 86400000);
   const tWords = (d) => (d <= 3 ? 1 : d <= 7 ? 0.8 : d <= 14 ? 0.5 : 0.3);
   const tAction = (d) => (d <= 30 ? 1 : 0.7);
+  const pw = (r) => (r.under_pressure ? RULES.pressure.words : 1);
   const category = (o) => (o.tier === "P" ? "public" : "politician");
 
   function scoreOfficial(o, incident, opts = {}) {
@@ -33,11 +36,11 @@
 
     // Words: best single statement after the timeliness factor.
     for (const r of recs.filter((r) => r.type === "W")) {
-      out.W = Math.max(out.W, RULES.wordPts[r.level] * tWords(days(r.date, incident.day0)));
+      out.W = Math.max(out.W, RULES.wordPts[r.level] * tWords(days(r.date, incident.day0)) * pw(r));
     }
     // Showed up: each appearance adds, capped.
     for (const r of recs.filter((r) => r.type === "P")) {
-      out.P += (r.light ? RULES.presenceLight : RULES.presencePts) * tWords(days(r.date, incident.day0));
+      out.P += (r.light ? RULES.presenceLight : RULES.presencePts) * tWords(days(r.date, incident.day0)) * pw(r);
     }
     out.P = Math.min(out.P, RULES.presenceCap);
     // Action: best record per kind, summed, capped.
@@ -45,7 +48,7 @@
     for (const r of recs.filter((r) => r.type === "A")) {
       const pts = RULES.actionPts[r.kind];
       if (pts === undefined) throw new Error(`Unknown action kind "${r.kind}"`);
-      best[r.kind] = Math.max(best[r.kind] || 0, pts * tAction(days(r.date, incident.day0)));
+      best[r.kind] = Math.max(best[r.kind] || 0, pts * tAction(days(r.date, incident.day0)) * (r.under_pressure ? RULES.pressure.action : 1));
     }
     out.A = Math.min(Object.values(best).reduce((s, v) => s + v, 0), RULES.actionCap);
     // Deductions. "exploit" (partisan point-scoring) applies only when the person took no action.

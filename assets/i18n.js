@@ -3,6 +3,7 @@ const LANGS = { zh: "中文", en: "English", es: "Español", fr: "Français" };
 
 const UI = {
   zh: {
+    pressure: "压力之下",
     prelim: "含待复核记录（初步）", prelimBanner: "初步分数：包含尚未经人工复核的记录，可能有误，不代表最终评级。", incidentSources: "事件来源",
     siteName: "谁站出来了",
     lede: "亚裔遭受严重暴力袭击后，政治人物和公众人物说了什么、做了什么。同一套规则适用于每一个人，党派不进入任何公式。",
@@ -21,6 +22,7 @@ const UI = {
       "<b>到场</b>：探望家属、出席守夜或到事发地，每次 8 分，上限 15。",
       "<b>行动</b>：正式程序、组织动员、资源投入各 15 分，可验证的结果 20 分，上限 50。只是承诺不计分。",
       "<b>职位越高，空话越不值钱</b>：对案件有直接权力的官员，言辞和到场只算一半，沉默扣 20 分。",
+      "<b>压力之下才回应</b>：如果某人是在被点名施压之后才回应（游行中被点名、主流媒体报道其沉默受批评、公开信），这条记录的言辞和到场只算一半，行动算 75%。",
       "<b>扣分</b>：指责受害人或淡化事件 −30；散布不实信息 −15；只借机攻击对立党派、自己毫无行动 −10。",
       "<b>混合排名</b>：所有人都用同一个 100 分制，可以直接放在一起比较。",
     ],
@@ -32,6 +34,7 @@ const UI = {
     party: { D: "民主党", R: "共和党", I: "无党派" },
   },
   en: {
+    pressure: "under pressure",
     prelim: "Include pending records (preliminary)", prelimBanner: "Preliminary scores: they include records not yet reviewed by a person, may contain errors, and are not final ratings.", incidentSources: "Sources for the incident",
     siteName: "Who Stood Up",
     lede: "After a serious violent attack on an Asian American, what did politicians and public figures say and do? One set of rules for everyone. Party is not part of any formula.",
@@ -50,6 +53,7 @@ const UI = {
       "<b>Showed up</b>: visiting the family, a vigil or the site, 8 each, up to 15.",
       "<b>Action</b>: a formal step, organizing, or committing resources 15 each; a verifiable outcome 20; up to 50. Promises alone score nothing.",
       "<b>More power, less credit for talk</b>: officials with direct authority over the case get half credit for words and showing up, and lose 20 for silence.",
+      "<b>Only under pressure</b>: if someone responded only after being publicly pressured by name (a march calling them out, mainstream reports criticizing their silence, an open letter), that record gets half credit for words and showing up, and 75% for action.",
       "<b>Deductions</b>: blaming the victim or downplaying −30; spreading false claims −15; only attacking the other party while doing nothing −10.",
       "<b>Combined ranking</b>: everyone is scored on the same 100-point scale, so they can be ranked together.",
     ],
@@ -61,6 +65,7 @@ const UI = {
     party: { D: "Democrat", R: "Republican", I: "Independent" },
   },
   es: {
+    pressure: "bajo presión",
     prelim: "Incluir registros pendientes (preliminar)", prelimBanner: "Puntuaciones preliminares: incluyen registros aún no revisados por una persona, pueden contener errores y no son definitivas.", incidentSources: "Fuentes del incidente",
     siteName: "Quién Dio la Cara",
     lede: "Tras un ataque violento grave contra una persona asiático-estadounidense, ¿qué dijeron e hicieron los políticos y las figuras públicas? Las mismas reglas para todos. El partido no forma parte de ninguna fórmula.",
@@ -79,6 +84,7 @@ const UI = {
       "<b>Presencia</b>: visitar a la familia, una vigilia o el lugar, 8 cada vez, hasta 15.",
       "<b>Acción</b>: un paso formal, organizar o aportar recursos, 15 cada uno; un resultado verificable 20; hasta 50. Las promesas por sí solas no suman.",
       "<b>Más poder, menos mérito por hablar</b>: los cargos con autoridad directa sobre el caso reciben la mitad por palabras y presencia, y pierden 20 si guardan silencio.",
+      "<b>Solo bajo presión</b>: si alguien respondió solo después de ser presionado públicamente por su nombre (una marcha que lo señala, medios que critican su silencio, una carta abierta), ese registro recibe la mitad por palabras y presencia, y el 75 % por acción.",
       "<b>Deducciones</b>: culpar a la víctima o minimizar −30; difundir información falsa −15; solo atacar al otro partido sin hacer nada −10.",
       "<b>Clasificación conjunta</b>: todos se puntúan en la misma escala de 100, así que pueden compararse juntos.",
     ],
@@ -90,6 +96,7 @@ const UI = {
     party: { D: "Demócrata", R: "Republicano", I: "Independiente" },
   },
   fr: {
+    pressure: "sous la pression",
     prelim: "Inclure les faits en attente (provisoire)", prelimBanner: "Scores provisoires : ils incluent des faits pas encore vérifiés par une personne, peuvent contenir des erreurs et ne sont pas définitifs.", incidentSources: "Sources sur l'incident",
     siteName: "Qui S'est Levé",
     lede: "Après une agression violente grave contre une personne américaine d'origine asiatique, qu'ont dit et fait les responsables politiques et les personnalités publiques ? Les mêmes règles pour tous. Le parti n'entre dans aucune formule.",
@@ -108,6 +115,7 @@ const UI = {
       "<b>Présence</b> : rendre visite à la famille, assister à une veillée ou se rendre sur les lieux, 8 à chaque fois, jusqu'à 15.",
       "<b>Action</b> : une démarche officielle, une mobilisation ou un engagement de moyens, 15 chacun ; un résultat vérifiable 20 ; jusqu'à 50. Les promesses seules ne rapportent rien.",
       "<b>Plus de pouvoir, moins de crédit pour les paroles</b> : les responsables ayant une autorité directe sur l'affaire ne reçoivent que la moitié des points pour les paroles et la présence, et perdent 20 points en cas de silence.",
+      "<b>Seulement sous la pression</b> : si quelqu'un n'a réagi qu'après avoir été interpellé publiquement par son nom (une marche qui le met en cause, des médias qui critiquent son silence, une lettre ouverte), ce fait ne rapporte que la moitié des points pour les paroles et la présence, et 75 % pour l'action.",
       "<b>Pénalités</b> : blâmer la victime ou minimiser les faits −30 ; diffuser de fausses informations −15 ; se contenter d'attaquer l'autre parti sans rien faire −10.",
       "<b>Classement mixte</b> : tout le monde est noté sur la même échelle de 100, ce qui permet un classement commun.",
     ],

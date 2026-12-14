@@ -59,6 +59,16 @@ test("action cap and timeliness", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, late).W, 6);
 });
 
+test("under pressure discounts words and action", () => {
+  const i = inc([], [
+    rec({ official: "x", type: "W", level: 4, date: "2026-01-02", under_pressure: true, pressure_source: "https://example.com" }),
+    rec({ official: "x", type: "A", kind: "outcome", date: "2026-01-02", under_pressure: true, pressure_source: "https://example.com" }),
+  ]);
+  const s = score({ id: "x", tier: "B" }, i);
+  assert.strictEqual(s.W, 10);
+  assert.strictEqual(s.A, 15);
+});
+
 test("all data files are valid", () => {
   const dir = path.join(__dirname, "../data");
   const { incidents } = JSON.parse(fs.readFileSync(path.join(dir, "index.json")));
@@ -69,6 +79,7 @@ test("all data files are valid", () => {
     for (const r of d.records) {
       assert.ok(ids.has(r.official), `${id}: record for unknown person ${r.official}`);
       assert.ok(/^https?:\/\//.test(r.source || ""), `${id}: record without source`);
+      if (r.under_pressure) assert.ok(/^https?:\/\//.test(r.pressure_source || ""), `${id}: under_pressure needs pressure_source`);
     }
     for (const o of d.officials) {
       if (o.photo) assert.ok(o.photo.src && o.photo.license, `${id}/${o.id}: photo needs src and license`);

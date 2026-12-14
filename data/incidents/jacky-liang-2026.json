@@ -816,7 +816,7 @@
    "source": "https://political.org/2026/12/10/nyc-mayor-zohran-mamdani-apologizes-for-delayed-response-to-subway-killing-of-jie-cai-liang/",
    "quote": "horrific and despicable",
    "level": 2,
-   "review_note": "Single, partisan source for the date. Confirm with a mainstream outlet or his own account.",
+   "review_note": "Single, partisan source for the date. Confirm with a mainstream outlet or his own account. Check whether any named pressure on him (e.g. media criticism of his silence) came before this date.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -834,7 +834,7 @@
    "source": "https://political.org/2026/12/05/mayor-zohran-mamdani-visits-family-of-chef-jacky-liang-after-his-death-from-subway-platform-attack/",
    "quote": "ensure that those who are responsible are held fully accountable",
    "level": 3,
-   "review_note": "Said at an unrelated press conference. Confirm with a mainstream outlet.",
+   "review_note": "Said at an unrelated press conference. Confirm with a mainstream outlet. Check whether any named pressure on him (e.g. media criticism of his silence) came before this date.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -850,7 +850,7 @@
     "fr": "A rendu visite à la famille"
    },
    "source": "https://political.org/2026/12/05/mayor-zohran-mamdani-visits-family-of-chef-jacky-liang-after-his-death-from-subway-platform-attack/",
-   "review_note": "Confirm with a mainstream outlet or his own post.",
+   "review_note": "Confirm with a mainstream outlet or his own post. Check whether any named pressure on him (e.g. media criticism of his silence) came before this date.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -869,7 +869,10 @@
    "kind": "formal",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "under_pressure": true,
+   "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
+   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\"."
   },
   {
    "official": "mamdani",
@@ -885,7 +888,10 @@
    "kind": "resource",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "under_pressure": true,
+   "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
+   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\"."
   },
   {
    "official": "mamdani",
@@ -902,7 +908,10 @@
    "level": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "under_pressure": true,
+   "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
+   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\"."
   },
   {
    "official": "hochul",

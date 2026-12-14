@@ -20,6 +20,7 @@ This file is the job's full instruction set. The scheduled task only says "follo
    - `summary` in zh, en, es, fr: one neutral sentence, no adjectives about the person.
    - `quote`: the exact words, under 30 words, for statements.
    - `level` for statements and `kind` for actions and deductions are **suggestions** for the reviewer. Follow METHODOLOGY §2.
+   - If a documented pressure event aimed at that person by name came before the record (METHODOLOGY §2.5a), suggest `under_pressure: true` with `pressure_source`. Apply the same test to every person, whatever their party.
    - Skip anything whose `source` URL is already in the file.
 5. Never change or delete an existing record, never set `status` to `verified`, never edit `silence_checked`, never record or change a person's `party` from anything but an official source, and never touch scoring code or the methodology.
 6. Set `last_collected` to today. Run `node --test`; it must pass.

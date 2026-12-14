@@ -57,6 +57,8 @@ Missing languages fall back to `en`, then to the first value.
 | `archive` | url | archive.org snapshot of `source`. |
 | `status` | `verified` \| `unverified` \| `claim` | Only `verified` is scored. |
 | `reviewers` | string[] | At least two for `verified`. |
+| `under_pressure` | bool | Made only after documented public pressure on this person (METHODOLOGY §2.5a). |
+| `pressure_source` | url | Required with `under_pressure`: the source for the pressure event, dated before the record. |
 | `review_note` | string | Disagreements, edge cases. |
 | `collected_by` | string | `auto` for the collector, otherwise the contributor's handle. |
 | `retrieved` | `YYYY-MM-DD` | When the source was last opened and confirmed. |

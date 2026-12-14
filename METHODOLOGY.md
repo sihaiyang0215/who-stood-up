@@ -1,4 +1,4 @@
-# Methodology (v0.2)
+# Methodology (v0.3)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -84,6 +84,26 @@ To pass, they have to use their power. A legislator with no executive power can 
 
 The silence penalty is applied only after a reviewer confirms that the search came up empty (`silence_checked`).
 
+### 2.5a Under pressure, U
+
+A response that came only **after documented public pressure on that person** is worth less. Reacting because you were forced to is not the same as standing up.
+
+A record is marked `under_pressure` when, before its date, there was at least one of these, aimed at that person by name:
+
+- a protest, march, or rally where participants publicly demanded that person's response (e.g. chants or signs naming them);
+- mainstream media reporting criticism of that person's silence or slow response;
+- an open letter or petition addressed to that person asking them to respond.
+
+The pressure event needs its own source (`pressure_source`). General outrage about the case, or criticism aimed at "officials" in general, does not count.
+
+| Applies to | Multiplier |
+|---|---|
+| Words, showed up | 0.5 |
+| Action | 0.75 |
+
+The multiplier stacks with timeliness (§2.4). Action keeps more credit because it still helps the victim's family and community, whatever the motive.
+The rule applies the same way to every person and every party. Public figures can be marked too, but pressure aimed at officials is far more common.
+
 ### 2.6 Deductions, D
 
 | `kind` | Situation | Points |
@@ -100,7 +120,7 @@ Harsh condemnation of the attacker is **not** penalized. Dehumanizing language a
 total = clamp( R × (W + P) + A − D − silence , −50, 100 )
 ```
 
-W, P, and A already include their timeliness factor (§2.4), applied per record.
+W, P, and A already include their timeliness factor (§2.4) and any pressure factor (§2.5a), applied per record.
 
 | Score | Rating |
 |---|---|

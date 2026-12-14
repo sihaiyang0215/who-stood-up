@@ -102,6 +102,7 @@ function render() {
       ? recs.map((r) => `<li class="${r.status === "verified" ? "" : "pending"}"><span class="muted">${esc(r.date)}</span>
           <b>${esc(typeLabel[r.type] || r.type)}</b> ${esc(I18n.pick(r.summary))}
           ${r.status === "verified" ? "" : `<span class="status">${esc(t("status")[r.status] || r.status)}</span>`}
+          ${r.under_pressure ? `<a class="pressure" href="${esc(safeUrl(r.pressure_source))}" target="_blank" rel="noopener">${esc(t("pressure"))}</a>` : ""}
           <a href="${esc(safeUrl(r.source))}" target="_blank" rel="noopener">${esc(t("source"))}</a></li>`).join("")
       : `<li class="muted">${esc(t("noRecords"))}</li>`;
     const note = o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : "";
