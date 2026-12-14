@@ -10,6 +10,7 @@
 // Testing without a key: --fake reply.json uses that file as Gemini's reply for every lead.
 import fs from "node:fs";
 import path from "node:path";
+import { findDuplicate } from "./dedupe.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const args = process.argv.slice(2);
@@ -92,12 +93,17 @@ function buildPrompt(inc, lead, text, rules) {
     return `${o.id}: ${name} (${o.role}, tier ${o.tier})`;
   }).join("\n");
   const incSummary = typeof inc.summary === "string" ? inc.summary : inc.summary.en;
+  const known = inc.records.filter((r) => r.status !== "claim").map((r) =>
+    `${r.official} | ${r.type}${r.kind ? " " + r.kind : ""} | ${r.date} | ${r.summary?.en || ""}${r.quote ? ` | "${r.quote.slice(0, 80)}"` : ""}`).join("\n");
   return `You extract public responses to a violent incident from one news article, for a non-partisan accountability site. Party never matters.
 
 INCIDENT (${inc.date}): ${incSummary}
 
 LISTED PEOPLE (id: name):
 ${people}
+
+ALREADY RECORDED (id | type kind | date | summary | quote). Many outlets repeat the same events; do NOT return anything already here, even if this article words it differently or gives a different date:
+${known}
 
 SCORING RULES (from the site's methodology):
 ${rules}
@@ -113,7 +119,9 @@ Find every response to this incident that the article attributes to a specific p
 - If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person".
 - "pressure": true if the article says this person was publicly criticized or pressured by name before responding.
 - "summary": one neutral sentence describing what they said or did, no adjectives about the person, in all of: ${LANGS.join(", ")}.
-- "date": when it happened publicly (YYYY-MM-DD); use the article date ${lead.published} if unclear.
+- "date": the day the person said or did it (YYYY-MM-DD), NOT the article's publication date. Work it out from the article ("on Sunday", "last week"); if you cannot, use ${lead.published} and say so in "reason".
+- type A kind: "formal" = an official act within their own powers (charges, an order, a formal request or letter, a bill); "resource" = money, staff, patrols or a donation; "organize" = convening a rally, meeting or campaign; "outcome" = a verifiable result that came from their action. One event gets one item with one kind.
+- Return each event once per person, even if the article mentions it several times.
 - If the article has no such responses, return {"items": []}.
 
 Return JSON only:
@@ -168,7 +176,7 @@ function toRecord(item, lead, model) {
 const isDirect = (l) => !/^https?:\/\/news\.google\.com\//.test(l.url);
 const rules = methodologyRules();
 const { incidents } = readJSON(path.join(ROOT, "data/index.json"));
-const report = { records: [], people: [], rejected: [], manual: [], failed: [] };
+const report = { records: [], people: [], rejected: [], duplicates: [], manual: [], failed: [] };
 let handled = 0, quotaHit = false;
 
 for (const id of incidents) {
@@ -179,8 +187,6 @@ for (const id of incidents) {
   const leads = readJSON(leadsFile);
   const ids = new Set(inc.officials.map((o) => o.id));
   const nameOf = (pid) => { const o = inc.officials.find((x) => x.id === pid); return !o ? pid : typeof o.name === "string" ? o.name : o.name.en; };
-  const existing = new Set(inc.records.map((r) => `${r.official}|${r.type}|${r.source}`));
-  const existingQuotes = new Set(inc.records.filter((r) => r.quote).map((r) => `${r.official}|${norm(r.quote)}`));
 
   // Google News links are JavaScript redirects a script cannot follow: hand those to a person.
   for (const l of leads.filter((l) => l.status === "new" && !isDirect(l))) {
@@ -206,10 +212,13 @@ for (const id of incidents) {
       const who = item.person_id ? nameOf(item.person_id) || item.person_id : item.new_person?.name || "?";
       if (why) { report.rejected.push({ id, who, type: item.type, why, url: lead.url }); continue; }
       if (!item.person_id) { if (item.new_person?.name) report.people.push({ id, ...item.new_person, type: item.type, quote: item._quote, url: lead.url }); continue; }
-      const key = `${item.person_id}|${item.type}|${lead.url}`;
-      if (existing.has(key) || (item._quote && existingQuotes.has(`${item.person_id}|${norm(item._quote)}`))) continue;
       const r = toRecord(item, lead, reply._model);
-      inc.records.push(r); existing.add(key); if (r.quote) existingQuotes.add(`${r.official}|${norm(r.quote)}`);
+      const dup = findDuplicate(r, inc.records);
+      if (dup) {
+        if (dup.source !== r.source) report.duplicates.push({ id, who, type: r.type, kind: r.kind, date: r.date, text: r.quote || r.summary.en, url: r.source, of: `${dup.date} ${dup.summary?.en || ""}` });
+        continue;
+      }
+      inc.records.push(r);
       added.push(r.official);
       report.records.push({ id, who, ...r });
     }
@@ -242,6 +251,11 @@ if (report.manual.length) {
   md += `\n### Google News leads naming listed people (${report.manual.length}): open by hand\n\n| Date | Names | Title |\n|---|---|---|\n`;
   for (const l of report.manual) md += `| ${l.published} | ${esc(l.who)} | [${esc(l.title.slice(0, 120))}](${l.url}) |\n`;
 }
+if (report.duplicates.length) {
+  md += `\n<details><summary>Skipped as likely repeats of existing records (${report.duplicates.length})</summary>\n\nAdd one by hand only if it is really a separate event.\n\n| Person | Type | Date | Draft | Looks like | Source |\n|---|---|---|---|---|---|\n`;
+  for (const x of report.duplicates) md += `| ${esc(x.who)} | ${x.type}${x.kind ? " " + x.kind : ""} | ${x.date} | ${esc(x.text.slice(0, 120))} | ${esc(x.of.slice(0, 100))} | [link](${x.url}) |\n`;
+  md += `\n</details>\n`;
+}
 if (report.rejected.length) {
   md += `\n<details><summary>Drafts rejected by the checks (${report.rejected.length})</summary>\n\n| Person | Type | Reason | Source |\n|---|---|---|---|\n`;
   for (const x of report.rejected) md += `| ${esc(x.who)} | ${x.type} | ${esc(x.why)} | [link](${x.url}) |\n`;
@@ -250,4 +264,4 @@ if (report.rejected.length) {
 if (report.failed.length) md += `\n${report.failed.length} article(s) could not be read (paywall or blocked); they are marked \`skip\` in data/leads.\n`;
 if (quotaHit) md += `\nGemini's daily free quota ran out; remaining leads stay \`new\` for the next run.\n`;
 if (REPORT) fs.writeFileSync(REPORT, md);
-console.log(`Drafted ${report.records.length} records from ${handled} articles; ${report.people.length} new people, ${report.rejected.length} rejected, ${report.manual.length} manual.`);
+console.log(`Drafted ${report.records.length} records from ${handled} articles; ${report.duplicates.length} likely repeats skipped, ${report.people.length} new people, ${report.rejected.length} rejected, ${report.manual.length} manual.`);
