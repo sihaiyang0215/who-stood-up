@@ -1,9 +1,13 @@
 # Automated collector
 
-A scheduled Claude job looks for new public responses to tracked incidents and proposes them as **unverified** records in a pull request.
+A GitHub Actions workflow (`.github/workflows/collector.yml`) runs every day:
+
+1. `scripts/collect-leads.mjs` searches Google News and GDELT (no API key) for each tracked incident's `search_terms` and appends new items to `data/leads/<incident>.json` with `"status": "new"`.
+2. Claude, via `anthropics/claude-code-action`, follows this file: it works through the new leads plus its own searches, and proposes confirmed items as **unverified** records in a pull request.
+
 It never publishes a score: a human reviewer decides what becomes `verified`.
 
-This file is the job's full instruction set. The scheduled task only says "follow docs/COLLECTOR.md".
+This file is Claude's full instruction set. The workflow prompt only says "follow docs/COLLECTOR.md".
 
 ## What a run does
 
@@ -15,6 +19,7 @@ This file is the job's full instruction set. The scheduled task only says "follo
    - Case developments: charges, hate-crime findings, vigils, and rallies. Put these in `summary` or `timeline` only, not in scores.
    Search in English and Chinese. Accepted sources: the person's own site or verified account, and mainstream outlets of any political leaning, including Chinese-language outlets. Not accepted: Wikipedia, blogs, opinion pieces, other scoring sites.
 3. Open every source and confirm the item is really there before you record it.
+   - Work through every lead with `"status": "new"` in `data/leads/<incident>.json`. After handling one, set its status to `"done"` (a record was added) or `"skip"` (not about a person's response, a duplicate, or not confirmable), with a short `"note"`.
 4. Add each new item as a record:
    - `status: "unverified"`, `collected_by: "auto"`, `retrieved: <today>`.
    - `summary` in zh, en, es, fr, ko, ja, vi: one neutral sentence, no adjectives about the person.
@@ -24,7 +29,7 @@ This file is the job's full instruction set. The scheduled task only says "follo
    - Skip anything whose `source` URL is already in the file.
 5. Never change or delete an existing record, never set `status` to `verified`, never edit `silence_checked`, never record or change a person's `party` from anything but an official source, and never touch scoring code or the methodology.
 6. Set `last_collected` to today. Run `node --test`; it must pass.
-7. If anything was added, push a branch `auto/collect-YYYY-MM-DD` and open a pull request against `main`. Title: `Collector: N new records (YYYY-MM-DD)`. Body: a table of the new records (person, date, type, suggested condemn/demand/kind, source) and anything uncertain the reviewer should check. If nothing new was found, do not open a pull request.
+7. If anything was added or any lead changed status, push a branch `auto/collect-YYYY-MM-DD` and open a pull request against `main`. Title: `Collector: N new records (YYYY-MM-DD)`. Body: a table of the new records (person, date, type, suggested condemn/demand/kind, source) and anything uncertain the reviewer should check. If nothing new was found, do not open a pull request.
 
 ## Fairness rules for the collector
 

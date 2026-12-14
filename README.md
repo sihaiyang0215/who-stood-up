@@ -55,6 +55,21 @@ node --test
 Add a code to `LANGS` in `assets/i18n.js`, add a block to `UI`, and add the language to every entry in `ROLES`.
 Text in data files is a `{ "zh": ..., "en": ..., ... }` object; missing languages fall back to English.
 
+## Daily collector
+
+`.github/workflows/collector.yml` runs every day at 15:00 UTC, and on demand from the Actions tab ("Run workflow").
+It collects news leads without any key, then uses Claude to turn them into **unverified** records and open a pull request.
+Rules: [docs/COLLECTOR.md](docs/COLLECTOR.md).
+
+One-time setup:
+
+1. Create an API key at https://console.anthropic.com/settings/keys.
+2. In this repository: Settings → Secrets and variables → Actions → New repository secret. Name `ANTHROPIC_API_KEY`, value the key.
+   Or from a terminal: `gh secret set ANTHROPIC_API_KEY --repo sihaiyang0215/who-stood-up` (it prompts for the value).
+3. Settings → Actions → General → Workflow permissions: select "Read and write permissions" and tick "Allow GitHub Actions to create and approve pull requests".
+
+To collect leads locally without Claude: `node scripts/collect-leads.mjs --days 7`.
+
 ## Deploy
 
 GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
