@@ -2,6 +2,12 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.5 (2026-12-14)
+
+- Tiers: A is now only officials with direct power over the case (mayor, police commissioner, governor, DA). B covers every elected representative whose constituency includes the attack site or the victim's home, including citywide offices; the attack site is everything within 400 m. Federal officials and the state AG move to C.
+- Removed the C3 cap for harsh language about minor suspects.
+- Clarified the line between C2 (describing the act) and C3 (calling it a crime or judging it morally).
+
 ## v0.4 (2026-12-14)
 
 - Words split into two axes: condemnation strength C (0-4: 0/2/5/9/12) and concrete demand Dm (0-2: 0/4/8). Glossing over the attack (C1) now earns only 2 points. Records use `condemn` and `demand` instead of `level`.

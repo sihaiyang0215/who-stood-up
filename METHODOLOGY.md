@@ -1,4 +1,4 @@
-# Methodology (v0.4)
+# Methodology (v0.5)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -13,9 +13,13 @@ The implementation is [`assets/score.js`](assets/score.js). If this document and
 
 | Tier | Rule | Silence penalty |
 |---|---|---|
-| **A**, direct authority | People with direct power over the case: mayor, governor (who controls the transit authority), the DA for the attack location, the state attorney general, the police commissioner. The President or U.S. Attorney General only if there is federal involvement or a possible federal hate crime. | yes |
-| **B**, local representative | Representatives whose district covers **the attack site or the victim's home**: council member, state assembly member, state senator, U.S. representative, borough president, and both U.S. senators. | yes |
-| **C**, voluntary | Any other politician who responded publicly. | no |
+| **A**, direct authority | Officials with direct executive or prosecutorial power over the case: the mayor (and the police commissioner, who reports to the mayor), the governor (who controls the transit authority), and the DA for the attack location. | yes |
+| **B**, responsible representative | Every elected representative, at every level, whose constituency includes **the attack site** or **the victim's home**: council member, state assembly member, state senator, U.S. representative, borough president, the citywide Public Advocate and Comptroller, and both U.S. senators. City and state legislators write the laws and budgets that govern transit policing and juvenile justice, so they are responsible, not bystanders. | yes |
+| **C**, voluntary | Any other politician who responded publicly, including federal officials (the President, the U.S. Attorney General) and the state attorney general, who have no jurisdiction over a local homicide unless a federal or state case is opened. | no |
+
+**Attack site.** Stations and streets often sit on district lines. The site counts as everything within **400 m (a quarter mile) of the station entrances or the attack location**, so every district that touches that area is included.
+
+**Victim's home.** Use an accepted source for where the victim lived: an official's statement calling them a constituent, or a mainstream report. Never publish the address.
 
 - Everyone who meets an A or B rule is listed **whatever their party**. Contributors cannot add or drop people by choice.
 - Every district assignment needs a link to an official district lookup or map.
@@ -55,7 +59,8 @@ Words are graded on two separate axes. For each axis, the best statement counts.
 
 Rules:
 - Condemnation must target the attacker or the act. Attacking unrelated political opponents is not condemnation.
-- Strong condemnation of the attacker is never penalized, but **dehumanizing language about a minor suspect caps C at 3**.
+- Harsh language about the attackers is never penalized and never capped: it is graded like any other condemnation.
+- **C2 vs C3.** Words that only describe the act ("horrific", "brutal", "senseless") are C2. C3 needs the act called a crime or murder, or an explicit moral judgment ("despicable", "inhumane", "must be condemned").
 - Asserting a hate-crime motive as fact before the evidence supports it is not extra credit. Asking for an investigation is (Dm 2).
 - Glossing over (C1) is different from **downplaying** (§2.6): C1 avoids naming the violence, while downplaying actively minimizes it ("an isolated incident", "don't read too much into it") and costs −30.
 
@@ -128,7 +133,7 @@ The rule applies the same way to every person and every party. Public figures ca
 | `false_claim` | Spreading claims about the case that have been shown false | −15 |
 | `exploit` | The statement is mainly an attack on the other party, and the person took no action of their own | −10 (dropped if A > 0) |
 
-Harsh condemnation of the attacker is **not** penalized. Dehumanizing language about a minor suspect caps condemnation at C3 (§2.1).
+Harsh condemnation of the attacker is **not** penalized (§2.1).
 
 ### 2.7 Total and rating
 

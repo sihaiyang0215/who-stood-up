@@ -4,7 +4,10 @@
   "zh": "梁杰财地铁遇袭身亡案",
   "en": "Jie Cai \"Jacky\" Liang, killed in a Brooklyn subway attack",
   "es": "Jie Cai «Jacky» Liang, asesinado en un ataque en el metro de Brooklyn",
-  "fr": "Jie Cai « Jacky » Liang, tué dans une agression dans le métro de Brooklyn"
+  "fr": "Jie Cai « Jacky » Liang, tué dans une agression dans le métro de Brooklyn",
+  "ko": "지에차이 “재키” 량, 브루클린 지하철 폭행으로 사망",
+  "ja": "ジャッキー・リャン（梁傑財）、ブルックリンの地下鉄で襲撃され死亡",
+  "vi": "Jie Cai “Jacky” Liang, thiệt mạng trong vụ tấn công tại tàu điện ngầm Brooklyn"
  },
  "date": "2026-11-25",
  "day0": "2026-12-01",
@@ -12,20 +15,29 @@
   "zh": "纽约布鲁克林 D 线 Fort Hamilton Parkway 站",
   "en": "Fort Hamilton Parkway station (D line), Brooklyn, New York",
   "es": "Estación Fort Hamilton Parkway (línea D), Brooklyn, Nueva York",
-  "fr": "Station Fort Hamilton Parkway (ligne D), Brooklyn, New York"
+  "fr": "Station Fort Hamilton Parkway (ligne D), Brooklyn, New York",
+  "ko": "뉴욕 브루클린 Fort Hamilton Parkway역(D선)",
+  "ja": "ニューヨーク・ブルックリン、Fort Hamilton Parkway駅（D線）",
+  "vi": "Ga Fort Hamilton Parkway (tuyến D), Brooklyn, New York"
  },
  "summary": {
   "zh": "2026 年 11 月 25 日晚，42 岁的厨师梁杰财在布鲁克林 D 线 Fort Hamilton Parkway 站站台遭一群青少年殴打，重伤昏迷，12 月 4 日不治。三名未成年人被捕，其中 17 岁嫌犯已被以谋杀罪起诉。截至 12 月 14 日，没有仇恨罪指控。",
   "en": "On the night of Nov. 25, 2026, Liang, a 42-year-old chef, was beaten by a group of teenagers on the platform of the D-line Fort Hamilton Parkway station in Brooklyn. He died of his injuries on Dec. 4. Three minors were arrested; the 17-year-old has been indicted for murder. As of Dec. 14 there are no hate-crime charges.",
   "es": "La noche del 25 de noviembre de 2026, Liang, cocinero de 42 años, fue golpeado por un grupo de adolescentes en el andén de la estación Fort Hamilton Parkway (línea D) en Brooklyn. Murió el 4 de diciembre. Tres menores fueron detenidos; el de 17 años fue acusado de asesinato. Al 14 de diciembre no hay cargos por delito de odio.",
-  "fr": "Le soir du 25 novembre 2026, Liang, cuisinier de 42 ans, a été frappé par un groupe d'adolescents sur le quai de la station Fort Hamilton Parkway (ligne D) à Brooklyn. Il est mort le 4 décembre. Trois mineurs ont été arrêtés ; celui de 17 ans a été inculpé de meurtre. Au 14 décembre, aucune inculpation pour crime de haine."
+  "fr": "Le soir du 25 novembre 2026, Liang, cuisinier de 42 ans, a été frappé par un groupe d'adolescents sur le quai de la station Fort Hamilton Parkway (ligne D) à Brooklyn. Il est mort le 4 décembre. Trois mineurs ont été arrêtés ; celui de 17 ans a été inculpé de meurtre. Au 14 décembre, aucune inculpation pour crime de haine.",
+  "ko": "2026년 11월 25일 밤, 42세 요리사 재키 량이 브루클린 D선 Fort Hamilton Parkway역 승강장에서 10대 무리에게 폭행당했다. 그는 12월 4일 부상으로 숨졌다. 미성년자 3명이 체포됐으며, 17세 용의자는 살인 혐의로 기소됐다. 12월 14일 현재 증오범죄 혐의는 적용되지 않았다.",
+  "ja": "2026年11月25日夜、42歳の料理人リャンさんがブルックリンのD線Fort Hamilton Parkway駅のホームで10代の若者らに暴行された。12月4日、負傷により死亡した。未成年者3人が逮捕され、17歳の少年が殺人罪で起訴された。12月14日時点でヘイトクライムの罪には問われていない。",
+  "vi": "Tối ngày 25/11/2026, Liang, một đầu bếp 42 tuổi, bị một nhóm thiếu niên đánh trên sân ga Fort Hamilton Parkway tuyến D ở Brooklyn. Ông qua đời vì thương tích vào ngày 4/12. Ba trẻ vị thành niên bị bắt; nghi phạm 17 tuổi đã bị truy tố tội giết người. Tính đến ngày 14/12, chưa có cáo buộc tội thù ghét."
  },
  "victim": {
   "name": {
    "zh": "梁杰财",
    "en": "Jie Cai \"Jacky\" Liang",
    "es": "Jie Cai «Jacky» Liang",
-   "fr": "Jie Cai « Jacky » Liang"
+   "fr": "Jie Cai « Jacky » Liang",
+   "ko": "지에차이 “재키” 량",
+   "ja": "ジャッキー・リャン（梁傑財）",
+   "vi": "Jie Cai “Jacky” Liang"
   }
  },
  "sources": [
@@ -59,6 +71,11 @@
    "url": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/NYC_City_Council_Districts/FeatureServer/0/query?geometry=-73.994304,40.640914&geometryType=esriGeometryPoint&inSR=4326&outFields=*&f=json",
    "outlet": "NYC Dept. of City Planning (district lookup)",
    "date": "2026-12-14"
+  },
+  {
+   "url": "https://jackyindex.github.io/data/jacky-liang.json",
+   "outlet": "jackyindex.github.io (facts and source links cross-checked)",
+   "date": "2026-12-14"
   }
  ],
  "tracking": true,
@@ -74,7 +91,10 @@
     "zh": "据 Fox News 报道，未出席 12 月 5 日约万人的游行，游行者高喊“Mamdani 在哪里”。12 月 9 日私下向亚裔领袖为回应迟缓道歉。",
     "en": "Fox News reported he was absent from the ~10,000-person Dec. 5 march, where marchers chanted \"Where is Mamdani?\". On Dec. 9 he privately apologized to Asian American leaders for responding late.",
     "es": "Según Fox News, no asistió a la marcha del 5 de diciembre (unas 10.000 personas), donde se coreó «¿Dónde está Mamdani?». El 9 de diciembre se disculpó en privado ante líderes asiático-estadounidenses por su respuesta tardía.",
-    "fr": "Selon Fox News, il était absent de la marche du 5 décembre (environ 10 000 personnes), où l'on scandait « Où est Mamdani ? ». Le 9 décembre, il s'est excusé en privé auprès de responsables américains d'origine asiatique pour sa réaction tardive."
+    "fr": "Selon Fox News, il était absent de la marche du 5 décembre (environ 10 000 personnes), où l'on scandait « Où est Mamdani ? ». Le 9 décembre, il s'est excusé en privé auprès de responsables américains d'origine asiatique pour sa réaction tardive.",
+    "ko": "Fox News에 따르면 그는 시위대가 “맘다니는 어디 있나?”라고 외친 12월 5일 약 10,000명 규모의 행진에 불참했다. 12월 9일 그는 대응이 늦었던 데 대해 아시아계 미국인 지도자들에게 비공개로 사과했다.",
+    "ja": "Fox Newsによると、参加者が「マムダニはどこだ？」と叫んだ12月5日の約10,000人規模のデモ行進を欠席した。12月9日、対応が遅れたことについてアジア系米国人の指導者らに非公開で謝罪した。",
+    "vi": "Theo Fox News, ông vắng mặt tại cuộc tuần hành khoảng 10,000 người ngày 5/12, nơi người tuần hành hô “Mamdani ở đâu?”. Ngày 9/12, ông đã riêng xin lỗi các lãnh đạo người Mỹ gốc Á vì phản ứng chậm."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg/250px-Zohran_Mamdani_05.25.25_%28b%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -93,7 +113,10 @@
     "zh": "有批评者称她的帖子没有点明行凶者（来源未经核实）。",
     "en": "Critics said her post did not name who committed the killing (source not verified).",
     "es": "Críticos señalaron que su publicación no nombraba a los autores (fuente no verificada).",
-    "fr": "Des critiques ont relevé que son message ne nommait pas les auteurs (source non vérifiée)."
+    "fr": "Des critiques ont relevé que son message ne nommait pas les auteurs (source non vérifiée).",
+    "ko": "비판자들은 그녀의 게시물이 살해를 저지른 이가 누구인지 밝히지 않았다고 지적했다(출처 미확인).",
+    "ja": "批判する人々は、彼女の投稿が殺害の加害者を明示していないと指摘した（出典未確認）。",
+    "vi": "Những người chỉ trích cho rằng bài đăng của bà không nêu ai đã gây ra vụ giết người (nguồn chưa được xác minh)."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kathy_Hochul_2026.jpg/250px-Kathy_Hochul_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -112,7 +135,10 @@
     "zh": "截至 12 月 14 日未以仇恨罪起诉；检察官称目前偏见证据不足，但会审查新证据。",
     "en": "No hate-crime charges as of Dec. 14; he said evidence of bias is insufficient so far but will review new evidence.",
     "es": "Sin cargos por delito de odio al 14 de diciembre; afirmó que por ahora no hay pruebas suficientes de sesgo, pero revisará nuevas pruebas.",
-    "fr": "Aucune inculpation pour crime de haine au 14 décembre ; il a dit manquer de preuves de motif haineux pour l'instant, mais examinera tout nouvel élément."
+    "fr": "Aucune inculpation pour crime de haine au 14 décembre ; il a dit manquer de preuves de motif haineux pour l'instant, mais examinera tout nouvel élément.",
+    "ko": "12월 14일 현재 증오범죄 혐의 기소는 없음. 그는 지금까지 편견의 증거가 불충분하지만 새로운 증거를 검토하겠다고 밝혔다.",
+    "ja": "12月14日時点でヘイトクライムでの起訴はない。これまでのところ偏見の証拠は不十分だが、新たな証拠を精査するとした。",
+    "vi": "Tính đến ngày 14/12 chưa có cáo buộc tội thù ghét; ông cho biết đến nay chưa đủ bằng chứng về thiên kiến nhưng sẽ xem xét bằng chứng mới."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Eric_Gonzalez%2C_2023_%28cropped%29.jpg/250px-Eric_Gonzalez%2C_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -125,13 +151,22 @@
    "id": "james",
    "name": "Letitia James",
    "role": "attorney_general",
-   "tier": "A",
+   "tier": "C",
    "party": "D",
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Swearing-In_of_the_119th_Congressional_Black_Caucus_%2854244749826%29_%28cropped%29.jpg/250px-Swearing-In_of_the_119th_Congressional_Black_Caucus_%2854244749826%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Swearing-In_of_the_119th_Congressional_Black_Caucus_(54244749826)_(cropped).jpg",
     "author": "Maryland GovPics",
     "license": "CC BY 2.0"
+   },
+   "note": {
+    "zh": "对这起地方命案没有管辖权，按自愿回应评分。",
+    "en": "No jurisdiction over this local homicide; scored as voluntary.",
+    "es": "Sin jurisdicción sobre este homicidio local; se puntúa como voluntario.",
+    "fr": "Pas de compétence sur cet homicide local ; noté comme volontaire.",
+    "ko": "이번 지역 살인 사건에 대한 관할권 없음. 자발적 대응으로 평가.",
+    "ja": "この地域の殺人事件に管轄権はなく、自発的な対応として評価。",
+    "vi": "Không có thẩm quyền đối với vụ án mạng địa phương này; được chấm điểm là phản hồi tự nguyện."
    }
   },
   {
@@ -150,13 +185,16 @@
    "id": "trump",
    "name": "Donald Trump",
    "role": "president",
-   "tier": "A",
+   "tier": "C",
    "party": "R",
    "note": {
-    "zh": "因联邦政府介入（签证、行政令）按直接责任层级评分。",
-    "en": "Scored as direct authority because of federal involvement (visas, executive order).",
-    "es": "Puntuado como autoridad directa por la intervención federal (visados, orden ejecutiva).",
-    "fr": "Noté comme autorité directe en raison de l'intervention fédérale (visas, décret)."
+    "zh": "对这起地方命案没有管辖权，按自愿回应评分。",
+    "en": "No jurisdiction over this local homicide; scored as voluntary.",
+    "es": "Sin jurisdicción sobre este homicidio local; se puntúa como voluntario.",
+    "fr": "Pas de compétence sur cet homicide local ; noté comme volontaire.",
+    "ko": "이번 지역 살인 사건에 대한 관할권 없음. 자발적 대응으로 평가.",
+    "ja": "この地域の殺人事件に管轄権はなく、自発的な対応として評価。",
+    "vi": "Không có thẩm quyền đối với vụ án mạng địa phương này; được chấm điểm là phản hồi tự nguyện."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/250px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -172,15 +210,27 @@
     "zh": "美国司法部长",
     "en": "U.S. Attorney General",
     "es": "Fiscal general de EE. UU.",
-    "fr": "Procureur général des États-Unis"
+    "fr": "Procureur général des États-Unis",
+    "ko": "미국 법무장관",
+    "ja": "米司法長官",
+    "vi": "Bộ trưởng Tư pháp Hoa Kỳ"
    },
-   "tier": "A",
+   "tier": "C",
    "party": "R",
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/AG_Todd_Blanche_Official_Portrait.jpg/250px-AG_Todd_Blanche_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:AG_Todd_Blanche_Official_Portrait.jpg",
     "author": "Ryan M. Biller",
     "license": "Public domain"
+   },
+   "note": {
+    "zh": "对这起地方命案没有管辖权，按自愿回应评分。",
+    "en": "No jurisdiction over this local homicide; scored as voluntary.",
+    "es": "Sin jurisdicción sobre este homicidio local; se puntúa como voluntario.",
+    "fr": "Pas de compétence sur cet homicide local ; noté comme volontaire.",
+    "ko": "이번 지역 살인 사건에 대한 관할권 없음. 자발적 대응으로 평가.",
+    "ja": "この地域の殺人事件に管轄権はなく、自発的な対応として評価。",
+    "vi": "Không có thẩm quyền đối với vụ án mạng địa phương này; được chấm điểm là phản hồi tự nguyện."
    }
   },
   {
@@ -310,71 +360,87 @@
    "id": "zhuang",
    "name": "Susan Zhuang",
    "role": "council_member",
-   "tier": "C",
+   "tier": "B",
    "party": "D",
    "note": {
-    "zh": "市议会第 43 区，紧邻车站。有说法称受害人住在她的选区，但尚无可接受的来源证实；若证实则改为区域代表。",
-    "en": "Council District 43, next to the station. Some reports say the victim lived in her district, but no accepted source confirms it yet; if confirmed she moves to Local representative.",
-    "es": "Distrito 43, junto a la estación. Se ha dicho que la víctima vivía en su distrito, pero ninguna fuente aceptada lo confirma; si se confirma, pasa a Representante local.",
-    "fr": "Circonscription 43, voisine de la station. La victime aurait vécu dans sa circonscription, mais aucune source acceptée ne le confirme ; si c'est confirmé, elle passe en Élu·e local·e."
+    "zh": "市议会第 43 区，距车站 400 米内。",
+    "en": "Council District 43, within 400 m of the station.",
+    "es": "Distrito 43, a menos de 400 m de la estación.",
+    "fr": "Circonscription 43, à moins de 400 m de la station.",
+    "ko": "시의회 제43선거구, 역에서 400 m 이내.",
+    "ja": "市議会第43区、駅から400 m以内。",
+    "vi": "Khu vực Hội đồng Thành phố số 43, cách nhà ga trong vòng 400 m."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Interborough_Express_Advancing_from_Planning_to_Active_Phase_%2854693464068%29_%28Susan_Zhuang%29.jpg/250px-Interborough_Express_Advancing_from_Planning_to_Active_Phase_%2854693464068%29_%28Susan_Zhuang%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Interborough_Express_Advancing_from_Planning_to_Active_Phase_(54693464068)_(Susan_Zhuang).jpg",
     "author": "Metropolitan Transportation Authority",
     "license": "CC BY 4.0"
-   }
+   },
+   "district_source": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/NYC_City_Council_Districts/FeatureServer/0/query?geometry=-73.994304,40.640914&geometryType=esriGeometryPoint&inSR=4326&distance=400&units=esriSRUnit_Meter&outFields=*&f=json"
   },
   {
    "id": "chan",
    "name": "Stephen Chan",
    "role": "state_senator",
-   "tier": "C",
+   "tier": "B",
    "party": "R",
    "note": {
-    "zh": "州参议会第 17 区，紧邻车站。",
-    "en": "State Senate District 17, next to the station.",
-    "es": "Distrito 17 del Senado estatal, junto a la estación.",
-    "fr": "Circonscription 17 du Sénat de l'État, voisine de la station."
-   }
+    "zh": "州参议会第 17 区，距车站 400 米内。",
+    "en": "State Senate District 17, within 400 m of the station.",
+    "es": "Distrito 17 del Senado estatal, a menos de 400 m de la estación.",
+    "fr": "Circonscription 17 du Sénat de l'État, à moins de 400 m de la station.",
+    "ko": "주 상원 제17선거구, 역에서 400 m 이내.",
+    "ja": "州上院第17区、駅から400 m以内。",
+    "vi": "Khu vực Thượng viện tiểu bang số 17, cách nhà ga trong vòng 400 m."
+   },
+   "district_source": "https://www.nysenate.gov/district/17"
   },
   {
    "id": "chang",
    "name": "Lester Chang",
    "role": "state_assembly",
-   "tier": "C",
+   "tier": "B",
    "party": "R",
    "note": {
-    "zh": "州众议会第 49 区，紧邻车站。同时敦促市长接受总统派国民警卫队的提议。",
-    "en": "Assembly District 49, next to the station. Also urged the mayor to accept the President's National Guard offer.",
-    "es": "Distrito 49 de la Asamblea, junto a la estación. También instó al alcalde a aceptar la oferta de la Guardia Nacional.",
-    "fr": "Circonscription 49 de l'Assemblée, voisine de la station. A aussi pressé le maire d'accepter l'offre de la Garde nationale."
+    "zh": "州众议会第 49 区，距车站 400 米内。也敦促市长接受总统派国民警卫队的提议。",
+    "en": "Assembly District 49, within 400 m of the station. Also urged the mayor to accept the President's National Guard offer.",
+    "es": "Distrito 49 de la Asamblea, a menos de 400 m de la estación. También instó al alcalde a aceptar la oferta de la Guardia Nacional.",
+    "fr": "Circonscription 49 de l'Assemblée, à moins de 400 m de la station. A aussi pressé le maire d'accepter l'offre de la Garde nationale.",
+    "ko": "주 하원 제49선거구, 역에서 400 m 이내. 시장에게 대통령의 주방위군 파견 제안을 수용하라고 촉구하기도 했다.",
+    "ja": "州下院第49区、駅から400 m以内。大統領による州兵派遣の申し出を受け入れるよう市長に求めた。",
+    "vi": "Khu vực Hạ viện tiểu bang số 49, cách nhà ga trong vòng 400 m. Cũng thúc giục thị trưởng chấp nhận đề nghị điều Vệ binh Quốc gia của Tổng thống."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lester_Chang_speaks_at_COVID-19_Briefing_%28cropped%29.jpg/250px-Lester_Chang_speaks_at_COVID-19_Briefing_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Lester_Chang_speaks_at_COVID-19_Briefing_(cropped).jpg",
     "author": "Sgt. Sebastian Rothwyn",
     "license": "Public domain"
-   }
+   },
+   "district_source": "https://nyassembly.gov/mem/?ad=049"
   },
   {
    "id": "malliotakis",
    "name": "Nicole Malliotakis",
    "role": "us_rep",
-   "tier": "C",
+   "tier": "B",
    "party": "R",
    "note": {
-    "zh": "NY-11，不覆盖车站。",
-    "en": "NY-11, which does not cover the station.",
-    "es": "NY-11, que no incluye la estación.",
-    "fr": "NY-11, qui ne couvre pas la station."
+    "zh": "NY-11。她办公室 12 月 9 日的新闻稿称梁杰财是她的选民。",
+    "en": "NY-11. Her office's Dec. 9 release calls Liang her constituent.",
+    "es": "NY-11. Su comunicado del 9 de diciembre llama a Liang su elector.",
+    "fr": "NY-11. Son communiqué du 9 décembre qualifie Liang d'électeur de sa circonscription.",
+    "ko": "NY-11. 그녀의 사무실은 12월 9일 보도자료에서 재키 량을 자신의 지역구 주민이라고 칭했다.",
+    "ja": "NY-11。同事務所の12月9日の発表は、リャンさんを自身の選挙区民としている。",
+    "vi": "NY-11. Thông cáo ngày 9/12 của văn phòng bà gọi Liang là cử tri của bà."
    },
    "photo": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Congresswoman_Nicole_Malliotakis.jpg/250px-Congresswoman_Nicole_Malliotakis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Congresswoman_Nicole_Malliotakis.jpg",
     "author": "Office of Congresswoman Nicole Malliotakis ‎",
     "license": "Public domain"
-   }
+   },
+   "district_source": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws"
   },
   {
    "id": "lander",
@@ -383,7 +449,10 @@
     "zh": "联邦众议员当选人（NY-10）",
     "en": "U.S. Representative-elect (NY-10)",
     "es": "Representante federal electo (NY-10)",
-    "fr": "Représentant fédéral élu (NY-10)"
+    "fr": "Représentant fédéral élu (NY-10)",
+    "ko": "연방 하원의원 당선인(NY-10)",
+    "ja": "連邦下院議員当選者（NY-10）",
+    "vi": "Dân biểu Hạ viện Hoa Kỳ đắc cử (NY-10)"
    },
    "tier": "C",
    "party": "D",
@@ -401,7 +470,10 @@
     "zh": "联邦参议员（新泽西）",
     "en": "U.S. Senator (New Jersey)",
     "es": "Senador federal (Nueva Jersey)",
-    "fr": "Sénateur fédéral (New Jersey)"
+    "fr": "Sénateur fédéral (New Jersey)",
+    "ko": "연방 상원의원(뉴저지)",
+    "ja": "連邦上院議員（ニュージャージー州）",
+    "vi": "Thượng nghị sĩ Hoa Kỳ (New Jersey)"
    },
    "tier": "C",
    "party": "D",
@@ -419,7 +491,10 @@
     "zh": "波士顿市长",
     "en": "Mayor of Boston",
     "es": "Alcaldesa de Boston",
-    "fr": "Maire de Boston"
+    "fr": "Maire de Boston",
+    "ko": "보스턴 시장",
+    "ja": "ボストン市長",
+    "vi": "Thị trưởng Boston"
    },
    "tier": "C",
    "party": "D",
@@ -460,7 +535,10 @@
     "zh": "刘亦菲",
     "en": "Liu Yifei",
     "es": "Liu Yifei",
-    "fr": "Liu Yifei"
+    "fr": "Liu Yifei",
+    "ko": "류이페이",
+    "ja": "リウ・イーフェイ",
+    "vi": "Lưu Diệc Phi"
    },
    "role": "actor",
    "tier": "P",
@@ -489,7 +567,10 @@
     "zh": "殷若宁",
     "en": "Ruoning Yin",
     "es": "Ruoning Yin",
-    "fr": "Ruoning Yin"
+    "fr": "Ruoning Yin",
+    "ko": "인뤄닝",
+    "ja": "イン・ルオニン",
+    "vi": "Ruoning Yin"
    },
    "role": "athlete",
    "tier": "P",
@@ -530,7 +611,10 @@
     "zh": "吴彦祖",
     "en": "Daniel Wu",
     "es": "Daniel Wu",
-    "fr": "Daniel Wu"
+    "fr": "Daniel Wu",
+    "ko": "오언조(대니얼 우)",
+    "ja": "ダニエル・ウー",
+    "vi": "Ngô Ngạn Tổ"
    },
    "role": "actor",
    "tier": "P",
@@ -571,7 +655,10 @@
     "zh": "甄子丹",
     "en": "Donnie Yen",
     "es": "Donnie Yen",
-    "fr": "Donnie Yen"
+    "fr": "Donnie Yen",
+    "ko": "견자단",
+    "ja": "ドニー・イェン",
+    "vi": "Chân Tử Đan"
    },
    "role": "actor",
    "tier": "P",
@@ -600,7 +687,10 @@
     "zh": "周杰伦",
     "en": "Jay Chou",
     "es": "Jay Chou",
-    "fr": "Jay Chou"
+    "fr": "Jay Chou",
+    "ko": "주걸륜",
+    "ja": "ジェイ・チョウ",
+    "vi": "Châu Kiệt Luân"
    },
    "role": "musician",
    "tier": "P",
@@ -617,7 +707,10 @@
     "zh": "林书豪",
     "en": "Jeremy Lin",
     "es": "Jeremy Lin",
-    "fr": "Jeremy Lin"
+    "fr": "Jeremy Lin",
+    "ko": "제레미 린",
+    "ja": "ジェレミー・リン",
+    "vi": "Jeremy Lin"
    },
    "role": "athlete",
    "tier": "P",
@@ -634,7 +727,10 @@
     "zh": "王力宏",
     "en": "Wang Leehom",
     "es": "Wang Leehom",
-    "fr": "Wang Leehom"
+    "fr": "Wang Leehom",
+    "ko": "왕리홍",
+    "ja": "ワン・リーホン",
+    "vi": "Vương Lực Hoành"
    },
    "role": "musician",
    "tier": "P",
@@ -651,7 +747,10 @@
     "zh": "欧阳靖",
     "en": "MC Jin",
     "es": "MC Jin",
-    "fr": "MC Jin"
+    "fr": "MC Jin",
+    "ko": "MC 진",
+    "ja": "MCジン",
+    "vi": "MC Jin"
    },
    "role": "musician",
    "tier": "P",
@@ -669,7 +768,10 @@
     "zh": "厨师",
     "en": "Chef",
     "es": "Chef",
-    "fr": "Chef"
+    "fr": "Chef",
+    "ko": "요리사",
+    "ja": "料理人",
+    "vi": "Đầu bếp"
    },
    "tier": "P",
    "photo": {
@@ -685,7 +787,10 @@
     "zh": "孙宇晨",
     "en": "Justin Sun",
     "es": "Justin Sun",
-    "fr": "Justin Sun"
+    "fr": "Justin Sun",
+    "ko": "저스틴 선",
+    "ja": "ジャスティン・サン",
+    "vi": "Justin Sun"
    },
    "role": "business_leader",
    "tier": "P",
@@ -750,7 +855,10 @@
     "zh": "赵长鹏",
     "en": "Changpeng Zhao",
     "es": "Changpeng Zhao",
-    "fr": "Changpeng Zhao"
+    "fr": "Changpeng Zhao",
+    "ko": "자오창펑",
+    "ja": "チャンポン・ジャオ",
+    "vi": "Changpeng Zhao"
    },
    "role": "business_leader",
    "tier": "P",
@@ -765,7 +873,13 @@
    "id": "musk",
    "name": "Elon Musk",
    "role": "business_leader",
-   "tier": "P"
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg/250px-Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 4.0"
+   }
   },
   {
    "id": "soo",
@@ -779,7 +893,10 @@
     "zh": "纽约亚裔律师协会（AABANY）",
     "en": "Asian American Bar Association of New York",
     "es": "Asociación de Abogados Asiático-Estadounidenses de Nueva York",
-    "fr": "Association des avocats américains d'origine asiatique de New York"
+    "fr": "Association des avocats américains d'origine asiatique de New York",
+    "ko": "뉴욕 아시아계 미국인 변호사협회",
+    "ja": "ニューヨーク・アジア系米国人法曹協会",
+    "vi": "Hiệp hội Luật sư Người Mỹ gốc Á New York"
    },
    "role": "organization",
    "tier": "P"
@@ -796,10 +913,206 @@
     "zh": "亚裔与非裔民权组织联合声明",
     "en": "Asian and Black civil rights groups (joint)",
     "es": "Organizaciones de derechos civiles asiáticas y afroamericanas (conjunto)",
-    "fr": "Organisations de défense des droits civiques asiatiques et noires (commun)"
+    "fr": "Organisations de défense des droits civiques asiatiques et noires (commun)",
+    "ko": "아시아계·흑인 민권 단체(공동)",
+    "ja": "アジア系・黒人の公民権団体（共同）",
+    "vi": "Các tổ chức dân quyền người gốc Á và người da đen (chung)"
    },
    "role": "organization",
    "tier": "P"
+  },
+  {
+   "id": "williams",
+   "name": "Jumaane Williams",
+   "role": "public_advocate",
+   "tier": "B",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Jumaane_Williams.jpg/250px-Jumaane_Williams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Jumaane_Williams.jpg",
+    "author": "Tessa Bury",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "levine",
+   "name": "Mark Levine",
+   "role": "comptroller",
+   "tier": "B",
+   "party": "D"
+  },
+  {
+   "id": "hanif",
+   "name": "Shahana Hanif",
+   "role": "council_member",
+   "tier": "B",
+   "party": "D",
+   "district_source": "https://council.nyc.gov/district-39/",
+   "note": {
+    "zh": "市议会第 39 区，距车站 400 米内。",
+    "en": "Council District 39, within 400 m of the station.",
+    "es": "Distrito 39, a menos de 400 m de la estación.",
+    "fr": "Circonscription 39, à moins de 400 m de la station.",
+    "ko": "시의회 제39선거구, 역에서 400 m 이내.",
+    "ja": "市議会第39区、駅から400 m以内。",
+    "vi": "Khu vực Hội đồng Thành phố số 39, cách nhà ga trong vòng 400 m."
+   }
+  },
+  {
+   "id": "menin",
+   "name": "Julie Menin",
+   "role": {
+    "zh": "纽约市议会议长",
+    "en": "NYC Council Speaker",
+    "es": "Presidenta del Concejo de NY",
+    "fr": "Présidente du conseil municipal de NY",
+    "ko": "뉴욕시의회 의장",
+    "ja": "ニューヨーク市議会議長",
+    "vi": "Chủ tịch Hội đồng Thành phố New York"
+   },
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Julie_Menin_2023.jpg/250px-Julie_Menin_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Julie_Menin_2023.jpg",
+    "author": "Metropolitan Transportation Authority",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "meng",
+   "name": "Grace Meng",
+   "role": "us_rep",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Grace_Meng_Official_Congressional_Photo.jpg/250px-Grace_Meng_Official_Congressional_Photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Grace_Meng_Official_Congressional_Photo.jpg",
+    "author": "U.S. House of Representatives",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "marte",
+   "name": "Christopher Marte",
+   "role": "council_member",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Accessibility_and_Housing_Announcement_at_Delancey_St-Essex_St_Station_Christopher_Marte_%28cropped%29.jpg/250px-Accessibility_and_Housing_Announcement_at_Delancey_St-Essex_St_Station_Christopher_Marte_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Accessibility_and_Housing_Announcement_at_Delancey_St-Essex_St_Station_Christopher_Marte_(cropped).jpg",
+    "author": "Metropolitan Transportation Authority",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "jeffries",
+   "name": "Hakeem Jeffries",
+   "role": "us_rep",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/250px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
+    "author": "Office of Representative Hakeem Jeffries",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "velazquez",
+   "name": "Nydia Velázquez",
+   "role": "us_rep",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nydia_Vel%C3%A1zquez_official_portrait.jpg/250px-Nydia_Vel%C3%A1zquez_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Nydia_Vel%C3%A1zquez_official_portrait.jpg",
+    "author": "US House Office of Photography",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "sairitupac",
+   "name": "Illapa Sairitupac",
+   "role": {
+    "zh": "州众议员当选人",
+    "en": "Assembly member-elect",
+    "es": "Asambleísta electo",
+    "fr": "Député d'État élu",
+    "ko": "주 하원의원 당선인",
+    "ja": "州下院議員当選者",
+    "vi": "Dân biểu tiểu bang đắc cử"
+   },
+   "tier": "C",
+   "party": "D"
+  },
+  {
+   "id": "aoc",
+   "name": "Alexandria Ocasio-Cortez",
+   "role": "us_rep",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/250px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+    "author": "Franmarie Metzler; U.S. House Office of Photography",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "linda-lee",
+   "name": "Linda Lee",
+   "role": "council_member",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Students_from_Nathaniel_Hawthorne_Middle_School_celebrate_Civics_Week_2025_with_Council_Member_Linda_Lee_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Students_from_Nathaniel_Hawthorne_Middle_School_celebrate_Civics_Week_2025_with_Council_Member_Linda_Lee_(cropped).jpg",
+    "author": "New York City Public Schools Press Office",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "ung",
+   "name": "Sandra Ung",
+   "role": "council_member",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sandra_Ung_MTA_%28cropped%29.jpg/250px-Sandra_Ung_MTA_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Sandra_Ung_MTA_(cropped).jpg",
+    "author": "Metropolitan Transportation Authority from United States of America",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "wong",
+   "name": "Phil Wong",
+   "role": "council_member",
+   "tier": "C",
+   "party": "D"
+  },
+  {
+   "id": "clarke",
+   "name": "Yvette Clarke",
+   "role": "us_rep",
+   "tier": "C",
+   "party": "D",
+   "note": {
+    "zh": "NY-9，距车站约 700 米，在 400 米范围外。",
+    "en": "NY-9, about 700 m from the station, outside the 400 m area.",
+    "es": "NY-9, a unos 700 m de la estación, fuera del área de 400 m.",
+    "fr": "NY-9, à environ 700 m de la station, hors de la zone de 400 m.",
+    "ko": "NY-9, 역에서 약 700 m, 400 m 구역 밖.",
+    "ja": "NY-9、駅から約700 m、400 m圏外。",
+    "vi": "NY-9, cách nhà ga khoảng 700 m, nằm ngoài khu vực 400 m."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2026_Official_Portrait_of_Rep._Clarke_%28D-NY%29.jpg/250px-2026_Official_Portrait_of_Rep._Clarke_%28D-NY%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:2026_Official_Portrait_of_Rep._Clarke_(D-NY).jpg",
+    "author": "Brian Thorpe",
+    "license": "Public domain"
+   }
   }
  ],
  "records": [
@@ -811,11 +1124,13 @@
     "zh": "称袭击“可怕且卑劣”",
     "en": "Called the assault \"horrific and despicable\"",
     "es": "Calificó la agresión de «horrible y despreciable»",
-    "fr": "A qualifié l'agression d'« horrible et méprisable »"
+    "fr": "A qualifié l'agression d'« horrible et méprisable »",
+    "ko": "폭행을 “끔찍하고 비열하다”고 표현",
+    "ja": "襲撃を「恐ろしく卑劣」と表現",
+    "vi": "Gọi vụ tấn công là “kinh hoàng và đê hèn”"
    },
-   "source": "https://political.org/2026/12/10/nyc-mayor-zohran-mamdani-apologizes-for-delayed-response-to-subway-killing-of-jie-cai-liang/",
-   "quote": "horrific and despicable",
-   "review_note": "Single, partisan source for the date. Confirm with a mainstream outlet or his own account. Check whether any named pressure on him (e.g. media criticism of his silence) came before this date.",
+   "source": "https://x.com/NYCMayor/status/2128244404267995444",
+   "quote": "The brutal assault on Liang Jie Cai, who was just trying to get home after a long day of work, was horrific and despicable.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
@@ -829,7 +1144,10 @@
     "zh": "承诺追究责任",
     "en": "Promised that those responsible will be held accountable",
     "es": "Prometió que los responsables rendirán cuentas",
-    "fr": "A promis que les responsables rendront des comptes"
+    "fr": "A promis que les responsables rendront des comptes",
+    "ko": "책임자들에게 책임을 묻겠다고 약속",
+    "ja": "責任者の責任を問うと約束",
+    "vi": "Hứa sẽ truy cứu trách nhiệm những người gây ra vụ việc"
    },
    "source": "https://political.org/2026/12/05/mayor-zohran-mamdani-visits-family-of-chef-jacky-liang-after-his-death-from-subway-platform-attack/",
    "quote": "ensure that those who are responsible are held fully accountable",
@@ -837,7 +1155,7 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2,
+   "condemn": 1,
    "demand": 1
   },
   {
@@ -848,10 +1166,12 @@
     "zh": "探望家属",
     "en": "Visited the family",
     "es": "Visitó a la familia",
-    "fr": "A rendu visite à la famille"
+    "fr": "A rendu visite à la famille",
+    "ko": "유족 방문",
+    "ja": "遺族を訪問",
+    "vi": "Đến thăm gia đình"
    },
-   "source": "https://political.org/2026/12/05/mayor-zohran-mamdani-visits-family-of-chef-jacky-liang-after-his-death-from-subway-platform-attack/",
-   "review_note": "Confirm with a mainstream outlet or his own post. Check whether any named pressure on him (e.g. media criticism of his silence) came before this date.",
+   "source": "https://x.com/NYCMayor/status/2129078068656456059",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -864,16 +1184,20 @@
     "zh": "为家属申请人道签证，获总统批准",
     "en": "Requested humanitarian visas for the family, which the President approved",
     "es": "Solicitó visados humanitarios para la familia, aprobados por el presidente",
-    "fr": "A demandé des visas humanitaires pour la famille, accordés par le président"
+    "fr": "A demandé des visas humanitaires pour la famille, accordés par le président",
+    "ko": "유족을 위한 인도적 비자를 요청, 대통령이 승인",
+    "ja": "遺族のための人道ビザを申請し、大統領が承認",
+    "vi": "Đề nghị cấp thị thực nhân đạo cho gia đình, được Tổng thống chấp thuận"
    },
-   "source": "https://www.wfsb.com/2026/12/07/trump-grants-visas-families-subway-attack-brooklyn-building-collapse-victims-mamdani-says/",
+   "source": "https://x.com/NYCMayor/status/2129774219688812555",
    "kind": "formal",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
-   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\"."
+   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\".",
+   "quote": "I requested that he grant visas to the families of the New Yorkers who..."
   },
   {
    "official": "mamdani",
@@ -883,16 +1207,20 @@
     "zh": "纽约警察局每天在地铁增派 100 名警员",
     "en": "NYPD added 100 officers a day to the subway",
     "es": "La policía añadió 100 agentes diarios en el metro",
-    "fr": "La police a ajouté 100 agents par jour dans le métro"
+    "fr": "La police a ajouté 100 agents par jour dans le métro",
+    "ko": "NYPD, 지하철에 하루 100명 경찰관 추가 배치",
+    "ja": "NYPDが地下鉄に1日100人の警察官を増員",
+    "vi": "NYPD tăng thêm 100 cảnh sát mỗi ngày cho tàu điện ngầm"
    },
-   "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
+   "source": "https://x.com/NYCMayor/status/2130343247734243351",
    "kind": "resource",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
-   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\"."
+   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\".",
+   "quote": "since the horrific killing of Jacky Liang, the NYPD has deployed 100 additional officers to our subway system."
   },
   {
    "official": "mamdani",
@@ -902,7 +1230,10 @@
     "zh": "称“梁杰财今天本应还活着”",
     "en": "Said \"Jacky Liang should be alive today\"",
     "es": "Dijo que «Jacky Liang debería estar vivo hoy»",
-    "fr": "A déclaré que « Jacky Liang devrait être en vie aujourd'hui »"
+    "fr": "A déclaré que « Jacky Liang devrait être en vie aujourd'hui »",
+    "ko": "“재키 량은 오늘 살아 있어야 한다”고 말함",
+    "ja": "「ジャッキー・リャンは今日も生きているべきだった」と発言",
+    "vi": "Nói “Jacky Liang lẽ ra hôm nay vẫn còn sống”"
    },
    "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
    "quote": "Jacky Liang should be alive today. His family should not have to mourn him.",
@@ -912,7 +1243,7 @@
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
    "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\".",
-   "condemn": 2
+   "condemn": 1
   },
   {
    "official": "hochul",
@@ -922,7 +1253,10 @@
     "zh": "称其为“残忍、冷血的谋杀”",
     "en": "Called it a \"brutal, callous, cold-hearted murder\"",
     "es": "Lo calificó de «asesinato brutal, cruel y a sangre fría»",
-    "fr": "A parlé d'un « meurtre brutal, cruel et de sang-froid »"
+    "fr": "A parlé d'un « meurtre brutal, cruel et de sang-froid »",
+    "ko": "“잔혹하고 냉담하며 냉혹한 살인”이라고 표현",
+    "ja": "「残忍で冷淡、冷酷な殺人」と表現",
+    "vi": "Gọi đây là “vụ giết người tàn bạo, nhẫn tâm, máu lạnh”"
    },
    "source": "https://governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
    "quote": "the brutal, callous, cold-hearted murder of Jacky Liang",
@@ -940,7 +1274,10 @@
     "zh": "新增 35 个国民警卫队地铁站点，追加 7700 万美元用于警察地铁巡逻",
     "en": "Added 35 National Guard subway posts and $77M more for NYPD subway patrols",
     "es": "Añadió 35 puestos de la Guardia Nacional en el metro y 77 millones de dólares más para patrullas",
-    "fr": "A ajouté 35 postes de la Garde nationale dans le métro et 77 M$ pour les patrouilles"
+    "fr": "A ajouté 35 postes de la Garde nationale dans le métro et 77 M$ pour les patrouilles",
+    "ko": "주방위군 지하철 배치 거점 35곳 추가, NYPD 지하철 순찰에 $77M 추가 투입",
+    "ja": "州兵の地下鉄配置35カ所を追加し、NYPDの地下鉄パトロールに$77Mを追加",
+    "vi": "Bổ sung 35 vị trí Vệ binh Quốc gia tại tàu điện ngầm và thêm $77M cho tuần tra tàu điện ngầm của NYPD"
    },
    "source": "https://governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
    "kind": "resource",
@@ -956,9 +1293,12 @@
     "zh": "大陪审团以二级谋杀未遂起诉 17 岁嫌犯",
     "en": "Grand jury indicted the 17-year-old for attempted murder",
     "es": "Un gran jurado acusó al joven de 17 años de intento de asesinato",
-    "fr": "Un grand jury a inculpé l'adolescent de 17 ans pour tentative de meurtre"
+    "fr": "Un grand jury a inculpé l'adolescent de 17 ans pour tentative de meurtre",
+    "ko": "대배심, 17세 용의자를 살인미수 혐의로 기소",
+    "ja": "大陪審が17歳の少年を殺人未遂罪で起訴",
+    "vi": "Đại bồi thẩm đoàn truy tố nghi phạm 17 tuổi tội giết người không thành"
    },
-   "source": "https://goodmorningamerica.com/news/story/chef-assaulted-new-york-city-subway-platform-dies-138670549",
+   "source": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
    "kind": "formal",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -972,7 +1312,10 @@
     "zh": "17 岁嫌犯被以谋杀罪起诉，寻求按成人审理",
     "en": "The 17-year-old was indicted for murder; prosecutors seek to try him as an adult",
     "es": "El joven de 17 años fue acusado de asesinato; la fiscalía busca juzgarlo como adulto",
-    "fr": "L'adolescent de 17 ans a été inculpé de meurtre ; le parquet veut le juger comme un adulte"
+    "fr": "L'adolescent de 17 ans a été inculpé de meurtre ; le parquet veut le juger comme un adulte",
+    "ko": "17세 용의자는 살인 혐의로 기소됐으며, 검찰은 그를 성인으로 재판하려 함",
+    "ja": "17歳の少年は殺人罪で起訴され、検察は成人として裁判にかけることを求めている",
+    "vi": "Nghi phạm 17 tuổi bị truy tố tội giết người; công tố viên muốn xét xử cậu như người trưởng thành"
    },
    "source": "https://www.amny.com/news/jacky-liang-teens-charges-upgraded-brooklyn-subway/",
    "kind": "formal",
@@ -988,14 +1331,17 @@
     "zh": "承诺追究责任",
     "en": "Promised that those responsible will be held accountable",
     "es": "Prometió que los responsables rendirán cuentas",
-    "fr": "A promis que les responsables rendront des comptes"
+    "fr": "A promis que les responsables rendront des comptes",
+    "ko": "책임자들에게 책임을 묻겠다고 약속",
+    "ja": "責任者の責任を問うと約束",
+    "vi": "Hứa sẽ truy cứu trách nhiệm những người gây ra vụ việc"
    },
    "source": "https://www.amny.com/news/jacky-liang-teens-charges-upgraded-brooklyn-subway/",
    "quote": "We will bring justice and accountability on this case.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2,
+   "condemn": 1,
    "demand": 1
   },
   {
@@ -1006,30 +1352,16 @@
     "zh": "参加 12 月 5 日跨布鲁克林大桥游行",
     "en": "Joined the Dec. 5 march across the Brooklyn Bridge",
     "es": "Participó en la marcha del 5 de diciembre por el puente de Brooklyn",
-    "fr": "A participé à la marche du 5 décembre sur le pont de Brooklyn"
+    "fr": "A participé à la marche du 5 décembre sur le pont de Brooklyn",
+    "ko": "브루클린 다리를 건너는 12월 5일 행진에 참여",
+    "ja": "ブルックリン橋を渡る12月5日のデモ行進に参加",
+    "vi": "Tham gia cuộc tuần hành qua Cầu Brooklyn ngày 5/12"
    },
-   "source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
-   "status": "unverified",
-   "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "official": "james",
-   "type": "W",
-   "date": "2026-12-05",
-   "summary": {
-    "zh": "表达哀悼",
-    "en": "Expressed sympathy",
-    "es": "Expresó sus condolencias",
-    "fr": "A exprimé ses condoléances"
-   },
-   "source": "https://www.bizpacreview.com/2026/12/08/letitia-james-gets-a-community-notes-reality-check-after-urging-new-yorkers-to-protect-one-another-1670334/",
-   "quote": "We must come together in solidarity to protect one another.",
-   "review_note": "Source returned 403; quote seen only in search results. Find her original post. Call for solidarity only; does not name the violence.",
+   "source": "https://x.com/NewYorkStateAG/status/2129676323404513593",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 1
+   "quote": "Yesterday, I marched with New Yorkers to call for justice for Jacky Jie Cai Liang."
   },
   {
    "official": "tisch",
@@ -1039,7 +1371,10 @@
     "zh": "谴责袭击并要求追责",
     "en": "Condemned the attack and called for accountability",
     "es": "Condenó el ataque y exigió responsabilidades",
-    "fr": "A condamné l'agression et exigé des comptes"
+    "fr": "A condamné l'agression et exigé des comptes",
+    "ko": "공격을 규탄하고 책임 규명을 촉구",
+    "ja": "襲撃を非難し、責任追及を求めた",
+    "vi": "Lên án vụ tấn công và kêu gọi truy cứu trách nhiệm"
    },
    "source": "https://www.dailywire.com/news/nypd-commish-sounds-off-on-maddening-problem-making-violent-subway-crime-worse",
    "quote": "My hope is that all those involved and responsible are held fully responsible.",
@@ -1058,7 +1393,10 @@
     "zh": "批准家属的签证",
     "en": "Approved visas for the family",
     "es": "Aprobó visados para la familia",
-    "fr": "A accordé des visas à la famille"
+    "fr": "A accordé des visas à la famille",
+    "ko": "유족 비자 승인",
+    "ja": "遺族のビザを承認",
+    "vi": "Chấp thuận thị thực cho gia đình"
    },
    "source": "https://www.wfsb.com/2026/12/07/trump-grants-visas-families-subway-attack-brooklyn-building-collapse-victims-mamdani-says/",
    "kind": "outcome",
@@ -1074,7 +1412,10 @@
     "zh": "将案件主要表述为对市长的考验（“只要 Mamdani 市长打电话，我们会立即行动”）",
     "en": "Framed the case mainly as a test of the mayor (\"If Mayor Mamdani would call, we will act, IMMEDIATELY\")",
     "es": "Presentó el caso sobre todo como una prueba para el alcalde",
-    "fr": "A surtout présenté l'affaire comme un test pour le maire"
+    "fr": "A surtout présenté l'affaire comme un test pour le maire",
+    "ko": "사건을 주로 시장에 대한 시험으로 규정(“맘다니 시장이 전화하면 우리는 즉시 행동할 것”)",
+    "ja": "事件を主に市長への試金石と位置づけた（「マムダニ市長が電話をくれれば、我々は直ちに行動する」）",
+    "vi": "Chủ yếu mô tả vụ việc như phép thử đối với thị trưởng (“Nếu Thị trưởng Mamdani gọi, chúng tôi sẽ hành động, NGAY LẬP TỨC”)"
    },
    "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
    "quote": "If Mayor Mamdani would call, we will act, IMMEDIATELY.",
@@ -1092,7 +1433,10 @@
     "zh": "签署行政令，敦促各州将犯暴力罪的未成年人按成人审理，并援引此案",
     "en": "Signed an executive order urging states to try minors as adults for violent crimes, citing this case",
     "es": "Firmó una orden ejecutiva que insta a juzgar a menores como adultos por delitos violentos, citando este caso",
-    "fr": "A signé un décret incitant les États à juger les mineurs comme des adultes pour les crimes violents, en citant cette affaire"
+    "fr": "A signé un décret incitant les États à juger les mineurs comme des adultes pour les crimes violents, en citant cette affaire",
+    "ko": "이 사건을 인용하며 폭력 범죄를 저지른 미성년자를 성인으로 재판하도록 각 주에 촉구하는 행정명령에 서명",
+    "ja": "この事件を引き合いに、暴力犯罪を犯した未成年者を成人として裁くよう各州に求める大統領令に署名",
+    "vi": "Ký sắc lệnh hành pháp kêu gọi các tiểu bang xét xử trẻ vị thành niên phạm tội bạo lực như người trưởng thành, viện dẫn vụ việc này"
    },
    "source": "https://www.ktvu.com/news/trump-executive-order-violent-crime-try-minors-as-adults",
    "kind": "formal",
@@ -1108,15 +1452,17 @@
     "zh": "谴责行凶者并要求严惩",
     "en": "Condemned the attackers and called for harsh sentences",
     "es": "Condenó a los agresores y pidió penas severas",
-    "fr": "A condamné les agresseurs et réclamé des peines sévères"
+    "fr": "A condamné les agresseurs et réclamé des peines sévères",
+    "ko": "가해자들을 규탄하고 엄벌을 촉구",
+    "ja": "加害者らを非難し、厳罰を求めた",
+    "vi": "Lên án những kẻ tấn công và kêu gọi mức án nghiêm khắc"
    },
    "source": "https://www.ktvu.com/news/trump-executive-order-violent-crime-try-minors-as-adults",
    "quote": "lifetime sentences for juvenile thugs and horrible people",
-   "review_note": "Concrete demand would be level 4, but METHODOLOGY 2.6 caps Words at 3 for dehumanizing language about minor suspects (\"thugs\"; also reportedly \"sick, sick kid\"). Reviewer decides. Would be C4, but dehumanizing language about minor suspects (\"thugs\", reportedly \"sick, sick kid\") caps condemnation at C3 (METHODOLOGY 2.1). Demand: try minors as adults.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 3,
+   "condemn": 4,
    "demand": 2
   },
   {
@@ -1127,7 +1473,10 @@
     "zh": "致信市长，提供联邦探员和国民警卫队支援",
     "en": "Wrote to the mayor offering federal agents and National Guard support",
     "es": "Escribió al alcalde ofreciendo agentes federales y apoyo de la Guardia Nacional",
-    "fr": "A écrit au maire pour proposer des agents fédéraux et la Garde nationale"
+    "fr": "A écrit au maire pour proposer des agents fédéraux et la Garde nationale",
+    "ko": "시장에게 서한을 보내 연방 요원 및 주방위군 지원을 제안",
+    "ja": "市長に書簡を送り、連邦捜査官と州兵による支援を申し出た",
+    "vi": "Gửi thư cho thị trưởng đề nghị hỗ trợ đặc vụ liên bang và Vệ binh Quốc gia"
    },
    "source": "https://townhall.com/news/amy-curtis/2026/12/10/todd-blanche-nyc-subway-murders-n2687836",
    "kind": "resource",
@@ -1144,7 +1493,10 @@
     "zh": "信中主要指责市政府的“失败”",
     "en": "The letter mainly blamed \"your administration's failures\"",
     "es": "La carta culpaba sobre todo a los «fracasos» de la administración municipal",
-    "fr": "La lettre accusait surtout les « échecs » de l'administration municipale"
+    "fr": "La lettre accusait surtout les « échecs » de l'administration municipale",
+    "ko": "서한은 주로 “귀하 행정부의 실패”를 탓했다",
+    "ja": "書簡は主に「あなたの政権の失敗」を非難した",
+    "vi": "Bức thư chủ yếu đổ lỗi cho “những thất bại của chính quyền ông”"
    },
    "source": "https://townhall.com/news/amy-curtis/2026/12/10/todd-blanche-nyc-subway-murders-n2687836",
    "kind": "exploit",
@@ -1161,7 +1513,10 @@
     "zh": "出席事发车站下的烛光守夜",
     "en": "Attended the candlelight vigil beneath the station",
     "es": "Asistió a la vigilia bajo la estación",
-    "fr": "A assisté à la veillée sous la station"
+    "fr": "A assisté à la veillée sous la station",
+    "ko": "역 아래에서 열린 촛불 추모식에 참석",
+    "ja": "駅の下で行われたキャンドル追悼集会に出席",
+    "vi": "Dự lễ thắp nến tưởng niệm bên dưới nhà ga"
    },
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
@@ -1176,7 +1531,10 @@
     "zh": "被列为 12 月 5 日游行的联合发起人",
     "en": "Listed as a co-organizer of the Dec. 5 march",
     "es": "Figuró como coorganizador de la marcha del 5 de diciembre",
-    "fr": "Cité comme co-organisateur de la marche du 5 décembre"
+    "fr": "Cité comme co-organisateur de la marche du 5 décembre",
+    "ko": "12월 5일 행진의 공동 주최자로 이름을 올림",
+    "ja": "12月5日のデモ行進の共同主催者に名を連ねた",
+    "vi": "Có tên trong danh sách đồng tổ chức cuộc tuần hành ngày 5/12"
    },
    "source": "https://www.qiaobaous.com/article/219565.html",
    "kind": "organize",
@@ -1193,15 +1551,19 @@
     "zh": "表达哀悼",
     "en": "Expressed sympathy",
     "es": "Expresó sus condolencias",
-    "fr": "A exprimé ses condoléances"
+    "fr": "A exprimé ses condoléances",
+    "ko": "위로를 표함",
+    "ja": "同情の意を表明",
+    "vi": "Bày tỏ sự cảm thông"
    },
-   "source": "https://www.yahoo.com/news/us/articles/yorkers-demand-accountability-death-chef-223604226.html",
-   "quote": "Brooklyn mourns Jacky (Jie Cai) Liang… He should have made it home.",
+   "source": "https://x.com/BKBPReynoso/status/2129003064598392914",
+   "quote": "Brooklyn mourns Jacky (Jie Cai) Liang… The City must pursue justice with the urgency this case demands.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 1,
-   "review_note": "Mourns him without naming the violence."
+   "review_note": "Mourns him without naming the violence.",
+   "demand": 1
   },
   {
    "official": "schumer",
@@ -1211,9 +1573,12 @@
     "zh": "称这次袭击是暴力犯罪",
     "en": "Called the attack a violent crime",
     "es": "Calificó el ataque de crimen violento",
-    "fr": "A qualifié l'agression de crime violent"
+    "fr": "A qualifié l'agression de crime violent",
+    "ko": "이번 공격을 폭력 범죄라고 표현",
+    "ja": "襲撃を暴力犯罪と表現",
+    "vi": "Gọi vụ tấn công là tội phạm bạo lực"
    },
-   "source": "https://www.brooklynpaper.com/jacky-jie-cai-liang-killed-subway-beating/",
+   "source": "https://x.com/SenSchumer/status/2128904153137094901",
    "quote": "I am shocked and saddened by the tragic and violent attack on Liang Jie Cai.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -1228,7 +1593,10 @@
     "zh": "办公室协助家属办理签证",
     "en": "His office worked on visas for the family",
     "es": "Su oficina gestionó visados para la familia",
-    "fr": "Son bureau s'est occupé des visas de la famille"
+    "fr": "Son bureau s'est occupé des visas de la famille",
+    "ko": "그의 사무실이 유족 비자 업무를 맡음",
+    "ja": "同氏の事務所が遺族のビザ手続きに取り組んだ",
+    "vi": "Văn phòng ông đã lo thủ tục thị thực cho gia đình"
    },
    "source": "https://www.brooklynpaper.com/jacky-jie-cai-liang-killed-subway-beating/",
    "kind": "formal",
@@ -1244,7 +1612,10 @@
     "zh": "到医院探望梁杰财",
     "en": "Visited Liang in hospital",
     "es": "Visitó a Liang en el hospital",
-    "fr": "A rendu visite à Liang à l'hôpital"
+    "fr": "A rendu visite à Liang à l'hôpital",
+    "ko": "병원에 입원한 재키 량을 방문",
+    "ja": "入院中のリャンさんを見舞った",
+    "vi": "Đến bệnh viện thăm Liang"
    },
    "source": "https://www.qiaobaous.com/article/219513.html",
    "status": "unverified",
@@ -1259,7 +1630,10 @@
     "zh": "发起 12 月 5 日集会游行，13 位官员联署",
     "en": "Announced the Dec. 5 rally and march, co-sponsored by 13 officials",
     "es": "Convocó la marcha del 5 de diciembre, copatrocinada por 13 cargos",
-    "fr": "A lancé la marche du 5 décembre, co-parrainée par 13 élus"
+    "fr": "A lancé la marche du 5 décembre, co-parrainée par 13 élus",
+    "ko": "공직자 13명이 공동 후원한 12월 5일 집회 및 행진을 발표",
+    "ja": "公職者13人が共催する12月5日の集会とデモ行進を発表",
+    "vi": "Công bố cuộc mít tinh và tuần hành ngày 5/12, do 13 quan chức đồng bảo trợ"
    },
    "source": "https://www.qiaobaous.com/article/219565.html",
    "kind": "organize",
@@ -1275,9 +1649,12 @@
     "zh": "带领 12 月 5 日游行",
     "en": "Led the Dec. 5 march",
     "es": "Encabezó la marcha del 5 de diciembre",
-    "fr": "A mené la marche du 5 décembre"
+    "fr": "A mené la marche du 5 décembre",
+    "ko": "12월 5일 행진을 이끔",
+    "ja": "12月5日のデモ行進を率いた",
+    "vi": "Dẫn đầu cuộc tuần hành ngày 5/12"
    },
-   "source": "https://www.fox29.com/news/community-lawmakers-rally-justice-after-42-year-old-father-dies-brooklyn-subway-beating",
+   "source": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -1290,33 +1667,19 @@
     "zh": "要求以仇恨罪展开调查",
     "en": "Called for a hate-crime investigation",
     "es": "Pidió una investigación por delito de odio",
-    "fr": "A demandé une enquête pour crime de haine"
+    "fr": "A demandé une enquête pour crime de haine",
+    "ko": "증오범죄 수사를 촉구",
+    "ja": "ヘイトクライムとしての捜査を求めた",
+    "vi": "Kêu gọi điều tra tội thù ghét"
    },
    "source": "https://www.fox29.com/news/community-lawmakers-rally-justice-after-42-year-old-father-dies-brooklyn-subway-beating",
    "quote": "We don't want anyone to become the next Jackie, and Jackie is one of us.",
-   "review_note": "Level 4 needs explicit condemnation of the attackers plus the concrete demand. Confirm the condemnation; otherwise level 2. Demand: hate-crime investigation. Her Dec. 4 remark blamed the city, not the attackers; if a source shows she condemned the attackers, raise to C3+.",
+   "review_note": "Demand: hate-crime investigation.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 2,
    "demand": 2
-  },
-  {
-   "official": "zhuang",
-   "type": "A",
-   "date": "2026-12-11",
-   "summary": {
-    "zh": "联署致信，要求取消一名说唱歌手的演出，因其发表侮辱梁杰财的言论",
-    "en": "Co-signed a letter asking to cancel a rapper's show over remarks insulting Liang",
-    "es": "Firmó una carta pidiendo cancelar el concierto de una rapera por comentarios ofensivos sobre Liang",
-    "fr": "A cosigné une lettre demandant l'annulation du concert d'une rappeuse pour des propos insultants envers Liang"
-   },
-   "source": "https://www.worldjournal.com/wj/story/121469/9936769",
-   "kind": "formal",
-   "review_note": "Reviewer decides whether this is an action on the case itself.",
-   "status": "unverified",
-   "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
   },
   {
    "official": "zhuang",
@@ -1326,7 +1689,10 @@
     "zh": "出席事发车站下的烛光守夜",
     "en": "Attended the candlelight vigil beneath the station",
     "es": "Asistió a la vigilia bajo la estación",
-    "fr": "A assisté à la veillée sous la station"
+    "fr": "A assisté à la veillée sous la station",
+    "ko": "역 아래에서 열린 촛불 추모식에 참석",
+    "ja": "駅の下で行われたキャンドル追悼集会に出席",
+    "vi": "Dự lễ thắp nến tưởng niệm bên dưới nhà ga"
    },
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
@@ -1341,7 +1707,10 @@
     "zh": "谴责袭击者，要求全部归案，并要求仇恨罪调查和增加巡逻",
     "en": "Condemned the attackers, demanded all be caught, and called for a hate-crime probe and more patrols",
     "es": "Condenó a los agresores, exigió que todos fueran detenidos y pidió investigar un delito de odio y más patrullas",
-    "fr": "A condamné les agresseurs, exigé qu'ils soient tous retrouvés et demandé une enquête pour crime de haine et plus de patrouilles"
+    "fr": "A condamné les agresseurs, exigé qu'ils soient tous retrouvés et demandé une enquête pour crime de haine et plus de patrouilles",
+    "ko": "가해자들을 규탄하고 전원 검거를 요구했으며, 증오범죄 수사와 순찰 강화를 촉구",
+    "ja": "加害者らを非難し、全員の逮捕を要求、ヘイトクライム捜査とパトロール強化を求めた",
+    "vi": "Lên án những kẻ tấn công, yêu cầu bắt giữ tất cả, đồng thời kêu gọi điều tra tội thù ghét và tăng cường tuần tra"
    },
    "source": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
    "quote": "Every one of them must be found, and every one of them must answer for what they did.",
@@ -1359,7 +1728,10 @@
     "zh": "联合主办事发车站下的烛光守夜",
     "en": "Co-hosted the candlelight vigil beneath the station",
     "es": "Coorganizó la vigilia bajo la estación",
-    "fr": "A co-organisé la veillée sous la station"
+    "fr": "A co-organisé la veillée sous la station",
+    "ko": "역 아래에서 열린 촛불 추모식을 공동 주최",
+    "ja": "駅の下でのキャンドル追悼集会を共催",
+    "vi": "Đồng tổ chức lễ thắp nến tưởng niệm bên dưới nhà ga"
    },
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "kind": "organize",
@@ -1375,7 +1747,10 @@
     "zh": "出席事发车站下的烛光守夜",
     "en": "Attended the candlelight vigil beneath the station",
     "es": "Asistió a la vigilia bajo la estación",
-    "fr": "A assisté à la veillée sous la station"
+    "fr": "A assisté à la veillée sous la station",
+    "ko": "역 아래에서 열린 촛불 추모식에 참석",
+    "ja": "駅の下で行われたキャンドル追悼集会に出席",
+    "vi": "Dự lễ thắp nến tưởng niệm bên dưới nhà ga"
    },
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
@@ -1390,7 +1765,10 @@
     "zh": "将法案 A11222 更名为《梁杰财公共安全法》并扩大适用于未成年人",
     "en": "Renamed bill A11222 the \"Jacky Liang Public Safety Law\" and extended it to minors",
     "es": "Rebautizó el proyecto A11222 como «Ley de Seguridad Pública Jacky Liang» y lo amplió a menores",
-    "fr": "A renommé le projet A11222 « loi Jacky Liang sur la sécurité publique » et l'a étendu aux mineurs"
+    "fr": "A renommé le projet A11222 « loi Jacky Liang sur la sécurité publique » et l'a étendu aux mineurs",
+    "ko": "법안 A11222를 “재키 량 공공안전법”으로 개칭하고 미성년자까지 적용 범위를 확대",
+    "ja": "法案A11222を「ジャッキー・リャン公共安全法」に改称し、対象を未成年者に拡大",
+    "vi": "Đổi tên dự luật A11222 thành “Luật An toàn Công cộng Jacky Liang” và mở rộng áp dụng cho trẻ vị thành niên"
    },
    "source": "https://worldjournal.com/wj/story/121470/9936799",
    "kind": "formal",
@@ -1406,7 +1784,10 @@
     "zh": "出席事发车站下的烛光守夜",
     "en": "Attended the candlelight vigil beneath the station",
     "es": "Asistió a la vigilia bajo la estación",
-    "fr": "A assisté à la veillée sous la station"
+    "fr": "A assisté à la veillée sous la station",
+    "ko": "역 아래에서 열린 촛불 추모식에 참석",
+    "ja": "駅の下で行われたキャンドル追悼集会に出席",
+    "vi": "Dự lễ thắp nến tưởng niệm bên dưới nhà ga"
    },
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
@@ -1421,11 +1802,13 @@
     "zh": "出席事发车站下的烛光守夜",
     "en": "Attended the candlelight vigil beneath the station",
     "es": "Asistió a la vigilia bajo la estación",
-    "fr": "A assisté à la veillée sous la station"
+    "fr": "A assisté à la veillée sous la station",
+    "ko": "역 아래에서 열린 촛불 추모식에 참석",
+    "ja": "駅の下で行われたキャンドル追悼集会に出席",
+    "vi": "Dự lễ thắp nến tưởng niệm bên dưới nhà ga"
    },
-   "source": "https://www.brooklynpaper.com/jacky-liang-fort-hamilton-parkway-vigil/",
-   "quote": "The state needs to fix the law",
-   "review_note": "AP dates the station vigil Dec. 11, World Journal Dec. 12. Confirm the date.",
+   "source": "https://www.amny.com/police-fire/family-of-slain-chef-jacky-liang-break-down-into-tears-as-they-visit-site-of-fatal-beating/",
+   "quote": "A 12-year-old who commits murder should not just go to 18 months in detention.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -1438,7 +1821,10 @@
     "zh": "据报协助家属办理签证",
     "en": "Reportedly helped with the family's visas",
     "es": "Según informes, ayudó con los visados de la familia",
-    "fr": "Aurait aidé pour les visas de la famille"
+    "fr": "Aurait aidé pour les visas de la famille",
+    "ko": "유족 비자 처리를 도운 것으로 알려짐",
+    "ja": "遺族のビザ取得を支援したと報じられた",
+    "vi": "Được cho là đã giúp gia đình làm thị thực"
    },
    "source": "https://worldjournal.com/wj/story/121470/9936799",
    "kind": "formal",
@@ -1455,7 +1841,10 @@
     "zh": "被列为 12 月 5 日游行的联合发起人",
     "en": "Listed as a co-organizer of the Dec. 5 march",
     "es": "Figuró como coorganizador de la marcha del 5 de diciembre",
-    "fr": "Cité comme co-organisateur de la marche du 5 décembre"
+    "fr": "Cité comme co-organisateur de la marche du 5 décembre",
+    "ko": "12월 5일 행진의 공동 주최자로 이름을 올림",
+    "ja": "12月5日のデモ行進の共同主催者に名を連ねた",
+    "vi": "Có tên trong danh sách đồng tổ chức cuộc tuần hành ngày 5/12"
    },
    "source": "https://www.qiaobaous.com/article/219565.html",
    "kind": "organize",
@@ -1472,7 +1861,10 @@
     "zh": "称这次袭击是暴力犯罪",
     "en": "Called the attack a violent crime",
     "es": "Calificó el ataque de crimen violento",
-    "fr": "A qualifié l'agression de crime violent"
+    "fr": "A qualifié l'agression de crime violent",
+    "ko": "이번 공격을 폭력 범죄라고 표현",
+    "ja": "襲撃を暴力犯罪と表現",
+    "vi": "Gọi vụ tấn công là tội phạm bạo lực"
    },
    "source": "https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/",
    "quote": "This killing is horrific and sickening and must be condemned widely",
@@ -1489,9 +1881,12 @@
     "zh": "在波士顿守夜活动上发言",
     "en": "Spoke at a vigil in Boston",
     "es": "Habló en una vigilia en Boston",
-    "fr": "A pris la parole lors d'une veillée à Boston"
+    "fr": "A pris la parole lors d'une veillée à Boston",
+    "ko": "보스턴 추모 행사에서 연설",
+    "ja": "ボストンでの追悼集会で演説",
+    "vi": "Phát biểu tại buổi tưởng niệm ở Boston"
    },
-   "source": "https://udn.com/news/story/6813/9934208",
+   "source": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -1504,14 +1899,17 @@
     "zh": "称这次袭击是暴力犯罪",
     "en": "Called the attack a violent crime",
     "es": "Calificó el ataque de crimen violento",
-    "fr": "A qualifié l'agression de crime violent"
+    "fr": "A qualifié l'agression de crime violent",
+    "ko": "이번 공격을 폭력 범죄라고 표현",
+    "ja": "襲撃を暴力犯罪と表現",
+    "vi": "Gọi vụ tấn công là tội phạm bạo lực"
    },
-   "source": "https://udn.com/news/story/6813/9934208",
-   "quote": "senseless violence",
+   "source": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+   "quote": "senseless act of dehumanizing violence",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2
+   "condemn": 3
   },
   {
    "official": "gu",
@@ -1521,7 +1919,10 @@
     "zh": "称这次袭击是暴力犯罪",
     "en": "Called the attack a violent crime",
     "es": "Calificó el ataque de crimen violento",
-    "fr": "A qualifié l'agression de crime violent"
+    "fr": "A qualifié l'agression de crime violent",
+    "ko": "이번 공격을 폭력 범죄라고 표현",
+    "ja": "襲撃を暴力犯罪と表現",
+    "vi": "Gọi vụ tấn công là tội phạm bạo lực"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "quote": "abhorrent act of violence",
@@ -1538,7 +1939,10 @@
     "zh": "向家属筹款捐款 111,111 美元",
     "en": "Donated $111,111 to the family's fundraiser",
     "es": "Donó 111,111 USD a la recaudación para la familia",
-    "fr": "A donné 111,111 $ à la collecte pour la famille"
+    "fr": "A donné 111,111 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $111,111 기부",
+    "ja": "遺族の募金に$111,111を寄付",
+    "vi": "Quyên góp $111,111 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "kind": "resource",
@@ -1555,7 +1959,10 @@
     "zh": "向家属筹款捐款 100,000 美元",
     "en": "Donated $100,000 to the family's fundraiser",
     "es": "Donó 100,000 USD a la recaudación para la familia",
-    "fr": "A donné 100,000 $ à la collecte pour la famille"
+    "fr": "A donné 100,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $100,000 기부",
+    "ja": "遺族の募金に$100,000を寄付",
+    "vi": "Quyên góp $100,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
    "kind": "resource",
@@ -1572,13 +1979,16 @@
     "zh": "表达哀悼",
     "en": "Expressed sympathy",
     "es": "Expresó sus condolencias",
-    "fr": "A exprimé ses condoléances"
+    "fr": "A exprimé ses condoléances",
+    "ko": "위로를 표함",
+    "ja": "同情の意を表明",
+    "vi": "Bày tỏ sự cảm thông"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2,
+   "condemn": 1,
    "review_note": "\"Heartbreaking and infuriating\": anger, but no condemnation of the attackers."
   },
   {
@@ -1589,7 +1999,10 @@
     "zh": "向家属筹款捐款 60,000 美元",
     "en": "Donated $60,000 to the family's fundraiser",
     "es": "Donó 60,000 USD a la recaudación para la familia",
-    "fr": "A donné 60,000 $ à la collecte pour la famille"
+    "fr": "A donné 60,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $60,000 기부",
+    "ja": "遺族の募金に$60,000を寄付",
+    "vi": "Quyên góp $60,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "kind": "resource",
@@ -1606,7 +2019,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
    "status": "unverified",
@@ -1622,7 +2038,10 @@
     "zh": "向家属筹款捐款 25,000 美元",
     "en": "Donated $25,000 to the family's fundraiser",
     "es": "Donó 25,000 USD a la recaudación para la familia",
-    "fr": "A donné 25,000 $ à la collecte pour la famille"
+    "fr": "A donné 25,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $25,000 기부",
+    "ja": "遺族の募金に$25,000を寄付",
+    "vi": "Quyên góp $25,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
    "kind": "resource",
@@ -1639,7 +2058,10 @@
     "zh": "向家属筹款捐款 50,000 美元",
     "en": "Donated $50,000 to the family's fundraiser",
     "es": "Donó 50,000 USD a la recaudación para la familia",
-    "fr": "A donné 50,000 $ à la collecte pour la famille"
+    "fr": "A donné 50,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $50,000 기부",
+    "ja": "遺族の募金に$50,000を寄付",
+    "vi": "Quyên góp $50,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
    "kind": "resource",
@@ -1656,7 +2078,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
    "review_note": "He later edited the caption and apologized, saying he had been drinking when he wrote it.",
@@ -1673,7 +2098,10 @@
     "zh": "向家属筹款捐款 15,000 美元",
     "en": "Donated $15,000 to the family's fundraiser",
     "es": "Donó 15,000 USD a la recaudación para la familia",
-    "fr": "A donné 15,000 $ à la collecte pour la famille"
+    "fr": "A donné 15,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $15,000 기부",
+    "ja": "遺族の募金に$15,000を寄付",
+    "vi": "Quyên góp $15,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
    "kind": "resource",
@@ -1690,7 +2118,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
    "quote": "Painful echoes of those who met a similar fate rise again from the depths of history.",
@@ -1698,7 +2129,7 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2
+   "condemn": 1
   },
   {
    "official": "dwu",
@@ -1708,7 +2139,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "quote": "Keeping our heads down does not work for us anymore.",
@@ -1716,7 +2150,7 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2
+   "condemn": 1
   },
   {
    "official": "simu",
@@ -1726,7 +2160,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "quote": "should have made it home",
@@ -1744,7 +2181,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "status": "unverified",
@@ -1760,7 +2200,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "status": "unverified",
@@ -1776,7 +2219,10 @@
     "zh": "分享悼念图",
     "en": "Shared a memorial graphic",
     "es": "Compartió una imagen en su memoria",
-    "fr": "A partagé un visuel en sa mémoire"
+    "fr": "A partagé un visuel en sa mémoire",
+    "ko": "추모 이미지 공유",
+    "ja": "追悼画像を共有",
+    "vi": "Chia sẻ hình ảnh tưởng niệm"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "status": "unverified",
@@ -1792,7 +2238,10 @@
     "zh": "表达哀悼",
     "en": "Expressed sympathy",
     "es": "Expresó sus condolencias",
-    "fr": "A exprimé ses condoléances"
+    "fr": "A exprimé ses condoléances",
+    "ko": "위로를 표함",
+    "ja": "同情の意を表明",
+    "vi": "Bày tỏ sự cảm thông"
    },
    "source": "https://udn.com/news/story/7331/9929062",
    "quote": "請別再傷害這些在異鄉努力生活的人。",
@@ -1809,7 +2258,10 @@
     "zh": "转发家属筹款链接",
     "en": "Shared the family's fundraiser link",
     "es": "Compartió el enlace de la recaudación",
-    "fr": "A partagé le lien de la collecte"
+    "fr": "A partagé le lien de la collecte",
+    "ko": "유족 모금 링크 공유",
+    "ja": "遺族の募金リンクを共有",
+    "vi": "Chia sẻ đường dẫn gây quỹ của gia đình"
    },
    "source": "https://udn.com/news/story/7331/9929062",
    "kind": "organize",
@@ -1826,7 +2278,10 @@
     "zh": "呼吁社区团结与安全",
     "en": "Called for community unity and safety",
     "es": "Pidió unidad y seguridad para la comunidad",
-    "fr": "A appelé à l'unité et à la sécurité de la communauté"
+    "fr": "A appelé à l'unité et à la sécurité de la communauté",
+    "ko": "지역사회의 단결과 안전을 촉구",
+    "ja": "地域社会の団結と安全を呼びかけた",
+    "vi": "Kêu gọi đoàn kết và an toàn cộng đồng"
    },
    "source": "https://udn.com/news/story/7331/9929062",
    "status": "unverified",
@@ -1842,7 +2297,10 @@
     "zh": "承诺将 12 月 12 日演唱会收益捐给家属和青少年暴力预防项目",
     "en": "Pledged proceeds of his Dec. 12 concert to the family and a youth violence-prevention program",
     "es": "Prometió donar la recaudación de su concierto del 12 de diciembre a la familia y a un programa de prevención",
-    "fr": "A promis les recettes de son concert du 12 décembre à la famille et à un programme de prévention"
+    "fr": "A promis les recettes de son concert du 12 décembre à la famille et à un programme de prévention",
+    "ko": "12월 12일 콘서트 수익금을 유족과 청소년 폭력 예방 프로그램에 기부하겠다고 약속",
+    "ja": "12月12日のコンサートの収益を遺族と青少年暴力防止プログラムに寄付すると表明",
+    "vi": "Cam kết dành tiền thu từ buổi hòa nhạc ngày 12/12 cho gia đình và một chương trình phòng chống bạo lực thanh thiếu niên"
    },
    "source": "https://udn.com/news/story/6813/9934208",
    "kind": "resource",
@@ -1859,7 +2317,10 @@
     "zh": "参加 12 月 5 日跨布鲁克林大桥游行",
     "en": "Joined the Dec. 5 march across the Brooklyn Bridge",
     "es": "Participó en la marcha del 5 de diciembre por el puente de Brooklyn",
-    "fr": "A participé à la marche du 5 décembre sur le pont de Brooklyn"
+    "fr": "A participé à la marche du 5 décembre sur le pont de Brooklyn",
+    "ko": "브루클린 다리를 건너는 12월 5일 행진에 참여",
+    "ja": "ブルックリン橋を渡る12月5日のデモ行進に参加",
+    "vi": "Tham gia cuộc tuần hành qua Cầu Brooklyn ngày 5/12"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "review_note": "Originally reported by HK01; link the HK01 article.",
@@ -1875,7 +2336,10 @@
     "zh": "发布悼念单曲",
     "en": "Released a tribute track",
     "es": "Publicó una canción en su homenaje",
-    "fr": "A sorti un titre en hommage"
+    "fr": "A sorti un titre en hommage",
+    "ko": "추모곡 발표",
+    "ja": "追悼曲を発表",
+    "vi": "Phát hành ca khúc tưởng niệm"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "status": "unverified",
@@ -1891,7 +2355,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://biz.heraldcorp.com/article/10964862",
    "quote": "Jackie, rest easy. We will keep fighting for you here.",
@@ -1908,7 +2375,10 @@
     "zh": "向家属筹款捐款 150,000 美元",
     "en": "Donated $150,000 to the family's fundraiser",
     "es": "Donó 150,000 USD a la recaudación para la familia",
-    "fr": "A donné 150,000 $ à la collecte pour la famille"
+    "fr": "A donné 150,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $150,000 기부",
+    "ja": "遺族の募金に$150,000を寄付",
+    "vi": "Quyên góp $150,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
    "kind": "resource",
@@ -1925,7 +2395,10 @@
     "zh": "向家属筹款捐款 20,000 美元",
     "en": "Donated $20,000 to the family's fundraiser",
     "es": "Donó 20,000 USD a la recaudación para la familia",
-    "fr": "A donné 20,000 $ à la collecte pour la famille"
+    "fr": "A donné 20,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $20,000 기부",
+    "ja": "遺族の募金に$20,000を寄付",
+    "vi": "Quyên góp $20,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
    "kind": "resource",
@@ -1942,7 +2415,10 @@
     "zh": "向家属筹款捐款 10,000 美元",
     "en": "Donated $10,000 to the family's fundraiser",
     "es": "Donó 10,000 USD a la recaudación para la familia",
-    "fr": "A donné 10,000 $ à la collecte pour la famille"
+    "fr": "A donné 10,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $10,000 기부",
+    "ja": "遺族の募金に$10,000を寄付",
+    "vi": "Quyên góp $10,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
    "kind": "resource",
@@ -1959,7 +2435,10 @@
     "zh": "向家属筹款捐款 10,000 美元",
     "en": "Donated $10,000 to the family's fundraiser",
     "es": "Donó 10,000 USD a la recaudación para la familia",
-    "fr": "A donné 10,000 $ à la collecte pour la famille"
+    "fr": "A donné 10,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $10,000 기부",
+    "ja": "遺族の募金に$10,000を寄付",
+    "vi": "Quyên góp $10,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.ibtimes.co.uk/elon-musk-jacky-liang-scholarship-claim-false-1837480",
    "kind": "resource",
@@ -1976,7 +2455,10 @@
     "zh": "向家属筹款捐款 10,000 美元",
     "en": "Donated $10,000 to the family's fundraiser",
     "es": "Donó 10,000 USD a la recaudación para la familia",
-    "fr": "A donné 10,000 $ à la collecte pour la famille"
+    "fr": "A donné 10,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $10,000 기부",
+    "ja": "遺族の募金に$10,000を寄付",
+    "vi": "Quyên góp $10,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.ibtimes.co.uk/elon-musk-jacky-liang-scholarship-claim-false-1837480",
    "kind": "resource",
@@ -1993,7 +2475,10 @@
     "zh": "发文悼念",
     "en": "Posted a tribute",
     "es": "Publicó un homenaje",
-    "fr": "A publié un hommage"
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
    },
    "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
    "quote": "should have made it home safely",
@@ -2010,7 +2495,10 @@
     "zh": "向家属筹款捐款 20,000 美元",
     "en": "Donated $20,000 to the family's fundraiser",
     "es": "Donó 20,000 USD a la recaudación para la familia",
-    "fr": "A donné 20,000 $ à la collecte pour la famille"
+    "fr": "A donné 20,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $20,000 기부",
+    "ja": "遺族の募金に$20,000を寄付",
+    "vi": "Quyên góp $20,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
    "kind": "resource",
@@ -2027,7 +2515,10 @@
     "zh": "回复称“我也会捐”，未披露金额",
     "en": "Replied \"I will too.\" to a donation post; no amount disclosed",
     "es": "Respondió «Yo también» a una donación, sin cifra",
-    "fr": "A répondu « Moi aussi » à un don, sans montant"
+    "fr": "A répondu « Moi aussi » à un don, sans montant",
+    "ko": "기부 게시물에 “나도 하겠다.”라고 답글, 금액은 공개하지 않음",
+    "ja": "寄付の投稿に「私もする。」と返信、金額は非公表",
+    "vi": "Trả lời “Tôi cũng sẽ làm.” dưới một bài đăng quyên góp; không tiết lộ số tiền"
    },
    "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
    "kind": "resource",
@@ -2044,7 +2535,10 @@
     "zh": "向家属筹款捐款 12,000 美元",
     "en": "Donated $12,000 to the family's fundraiser",
     "es": "Donó 12,000 USD a la recaudación para la familia",
-    "fr": "A donné 12,000 $ à la collecte pour la famille"
+    "fr": "A donné 12,000 $ à la collecte pour la famille",
+    "ko": "유족 모금에 $12,000 기부",
+    "ja": "遺族の募金に$12,000を寄付",
+    "vi": "Quyên góp $12,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
    "kind": "resource",
@@ -2061,7 +2555,10 @@
     "zh": "谴责袭击，要求调查可能的反亚裔偏见并以多语言公布案情进展",
     "en": "Condemned the attack and urged an inquiry into possible anti-Asian bias and language-accessible case updates",
     "es": "Condenó el ataque y pidió investigar un posible sesgo antiasiático y dar información en varios idiomas",
-    "fr": "A condamné l'agression et demandé une enquête sur un possible biais anti-asiatique et des informations multilingues"
+    "fr": "A condamné l'agression et demandé une enquête sur un possible biais anti-asiatique et des informations multilingues",
+    "ko": "공격을 규탄하고, 반아시아계 편견 가능성에 대한 조사와 여러 언어로 된 사건 진행 상황 공개를 촉구",
+    "ja": "襲撃を非難し、反アジア系偏見の可能性の調査と、多言語での事件の進展情報の提供を求めた",
+    "vi": "Lên án vụ tấn công và kêu gọi điều tra khả năng thiên kiến chống người gốc Á cũng như cập nhật vụ án bằng nhiều ngôn ngữ"
    },
    "source": "https://www.worldjournal.com/wj/story/121470/9921528",
    "status": "unverified",
@@ -2078,14 +2575,17 @@
     "zh": "称这次袭击是暴力犯罪",
     "en": "Called the attack a violent crime",
     "es": "Calificó el ataque de crimen violento",
-    "fr": "A qualifié l'agression de crime violent"
+    "fr": "A qualifié l'agression de crime violent",
+    "ko": "이번 공격을 폭력 범죄라고 표현",
+    "ja": "襲撃を暴力犯罪と表現",
+    "vi": "Gọi vụ tấn công là tội phạm bạo lực"
    },
    "source": "https://americanbazaaronline.com/2026/12/08/jacky-liangs-killing-revives-fears-of-anti-asian-hate-stop-aapi-hate-says-494110/",
    "quote": "The killing of Jacky Liang was senseless and horrific, and we mourn his death.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 3
+   "condemn": 2
   },
   {
    "official": "coalition",
@@ -2095,14 +2595,873 @@
     "zh": "呼吁团结，谴责暴力，反对挑动亚裔与非裔社区对立",
     "en": "Called for unity, condemned the violence, and opposed pitting Asian and Black communities against each other",
     "es": "Pidió unidad, condenó la violencia y rechazó enfrentar a las comunidades asiática y afroamericana",
-    "fr": "A appelé à l'unité, condamné la violence et refusé d'opposer les communautés asiatique et noire"
+    "fr": "A appelé à l'unité, condamné la violence et refusé d'opposer les communautés asiatique et noire",
+    "ko": "단결을 촉구하고 폭력을 규탄했으며, 아시아계와 흑인 커뮤니티를 서로 대립시키는 데 반대",
+    "ja": "団結を呼びかけ、暴力を非難し、アジア系と黒人のコミュニティを対立させることに反対した",
+    "vi": "Kêu gọi đoàn kết, lên án bạo lực và phản đối việc đẩy cộng đồng người gốc Á và người da đen vào thế đối đầu"
    },
    "source": "https://www.naacpldf.org/press-release/asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following-killing-of-jie-cai-jacky-liang/",
    "review_note": "AALDEF, Advancing Justice-AAJC, Asian Law Caucus, NAACP LDF. Seen in search results only; open the release.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2
+   "condemn": 3
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "在市政厅召集亚裔社区领袖圆桌会议",
+    "en": "Convened a City Hall roundtable with Asian American community leaders",
+    "es": "Convocó una mesa redonda con líderes asiático-estadounidenses en el Ayuntamiento",
+    "fr": "A réuni des responsables américains d'origine asiatique à l'hôtel de ville",
+    "ko": "시청에서 아시아계 미국인 지역사회 지도자들과 원탁회의를 소집",
+    "ja": "市庁舎でアジア系米国人コミュニティの指導者との円卓会議を開催",
+    "vi": "Triệu tập hội nghị bàn tròn tại Tòa Thị chính với các lãnh đạo cộng đồng người Mỹ gốc Á"
+   },
+   "source": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+   "kind": "organize",
+   "under_pressure": true,
+   "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "mamdani",
+   "type": "A",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "承诺每季度与亚裔领袖定期会面",
+    "en": "Committed to quarterly meetings with Asian American leaders",
+    "es": "Se comprometió a reuniones trimestrales con líderes asiático-estadounidenses",
+    "fr": "S'est engagé à des réunions trimestrielles avec des responsables asiatiques",
+    "ko": "아시아계 미국인 지도자들과 분기별 회의를 약속",
+    "ja": "アジア系米国人の指導者と四半期ごとに会合を持つと約束",
+    "vi": "Cam kết họp hằng quý với các lãnh đạo người Mỹ gốc Á"
+   },
+   "source": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+   "kind": "organize",
+   "review_note": "A promise; recheck whether the meetings happen.",
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "gonzalez",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "称这是一次暴力袭击",
+    "en": "Called it a violent attack",
+    "es": "Lo calificó de ataque violento",
+    "fr": "A parlé d'une agression violente",
+    "ko": "폭력적인 공격이라고 표현",
+    "ja": "暴力的な襲撃と表現",
+    "vi": "Gọi đây là một vụ tấn công bạo lực"
+   },
+   "source": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+   "quote": "This was a horrific and senseless act of violence.",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "gonzalez",
+   "type": "W",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "重申将全力为他讨回公道",
+    "en": "Reaffirmed that his office will vigorously pursue justice",
+    "es": "Reafirmó que su oficina buscará justicia con determinación",
+    "fr": "A réaffirmé que son parquet poursuivra la justice avec vigueur",
+    "ko": "그의 사무실이 정의 실현을 위해 적극 나설 것임을 재확인",
+    "ja": "同事務所が正義の実現に全力で取り組むと改めて表明",
+    "vi": "Tái khẳng định văn phòng ông sẽ quyết liệt theo đuổi công lý"
+   },
+   "source": "https://x.com/BrooklynDA/status/2131922404264058896",
+   "quote": "reaffirm my office's commitment to vigorously pursue justice on his behalf.",
+   "condemn": 1,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "hochul",
+   "type": "W",
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "称对一名华人移民父亲遭残暴殴打感到震惊",
+    "en": "Said she was horrified that a Chinese immigrant father was brutally beaten",
+    "es": "Dijo estar horrorizada por la brutal paliza a un padre inmigrante chino",
+    "fr": "S'est dite horrifiée qu'un père immigré chinois ait été brutalement battu",
+    "ko": "중국계 이민자 아버지가 잔인하게 폭행당한 데 경악했다고 말함",
+    "ja": "中国系移民の父親が残忍に暴行されたことに戦慄したと述べた",
+    "vi": "Cho biết bà bàng hoàng khi một người cha nhập cư gốc Hoa bị đánh đập dã man"
+   },
+   "source": "https://x.com/GovKathyHochul/status/2128219559706628557",
+   "quote": "Horrified that a Chinese immigrant and father was brutally beaten on his way home from work in Brooklyn",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "hochul",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances",
+    "ko": "위로를 표함",
+    "ja": "同情の意を表明",
+    "vi": "Bày tỏ sự cảm thông"
+   },
+   "source": "https://x.com/GovKathyHochul/status/2129340948458926555",
+   "quote": "He should still be here with his family.",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "malliotakis",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "呼吁收紧州未成年人暴力犯罪法律（Raise the Age）",
+    "en": "Called for tougher state laws on youth violent crime (Raise the Age)",
+    "es": "Pidió leyes estatales más duras sobre delitos violentos juveniles",
+    "fr": "A réclamé des lois de l'État plus sévères sur la violence des mineurs",
+    "ko": "청소년 강력범죄에 대한 주법 강화를 촉구(Raise the Age)",
+    "ja": "少年の暴力犯罪に関する州法の厳格化を求めた（Raise the Age）",
+    "vi": "Kêu gọi luật tiểu bang cứng rắn hơn đối với tội phạm bạo lực của thanh thiếu niên (Raise the Age)"
+   },
+   "source": "https://x.com/NMalliotakis/status/2130010419313967319",
+   "condemn": 2,
+   "demand": 2,
+   "review_note": "Condemnation level not confirmed from the post text; open it.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "malliotakis",
+   "type": "A",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "致信联邦检察官 Nocella，要求联邦调查并考虑联邦指控",
+    "en": "Wrote to U.S. Attorney Nocella asking for a federal investigation and possible federal charges",
+    "es": "Escribió al fiscal federal Nocella pidiendo una investigación y posibles cargos federales",
+    "fr": "A écrit au procureur fédéral Nocella pour demander une enquête et d'éventuelles poursuites fédérales",
+    "ko": "노셀라 연방검사에게 서한을 보내 연방 수사와 연방 기소 가능성 검토를 요청",
+    "ja": "ノセラ連邦検事に書簡を送り、連邦捜査と連邦訴追の可能性を求めた",
+    "vi": "Gửi thư cho Công tố viên Liên bang Nocella đề nghị điều tra liên bang và khả năng truy tố liên bang"
+   },
+   "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+   "quote": "I strongly urge federal prosecutors to independently examine whether the circumstances... warrant federal charges.",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "malliotakis",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "在众议院发言悼念她的选民，呼吁伸张正义并改革州法律",
+    "en": "Spoke on the House floor honoring her constituent, calling for justice and reform of state laws",
+    "es": "Habló en el pleno de la Cámara en honor a su elector, pidiendo justicia y reformas",
+    "fr": "A pris la parole à la Chambre en hommage à son électeur, réclamant justice et réforme des lois",
+    "ko": "하원 본회의에서 지역구 주민을 추모하며 정의 실현과 주법 개혁을 촉구",
+    "ja": "下院本会議で選挙区民を追悼し、正義と州法改正を求めた",
+    "vi": "Phát biểu tại Hạ viện tưởng niệm cử tri của bà, kêu gọi công lý và cải cách luật tiểu bang"
+   },
+   "source": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+   "quote": "urged reforms to New York's lax laws",
+   "condemn": 2,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "trump",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称涉案男孩“是个畜生”，要求他付出更大代价",
+    "en": "Called the boy \"an animal\" and said he should pay a much bigger price",
+    "es": "Llamó al niño «un animal» y dijo que debería pagar un precio mucho mayor",
+    "fr": "A qualifié le garçon d'« animal » et dit qu'il devrait payer bien plus cher",
+    "ko": "소년을 “짐승”이라고 부르며 훨씬 더 큰 대가를 치러야 한다고 말함",
+    "ja": "少年を「動物」と呼び、はるかに大きな代償を払うべきだと述べた",
+    "vi": "Gọi cậu thiếu niên là “một con thú” và nói cậu ta phải trả giá đắt hơn nhiều"
+   },
+   "source": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
+   "quote": "This kid is an animal, okay? ... He should pay a much bigger price.",
+   "condemn": 4,
+   "demand": 1,
+   "review_note": "Said at the Kennedy Center Honors. Also called it \"violent\", \"vicious\" and \"really terrible\", and demanded \"retribution\".",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "W",
+   "date": "2026-11-30",
+   "summary": {
+    "zh": "要求以仇恨罪调查，并批评移民缺乏服务",
+    "en": "Called for a hate-crime investigation and criticized the lack of services for immigrants",
+    "es": "Pidió investigar un delito de odio y criticó la falta de servicios para inmigrantes",
+    "fr": "A demandé une enquête pour crime de haine et critiqué le manque de services aux immigrés",
+    "ko": "증오범죄 수사를 촉구하고 이민자 지원 서비스 부족을 비판",
+    "ja": "ヘイトクライム捜査を求め、移民向けサービスの不足を批判",
+    "vi": "Kêu gọi điều tra tội thù ghét và chỉ trích việc thiếu dịch vụ cho người nhập cư"
+   },
+   "source": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
+   "quote": "The most important for immigrants is public safety.",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "W",
+   "date": "2026-12-01",
+   "summary": {
+    "zh": "发文谈及包括梁杰财在内的南布鲁克林居民遭袭",
+    "en": "Posted about the attacks on southern Brooklyn residents including Liang",
+    "es": "Publicó sobre los ataques a vecinos del sur de Brooklyn, incluido Liang",
+    "fr": "A publié sur les agressions d'habitants du sud de Brooklyn, dont Liang",
+    "ko": "재키 량을 포함한 남부 브루클린 주민들에 대한 공격에 관해 게시",
+    "ja": "リャンさんを含む南ブルックリン住民への襲撃について投稿",
+    "vi": "Đăng bài về các vụ tấn công nhằm vào cư dân nam Brooklyn, trong đó có Liang"
+   },
+   "source": "https://x.com/CMSusanZhuang/status/2127879173410554306",
+   "quote": "In light of the awful attacks against Southern Brooklynites like Liang Jie Cai...",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "W",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "要求全面的仇恨罪调查、增加地铁巡逻、不能对犯罪手软",
+    "en": "Called for a full hate-crime investigation, more subway patrols, and no softness on crime",
+    "es": "Pidió una investigación completa por delito de odio, más patrullas y mano dura",
+    "fr": "A demandé une enquête complète pour crime de haine, plus de patrouilles et de la fermeté",
+    "ko": "전면적인 증오범죄 수사, 지하철 순찰 강화, 범죄에 대한 엄정 대응을 촉구",
+    "ja": "全面的なヘイトクライム捜査、地下鉄パトロールの強化、犯罪への厳しい対応を求めた",
+    "vi": "Kêu gọi điều tra toàn diện tội thù ghét, tăng tuần tra tàu điện ngầm và không nương tay với tội phạm"
+   },
+   "source": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+   "condemn": 2,
+   "demand": 2,
+   "review_note": "Open the post to confirm the condemnation level.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "A",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "召集警察局、消防局、MTA 等部门举行公共安全市民大会",
+    "en": "Convened a public-safety town hall with NYPD, FDNY, MTA and other agencies",
+    "es": "Convocó una asamblea de seguridad con la policía, los bomberos, la MTA y otras agencias",
+    "fr": "A organisé une réunion publique sur la sécurité avec la police, les pompiers, la MTA et d'autres services",
+    "ko": "NYPD, FDNY, MTA 등 기관과 함께 공공안전 타운홀 회의를 소집",
+    "ja": "NYPD、FDNY、MTAなどの機関と公共安全タウンホール集会を開催",
+    "vi": "Triệu tập buổi đối thoại cộng đồng về an toàn công cộng với NYPD, FDNY, MTA và các cơ quan khác"
+   },
+   "source": "https://x.com/CMSusanZhuang/status/2130711170206314831",
+   "kind": "organize",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "A",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "称游行迫使市府增派警力和国民警卫队",
+    "en": "Says the march forced 100 more subway officers and more National Guard",
+    "es": "Afirma que la marcha forzó más policías y Guardia Nacional",
+    "fr": "Affirme que la marche a obtenu plus de policiers et de Garde nationale",
+    "ko": "행진으로 지하철 경찰관 100명 증원과 주방위군 추가 배치를 이끌어냈다고 주장",
+    "ja": "デモ行進により地下鉄の警察官100人増員と州兵の追加配備を実現させたと主張",
+    "vi": "Cho rằng cuộc tuần hành đã buộc bổ sung 100 cảnh sát tàu điện ngầm và thêm Vệ binh Quốc gia"
+   },
+   "source": "https://x.com/CMSusanZhuang/status/2131064407631204820",
+   "quote": "We demanded to be heard. We demanded more patrols. By Tuesday we forced this response.",
+   "kind": "outcome",
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "zhuang",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "在 National Action Network 活动上发言",
+    "en": "Spoke at the National Action Network event",
+    "es": "Habló en el acto de National Action Network",
+    "fr": "A pris la parole à l'événement de National Action Network",
+    "ko": "National Action Network 행사에서 연설",
+    "ja": "National Action Networkのイベントで演説",
+    "vi": "Phát biểu tại sự kiện của National Action Network"
+   },
+   "source": "https://x.com/CMSusanZhuang/status/2131781940567294171",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "james",
+   "type": "W",
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "称这一事件“令人作呕、毫无人性”",
+    "en": "Called it \"disgusting and inhumane\"",
+    "es": "Lo calificó de «repugnante e inhumano»",
+    "fr": "A qualifié les faits de « répugnants et inhumains »",
+    "ko": "“역겹고 비인간적”이라고 표현",
+    "ja": "「おぞましく非人道的」と表現",
+    "vi": "Gọi đây là “ghê tởm và vô nhân đạo”"
+   },
+   "source": "https://x.com/NewYorkStateAG/status/2128285142883950993",
+   "quote": "What happened to this New Yorker is disgusting and inhumane.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "james",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "出席哈林区 National Action Network 集会，呼吁亚非裔团结",
+    "en": "Joined the National Action Network rally in Harlem calling for Black and Asian unity",
+    "es": "Asistió al mitin de National Action Network en Harlem por la unidad",
+    "fr": "A participé au rassemblement de National Action Network à Harlem pour l'unité",
+    "ko": "흑인과 아시아계의 단결을 촉구하는 할렘의 National Action Network 집회에 참여",
+    "ja": "黒人とアジア系の団結を訴えるハーレムのNational Action Network集会に参加",
+    "vi": "Tham gia cuộc mít tinh của National Action Network tại Harlem kêu gọi đoàn kết giữa người da đen và người gốc Á"
+   },
+   "source": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "sutton",
+   "type": "W",
+   "date": "2026-12-01",
+   "summary": {
+    "zh": "称“这一令人发指的行为”必须得到全面公正",
+    "en": "Called it a \"heinous act\" and called for full justice",
+    "es": "Lo calificó de «acto atroz» y pidió justicia plena",
+    "fr": "A parlé d'un « acte odieux » et réclamé une pleine justice",
+    "ko": "“극악무도한 행위”라고 부르며 완전한 정의 실현을 촉구",
+    "ja": "「凶悪な行為」と呼び、完全な正義を求めた",
+    "vi": "Gọi đây là “hành vi tàn ác” và kêu gọi công lý trọn vẹn"
+   },
+   "source": "https://x.com/SenatorSutton/status/2127911935194841400",
+   "quote": "Our entire district stands with Liang Jie Chai in the fight for his recovery and for full justice for this heinous act",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "eichenstein",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "称这是“可怕的谋杀”，要求伸张正义",
+    "en": "Called it a \"horrific murder\" and demanded justice",
+    "es": "Lo calificó de «horrible asesinato» y exigió justicia",
+    "fr": "A parlé d'un « horrible meurtre » et exigé justice",
+    "ko": "“끔찍한 살인”이라고 부르며 정의를 요구",
+    "ja": "「恐ろしい殺人」と呼び、正義を求めた",
+    "vi": "Gọi đây là “vụ giết người kinh hoàng” và đòi công lý"
+   },
+   "source": "https://x.com/SEichenstein/status/2129388689067298818",
+   "quote": "We stand in solidarity with the Asian American community after the horrific murder of Jacky Liang",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "williams",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "发表声明悼念梁杰财，呼吁为亚裔社区投入资源",
+    "en": "Statement mourning Liang and calling for resources for the Asian community",
+    "es": "Declaración de duelo que pide recursos para la comunidad asiática",
+    "fr": "Déclaration de deuil réclamant des moyens pour la communauté asiatique",
+    "ko": "재키 량을 애도하고 아시아계 커뮤니티를 위한 자원 투입을 촉구하는 성명",
+    "ja": "リャンさんを悼み、アジア系コミュニティへの資源投入を求める声明",
+    "vi": "Tuyên bố tưởng niệm Liang và kêu gọi nguồn lực cho cộng đồng người gốc Á"
+   },
+   "source": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+   "quote": "A family has lost a cherished husband, son, and father.",
+   "condemn": 1,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "levine",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "发文悼念",
+    "en": "Posted a tribute",
+    "es": "Publicó un homenaje",
+    "fr": "A publié un hommage",
+    "ko": "추모 글 게시",
+    "ja": "追悼の投稿",
+    "vi": "Đăng bài tưởng niệm"
+   },
+   "source": "https://x.com/MarkLevineNYC/status/2129048305552228838",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "menin",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "就梁杰财之死发表声明",
+    "en": "Issued a statement on Liang's death",
+    "es": "Emitió una declaración sobre la muerte de Liang",
+    "fr": "A publié une déclaration sur la mort de Liang",
+    "ko": "재키 량의 사망에 관한 성명 발표",
+    "ja": "リャンさんの死について声明を発表",
+    "vi": "Ra tuyên bố về cái chết của Liang"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/04/3409/",
+   "condemn": 2,
+   "review_note": "Open the release to confirm the condemnation level.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "menin",
+   "type": "P",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "出席 Cadman Plaza 集会",
+    "en": "Attended the Cadman Plaza rally",
+    "es": "Asistió al mitin de Cadman Plaza",
+    "fr": "A assisté au rassemblement de Cadman Plaza",
+    "ko": "Cadman Plaza 집회에 참석",
+    "ja": "Cadman Plazaの集会に出席",
+    "vi": "Dự cuộc mít tinh tại Cadman Plaza"
+   },
+   "source": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "menin",
+   "type": "P",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "出席 Zhuang 召集的社区安全市民大会",
+    "en": "Attended Zhuang's community safety town hall",
+    "es": "Asistió a la asamblea de seguridad de Zhuang",
+    "fr": "A assisté à la réunion sur la sécurité organisée par Zhuang",
+    "ko": "Zhuang 의원의 지역사회 안전 타운홀 회의에 참석",
+    "ja": "Zhuang氏の地域安全タウンホール集会に出席",
+    "vi": "Dự buổi đối thoại cộng đồng về an toàn do Zhuang tổ chức"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "menin",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "再次要求在预算中增加 580 名警员",
+    "en": "Renewed her call for 580 more NYPD officers in the budget",
+    "es": "Reiteró su petición de 580 policías más en el presupuesto",
+    "fr": "A renouvelé sa demande de 580 policiers supplémentaires au budget",
+    "ko": "예산에 NYPD 경찰관 580명 증원을 다시 요구",
+    "ja": "予算でNYPD警察官580人の増員を改めて要求",
+    "vi": "Tái kêu gọi bổ sung 580 cảnh sát NYPD trong ngân sách"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "menin",
+   "type": "A",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "宣布以梁杰财之名追加亚裔社区服务经费（未公布金额）",
+    "en": "Announced added funding for AAPI community services dedicated in Liang's name (no amount given)",
+    "es": "Anunció fondos adicionales para servicios a la comunidad AAPI en nombre de Liang (sin cifra)",
+    "fr": "A annoncé des fonds supplémentaires pour les services aux communautés AAPI au nom de Liang (montant non précisé)",
+    "ko": "재키 량의 이름을 붙인 AAPI 커뮤니티 서비스 추가 예산을 발표(금액 미공개)",
+    "ja": "リャンさんの名を冠したAAPIコミュニティサービスへの追加予算を発表（金額は非公表）",
+    "vi": "Công bố khoản tài trợ bổ sung cho dịch vụ cộng đồng AAPI mang tên Liang (không nêu số tiền)"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "kind": "resource",
+   "review_note": "No new dollar amount; the $7M FY2027 AAPI figure is existing funding. Reviewer decides whether this counts.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "meng",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances",
+    "ko": "위로를 표함",
+    "ja": "同情の意を表明",
+    "vi": "Bày tỏ sự cảm thông"
+   },
+   "source": "https://x.com/RepGraceMeng/status/2129007734250975281",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "meng",
+   "type": "P",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "与 Zhuang 一起参加布鲁克林集会",
+    "en": "Joined the Brooklyn rally with Zhuang",
+    "es": "Se unió al mitin de Brooklyn con Zhuang",
+    "fr": "A rejoint le rassemblement de Brooklyn avec Zhuang",
+    "ko": "Zhuang 의원과 함께 브루클린 집회에 참여",
+    "ja": "Zhuang氏とともにブルックリンの集会に参加",
+    "vi": "Cùng Zhuang tham gia cuộc mít tinh ở Brooklyn"
+   },
+   "source": "https://x.com/RepGraceMeng/status/2129326704438980941",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "meng",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "以国会亚太裔党团主席身份在众议院发言并带领默哀",
+    "en": "Spoke on the House floor and led a moment of silence as chair of the Congressional Asian Pacific American Caucus",
+    "es": "Habló en la Cámara y guardó un minuto de silencio como presidenta del caucus asiático",
+    "fr": "A pris la parole à la Chambre et mené une minute de silence en tant que présidente du caucus asiatique",
+    "ko": "의회 아시아태평양계 미국인 코커스 의장으로서 하원 본회의에서 발언하고 묵념을 이끔",
+    "ja": "議会アジア太平洋系米国人議員連盟の議長として下院本会議で発言し、黙とうを主導",
+    "vi": "Phát biểu tại Hạ viện và dẫn đầu phút mặc niệm với tư cách chủ tịch Nhóm Nghị sĩ Người Mỹ gốc Á - Thái Bình Dương"
+   },
+   "source": "https://x.com/RepGraceMeng/status/2130481365590180344",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "meng",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "参加法拉盛的梁杰财日集会",
+    "en": "Joined the Jacky Liang Day rally in Flushing",
+    "es": "Asistió al mitin del Día de Jacky Liang en Flushing",
+    "fr": "A participé au rassemblement de la Journée Jacky Liang à Flushing",
+    "ko": "플러싱에서 열린 재키 량의 날 집회에 참여",
+    "ja": "フラッシングでのジャッキー・リャンの日の集会に参加",
+    "vi": "Tham gia cuộc mít tinh Ngày Jacky Liang tại Flushing"
+   },
+   "source": "https://x.com/RepGraceMeng/status/2131888486990901258",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "marte",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "在纽约集会上发言",
+    "en": "Spoke at the New York rally",
+    "es": "Habló en el mitin de Nueva York",
+    "fr": "A pris la parole au rassemblement de New York",
+    "ko": "뉴욕 집회에서 연설",
+    "ja": "ニューヨークの集会で演説",
+    "vi": "Phát biểu tại cuộc mít tinh ở New York"
+   },
+   "source": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
+   "quote": "We all know a Jacky in our lives.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "jeffries",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances",
+    "ko": "위로를 표함",
+    "ja": "同情の意を表明",
+    "vi": "Bày tỏ sự cảm thông"
+   },
+   "source": "https://x.com/RepJeffries/status/2129014631012114730",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "velazquez",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "参加众议院默哀",
+    "en": "Joined the House moment of silence",
+    "es": "Participó en el minuto de silencio de la Cámara",
+    "fr": "A participé à la minute de silence à la Chambre",
+    "ko": "하원 묵념에 동참",
+    "ja": "下院の黙とうに参加",
+    "vi": "Tham gia phút mặc niệm tại Hạ viện"
+   },
+   "source": "https://x.com/NydiaVelazquez/status/2130530172411498937",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "sairitupac",
+   "type": "W",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "称他本应还活着，并转发家属筹款",
+    "en": "Said he should be alive and shared the family's fundraiser",
+    "es": "Dijo que debería estar vivo y compartió la recaudación",
+    "fr": "A dit qu'il devrait être en vie et partagé la collecte",
+    "ko": "그가 살아 있어야 했다고 말하고 유족 모금을 공유",
+    "ja": "リャンさんは生きているべきだったと述べ、遺族の募金を共有",
+    "vi": "Nói ông lẽ ra vẫn còn sống và chia sẻ chiến dịch gây quỹ của gia đình"
+   },
+   "source": "https://www.worldjournal.com/wj/story/121390/9935716",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "aoc",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称对这起残忍的杀戮感到震惊，与亚裔社区站在一起",
+    "en": "Said she was horrified by the brutal killing and stands with Asian American communities",
+    "es": "Dijo estar horrorizada por el brutal asesinato y apoyar a la comunidad asiática",
+    "fr": "S'est dite horrifiée par ce meurtre brutal et solidaire des communautés asiatiques",
+    "ko": "잔혹한 살해에 경악했으며 아시아계 미국인 커뮤니티와 함께하겠다고 말함",
+    "ja": "残忍な殺害に戦慄し、アジア系米国人コミュニティと共にあると述べた",
+    "vi": "Cho biết bà bàng hoàng trước vụ giết người tàn bạo và đứng về phía các cộng đồng người Mỹ gốc Á"
+   },
+   "source": "https://x.com/RepAOC/status/2130050665267556750",
+   "quote": "I am horrified by the brutal killing of Jacky Jie Cai Liang.",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "linda-lee",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "称这是谋杀，城市必须有预防危机的手段",
+    "en": "Called it a murder and said the city must have the tools to prevent crises",
+    "es": "Lo llamó asesinato y dijo que la ciudad necesita herramientas de prevención",
+    "fr": "A parlé de meurtre et dit que la ville doit avoir les moyens de prévenir les crises",
+    "ko": "살인이라고 규정하고 시가 위기를 예방할 수단을 갖춰야 한다고 말함",
+    "ja": "殺人だとし、市は危機を防ぐ手段を持たなければならないと述べた",
+    "vi": "Gọi đây là vụ giết người và nói thành phố phải có công cụ để ngăn chặn khủng hoảng"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "quote": "It is clear in the aftermath of the murder of Jacky Liang that our city must have the tools and presence to prevent crises",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "ung",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "表达哀悼",
+    "en": "Expressed sympathy",
+    "es": "Expresó sus condolencias",
+    "fr": "A exprimé ses condoléances",
+    "ko": "위로를 표함",
+    "ja": "同情の意を表明",
+    "vi": "Bày tỏ sự cảm thông"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "quote": "Preventing another tragedy like this is not about protecting just one community",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "wong",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "称需要在街道和地铁增加警力",
+    "en": "Said more police officers are needed on the streets and in the subway",
+    "es": "Dijo que se necesitan más policías en las calles y el metro",
+    "fr": "A dit qu'il faut plus de policiers dans les rues et le métro",
+    "ko": "거리와 지하철에 더 많은 경찰관이 필요하다고 말함",
+    "ja": "街頭と地下鉄にさらに多くの警察官が必要だと述べた",
+    "vi": "Nói cần thêm cảnh sát trên đường phố và trong tàu điện ngầm"
+   },
+   "source": "https://council.nyc.gov/press/2026/12/09/3419/",
+   "quote": "The tragic death of Jacky Liang is a painful reminder that we need more police officers on our streets and in our subways",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "hanif",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "与另外 7 位亚裔市议员联署声明，对这起无端袭击感到震惊，批评未向受害人提供翻译服务",
+    "en": "Co-signed a statement with 7 other AAPI Council members, horrified by the senseless attack and criticizing the lack of translation services for him",
+    "es": "Firmó con otros 7 concejales AAPI una declaración de horror por el ataque y críticas a la falta de traducción",
+    "fr": "A cosigné avec 7 autres élus AAPI une déclaration horrifiée par l'agression et critiquant l'absence de traduction",
+    "ko": "다른 AAPI 시의원 7명과 공동 성명에 서명, 무분별한 공격에 경악했다며 그에게 통역 서비스가 제공되지 않은 점을 비판",
+    "ja": "他のAAPI市議7人と共同声明に署名し、理不尽な襲撃に戦慄したとして、リャンさんへの通訳サービスの欠如を批判",
+    "vi": "Cùng 7 nghị viên thành phố AAPI khác ký tuyên bố, bàng hoàng trước vụ tấn công vô nghĩa và chỉ trích việc thiếu dịch vụ phiên dịch cho ông"
+   },
+   "source": "https://www.aol.com/articles/nyc-council-asian-pols-disgraceful-201519000.html",
+   "quote": "horrified by the senseless attack",
+   "condemn": 2,
+   "demand": 1,
+   "review_note": "NY Post story reprinted on AOL; the original statement was not found on council.nyc.gov. Find the other 7 signers.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "clarke",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "称他的死令人痛心，提醒人们沉默的后果就是暴力",
+    "en": "Called his death a devastating reminder that violence is a consequence of silence",
+    "es": "Dijo que su muerte recuerda que la violencia es consecuencia del silencio",
+    "fr": "A dit que sa mort rappelle que la violence est la conséquence du silence",
+    "ko": "그의 죽음은 폭력이 침묵의 결과임을 일깨우는 비통한 일이라고 말함",
+    "ja": "リャンさんの死は、暴力が沈黙の結果であることを痛切に思い起こさせるものだと述べた",
+    "vi": "Gọi cái chết của ông là lời nhắc nhở đau lòng rằng bạo lực là hệ quả của sự im lặng"
+   },
+   "source": "https://x.com/RepYvetteClarke/status/2129310228638486658",
+   "quote": "a devastating reminder that violence is a consequence of silence",
+   "condemn": 2,
+   "review_note": "Quote from a search-result reprint; X blocked direct fetch.",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "clarke",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "与 Meng、Espaillat 发表国会少数族裔党团联合声明",
+    "en": "Joint Tri-Caucus statement with Meng and Espaillat",
+    "es": "Declaración conjunta del Tri-Caucus con Meng y Espaillat",
+    "fr": "Déclaration commune du Tri-Caucus avec Meng et Espaillat",
+    "ko": "멩, 에스파야트 의원과의 트라이코커스 공동 성명",
+    "ja": "メン氏、エスパイヤット氏とのトライコーカス共同声明",
+    "vi": "Tuyên bố chung của Tri-Caucus cùng Meng và Espaillat"
+   },
+   "source": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262",
+   "quote": "No one should have to fear for their safety on the subway.",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "official": "meng",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "与 Clarke、Espaillat 发表国会少数族裔党团联合声明",
+    "en": "Joint Tri-Caucus statement with Clarke and Espaillat",
+    "es": "Declaración conjunta del Tri-Caucus con Clarke y Espaillat",
+    "fr": "Déclaration commune du Tri-Caucus avec Clarke et Espaillat",
+    "ko": "클라크, 에스파야트 의원과의 트라이코커스 공동 성명",
+    "ja": "クラーク氏、エスパイヤット氏とのトライコーカス共同声明",
+    "vi": "Tuyên bố chung của Tri-Caucus cùng Clarke và Espaillat"
+   },
+   "source": "https://cbc.house.gov/news/documentsingle.aspx?DocumentID=3262",
+   "quote": "No one should have to fear for their safety on the subway.",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14"
   }
  ],
  "silence_checked": []
