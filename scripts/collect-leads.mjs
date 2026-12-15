@@ -15,7 +15,7 @@ const args = process.argv.slice(2);
 const opt = (name, dflt) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : dflt; };
 const DAYS = Number(opt("--days", 3));
 const SUMMARY = opt("--summary", null);
-const UA = "WhoStoodUp-LeadCollector/1.0 (+https://github.com/sihaiyang0215/who-stood-up)";
+const UA = "WhoStoodUp-LeadCollector/1.0 (+https://github.com/who-stood-up/who-stood-up.github.io)";
 const today = new Date().toISOString().slice(0, 10);
 
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));

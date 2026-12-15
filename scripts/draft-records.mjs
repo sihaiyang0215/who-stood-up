@@ -20,7 +20,7 @@ const MAX = Number(opt("--max", 40));
 const REPORT = opt("--report", null);
 const FAKE = opt("--fake", null);
 const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
-const UA = "Mozilla/5.0 (compatible; WhoStoodUpBot/1.0; +https://github.com/sihaiyang0215/who-stood-up)";
+const UA = "Mozilla/5.0 (compatible; WhoStoodUpBot/1.0; +https://github.com/who-stood-up/who-stood-up.github.io)";
 const LANGS = ["zh", "en", "es", "fr", "ko", "ja", "vi"];
 const today = new Date().toISOString().slice(0, 10);
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));

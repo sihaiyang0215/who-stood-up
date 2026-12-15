@@ -65,7 +65,7 @@ One-time setup:
 
 1. Create an API key in the Claude Console (https://platform.claude.com, Settings → API keys) and add credit under Billing. Use is billed per token; each run's report shows the tokens used.
 2. Settings → Secrets and variables → Actions → New repository secret: name `ANTHROPIC_API_KEY`, value the key.
-   Or: `gh secret set ANTHROPIC_API_KEY --repo sihaiyang0215/who-stood-up` (it prompts for the value).
+   Or: `gh secret set ANTHROPIC_API_KEY --repo who-stood-up/who-stood-up.github.io` (it prompts for the value).
 3. Settings → Actions → General → Workflow permissions: "Read and write permissions" (the workflow pushes to `main`, so `main` must not require pull requests).
 
 Optional: set the repository variable `CLAUDE_MODEL` to change the model (default `claude-opus-5-5`; `claude-sonnet-5-5` or `claude-haiku-5-5` cost less).

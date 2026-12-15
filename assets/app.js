@@ -89,7 +89,7 @@ function timeline(list) {
   // Only the latest entries show; earlier ones fold away so the rankings stay near the top.
   const shown = 3, early = list.slice(0, -shown), late = list.slice(-shown);
   const more = early.length ? `<details class="tearly"><summary>${esc(t("timelineEarlier").replace("{n}", early.length))}</summary><ol>${early.map(li).join("")}</ol></details>` : "";
-  return `<section class="timeline"><h3>${esc(t("timelineTitle"))}</h3>${more}<ol>${late.map(li).join("")}</ol></section>`;
+  return `<section class="timeline" id="timeline"><h3>${esc(t("timelineTitle"))}</h3>${more}<ol>${late.map(li).join("")}</ol></section>`;
 }
 
 // Videos under the summary, folded, behind a warning. YouTube embeds load only on click (privacy-enhanced
@@ -207,6 +207,29 @@ function render() {
     const src = ph.source ? link(ph.source, esc(ph.author || ph.source)) : esc(ph.author || "");
     return `<li>${esc(I18n.pick(p.name))}: ${src}${ph.license ? ` · ${esc(ph.license)}` : ""}</li>`;
   }).join("");
+
+  renderToc();
+}
+
+// Section index: fixed on the left on wide screens, a sticky strip on top on narrow ones.
+let tocObserver;
+function renderToc() {
+  const t = (k) => I18n.t(k);
+  const items = [
+    ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
+    ["notyet", t("notYetTitle")], ["balance", t("balanceTitle")], ["method", t("methodTitle")], ["photo-credits", t("creditsTitle")],
+  ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
+  const nav = document.getElementById("toc");
+  nav.setAttribute("aria-label", t("navTitle"));
+  nav.innerHTML = `<p class="toc-title">${esc(t("navTitle"))}</p><ul>${items.map(([id, label]) =>
+    `<li><a href="#${id}" data-id="${id}">${esc(label)}</a></li>`).join("")}</ul>`;
+  tocObserver?.disconnect();
+  const mark = (id) => nav.querySelectorAll("a").forEach((a) => a.classList.toggle("on", a.dataset.id === id));
+  tocObserver = new IntersectionObserver((entries) => {
+    const top = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+    if (top) mark(top.target.id);
+  }, { rootMargin: "0px 0px -70% 0px" });
+  items.forEach(([id]) => tocObserver.observe(document.getElementById(id)));
 }
 
 // People who spoke out after other serious violence and have not responded to this one. Not scored.

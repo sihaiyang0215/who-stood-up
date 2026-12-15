@@ -145,3 +145,23 @@ body.panel-open { overflow: hidden; }
 #notyet .ny-text { flex: 1; min-width: 0; }
 blockquote .qtr { display: block; margin-top: .3em; font-style: normal; color: var(--muted); font-size: .92em; }
 #notyet .qtr { color: var(--muted); }
+
+/* Section index */
+html { scroll-behavior: smooth; }
+#incident, #timeline, #ranking, #notyet, #balance, #method, #photo-credits { scroll-margin-top: 16px; }
+#toc ul { list-style: none; margin: 0; padding: 0; }
+#toc a { color: var(--muted); text-decoration: none; display: block; }
+#toc a:hover, #toc a.on { color: var(--fg); }
+.toc-title { margin: 0 0 8px; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+@media (min-width: 1440px) {
+  #toc { position: fixed; top: 96px; left: max(16px, calc((100vw - 1040px) / 2 - 200px)); width: 180px; font-size: .88rem; }
+  #toc li { margin: 2px 0; }
+  #toc a { padding: 3px 0 3px 10px; border-left: 2px solid var(--line); }
+  #toc a.on { border-left-color: var(--fg); }
+}
+@media (max-width: 1439px) {
+  #toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-top: 16px; }
+  #toc .toc-title { display: none; }
+  #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
+  #incident, #timeline, #ranking, #notyet, #balance, #method, #photo-credits { scroll-margin-top: 56px; }
+}
