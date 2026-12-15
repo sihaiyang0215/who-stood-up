@@ -256,11 +256,14 @@ function resetBoxes() {
 function renderNotYet() {
   const ny = state.inc.not_yet;
   const t = (k) => I18n.t(k);
-  const people = (ny?.people || []).filter((p) => p.category === state.cat);
+  // Most X followers first; people with no X account last, by name.
+  const people = (ny?.people || []).filter((p) => p.category === state.cat)
+    .sort((a, b) => (b.x?.followers ?? -1) - (a.x?.followers ?? -1) || I18n.pick(a.name).localeCompare(I18n.pick(b.name)));
   const sec = document.getElementById("notyet");
   sec.hidden = people.length === 0;
   if (!people.length) return;
   document.getElementById("notYetIntro").textContent = t("notYetIntro").replace("{date}", ny.checked);
+  document.getElementById("notYetOrder").textContent = t("notYetOrder").replace("{date}", ny.followers_checked || ny.checked);
   sec.querySelector("ul").innerHTML = people.map((p) => `
     <li>${avatar(p)}<div class="ny-text">
       <span class="name">${esc(I18n.pick(p.name))}</span>${p.party ? " " + partyTag(p.party) : ""}

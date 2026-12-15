@@ -5783,6 +5783,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
      "author": "Official White House Photo by Pete Souza",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "BarackObama",
+     "followers": 110000000
     }
    },
    {
@@ -5826,6 +5830,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Michelle_Obama_2013_official_portrait.jpg",
      "author": "Official White House Photo by Chuck Kennedy",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "MichelleObama",
+     "followers": 20597000
     }
    },
    {
@@ -5870,6 +5878,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
      "author": "Adam Schultz",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "JoeBiden",
+     "followers": 37682000
     }
    },
    {
@@ -5913,6 +5925,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Kamala_Harris_Vice_Presidential_Portrait.jpg",
      "author": "Lawrence Jackson",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "KamalaHarris",
+     "followers": 20903000
     }
    },
    {
@@ -6001,6 +6017,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg",
      "author": "Bob McNeely, The White House",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "BillClinton",
+     "followers": 12322000
     }
    },
    {
@@ -6044,6 +6064,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Hillary_Clinton_official_Secretary_of_State_portrait_crop.jpg",
      "author": "United States Department of State",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "HillaryClinton",
+     "followers": 29200000
     }
    },
    {
@@ -6080,6 +6104,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Chuck_Grassley_official_photo_2017.jpg",
      "author": "United States Congress",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "ChuckGrassley",
+     "followers": 996000
     }
    },
    {
@@ -6117,6 +6145,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Ilhan_Omar,_official_portrait,_116th_Congress_(cropped)_A.jpg",
      "author": "Kristie Boyd; U.S. House Office of Photography",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "IlhanMN",
+     "followers": 2818000
     }
    },
    {
@@ -6153,6 +6185,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_(49375200863)_(cropped).jpg",
      "author": "Gage Skidmore",
      "license": "CC BY-SA 2.0"
+    },
+    "x": {
+     "handle": "SenWarren",
+     "followers": 6747000
     }
    },
    {
@@ -6189,6 +6225,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Nancy_Pelosi_official_portrait.jpg",
      "author": "United States Congress",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "SpeakerPelosi",
+     "followers": 8161000
     }
    },
    {
@@ -6225,6 +6265,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders.jpg",
      "author": "United States Congress",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "BernieSanders",
+     "followers": 14975000
     }
    },
    {
@@ -6261,6 +6305,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Cory_Booker,_official_portrait_(119th_Congress)_(cropped).jpg",
      "author": "U.S. Senate",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "CoryBooker",
+     "followers": 4334000
     }
    },
    {
@@ -6297,6 +6345,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Rashida_Tlaib_portrait_(118th_Congress).jpg",
      "author": "U.S. House of Representatives",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "RashidaTlaib",
+     "followers": 1403000
     }
    },
    {
@@ -6333,6 +6385,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Congresswoman_Waters_official_photo_(cropped).jpg",
      "author": "House of Representatives photographic studio",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "RepMaxineWaters",
+     "followers": 1424000
     }
    },
    {
@@ -6376,6 +6432,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Mitt_Romney_official_US_Senate_portrait_(cropped).jpg",
      "author": "United States Congress",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "MittRomney",
+     "followers": 2095000
     }
    },
    {
@@ -6412,6 +6472,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Tim_Scott_official_portrait.jpg",
      "author": "United States Senate",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "SenatorTimScott",
+     "followers": 831000
     }
    },
    {
@@ -6455,6 +6519,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Bill_de_Blasio_by_Gage_Skidmore.jpg",
      "author": "Gage Skidmore",
      "license": "CC BY-SA 3.0"
+    },
+    "x": {
+     "handle": "BilldeBlasio",
+     "followers": 196000
     }
    },
    {
@@ -6498,6 +6566,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Governor_Andrew_Cuomo_in_2021_(cropped).jpg",
      "author": "New York National Guard",
      "license": "CC BY 2.0"
+    },
+    "x": {
+     "handle": "andrewcuomo",
+     "followers": 113000
     }
    },
    {
@@ -6541,6 +6613,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Mayor_Karen_Bass_official_portrait.jpg",
      "author": "City of Los Angeles",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "KarenBassLA",
+     "followers": 63000
     }
    },
    {
@@ -6584,6 +6660,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Governor_Tim_Walz_at_Bemidji_Steel.jpg",
      "author": "Office of Governor Tim Walz & Lt. Governor Peggy Flanagan",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "Tim_Walz",
+     "followers": 1123000
     }
    },
    {
@@ -6627,6 +6707,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Keith_Ellison_official_portrait.jpg",
      "author": "Congress of the United States",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "keithellison",
+     "followers": 289000
     }
    },
    {
@@ -6663,6 +6747,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Jim_Clyburn_official_portrait_116th_Congress_(cropped).jpg",
      "author": "Donald Baker",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "RepJamesClyburn",
+     "followers": 169000
     }
    },
    {
@@ -6706,6 +6794,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Gretchen_Whitmer_(2021)_(cropped).jpg",
      "author": "City of Detroit",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "GovWhitmer",
+     "followers": 509000
     }
    },
    {
@@ -6749,6 +6841,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Governor_JB_Pritzker_official_portrait_2019_(crop).jpg",
      "author": "Courtesy Photo‎United States Department of Defense",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "GovPritzker",
+     "followers": 374000
     }
    },
    {
@@ -6785,6 +6881,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Chris_Murphy_official_portrait.jpg",
      "author": "United States Senate",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "ChrisMurphyCT",
+     "followers": 1119000
     }
    },
    {
@@ -6828,6 +6928,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Mike_Pence_official_Vice_Presidential_portrait_(3x4_cropped).jpg",
      "author": "D. Myles Cullen",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "Mike_Pence",
+     "followers": 5752000
     }
    },
    {
@@ -6864,6 +6968,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Lisa_Murkowski_official_photo.jpg",
      "author": "United States Senate Photo Office",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "lisamurkowski",
+     "followers": 336000
     }
    },
    {
@@ -6898,6 +7006,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
      "author": "Erik Drost",
      "license": "CC BY 2.0"
+    },
+    "x": {
+     "handle": "KingJames",
+     "followers": 55235000
     }
    },
    {
@@ -6932,6 +7044,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Colin_Kaepernick_August_2025_(cropped).jpg",
      "author": "MDGovpics",
      "license": "CC BY 4.0"
+    },
+    "x": {
+     "handle": "Kaepernick7",
+     "followers": 1952000
     }
    },
    {
@@ -6966,6 +7082,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
      "author": "Raph_PH",
      "license": "CC BY 2.0"
+    },
+    "x": {
+     "handle": "Beyonce",
+     "followers": 15217000
     }
    },
    {
@@ -7000,6 +7120,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
      "author": "iHeartRadioCA",
      "license": "CC BY 3.0"
+    },
+    "x": {
+     "handle": "taylorswift13",
+     "followers": 83887000
     }
    },
    {
@@ -7068,6 +7192,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Cardi_B_at_2026_Essence_Festival_of_Culture_02_(cropped)_(cropped).jpg",
      "author": "Runawaymo",
      "license": "CC BY-SA 4.0"
+    },
+    "x": {
+     "handle": "iamcardib",
+     "followers": 37486000
     }
    },
    {
@@ -7144,6 +7272,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_2016.jpg",
      "author": "US Embassy  South Africa",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "Oprah",
+     "followers": 34991000
     }
    },
    {
@@ -7212,6 +7344,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:2021_Rihanna_meeting_U.S._Ambassador_01.jpg",
      "author": "U.S. Embassy Bridgetown",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "rihanna",
+     "followers": 98658000
     }
    },
    {
@@ -7246,6 +7382,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_the_White_House_in_2023_(3).jpg",
      "author": "The White House",
      "license": "Public domain"
+    },
+    "x": {
+     "handle": "ladygaga",
+     "followers": 75430000
     }
    },
    {
@@ -7288,6 +7428,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_2018_5.png",
      "author": "Ashley Graham",
      "license": "CC BY 3.0"
+    },
+    "x": {
+     "handle": "KimKardashian",
+     "followers": 70782000
     }
    },
    {
@@ -7322,6 +7466,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Tim_Cook_(2017,_cropped).jpg",
      "author": "Austin Community College",
      "license": "CC BY 2.0"
+    },
+    "x": {
+     "handle": "tim_cook",
+     "followers": 20416000
     }
    },
    {
@@ -7356,6 +7504,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2016.jpg",
      "author": "U.S. Department of Defense photo by Senior Master Sgt. Adrian Cadiz",
      "license": "CC BY 2.0"
+    },
+    "x": {
+     "handle": "JeffBezos",
+     "followers": 10280000
     }
    },
    {
@@ -7390,6 +7542,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg",
      "author": "Anthony Quintano from Westminster, United States",
      "license": "CC BY 2.0"
+    },
+    "x": {
+     "handle": "finkd",
+     "followers": 2543000
     }
    },
    {
@@ -7432,6 +7588,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Ellen_DeGeneres-2009.jpg",
      "author": "Tulane Public Relations",
      "license": "CC BY 2.0"
+    },
+    "x": {
+     "handle": "TheEllenShow",
+     "followers": 62044000
     }
    },
    {
@@ -7466,6 +7626,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:John_Legend_2019_by_Glenn_Francis_(cropped)_(2).jpg",
      "author": "Toglenn",
      "license": "CC BY-SA 4.0"
+    },
+    "x": {
+     "handle": "johnlegend",
+     "followers": 11753000
     }
    },
    {
@@ -7500,6 +7664,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
      "author": "Cyrus Saatsaz",
      "license": "CC BY-SA 4.0"
+    },
+    "x": {
+     "handle": "StephenCurry30",
+     "followers": 24638000
     }
    },
    {
@@ -7534,8 +7702,14 @@
      "source": "https://commons.wikimedia.org/wiki/File:Billie_Eilish_2019_by_Glenn_Francis.jpg",
      "author": "Toglenn",
      "license": "CC BY-SA 4.0"
+    },
+    "x": {
+     "handle": "billieeilish",
+     "followers": 11418000
     }
    }
-  ]
+  ],
+  "followers_checked": "2026-12-15",
+  "x_checked": "2026-12-15"
  }
 }
