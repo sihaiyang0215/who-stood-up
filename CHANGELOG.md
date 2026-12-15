@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.11 (2026-12-15)
+
+- New "Not yet heard from" list (§1): people who spoke out after earlier major attacks on Asian Americans and have not responded to this case. Not scored.
+- Roles tied to a district are written out with the state and district number.
+
 ## v0.10 (2026-12-15)
 
 - Public figures get their own rules (§2.8): words ×2 (max 40), +2 per further day with a statement (max +10), action cap 35. Replies and quote-posts count, graded with the post they answer.

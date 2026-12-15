@@ -112,3 +112,10 @@ footer { color: var(--muted); font-size: .85rem; padding: 48px 20px; border-top:
 .small { font-size: .8rem; }
 .row:focus-visible { outline: 1px solid var(--fg); outline-offset: -1px; }
 body.panel-open { overflow: hidden; }
+
+/* Not yet heard from: plain list under the ranking, not scored. */
+#notyet { margin-top: 2rem; }
+#notyet ul { list-style: none; padding: 0; }
+#notyet li { padding: .6rem 0; border-bottom: 1px solid var(--line, #333); }
+#notyet .name { font-weight: 600; }
+#notyet .said { font-size: .85rem; color: var(--muted); }

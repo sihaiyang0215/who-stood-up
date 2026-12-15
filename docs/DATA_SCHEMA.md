@@ -37,6 +37,7 @@ Missing languages fall back to `en`, then to the first value.
 | `id` | string | Unique within the incident. |
 | `name` | text | |
 | `role` | string | A key from `ROLES` in `assets/i18n.js` (e.g. `mayor`, `us_rep`, `athlete`), or free text. |
+| `district` | string | For district roles: `NY-11` (state and district; for `us_rep`, `state_senator`, `state_assembly`), `NYC-43` (city council), `NY` (`us_senator`), `BK` (`borough_president`). Place codes are in `PLACES` in `assets/i18n.js`. The page writes the role out with the place. |
 | `tier` | `A` \| `B` \| `C` \| `P` | `A`/`B`/`C` are politicians, `P` is a public figure. See METHODOLOGY §1. |
 | `party` | string | Politicians only: `D`, `R`, `I`, or another code. Display only; never used in scoring. |
 | `district_source` | url | Tier A/B: proof that the person's jurisdiction covers the site or the victim's home. |
@@ -77,3 +78,7 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 | `mentions` | Ids of listed people named in the title or snippet. |
 | `status` | `new`, `done` (became a record), `skip`, or `manual` (Google News redirect; open by hand). |
 | `note` | Why it was skipped, or which record it became. |
+
+## Not yet heard from
+
+`not_yet` on the incident: `{ checked, people: [...] }`. `checked` is the date of the last search. Each person has `id`, `name`, `role`, `district` (optional), `category` (`politician` or `public`), `party` (politicians), `prior: { date, event, source }` (the earlier public statement on an attack on Asian Americans), and optionally `silence_reported` (a mainstream report of their silence on this case). Not scored. See METHODOLOGY §1.

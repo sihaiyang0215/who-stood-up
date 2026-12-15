@@ -131,7 +131,7 @@ function render() {
       <tr data-id="${esc(o.id)}" tabindex="0" class="row ${state.sel === o.id ? "open" : ""}">
         <td class="rank">${s.checked ? i + 1 : ""}</td>
         <td class="who">${avatar(o)}<span class="who-text"><span class="name">${esc(I18n.pick(o.name))}</span>${party}${statementLine(o)}</span></td>
-        <td>${esc(I18n.role(o.role))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
+        <td>${esc(I18n.role(o.role, o.district))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
         <td class="num">${fmt(s.Wx + s.S)}</td><td class="num">${fmt(s.Px)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
         <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
@@ -139,6 +139,7 @@ function render() {
   }).join("");
 
   renderPanel();
+  renderNotYet();
 
   // Symmetry check: politicians only (public figures have no party affiliation to compare).
   const bal = document.getElementById("balance");
@@ -161,6 +162,24 @@ function render() {
     const src = ph.source ? link(ph.source, esc(ph.author || ph.source)) : esc(ph.author || "");
     return `<li>${esc(I18n.pick(p.name))}: ${src}${ph.license ? ` · ${esc(ph.license)}` : ""}</li>`;
   }).join("");
+}
+
+// People who spoke out after earlier anti-Asian attacks and have not responded to this one. Not scored.
+function renderNotYet() {
+  const ny = state.inc.not_yet;
+  const t = (k) => I18n.t(k);
+  const people = (ny?.people || []).filter((p) => p.category === state.cat);
+  const sec = document.getElementById("notyet");
+  sec.hidden = people.length === 0;
+  if (!people.length) return;
+  document.getElementById("notYetIntro").textContent = t("notYetIntro").replace("{date}", ny.checked);
+  sec.querySelector("ul").innerHTML = people.map((p) => `
+    <li>
+      <span class="name">${esc(I18n.pick(p.name))}</span>${state.party && p.party ? " " + partyTag(p.party) : ""}
+      <span class="muted"> · ${esc(I18n.role(p.role, p.district))}</span><br>
+      <span class="said">${esc(t("priorSaid"))}${esc(p.prior.date)} · ${link(p.prior.source, esc(I18n.pick(p.prior.event)))}</span>
+      ${p.silence_reported ? `<br><span class="said">${link(p.silence_reported, esc(t("silenceReported")))}</span>` : ""}
+    </li>`).join("");
 }
 
 // Side panel: everything recorded about one person, quotes first, every item linked to its source.
@@ -200,7 +219,7 @@ function renderPanel() {
       ${avatar(o, "lg")}
       <div>
         <h2>${esc(I18n.pick(o.name))}</h2>
-        <p class="muted">${esc(I18n.role(o.role))}${party}</p>
+        <p class="muted">${esc(I18n.role(o.role, o.district))}${party}</p>
         <span class="tag ${Score.category(o)}">${esc(t("tier")[o.tier])}</span>
       </div>
     </div>

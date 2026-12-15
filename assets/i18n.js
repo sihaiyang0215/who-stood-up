@@ -17,6 +17,7 @@ const UI = {
     balanceDesc: "按党派分组的政治人物平均分，供任何人检查评分是否系统性偏向一方。",
     status: { unverified: "待复核", claim: "本人声称，不计分", excluded: "不计分" },
     avg: "平均", records: "记录与来源", noRecords: "暂无已核实记录", source: "来源",
+    notYetTitle: "尚未表态", notYetIntro: "以下人物曾就针对亚裔的重大暴力事件公开表态（如 2021 年亚特兰大枪击案），两党都列。截至 {date}，我们没有找到他们对本案的公开表态。本名单不计分；找到表态后会移入上面的排名。", priorSaid: "此前表态：", silenceReported: "媒体报道其沉默 →",
     methodTitle: "怎么评分",
     method: [
       "<b>名单</b>：市长、警察局长、州长、事发地检察官负直接责任；事发地 400 米内及受害人住址所在选区的市、州、联邦各级民选代表负属地责任，市议会议长、州众议会议长和州参议会多数党领袖也负属地责任，不论党派。总统等其他官员和公众人物公开回应后才收录，不因沉默扣分。",
@@ -50,6 +51,7 @@ const UI = {
     balanceDesc: "Average politician score by party, so anyone can check whether scoring leans toward one side.",
     status: { unverified: "pending review", claim: "self-reported claim, not scored", excluded: "not scored" },
     avg: "avg", records: "Records and sources", noRecords: "No verified records yet", source: "Source",
+    notYetTitle: "Not yet heard from", notYetIntro: "These people spoke out publicly after earlier major attacks on Asian Americans (such as the 2021 Atlanta shootings), from both parties. As of {date} we have found no public response from them to this case. This list is not scored; anyone who responds moves to the ranking above.", priorSaid: "Earlier: ", silenceReported: "Media reported their silence →",
     methodTitle: "How scoring works",
     method: [
       "<b>Who is listed</b>: the mayor, police commissioner, governor and local DA have direct authority. Every elected representative, city, state or federal, whose district is within 400 m of the attack or includes the victim's home is responsible, as are the City Council Speaker, Assembly Speaker and Senate Majority Leader, whatever their party. Others, including the President, and public figures are listed once they respond, and are never penalized for silence.",
@@ -83,6 +85,7 @@ const UI = {
     balanceDesc: "Puntuación media de los políticos por partido, para que cualquiera compruebe si la puntuación favorece a un lado.",
     status: { unverified: "pendiente de revisión", claim: "declaración propia, no puntúa", excluded: "no puntúa" },
     avg: "media", records: "Registros y fuentes", noRecords: "Aún no hay registros verificados", source: "Fuente",
+    notYetTitle: "Aún sin respuesta", notYetIntro: "Estas personas se pronunciaron públicamente tras ataques graves anteriores contra asiático-estadounidenses (como los tiroteos de Atlanta de 2021), de ambos partidos. Al {date} no hemos encontrado ninguna respuesta pública suya a este caso. Esta lista no puntúa; quien responda pasa a la clasificación de arriba.", priorSaid: "Antes: ", silenceReported: "Los medios informaron de su silencio →",
     methodTitle: "Cómo se puntúa",
     method: [
       "<b>Quién aparece</b>: el alcalde, el comisionado de policía, la gobernadora y el fiscal local tienen autoridad directa. Todo representante electo, municipal, estatal o federal, cuyo distrito esté a menos de 400 m del ataque o incluya el domicilio de la víctima es responsable, al igual que la presidencia del Concejo Municipal, la de la Asamblea y el liderazgo de la mayoría del Senado estatal, sea cual sea su partido. Los demás, incluido el presidente, y las figuras públicas aparecen cuando responden y nunca se penalizan por guardar silencio.",
@@ -116,6 +119,7 @@ const UI = {
     balanceDesc: "Score moyen des responsables politiques par parti, pour que chacun puisse vérifier si la notation penche d'un côté.",
     status: { unverified: "en attente de vérification", claim: "déclaration de l'intéressé, non notée", excluded: "non comptabilisé" },
     avg: "moy.", records: "Faits et sources", noRecords: "Aucun fait vérifié pour l'instant", source: "Source",
+    notYetTitle: "Pas encore de réaction", notYetIntro: "Ces personnes se sont exprimées publiquement après de graves agressions antérieures contre des Américains d'origine asiatique (comme les fusillades d'Atlanta en 2021), des deux partis. Au {date}, nous n'avons trouvé aucune réaction publique de leur part à cette affaire. Cette liste n'est pas notée ; toute personne qui réagit passe dans le classement ci-dessus.", priorSaid: "Auparavant : ", silenceReported: "Les médias ont relevé leur silence →",
     methodTitle: "Comment la note est calculée",
     method: [
       "<b>Qui figure</b> : le maire, le chef de la police, la gouverneure et le procureur local ont une autorité directe. Tout élu, municipal, d'État ou fédéral, dont la circonscription se trouve à moins de 400 m de l'agression ou comprend le domicile de la victime est responsable, de même que la présidence du conseil municipal, celle de l'Assemblée et la direction de la majorité au Sénat de l'État, quel que soit son parti. Les autres, y compris le président, et les personnalités publiques figurent dès qu'ils réagissent et ne sont jamais pénalisés pour leur silence.",
@@ -149,6 +153,7 @@ const UI = {
     balanceDesc: "정당별 정치인 평균 점수. 누구나 점수가 한쪽으로 치우쳤는지 확인할 수 있습니다.",
     status: { unverified: "검토 대기", claim: "본인 주장, 점수 미반영", excluded: "점수 미반영" },
     avg: "평균", records: "기록과 출처", noRecords: "아직 검증된 기록이 없습니다", source: "출처",
+    notYetTitle: "아직 반응 없음", notYetIntro: "아래 인물들은 과거 아시아계를 겨냥한 중대 폭력 사건(2021년 애틀랜타 총격 등) 때 공개적으로 목소리를 냈습니다. 양당 모두 포함합니다. {date} 기준으로 이번 사건에 대한 공개 반응을 찾지 못했습니다. 이 명단은 점수를 매기지 않으며, 반응하면 위 순위로 옮깁니다.", priorSaid: "이전 발언: ", silenceReported: "언론이 침묵을 보도 →",
     methodTitle: "점수 산정 방식",
     method: [
       "<b>명단</b>: 시장, 경찰청장, 주지사, 관할 지방검사는 직접 책임이 있습니다. 공격 장소에서 400m 이내이거나 피해자 거주지를 포함하는 선거구의 시·주·연방 선출직과 시의회 의장, 주 하원의장, 주 상원 다수당 대표는 정당과 관계없이 모두 책임이 있습니다. 대통령을 포함한 그 밖의 인물과 공인은 공개적으로 반응한 경우에만 포함되며, 침묵으로 감점되지 않습니다.",
@@ -182,6 +187,7 @@ const UI = {
     balanceDesc: "政党別の政治家の平均スコア。採点が一方に偏っていないか誰でも確認できます。",
     status: { unverified: "確認待ち", claim: "本人の主張・採点対象外", excluded: "採点対象外" },
     avg: "平均", records: "記録と出典", noRecords: "確認済みの記録はまだありません", source: "出典",
+    notYetTitle: "まだ反応なし", notYetIntro: "以下の人物は、過去のアジア系への重大な暴力事件（2021年のアトランタ銃撃事件など）の際に公に声を上げました。両党とも掲載しています。{date}時点で、本件への公の反応は見つかっていません。この一覧は採点しません。反応があれば上のランキングに移します。", priorSaid: "過去の発言：", silenceReported: "メディアが沈黙を報道 →",
     methodTitle: "採点の仕組み",
     method: [
       "<b>掲載対象</b>：市長、警察本部長、州知事、管轄の地方検事は直接の責任を負います。現場から400m以内、または被害者の住所を含む選挙区の市・州・連邦の議員と、市議会議長・州下院議長・州上院多数党院内総務は、政党を問わず全員が責任を負います。大統領を含むその他の人物と著名人は、公に反応した場合のみ掲載し、沈黙による減点はありません。",
@@ -215,6 +221,7 @@ const UI = {
     balanceDesc: "Điểm trung bình của chính trị gia theo đảng, để bất kỳ ai cũng có thể kiểm tra việc chấm điểm có nghiêng về một phía hay không.",
     status: { unverified: "chờ duyệt", claim: "tự nhận, không tính điểm", excluded: "không tính điểm" },
     avg: "TB", records: "Hồ sơ và nguồn", noRecords: "Chưa có hồ sơ đã xác minh", source: "Nguồn",
+    notYetTitle: "Chưa lên tiếng", notYetIntro: "Những người dưới đây từng lên tiếng công khai sau các vụ tấn công nghiêm trọng trước đây nhắm vào người Mỹ gốc Á (như vụ xả súng ở Atlanta năm 2021), thuộc cả hai đảng. Tính đến {date}, chúng tôi chưa thấy phản hồi công khai nào của họ về vụ này. Danh sách này không chấm điểm; ai lên tiếng sẽ được chuyển lên bảng xếp hạng ở trên.", priorSaid: "Trước đây: ", silenceReported: "Truyền thông đưa tin về sự im lặng →",
     methodTitle: "Cách chấm điểm",
     method: [
       "<b>Ai được liệt kê</b>: thị trưởng, ủy viên cảnh sát, thống đốc và công tố viên địa phương có thẩm quyền trực tiếp. Mọi đại biểu dân cử cấp thành phố, tiểu bang hay liên bang có khu vực bầu cử nằm trong phạm vi 400 m quanh nơi xảy ra vụ tấn công hoặc bao gồm nơi ở của nạn nhân, cùng Chủ tịch Hội đồng Thành phố, Chủ tịch Hạ viện và Lãnh đạo phe đa số Thượng viện tiểu bang, đều có trách nhiệm, bất kể đảng phái. Những người khác, kể cả Tổng thống, và người nổi tiếng chỉ được liệt kê khi họ lên tiếng công khai, và không bao giờ bị trừ điểm vì im lặng.",
@@ -261,6 +268,24 @@ const ROLES = {
   community_leader:    { zh: "社区领袖", en: "Community leader", es: "Líder comunitario", fr: "Responsable associatif", ko: "지역사회 지도자", ja: "コミュニティリーダー", vi: "Lãnh đạo cộng đồng" },
 };
 
+// Roles tied to a district or state, written out with the place, e.g. "NY-11" → "U.S. Representative, New York District 11".
+const PLACES = {
+  NY:  { zh: "纽约州", en: "New York", es: "Nueva York", fr: "New York", ko: "뉴욕주", ja: "ニューヨーク州", vi: "New York" },
+  NJ:  { zh: "新泽西州", en: "New Jersey", es: "Nueva Jersey", fr: "New Jersey", ko: "뉴저지주", ja: "ニュージャージー州", vi: "New Jersey" },
+  CA:  { zh: "加州", en: "California", es: "California", fr: "Californie", ko: "캘리포니아주", ja: "カリフォルニア州", vi: "California" },
+  IA:  { zh: "艾奥瓦州", en: "Iowa", es: "Iowa", fr: "Iowa", ko: "아이오와주", ja: "アイオワ州", vi: "Iowa" },
+  NYC: { zh: "纽约市", en: "NYC", es: "Nueva York", fr: "New York", ko: "뉴욕시", ja: "ニューヨーク市", vi: "Thành phố New York" },
+  BK:  { zh: "布鲁克林", en: "Brooklyn", es: "Brooklyn", fr: "Brooklyn", ko: "브루클린", ja: "ブルックリン", vi: "Brooklyn" },
+};
+const DISTRICT_ROLES = {
+  us_rep:            { zh: "{s}第 {n} 选区联邦众议员", en: "U.S. Representative, {s} District {n}", es: "Representante federal, distrito {n} de {s}", fr: "Représentant fédéral, circonscription {n} de {s}", ko: "{s} 제{n}선거구 연방 하원의원", ja: "{s}第{n}選挙区 連邦下院議員", vi: "Dân biểu liên bang, khu {n} {s}" },
+  us_senator:        { zh: "{s}联邦参议员", en: "U.S. Senator from {s}", es: "Senador federal por {s}", fr: "Sénateur fédéral de {s}", ko: "{s} 연방 상원의원", ja: "{s}選出 連邦上院議員", vi: "Thượng nghị sĩ liên bang bang {s}" },
+  state_senator:     { zh: "{s}参议会第 {n} 选区参议员", en: "{s} State Senator, District {n}", es: "Senador estatal de {s}, distrito {n}", fr: "Sénateur de l'État de {s}, circonscription {n}", ko: "{s} 상원 제{n}선거구 의원", ja: "{s}上院 第{n}選挙区議員", vi: "Thượng nghị sĩ bang {s}, khu {n}" },
+  state_assembly:    { zh: "{s}众议会第 {n} 选区议员", en: "{s} Assembly Member, District {n}", es: "Asambleísta de {s}, distrito {n}", fr: "Député de l'État de {s}, circonscription {n}", ko: "{s} 하원 제{n}선거구 의원", ja: "{s}下院 第{n}選挙区議員", vi: "Dân biểu bang {s}, khu {n}" },
+  council_member:    { zh: "{s}议会第 {n} 选区议员", en: "{s} Council Member, District {n}", es: "Concejal de {s}, distrito {n}", fr: "Conseiller municipal de {s}, circonscription {n}", ko: "{s}의회 제{n}선거구 의원", ja: "{s}議会 第{n}選挙区議員", vi: "Nghị viên {s}, khu {n}" },
+  borough_president: { zh: "{s}区长", en: "{s} Borough President", es: "Presidente del distrito de {s}", fr: "Président de l'arrondissement de {s}", ko: "{s} 구청장", ja: "{s}区長", vi: "Chủ tịch quận {s}" },
+};
+
 const I18n = {
   lang: "en",
   init() {
@@ -278,5 +303,12 @@ const I18n = {
     if (typeof v === "string") return v;
     return v[this.lang] ?? v.en ?? Object.values(v)[0] ?? "";
   },
-  role(key) { return ROLES[key] ? this.pick(ROLES[key]) : this.pick(key); },
+  role(key, district) {
+    const tpl = district && typeof key === "string" && DISTRICT_ROLES[key];
+    if (tpl) {
+      const [p, n] = String(district).split("-");
+      if (PLACES[p]) return this.pick(tpl).replace("{s}", this.pick(PLACES[p])).replace("{n}", n ?? "");
+    }
+    return ROLES[key] ? this.pick(ROLES[key]) : this.pick(key);
+  },
 };
