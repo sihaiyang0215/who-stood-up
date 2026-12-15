@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.9 (2026-12-15)
+
+- Tier B now includes the leaders of the city and state legislatures (City Council Speaker, Assembly Speaker, Senate Majority Leader). Menin moves from C to B; Heastie and Mayer are added.
+
 ## v0.8 (2026-12-15)
 
 - Showing up is weighted by responsibility: ×0.5 for tiers A and B (part of the job), ×1.5 for tier C (not expected), ×1.0 for public figures. Words keep the §2.5 multiplier. Not showing up is not penalized by itself.

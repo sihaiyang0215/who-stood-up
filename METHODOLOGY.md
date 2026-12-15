@@ -1,4 +1,4 @@
-# Methodology (v0.8)
+# Methodology (v0.9)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -14,7 +14,7 @@ The implementation is [`assets/score.js`](assets/score.js). If this document and
 | Tier | Rule | Silence penalty |
 |---|---|---|
 | **A**, direct authority | Officials with direct executive or prosecutorial power over the case: the mayor (and the police commissioner, who reports to the mayor), the governor (who controls the transit authority), and the DA for the attack location. | yes |
-| **B**, responsible representative | Every elected representative, at every level, whose constituency includes **the attack site** or **the victim's home**: council member, state assembly member, state senator, U.S. representative, borough president, the citywide Public Advocate and Comptroller, and both U.S. senators. City and state legislators write the laws and budgets that govern transit policing and juvenile justice, so they are responsible, not bystanders. | yes |
+| **B**, responsible representative | Every elected representative, at every level, whose constituency includes **the attack site** or **the victim's home**: council member, state assembly member, state senator, U.S. representative, borough president, the citywide Public Advocate and Comptroller, and both U.S. senators. Also the leaders of the city and state legislatures (City Council Speaker, Assembly Speaker, Senate Majority Leader), who control which bills and budgets move. City and state legislators write the laws and budgets that govern transit policing and juvenile justice, so they are responsible, not bystanders. | yes |
 | **C**, voluntary | Any other politician who responded publicly, including federal officials (the President, the U.S. Attorney General) and the state attorney general, who have no jurisdiction over a local homicide unless a federal or state case is opened. | no |
 
 **Attack site.** Stations and streets often sit on district lines. The site counts as everything within **400 m (a quarter mile) of the station entrances or the attack location**, so every district that touches that area is included.
