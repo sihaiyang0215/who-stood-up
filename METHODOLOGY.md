@@ -123,7 +123,7 @@ Action takes time, so it gets a longer window: 1.0 up to day 30, 0.7 after.
 | C | 1.0 | 0 |
 | P | 1.0 | 0 |
 
-Action is **never discounted**. An official with direct authority who only talks can reach at most 17.5 points.
+Action is **never discounted**. An official with direct authority who only talks and shows up can reach at most 13.75 points (words 10, showing up 3.75).
 To pass, they have to use their power. A legislator with no executive power can still score high with words, showing up, and formal steps.
 
 The silence penalty is applied only after a reviewer confirms that the search came up empty (`silence_checked`).
