@@ -34,3 +34,7 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 - Free Gemini quotas are per day. When they run out, the remaining leads stay `new` for the next run.
 - The model can misread who said what. That is why quotes are checked word for word and bad records can be fixed or deleted with a normal commit.
 - Silence is never inferred. It is recorded only by a person through `silence_checked`.
+
+## Social media
+
+X and Truth Social cannot be read by the collector: X search needs a signed-in account or the paid API, and Truth Social blocks scripts. The collector finds social posts only when news reports quote them, helped by search terms such as `"Jacky Liang" posted` and `"Jacky Liang" "Truth Social"`. Posts nobody reported have to be added by hand. A single X post can be checked by script through `https://api.fxtwitter.com/status/<id>`.

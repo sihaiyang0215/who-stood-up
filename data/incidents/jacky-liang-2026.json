@@ -1178,6 +1178,24 @@
     "author": "Brian Thorpe",
     "license": "Public domain"
    }
+  },
+  {
+   "id": "ejae",
+   "name": "EJAE",
+   "role": "musician",
+   "tier": "P"
+  },
+  {
+   "id": "laufey",
+   "name": "Laufey",
+   "role": "musician",
+   "tier": "P"
+  },
+  {
+   "id": "ningning",
+   "name": "Ningning",
+   "role": "musician",
+   "tier": "P"
   }
  ],
  "records": [
@@ -3683,6 +3701,72 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-15"
+  },
+  {
+   "official": "ejae",
+   "date": "2026-12-09",
+   "condemn": 1,
+   "demand": 1,
+   "source": "https://www.yahoo.com/news/us/articles/ejae-laufey-jackson-wang-more-205502594.html",
+   "quote": "I am heartbroken, angry, and deeply disturbed by what happened to Jacky Liang. ... I hope we never become desensitized to these tragedies, and that our collective grief translates into real, lasting change.",
+   "summary": {
+    "zh": "在 Instagram 发长文，称对梁杰财的遭遇心碎、愤怒，希望集体的悲痛能带来真正持久的改变",
+    "en": "Posted on Instagram that she was heartbroken and angry over what happened to Liang, and hoped grief would bring real, lasting change",
+    "es": "Publicó en Instagram que estaba desconsolada y enojada por lo ocurrido a Liang y que esperaba un cambio real y duradero",
+    "fr": "A écrit sur Instagram être bouleversée et en colère face à ce qui est arrivé à Liang, espérant un changement réel et durable",
+    "ko": "인스타그램에 량의 일에 비통하고 분노한다며 진정하고 지속적인 변화로 이어지길 바란다고 게시",
+    "ja": "インスタグラムで、リャンさんに起きたことに心を痛め怒っており、本当の変化につながることを願うと投稿",
+    "vi": "Đăng trên Instagram rằng cô đau lòng, tức giận trước chuyện xảy ra với Liang và mong có thay đổi thực sự, lâu dài"
+   },
+   "review_note": "Names no violence (\"what happened\", \"tragedies\"): C1. \"Real, lasting change\" is a general demand: Dm1. Sharing the fundraiser link is not an action (METHODOLOGY 2.3).",
+   "type": "W",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "official": "laufey",
+   "date": "2026-12-09",
+   "condemn": 1,
+   "demand": 0,
+   "source": "https://www.yahoo.com/news/us/articles/ejae-laufey-jackson-wang-more-205502594.html",
+   "quote": "No one should fear for their life, especially when using public spaces or on their daily commute. This tragedy is a reflection of the extremely prevalent prejudice that still exists towards the Asian community.",
+   "summary": {
+    "zh": "在 Instagram 发文，称这场悲剧反映了对亚裔社区依然普遍的偏见",
+    "en": "Posted on Instagram that the tragedy reflects prejudice that still exists toward the Asian community",
+    "es": "Publicó en Instagram que la tragedia refleja el prejuicio que persiste hacia la comunidad asiática",
+    "fr": "A écrit sur Instagram que la tragédie reflète les préjugés qui persistent envers la communauté asiatique",
+    "ko": "인스타그램에 이번 비극은 아시아계에 대한 여전한 편견을 보여준다고 게시",
+    "ja": "インスタグラムで、この悲劇はアジア系への根強い偏見を反映していると投稿",
+    "vi": "Đăng trên Instagram rằng thảm kịch phản ánh định kiến vẫn tồn tại đối với cộng đồng người gốc Á"
+   },
+   "review_note": "Calls it a tragedy without naming the violence: C1. \"We must do better\" is not a demand: Dm0. Date is the report's (posted by Dec. 9).",
+   "type": "W",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "official": "ningning",
+   "date": "2026-12-09",
+   "condemn": 1,
+   "demand": 0,
+   "source": "https://uk.news.yahoo.com/growing-list-stars-speak-over-080332712.html",
+   "quote": "Stop Asian Hate",
+   "summary": {
+    "zh": "在 Instagram 快拍发梁杰财照片，随后发布写有“Stop Asian Hate”的图片",
+    "en": "Posted Liang's photo in an Instagram Story, then an image reading \"Stop Asian Hate\"",
+    "es": "Publicó la foto de Liang en una historia de Instagram y luego una imagen con «Stop Asian Hate»",
+    "fr": "A publié la photo de Liang en story Instagram, puis une image « Stop Asian Hate »",
+    "ko": "인스타그램 스토리에 량의 사진을 올린 뒤 “Stop Asian Hate” 이미지를 게시",
+    "ja": "インスタグラムのストーリーにリャンさんの写真を載せ、続いて「Stop Asian Hate」の画像を投稿",
+    "vi": "Đăng ảnh Liang lên Instagram Story, sau đó đăng hình “Stop Asian Hate”"
+   },
+   "review_note": "A slogan with no violence named: C1.",
+   "type": "W",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15"
   }
  ],
  "silence_checked": [],
@@ -3691,7 +3775,10 @@
   "\"Jie Cai Liang\"",
   "\"Liang Jie Cai\"",
   "梁杰财",
-  "梁傑財"
+  "梁傑財",
+  "\"Jacky Liang\" posted",
+  "\"Jacky Liang\" \"Truth Social\"",
+  "梁杰财 发文"
  ],
  "not_yet": {
   "checked": "2026-12-15",
