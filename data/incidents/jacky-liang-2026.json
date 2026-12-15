@@ -3357,11 +3357,12 @@
     "vi": "Kêu gọi đoàn kết, lên án bạo lực và phản đối việc đẩy cộng đồng người gốc Á và người da đen vào thế đối đầu"
    },
    "source": "https://www.naacpldf.org/press-release/asian-and-black-civil-rights-groups-call-for-unity-and-condemn-violence-following-killing-of-jie-cai-jacky-liang/",
-   "review_note": "AALDEF, Advancing Justice-AAJC, Asian Law Caucus, NAACP LDF. Seen in search results only; open the release.",
+   "review_note": "AALDEF, Advancing Justice-AAJC, Asian Law Caucus, NAACP LDF. Release read in full on 2026-12-15: calls the killing \"reprehensible\" (C3) and says \"Those responsible for Liang’s death should be held accountable\" (Dm1). Not a deflect deduction (v0.27): its call for unity echoes the Liang family’s own call, and the rest is a policy position on policing.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 3
+   "condemn": 3,
+   "demand": 1
   },
   {
    "official": "mamdani",
