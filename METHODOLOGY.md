@@ -1,4 +1,4 @@
-# Methodology (v0.27)
+# Methodology (v0.28)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -89,7 +89,7 @@ Showing up is weighted by responsibility. Not showing up is never penalized by i
 | Officials responsible for the case or the area (tiers A and B): coming is part of the job | ×0.25 |
 | Other officials holding office in the same city or state (tier C, `reach: local`) | ×0.5 |
 | Officials from elsewhere (tier C, `reach: elsewhere`) | ×1.0 |
-| The President, Vice President and cabinet members (tier C, `reach: national`) | ×2.0 |
+| The President, Vice President and cabinet members (tier C, `reach: national`) | ×1.2 |
 | Public figures (tier P) | ×1.0 |
 
 ### 2.3 Action, A (max 50)

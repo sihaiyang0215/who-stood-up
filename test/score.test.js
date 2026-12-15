@@ -105,7 +105,7 @@ test("showing up is weighted by responsibility", () => {
   assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 2);
   assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 2);
   assert.strictEqual(score({ id: "x", tier: "C", reach: "local" }, i).total, 4);
-  assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).total, 16);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).total, 9.6);
   assert.strictEqual(score({ id: "x", tier: "P" }, i).total, 8);
 });
 
@@ -163,7 +163,7 @@ test("showing up: x0.25 for A/B, by reach for C", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, i).Px, 2);
   assert.strictEqual(score({ id: "x", tier: "C", reach: "local" }, i).Px, 4);
   assert.strictEqual(score({ id: "x", tier: "C", reach: "elsewhere" }, i).Px, 8);
-  assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).Px, 16);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).Px, 9.6);
 });
 
 test("every tier C official in the data has a reach", () => {

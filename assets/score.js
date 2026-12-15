@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.27",
+    version: "0.28",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -14,7 +14,7 @@
     racePts: 5,
     // Tier C showing up, by where the person holds office: coming is expected of New York officials,
     // less so of officials from elsewhere, and a visit by the President or a cabinet member weighs most.
-    reach: { local: 0.5, elsewhere: 1.0, national: 2.0 },
+    reach: { local: 0.5, elsewhere: 1.0, national: 1.2 },
     presencePts: 8, presenceLight: 4, presenceCap: 15,
     // A vigil (kind "vigil") is mostly being seen: worth little for a politician. Marches and rallies
     // demand justice and keep full points.
