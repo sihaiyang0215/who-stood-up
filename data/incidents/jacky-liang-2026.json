@@ -40,10 +40,12 @@
    "vi": "Jie Cai “Jacky” Liang"
   },
   "photo": {
-   "src": "assets/photos/memorial-chrysanthemum.svg",
-   "author": "Who Stood Up",
-   "license": "CC0",
-   "note": "Memorial emblem (white chrysanthemum), not a likeness. No licensed photo of the victim exists."
+   "src": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jacky-liang-gofundme.png?ve=1&tl=1",
+   "source": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
+   "author": "Jimmy Wu / GoFundMe",
+   "license": "Family photo, not freely licensed; shown with credit by owner's decision",
+   "position": "38% 40%",
+   "fallback": "assets/photos/memorial-chrysanthemum.svg"
   }
  },
  "sources": [
@@ -1463,8 +1465,9 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 4,
-   "demand": 2
+   "condemn": 3,
+   "demand": 2,
+   "review_note": "Regraded C4 to C3 (2026-12-14): calls the attackers \"juvenile thugs and horrible people\" (moral judgment, responsibility on the attackers) but does not recognize harm to the victim's family or community, which C4 requires (METHODOLOGY 2.1)."
   },
   {
    "official": "blanche",
@@ -1719,7 +1722,9 @@
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 4,
-   "demand": 2
+   "demand": 2,
+   "review_note": "C4 confirmed (2026-12-14) against the archived release (web.archive.org snapshot 20261207014015): condemns the attack, puts responsibility on every attacker, and names the harm to the community (\"violence like this comes to our community\", Southwest Brooklyn's working families). The page is dated Nov. 26 but was later updated with the Dec. 1-2 arrests.",
+   "archive": "https://web.archive.org/web/20261207014015/https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort"
   },
   {
    "official": "chan",
@@ -2807,9 +2812,9 @@
    },
    "source": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
    "quote": "This kid is an animal, okay? ... He should pay a much bigger price.",
-   "condemn": 4,
+   "condemn": 3,
    "demand": 1,
-   "review_note": "Said at the Kennedy Center Honors. Also called it \"violent\", \"vicious\" and \"really terrible\", and demanded \"retribution\".",
+   "review_note": "Said at the Kennedy Center Honors. Also called it \"violent\", \"vicious\" and \"really terrible\", and demanded \"retribution\". Regraded C4 to C3 (2026-12-14): judges the attacker morally and puts responsibility on him, but does not recognize harm to the victim's family or community, which C4 requires (METHODOLOGY 2.1).",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"

@@ -54,6 +54,19 @@ function avatar(p, size = "sm") {
     + fb.replace('class="avatar', 'hidden class="avatar');
 }
 
+// Victim portrait: grayscale photo in a ring with a white chrysanthemum; falls back to the emblem alone.
+function memorial(v) {
+  const name = I18n.pick(v.name), ph = v.photo || {};
+  const flower = "assets/photos/memorial-chrysanthemum.svg";
+  const img = ph.src && ph.src !== flower
+    ? `<img class="portrait" src="${esc(ph.src)}" alt="${esc(name)}" style="object-position:${esc(ph.position || "50% 35%")}"
+        onerror="this.onerror=null;this.src='${esc(ph.fallback || flower)}';this.classList.add('emblem')">
+       <img class="flower" src="${flower}" alt="" aria-hidden="true">`
+    : `<img class="portrait emblem" src="${flower}" alt="${esc(name)}">`;
+  const credit = ph.src && ph.source ? `<figcaption>${link(ph.source, esc(ph.author || host(ph.source)))}</figcaption>` : "";
+  return `<figure class="memorial">${img}${credit}</figure>`;
+}
+
 function renderStatic() {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = I18n.t(el.dataset.i18n); });
   document.title = I18n.lang === "en" ? "Who Stood Up" : `${I18n.t("siteName")} · Who Stood Up`;
@@ -79,7 +92,7 @@ function render() {
     ${inc.example ? `<p class="warn">⚠️ ${esc(t("exampleBanner"))}</p>` : ""}
     <p class="note">${esc(t("notice"))}</p>
     <div class="victim">
-      ${inc.victim ? avatar(inc.victim, "lg") : ""}
+      ${inc.victim ? memorial(inc.victim) : ""}
       <div>
         <p class="in-memory">${esc(t("inMemory"))}</p>
         <h2>${esc(I18n.pick(inc.title))}</h2>

@@ -46,7 +46,13 @@ th { font-size: .8rem; color: var(--muted); font-weight: 500; white-space: nowra
 .avatar { border-radius: 50%; object-fit: cover; flex: none; background: var(--line); }
 .avatar.sm { width: 40px; height: 40px; }
 .avatar.lg { width: 96px; height: 96px; }
-.victim img.avatar.lg { background: #000; box-shadow: 0 0 0 1px var(--line), 0 0 24px rgba(236, 235, 232, .06); }
+.memorial { position: relative; margin: 0; flex: none; width: 104px; text-align: center; }
+.memorial .portrait { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; display: block; background: #000;
+  filter: grayscale(1) contrast(1.05) brightness(.92); box-shadow: 0 0 0 1px #000, 0 0 0 3px rgba(236, 235, 232, .55), 0 0 28px rgba(236, 235, 232, .08); }
+.memorial .portrait.emblem { filter: none; }
+.memorial .flower { position: absolute; top: 74px; right: -4px; width: 34px; height: 34px; border-radius: 50%; box-shadow: 0 0 0 2px var(--bg); }
+.memorial figcaption { margin-top: 8px; font-size: .68rem; line-height: 1.3; color: var(--muted); }
+.memorial figcaption a { color: inherit; }
 .in-memory { margin: 0 0 2px; font-size: .8rem; letter-spacing: .2em; color: var(--muted); }
 .avatar.fallback { display: inline-flex; align-items: center; justify-content: center; color: var(--muted); font-weight: 600; }
 .avatar.lg.fallback { font-size: 2rem; background: #000; color: var(--fg); border: 1px solid var(--line); }
@@ -71,6 +77,9 @@ footer { color: var(--muted); font-size: .85rem; padding: 48px 20px; border-top:
 @media (max-width: 720px) {
   th:nth-child(4), td:nth-child(4), th:nth-child(5), td:nth-child(5), th:nth-child(6), td:nth-child(6), th:nth-child(7), td:nth-child(7) { display: none; }
   .avatar.lg { width: 64px; height: 64px; }
+  .memorial, .memorial .portrait { width: 72px; height: 72px; }
+  .memorial { height: auto; }
+  .memorial .flower { top: 50px; width: 26px; height: 26px; }
 }
 
 /* Side panel */
