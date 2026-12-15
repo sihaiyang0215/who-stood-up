@@ -4337,6 +4337,110 @@
      "author": "Raph_PH",
      "license": "CC BY 2.0"
     }
+   },
+   {
+    "id": "swift",
+    "name": "Taylor Swift",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "After stoking the fires of white supremacy and racism your entire presidency, you have the nerve to feign moral superiority before threatening violence?",
+     "source": "https://www.cbsnews.com/news/taylor-swift-trump-protest-tweet",
+     "text": {
+      "zh": "在 X（推特）上发文回应明尼阿波利斯抗议，成为她点赞最多的帖子",
+      "en": "Posted on X (Twitter) about the Minneapolis protests; it became her most-liked post",
+      "es": "Publicó en X (Twitter) sobre las protestas de Minneapolis; fue su publicación con más «me gusta»",
+      "fr": "A publié sur X (Twitter) au sujet des manifestations de Minneapolis ; son message le plus aimé",
+      "ko": "미니애폴리스 시위에 대해 X(트위터)에 게시, 그녀의 최다 ‘좋아요’ 게시물이 됨",
+      "ja": "ミネアポリスの抗議についてXに投稿、彼女の最も「いいね」された投稿に",
+      "vi": "Đăng trên X (Twitter) về các cuộc biểu tình ở Minneapolis; trở thành bài được thích nhiều nhất của cô"
+     }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/250px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+     "author": "iHeartRadioCA",
+     "license": "CC BY 3.0"
+    }
+   },
+   {
+    "id": "jordan",
+    "name": "Michael Jordan",
+    "role": "athlete",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-31",
+     "quote": "I am deeply saddened, truly pained and plain angry.",
+     "source": "https://www.nba.com/hornets/statement-michael-jordan-5/31/20",
+     "text": {
+      "zh": "发表声明",
+      "en": "Issued a statement",
+      "es": "Emitió un comunicado",
+      "fr": "A publié une déclaration",
+      "ko": "성명 발표",
+      "ja": "声明を発表",
+      "vi": "Ra tuyên bố"
+     }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Michael_Jordan_in_2014.jpg/250px-Michael_Jordan_in_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg",
+     "author": "DOD photo by D. Myles Cullen",
+     "license": "Public domain"
+    }
+   },
+   {
+    "id": "cardib",
+    "name": "Cardi B",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "At this point, I feel like I'm not against it.",
+     "source": "https://www.foxnews.com/entertainment/cardi-b-minnesota-looting-george-floyd-death",
+     "text": {
+      "zh": "发视频谈明尼阿波利斯的抗议和骚乱",
+      "en": "Posted a video about the Minneapolis protests and unrest",
+      "es": "Publicó un video sobre las protestas y disturbios en Minneapolis",
+      "fr": "A publié une vidéo sur les manifestations et émeutes de Minneapolis",
+      "ko": "미니애폴리스 시위와 소요에 대한 영상 게시",
+      "ja": "ミネアポリスの抗議と暴動について動画を投稿",
+      "vi": "Đăng video về biểu tình và bạo loạn ở Minneapolis"
+     }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cardi_B_at_2026_Essence_Festival_of_Culture_02_%28cropped%29_%28cropped%29.jpg/250px-Cardi_B_at_2026_Essence_Festival_of_Culture_02_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Cardi_B_at_2026_Essence_Festival_of_Culture_02_(cropped)_(cropped).jpg",
+     "author": "Runawaymo",
+     "license": "CC BY-SA 4.0"
+    }
+   },
+   {
+    "id": "ariana",
+    "name": "Ariana Grande",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-30",
+     "quote": "we were loud, we were loving",
+     "source": "https://news.yahoo.com/ariana-grande-joins-peaceful-protest-140906242.html",
+     "text": {
+      "zh": "参加洛杉矶的抗议游行",
+      "en": "Marched in a protest in Los Angeles",
+      "es": "Marchó en una protesta en Los Ángeles",
+      "fr": "A défilé lors d'une manifestation à Los Angeles",
+      "ko": "로스앤젤레스 시위 행진에 참가",
+      "ja": "ロサンゼルスの抗議デモに参加",
+      "vi": "Tham gia tuần hành biểu tình ở Los Angeles"
+     }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg/250px-ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
+     "author": "PhilipRomano",
+     "license": "CC BY-SA 4.0"
+    }
    }
   ]
  }
