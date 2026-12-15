@@ -182,3 +182,5 @@ html { scroll-behavior: smooth; }
 }
 
 .method mark, #method mark { background: #fde68a; color: #1a1a1a; padding: 0 .2em; border-radius: 3px; font-weight: 600; }
+.who-text .said.then { display: inline-block; margin-top: 2px; }
+.who-text .said.then q { font-style: italic; }

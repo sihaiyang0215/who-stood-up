@@ -4,7 +4,7 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const link = (u, text, cls = "") => `<a class="${cls}" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${text}</a>`;
 
-const state = { inc: null, cat: "politician", party: false, sel: null };
+const state = { inc: null, cat: "politician", party: false, asian: false, sel: null };
 
 async function load() {
   I18n.init();
@@ -18,6 +18,7 @@ async function load() {
     if (cat) { state.cat = cat; render(); resetBoxes(); }
   };
   document.getElementById("showParty").onchange = (e) => { state.party = e.target.checked; render(); };
+  document.getElementById("onlyAsian").onchange = (e) => { state.asian = e.target.checked; render(); resetBoxes(); };
   document.querySelector("#board tbody").onclick = (e) => {
     const tr = e.target.closest("tr[data-id]");
     if (tr) select(tr.dataset.id === state.sel ? null : tr.dataset.id);
@@ -123,6 +124,20 @@ function statementLine(o) {
   return `<span class="said">${esc(text)}</span>`;
 }
 
+// The Asian American filter applies to politicians only.
+const asianOnly = () => state.asian && state.cat === "politician";
+
+// With the Asian American filter on: what the person said after George Floyd was killed in 2020, and the source for their heritage.
+function floydLine(o) {
+  const t = (k) => I18n.t(k);
+  const f = o.floyd;
+  const said = f
+    ? `${esc(t("floyd2020"))}${esc(f.date)} · ${esc(I18n.pick(f.text))}${f.quote ? `: <q>${esc(f.quote)}</q>${quoteTr(f.quote_tr) ? ` (${quoteTr(f.quote_tr)})` : ""}` : ""} ${link(f.source, esc(host(f.source)), "src")}`
+    : `${esc(t("floyd2020"))}${esc(t("floydNone"))}`;
+  const her = o.heritage?.source ? ` · ${link(o.heritage.source, esc(t("heritageSrc")), "src")}` : "";
+  return `<br><span class="said then">${said}${her}</span>`;
+}
+
 // Condemnation label on a statement. A condemn-1 statement that makes a demand shows only its demand.
 function condemnTag(x, t) {
   if (x.type !== "W" || !x.condemn) return "";
@@ -178,7 +193,12 @@ function render() {
   const rows = inc.officials
     .map((o) => ({ o, s: scoreOf(o), cat: Score.category(o) }))
     .filter((r) => r.cat === state.cat)
+    .filter((r) => !asianOnly() || r.o.heritage?.group === "asian")
     .sort((a, b) => (b.s.checked - a.s.checked) || (b.s.total - a.s.total));
+  document.getElementById("asianToggle").hidden = state.cat !== "politician";
+  const an = document.getElementById("asianNote");
+  an.hidden = !asianOnly();
+  an.textContent = t("asianNote").replace("{date}", inc.floyd_checked || "");
 
   document.querySelector("#board tbody").innerHTML = rows.map(({ o, s, cat }, i) => {
     const party = state.party && o.party ? partyTag(o.party) : "";
@@ -186,7 +206,7 @@ function render() {
     return `
       <tr data-id="${esc(o.id)}" tabindex="0" class="row ${state.sel === o.id ? "open" : ""}">
         <td class="rank">${s.checked ? i + 1 : ""}</td>
-        <td class="who">${avatar(o)}<span class="who-text"><span class="name">${esc(I18n.pick(o.name))}</span>${party}${statementLine(o)}</span></td>
+        <td class="who">${avatar(o)}<span class="who-text"><span class="name">${esc(I18n.pick(o.name))}</span>${party}${statementLine(o)}${asianOnly() ? floydLine(o) : ""}</span></td>
         <td>${esc(I18n.role(o.role, o.district))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
         <td class="num">${fmt(s.Wx + s.S)}</td><td class="num">${fmt(s.Px)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>

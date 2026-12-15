@@ -279,6 +279,32 @@
     "source": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
     "author": "Dmitryshein",
     "license": "CC BY-SA 4.0"
+   },
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Zohran_Mamdani"
+   },
+   "floyd": {
+    "date": "2020-06-02",
+    "source": "https://x.com/ZohranKMamdani/status/1267971235020967936",
+    "quote": "New York belongs to the people, not the police.",
+    "text": {
+     "zh": "时任州众议员候选人，支持削减纽约警察局经费（#DefundTheNYPD）",
+     "en": "As a State Assembly candidate, backed cutting the NYPD budget (#DefundTheNYPD)",
+     "es": "Como candidato a la Asamblea estatal, apoyó recortar el presupuesto del NYPD (#DefundTheNYPD)",
+     "fr": "Candidat à l'Assemblée de l'État, a soutenu la réduction du budget du NYPD (#DefundTheNYPD)",
+     "ko": "주 하원의원 후보로서 뉴욕경찰 예산 삭감을 지지(#DefundTheNYPD)",
+     "ja": "州下院議員候補として、ニューヨーク市警の予算削減を支持（#DefundTheNYPD）",
+     "vi": "Khi là ứng viên Hạ viện bang, ủng hộ cắt ngân sách NYPD (#DefundTheNYPD)"
+    },
+    "quote_tr": {
+     "zh": "纽约属于人民，不属于警察。",
+     "es": "Nueva York pertenece a la gente, no a la policía.",
+     "fr": "New York appartient au peuple, pas à la police.",
+     "ko": "뉴욕은 경찰이 아니라 시민의 것이다.",
+     "ja": "ニューヨークは警察のものではなく、人々のものだ。",
+     "vi": "New York thuộc về người dân, không phải cảnh sát."
+    }
    }
   },
   {
@@ -568,7 +594,11 @@
     "author": "Metropolitan Transportation Authority",
     "license": "CC BY 4.0"
    },
-   "district_source": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/NYC_City_Council_Districts/FeatureServer/0/query?geometry=-73.994304,40.640914&geometryType=esriGeometryPoint&inSR=4326&distance=400&units=esriSRUnit_Meter&outFields=*&f=json"
+   "district_source": "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/NYC_City_Council_Districts/FeatureServer/0/query?geometry=-73.994304,40.640914&geometryType=esriGeometryPoint&inSR=4326&distance=400&units=esriSRUnit_Meter&outFields=*&f=json",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Susan_Zhuang"
+   }
   },
   {
    "id": "chan",
@@ -592,6 +622,10 @@
     "source": "https://commons.wikimedia.org/wiki/File:(01-08-25)_NYS_Senator_Steve_Chan_-_54256916600_(cropped).jpg",
     "author": "NY Senate Photo",
     "license": "CC BY 2.0"
+   },
+   "heritage": {
+    "group": "asian",
+    "source": "https://www.nysenate.gov/senators/steve-chan/about"
    }
   },
   {
@@ -616,7 +650,11 @@
     "author": "Sgt. Sebastian Rothwyn",
     "license": "Public domain"
    },
-   "district_source": "https://nyassembly.gov/mem/?ad=049"
+   "district_source": "https://nyassembly.gov/mem/?ad=049",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Lester_Chang"
+   }
   },
   {
    "id": "malliotakis",
@@ -677,7 +715,33 @@
     "author": "U.S. Senate Photographic Studio",
     "license": "Public domain"
    },
-   "reach": "elsewhere"
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Andy_Kim_(politician)"
+   },
+   "floyd": {
+    "date": "2020-05-31",
+    "source": "https://x.com/AndyKimNJ/status/1267154280810786821",
+    "quote": "Those of us who do not face the daily injustice of being Black in America must stand with our neighbors and demand a better future.",
+    "text": {
+     "zh": "时任联邦众议员，呼吁不是黑人的人与黑人邻居站在一起，要求更好的未来",
+     "en": "As a U.S. Representative, urged people who are not Black to stand with Black neighbors and demand a better future",
+     "es": "Como representante federal, pidió a quienes no son negros apoyar a sus vecinos negros y exigir un futuro mejor",
+     "fr": "Représentant fédéral, a appelé ceux qui ne sont pas noirs à soutenir leurs voisins noirs et à exiger un avenir meilleur",
+     "ko": "당시 연방 하원의원으로서 흑인이 아닌 이들에게 흑인 이웃과 함께 더 나은 미래를 요구하라고 촉구",
+     "ja": "当時の連邦下院議員として、黒人でない人々に黒人の隣人と共に立ち、より良い未来を求めるよう呼びかけた",
+     "vi": "Khi là Hạ nghị sĩ liên bang, kêu gọi người không phải da đen sát cánh với hàng xóm da đen và đòi một tương lai tốt hơn"
+    },
+    "quote_tr": {
+     "zh": "我们这些不必每天承受在美国身为黑人之不公的人，必须与邻居站在一起，要求一个更好的未来。",
+     "es": "Quienes no enfrentamos la injusticia diaria de ser negros en Estados Unidos debemos apoyar a nuestros vecinos y exigir un futuro mejor.",
+     "fr": "Ceux d'entre nous qui ne subissent pas l'injustice quotidienne d'être noir en Amérique doivent soutenir leurs voisins et exiger un avenir meilleur.",
+     "ko": "미국에서 흑인으로 살아가는 일상의 불의를 겪지 않는 우리는 이웃과 함께 서서 더 나은 미래를 요구해야 한다.",
+     "ja": "アメリカで黒人であることの日々の不正義に直面しない私たちは、隣人と共に立ち、より良い未来を求めなければならない。",
+     "vi": "Những ai trong chúng ta không phải chịu bất công hằng ngày khi là người da đen ở Mỹ phải sát cánh với hàng xóm và đòi một tương lai tốt hơn."
+    }
+   }
   },
   {
    "id": "chu",
@@ -692,7 +756,33 @@
     "author": "U.S. House of Representatives",
     "license": "Public domain"
    },
-   "reach": "elsewhere"
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Judy_Chu"
+   },
+   "floyd": {
+    "date": "2020-05-27",
+    "source": "https://x.com/RepJudyChu/status/1265641370435362816",
+    "quote": "I am outraged at these needless deaths. There must be justice & change.",
+    "text": {
+     "zh": "Floyd 遇害两天后发帖，称他因肤色被杀，表示愤怒并要求公道和改变",
+     "en": "Two days after Floyd was killed, said he was killed because of his skin color, was outraged, and called for justice and change",
+     "es": "Dos días después de la muerte de Floyd, dijo que lo mataron por el color de su piel, expresó indignación y pidió justicia y cambio",
+     "fr": "Deux jours après la mort de Floyd, a dit qu'il avait été tué pour sa couleur de peau, s'est dite indignée et a réclamé justice et changement",
+     "ko": "플로이드 사망 이틀 뒤 그가 피부색 때문에 살해됐다며 분노를 표하고 정의와 변화를 요구",
+     "ja": "フロイド氏の死の2日後、肌の色のために殺されたと述べ、憤りを示し、正義と変化を求めた",
+     "vi": "Hai ngày sau khi Floyd bị giết, nói ông bị giết vì màu da, bày tỏ phẫn nộ và đòi công lý, thay đổi"
+    },
+    "quote_tr": {
+     "zh": "我对这些本不该发生的死亡感到愤怒。必须有公道和改变。",
+     "es": "Estoy indignada por estas muertes innecesarias. Tiene que haber justicia y cambio.",
+     "fr": "Je suis indignée par ces morts inutiles. Il faut justice et changement.",
+     "ko": "이런 불필요한 죽음에 분노한다. 정의와 변화가 있어야 한다.",
+     "ja": "こうした無用な死に憤りを覚える。正義と変化がなければならない。",
+     "vi": "Tôi phẫn nộ trước những cái chết vô nghĩa này. Phải có công lý và thay đổi."
+    }
+   }
   },
   {
    "id": "lieu",
@@ -707,7 +797,33 @@
     "author": "U.S. House Office of Photography",
     "license": "Public domain"
    },
-   "reach": "elsewhere"
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Ted_Lieu"
+   },
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://x.com/tedlieu/status/1266235897449603076",
+    "quote": "People are angry because police brutality resulted in the killing of George Floyd.",
+    "text": {
+     "zh": "致信式发帖批评特朗普，称民众愤怒是因为警察暴力导致 Floyd 被杀",
+     "en": "Posted to Trump that people were angry because police brutality killed George Floyd",
+     "es": "Escribió a Trump que la gente estaba indignada porque la brutalidad policial mató a George Floyd",
+     "fr": "A écrit à Trump que les gens étaient en colère parce que la brutalité policière avait tué George Floyd",
+     "ko": "트럼프에게 경찰 폭력이 조지 플로이드를 죽였기 때문에 사람들이 분노한다고 게시",
+     "ja": "トランプ氏に宛て、警察の暴力がジョージ・フロイド氏を死なせたから人々は怒っていると投稿",
+     "vi": "Đăng gửi Trump rằng người dân phẫn nộ vì bạo lực cảnh sát đã giết George Floyd"
+    },
+    "quote_tr": {
+     "zh": "人们愤怒，是因为警察暴力导致了乔治·弗洛伊德被杀。",
+     "es": "La gente está indignada porque la brutalidad policial causó la muerte de George Floyd.",
+     "fr": "Les gens sont en colère parce que la brutalité policière a causé la mort de George Floyd.",
+     "ko": "경찰 폭력이 조지 플로이드의 죽음을 불러왔기 때문에 사람들이 분노하고 있다.",
+     "ja": "警察の暴力がジョージ・フロイド氏の死を招いたから、人々は怒っている。",
+     "vi": "Người dân phẫn nộ vì bạo lực cảnh sát đã dẫn đến cái chết của George Floyd."
+    }
+   }
   },
   {
    "id": "wu",
@@ -729,7 +845,11 @@
     "author": "Joshua Qualls (Governor's Press Office)",
     "license": "Public domain"
    },
-   "reach": "elsewhere"
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Michelle_Wu"
+   }
   },
   {
    "id": "gu",
@@ -1207,6 +1327,10 @@
     "source": "https://commons.wikimedia.org/wiki/File:Shahana_Hanif_at_7_Av_Elevators_(53347354345).jpg",
     "author": "Metropolitan Transportation Authority from United States of America",
     "license": "CC BY 2.0"
+   },
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Shahana_Hanif"
    }
   },
   {
@@ -1288,7 +1412,33 @@
     "author": "U.S. House of Representatives",
     "license": "Public domain"
    },
-   "reach": "local"
+   "reach": "local",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Grace_Meng"
+   },
+   "floyd": {
+    "date": "2020-06-26",
+    "source": "https://x.com/RepGraceMeng/status/1276561331638976513",
+    "quote": "Our nation grieves for those killed by police brutality and racial injustice.",
+    "text": {
+     "zh": "在众议院发言支持《乔治·弗洛伊德警务公正法案》，要求参议院立即通过",
+     "en": "Spoke on the House floor for the George Floyd Justice in Policing Act and urged the Senate to pass it at once",
+     "es": "Habló en el pleno de la Cámara a favor de la Ley George Floyd de Justicia en la Policía y pidió al Senado aprobarla de inmediato",
+     "fr": "A pris la parole à la Chambre pour la loi George Floyd sur la justice dans la police et pressé le Sénat de l'adopter",
+     "ko": "하원 본회의에서 조지 플로이드 경찰 정의법을 지지하는 발언을 하고 상원의 즉각 통과를 촉구",
+     "ja": "下院本会議でジョージ・フロイド警察正義法を支持する演説を行い、上院に即時可決を求めた",
+     "vi": "Phát biểu tại Hạ viện ủng hộ Đạo luật Công lý trong Cảnh sát George Floyd và kêu gọi Thượng viện thông qua ngay"
+    },
+    "quote_tr": {
+     "zh": "我们的国家为那些死于警察暴力和种族不公的人哀悼。",
+     "es": "Nuestra nación llora a quienes murieron por la brutalidad policial y la injusticia racial.",
+     "fr": "Notre nation pleure ceux qui ont été tués par la brutalité policière et l'injustice raciale.",
+     "ko": "우리나라는 경찰 폭력과 인종적 불의로 목숨을 잃은 이들을 애도한다.",
+     "ja": "我が国は、警察の暴力と人種的不正義によって命を奪われた人々を悼んでいる。",
+     "vi": "Đất nước chúng ta thương tiếc những người bị giết vì bạo lực cảnh sát và bất công chủng tộc."
+    }
+   }
   },
   {
    "id": "marte",
@@ -1379,7 +1529,11 @@
     "author": "New York City Public Schools Press Office",
     "license": "CC BY 2.0"
    },
-   "reach": "local"
+   "reach": "local",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Linda_Lee_(politician)"
+   }
   },
   {
    "id": "ung",
@@ -1394,7 +1548,11 @@
     "author": "Metropolitan Transportation Authority from United States of America",
     "license": "CC BY 2.0"
    },
-   "reach": "local"
+   "reach": "local",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Sandra_Ung"
+   }
   },
   {
    "id": "wong",
@@ -1409,6 +1567,10 @@
     "source": "https://commons.wikimedia.org/wiki/File:New_York_City_officials_sign_proclamation_supporting_Sail4th_America%E2%80%99s_250th_celebration_Phil_Wong_(cropped).jpg",
     "author": "Petty Officer 2nd Class Sydney Phoenix",
     "license": "Public domain"
+   },
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Phil_Wong"
    }
   },
   {
@@ -7710,5 +7872,6 @@
    }
   ],
   "followers_checked": "2026-12-15"
- }
+ },
+ "floyd_checked": "2026-12-15"
 }
