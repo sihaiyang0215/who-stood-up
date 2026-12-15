@@ -318,8 +318,15 @@ for (const c of Object.values(ctx)) {
     items[cid] = { incident: c.id, url: lead.url };
   }
 }
+// API errors such as no credit or a bad key must not lose the leads collected this run:
+// record the error, leave the leads `new`, and let the workflow commit.
+let batchId = null;
 if (requests.length) {
-  const batch = { id: await batchApi.create(requests), submitted: new Date().toISOString(), model: MODEL, items };
+  try { batchId = await batchApi.create(requests); }
+  catch (e) { report.apiError = `${e.status || ""} ${e.error?.error?.message || e.message}`.trim(); console.error(`Could not submit the batch: ${report.apiError}`); }
+}
+if (batchId) {
+  const batch = { id: batchId, submitted: new Date().toISOString(), model: MODEL, items };
   for (const { incident, url } of Object.values(items)) {
     const lead = ctx[incident].leads.find((l) => l.url === url);
     lead.status = "queued"; lead.batch = batch.id;
@@ -383,6 +390,7 @@ md += `\nBatch: ${report.submitted} article(s) submitted this run, ${report.coll
 md += report.waiting.length ? `; ${report.waiting.reduce((n, b) => n + Object.keys(b.items).length, 0)} article(s) still being processed (next run collects them)` : "";
 md += report.retried ? `; ${report.retried} expired or failed, back in the queue` : "";
 md += ".\n";
+if (report.apiError) md += `\n**The Claude API refused the batch, so nothing was drafted:** ${esc(report.apiError)}. The articles stay \`new\` and go in the next run's batch.\n`;
 if (usage.input + usage.output) md += `\nTokens used: ${usage.input + usage.cacheRead + usage.cacheWrite} input (${usage.cacheRead} from cache), ${usage.output} output.\n`;
 if (REPORT) fs.writeFileSync(REPORT, md);
 console.log(`Drafted ${report.records.length} records; ${report.submitted} submitted, ${report.collected} collected, ${report.waiting.length} batch(es) waiting; ${report.duplicates.length} likely repeats skipped, ${report.people.length} new people, ${report.rejected.length} rejected, ${report.manual.length} manual.`);
