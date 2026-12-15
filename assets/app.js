@@ -78,6 +78,17 @@ function memorial(v) {
   return `<figure class="memorial">${img}${credit}</figure>`;
 }
 
+// Case developments in date order, each with its sources; dates still ahead are marked.
+function timeline(list) {
+  if (!list?.length) return "";
+  const t = (k) => I18n.t(k);
+  const li = (e) => `<li class="${e.upcoming ? "upcoming" : ""}">
+      <span class="tdate">${esc(e.date)}${e.upcoming ? ` · ${esc(t("upcoming"))}` : ""}</span>
+      <span class="ttext">${esc(I18n.pick(e.text))} ${(e.sources || []).map((u) => link(u, esc(host(u)), "src")).join(" ")}</span>
+    </li>`;
+  return `<section class="timeline"><h3>${esc(t("timelineTitle"))}</h3><ol>${list.map(li).join("")}</ol></section>`;
+}
+
 // Videos under the summary, folded, behind a warning. YouTube embeds load only on click (privacy-enhanced
 // domain); anything else is a link. No video file is stored here.
 function videos(list) {
@@ -141,6 +152,7 @@ function render() {
         <h2>${esc(I18n.pick(inc.title))}</h2>
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>
+        ${timeline(inc.timeline)}
         ${videos(inc.videos)}
         ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
           `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}

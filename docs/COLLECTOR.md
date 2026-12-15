@@ -13,7 +13,7 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
      - the person is on the list;
      - the type and grades are valid;
      - for a statement, the quote appears **word for word** in the article.
-     Anything else is listed in the run report as rejected. Responses by people who are not listed go into the report as suggestions, with role and, for elected officials, state and district (`NY-11`, `NYC-43`), and are never added automatically.
+     Anything else is listed in the run report as rejected. Legal developments the article reports (arrests, charges, rulings with the judge named, pleas, custody decisions, court dates) go into the case `timeline` automatically, unless an entry with the same date already exists; those are listed in the report for a person to check. Responses by people who are not listed go into the report as suggestions, with role and, for elected officials, state and district (`NY-11`, `NYC-43`), and are never added automatically.
    - Each kept draft becomes a record with `status: "unverified"`, `collected_by: "auto"`, today's `retrieved`, a summary in all seven languages, and a `review_note` naming the model and its reason for the grade.
    - It never sets `under_pressure` (that needs a `pressure_source` a person must check). When the article mentions prior pressure, the `review_note` says so.
    - It sets the lead to `done` or `skip` with a note, and sets the incident's `last_collected`.

@@ -95,6 +95,7 @@ function buildPrompt(inc, lead, text, rules) {
   const incSummary = typeof inc.summary === "string" ? inc.summary : inc.summary.en;
   const known = inc.records.filter((r) => r.status !== "claim").map((r) =>
     `${r.official} | ${r.type}${r.kind ? " " + r.kind : ""} | ${r.date} | ${r.summary?.en || ""}${r.quote ? ` | "${r.quote.slice(0, 80)}"` : ""}`).join("\n");
+  const timeline = (inc.timeline || []).map((e) => `${e.date} | ${e.text?.en || ""}`).join("\n");
   return `You extract public responses to a violent incident from one news article, for a non-partisan accountability site. Party never matters.
 
 INCIDENT (${inc.date}): ${incSummary}
@@ -125,8 +126,13 @@ Find every response to this incident that the article attributes to a specific p
 - Return each event once per person, even if the article mentions it several times.
 - If the article has no such responses, return {"items": []}.
 
+CASE TIMELINE (already recorded):
+${timeline}
+
+Also return "case_updates": developments in the legal case that this article reports and the timeline above does not have yet: arrests, charges, court rulings (name the judge and the court when the article does), pleas, custody decisions, and scheduled court dates. One item per event, dated the day it happened or is scheduled (YYYY-MM-DD). "text": one neutral, factual sentence in all of: ${LANGS.join(", ")}. Do not name suspects who are minors. Empty list if none.
+
 Return JSON only:
-{"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}
+{"case_updates":[{"date":"YYYY-MM-DD","text":{${LANGS.map((l) => `"${l}":""`).join(",")}}}],"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}
 
 ARTICLE (${lead.outlet || ""}, ${lead.published}): ${lead.title}
 ${text}`;
@@ -177,7 +183,7 @@ function toRecord(item, lead, model) {
 const isDirect = (l) => !/^https?:\/\/news\.google\.com\//.test(l.url);
 const rules = methodologyRules();
 const { incidents } = readJSON(path.join(ROOT, "data/index.json"));
-const report = { records: [], people: [], rejected: [], duplicates: [], manual: [], failed: [] };
+const report = { records: [], people: [], rejected: [], duplicates: [], manual: [], failed: [], updates: [], updatesHeld: [] };
 let handled = 0, quotaHit = false;
 
 for (const id of incidents) {
@@ -207,6 +213,18 @@ for (const id of incidents) {
     let reply;
     try { reply = await gemini(buildPrompt(inc, lead, art.text, rules)); }
     catch (e) { if (e.message === "QUOTA") { quotaHit = true; handled--; break; } throw e; }
+    // Case developments go straight into the timeline unless that date already has an entry
+    // (then a person decides whether it is new).
+    const later = new Date(Date.parse(today) + 365 * 86400000).toISOString().slice(0, 10);
+    for (const u of reply.case_updates || []) {
+      if (!inRange(u.date || "", inc.date, later) || !u.text?.en) continue;
+      const entry = { date: u.date, text: u.text, sources: [lead.url], drafted: true, ...(u.date > today ? { upcoming: true } : {}) };
+      inc.timeline ||= [];
+      if (inc.timeline.some((e) => e.date === u.date)) { report.updatesHeld.push({ id, ...entry }); continue; }
+      inc.timeline.push(entry);
+      inc.timeline.sort((a, b) => a.date.localeCompare(b.date));
+      report.updates.push({ id, ...entry });
+    }
     const added = [];
     for (const item of reply.items || []) {
       const why = validate(item, ids, inc, lead, art.text);
@@ -228,6 +246,7 @@ for (const id of incidents) {
     await sleep(4500); // stay under free-tier requests per minute
   }
 
+  for (const e of inc.timeline || []) if (e.upcoming && e.date <= today) delete e.upcoming;
   inc.last_collected = today;
   fs.writeFileSync(incFile, JSON.stringify(inc, null, 1) + "\n");
   fs.writeFileSync(leadsFile, JSON.stringify(leads, null, 1) + "\n");
@@ -243,6 +262,11 @@ if (report.records.length) {
     const grade = r.type === "W" ? `C${r.condemn} Dm${r.demand || 0}` : r.kind || (r.light ? "light" : "");
     md += `| ${esc(r.who)} | ${r.type} | ${grade} | ${r.date} | ${esc(r.quote ? `“${r.quote}”` : r.summary.en)} | [link](${r.source}) |\n`;
   }
+}
+if (report.updates.length || report.updatesHeld.length) {
+  md += `\n### Case timeline (${report.updates.length} added, ${report.updatesHeld.length} held)\n\nAdded entries are live. Held entries share a date with an existing one: add them by hand if they are new.\n\n| Date | Status | Update | Source |\n|---|---|---|---|\n`;
+  for (const u of report.updates) md += `| ${u.date} | added | ${esc(u.text.en)} | [link](${u.sources[0]}) |\n`;
+  for (const u of report.updatesHeld) md += `| ${u.date} | held | ${esc(u.text.en)} | [link](${u.sources[0]}) |\n`;
 }
 if (report.people.length) {
   md += `\n### Responses by people not on the list (${report.people.length})\n\nAdd them by hand if they meet METHODOLOGY §1.\n\n| Name | Role | District | Type | Quote | Source |\n|---|---|---|---|---|---|\n`;

@@ -29,6 +29,148 @@
   "ja": "2026年11月25日夜、42歳の料理人リャンさんがブルックリンのD線Fort Hamilton Parkway駅のホームで10代の若者らに暴行された。12月4日、負傷により死亡した。未成年者3人が逮捕され、17歳の少年が殺人罪で起訴された。12月14日時点でヘイトクライムの罪には問われていない。",
   "vi": "Tối ngày 25/11/2026, Liang, một đầu bếp 42 tuổi, bị một nhóm thiếu niên đánh trên sân ga Fort Hamilton Parkway tuyến D ở Brooklyn. Ông qua đời vì thương tích vào ngày 4/12. Ba trẻ vị thành niên bị bắt; nghi phạm 17 tuổi đã bị truy tố tội giết người. Tính đến ngày 14/12, chưa có cáo buộc tội thù ghét."
  },
+ "timeline": [
+  {
+   "date": "2026-11-25",
+   "sources": [
+    "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
+   ],
+   "text": {
+    "zh": "晚 9 点 20 分左右，梁杰财下班回家途中在 D 线列车上与几名青少年发生冲突，逃到 Fort Hamilton Parkway 站站台后遭殴打，重伤昏迷。",
+    "en": "Around 9:20 p.m., on his way home from work, Liang is confronted by teenagers on a D train, flees onto the Fort Hamilton Parkway platform and is beaten unconscious.",
+    "es": "Hacia las 21:20, de regreso del trabajo, Liang es abordado por adolescentes en un tren D, huye al andén de Fort Hamilton Parkway y es golpeado hasta quedar inconsciente.",
+    "fr": "Vers 21 h 20, en rentrant du travail, Liang est pris à partie par des adolescents dans une rame D, s'enfuit sur le quai de Fort Hamilton Parkway et y est battu jusqu'à perdre connaissance.",
+    "ko": "오후 9시 20분쯤 퇴근길 D선 열차에서 10대들과 시비가 붙은 량은 Fort Hamilton Parkway역 승강장으로 달아났다가 폭행당해 의식을 잃는다.",
+    "ja": "午後9時20分ごろ、帰宅途中のD線車内で10代の若者らに絡まれ、Fort Hamilton Parkway駅のホームに逃れたところで暴行され意識不明に。",
+    "vi": "Khoảng 21 giờ 20, trên đường đi làm về, Liang bị nhóm thiếu niên gây sự trên tàu D, chạy ra sân ga Fort Hamilton Parkway và bị đánh bất tỉnh."
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "sources": [
+    "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
+   ],
+   "text": {
+    "zh": "警方先后逮捕三名未成年人：11 月 27 日一名 12 岁男孩，12 月 1 日一名 17 岁男孩，12 月 2 日一名 15 岁女孩。",
+    "en": "Police arrest three minors: a 12-year-old boy on Nov. 27, a 17-year-old boy on Dec. 1 and a 15-year-old girl on Dec. 2.",
+    "es": "La policía detiene a tres menores: un niño de 12 años el 27 de noviembre, un chico de 17 el 1 de diciembre y una chica de 15 el 2 de diciembre.",
+    "fr": "La police arrête trois mineurs : un garçon de 12 ans le 27 novembre, un garçon de 17 ans le 1er décembre et une fille de 15 ans le 2 décembre.",
+    "ko": "경찰이 미성년자 3명을 체포한다: 11월 27일 12세 소년, 12월 1일 17세 소년, 12월 2일 15세 소녀.",
+    "ja": "警察が未成年3人を逮捕：11月27日に12歳の少年、12月1日に17歳の少年、12月2日に15歳の少女。",
+    "vi": "Cảnh sát bắt ba trẻ vị thành niên: bé trai 12 tuổi ngày 27/11, nam thiếu niên 17 tuổi ngày 1/12 và nữ 15 tuổi ngày 2/12."
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "sources": [
+    "https://amny.com/police-fire/chef-beaten-dead-brooklyn-subway-teens"
+   ],
+   "text": {
+    "zh": "梁杰财在 Maimonides 医院不治身亡，法医随后裁定为他杀。",
+    "en": "Liang dies at Maimonides Medical Center; the medical examiner later rules it a homicide.",
+    "es": "Liang muere en el Maimonides Medical Center; el forense lo califica después como homicidio.",
+    "fr": "Liang meurt au Maimonides Medical Center ; le médecin légiste conclut ensuite à un homicide.",
+    "ko": "량이 Maimonides 병원에서 숨지고, 검시관은 이후 타살로 판정한다.",
+    "ja": "リャンさんがマイモニデス医療センターで死亡。検視官は後に他殺と判断。",
+    "vi": "Liang qua đời tại Trung tâm Y tế Maimonides; giám định viên sau đó kết luận là án mạng."
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "sources": [
+    "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+    "https://abc7.com/story/youngest-suspect-killing-brooklyn-chef-jacky-liang-due-family-court-monday/20127979/"
+   ],
+   "text": {
+    "zh": "两名男孩的罪名升级为二级谋杀和一级过失杀人。家事法庭法官 Raymi Ramseur-Usher 驳回检方把 13 岁男孩转到封闭式少年拘留所的请求，同时驳回 15 岁女孩交由母亲看管的请求，她继续羁押。",
+    "en": "Charges against both boys are upgraded to second-degree murder and first-degree manslaughter. Family Court Judge Raymi Ramseur-Usher denies prosecutors' request to move the 13-year-old to a secure facility, and denies releasing the 15-year-old to her mother.",
+    "es": "Los cargos contra ambos chicos se elevan a asesinato en segundo grado y homicidio en primer grado. La jueza de familia Raymi Ramseur-Usher rechaza trasladar al de 13 años a un centro cerrado y niega entregar a la de 15 a su madre.",
+    "fr": "Les charges contre les deux garçons passent à meurtre au second degré et homicide involontaire au premier degré. La juge aux affaires familiales Raymi Ramseur-Usher refuse de placer le garçon de 13 ans en centre fermé et de remettre la fille de 15 ans à sa mère.",
+    "ko": "두 소년의 혐의가 2급 살인과 1급 고살로 격상된다. 가정법원 Raymi Ramseur-Usher 판사는 13세 소년을 보안 시설로 옮겨 달라는 검찰 요청을 기각하고, 15세 소녀를 어머니에게 인도해 달라는 요청도 기각한다.",
+    "ja": "少年2人の容疑が第2級殺人と第1級故殺に引き上げられる。家庭裁判所のRaymi Ramseur-Usher判事は13歳少年を閉鎖施設に移す検察の請求を退け、15歳少女を母親に引き渡す請求も退ける。",
+    "vi": "Tội danh của hai cậu bé được nâng lên giết người cấp độ hai và ngộ sát cấp độ một. Thẩm phán tòa gia đình Raymi Ramseur-Usher bác đề nghị chuyển cậu bé 13 tuổi vào cơ sở khép kín và bác việc giao bé gái 15 tuổi cho mẹ."
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "sources": [
+    "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
+   ],
+   "text": {
+    "zh": "家事法庭准许 13 岁男孩缺席出庭，并再次驳回检方把他关进封闭式拘留所的请求。",
+    "en": "Family Court excuses the 13-year-old from appearing and again denies prosecutors' request for locked detention.",
+    "es": "El tribunal de familia exime al de 13 años de comparecer y vuelve a negar la detención en centro cerrado que pedía la fiscalía.",
+    "fr": "Le tribunal des affaires familiales dispense le garçon de 13 ans de comparaître et refuse à nouveau la détention en centre fermé demandée par le parquet.",
+    "ko": "가정법원은 13세 소년의 출석을 면제하고, 보안 구금 요청을 다시 기각한다.",
+    "ja": "家庭裁判所は13歳少年の出廷を免除し、閉鎖施設での拘束を求める検察の請求を再び退ける。",
+    "vi": "Tòa gia đình miễn cho cậu bé 13 tuổi phải ra tòa và lại bác đề nghị tạm giam khép kín của công tố."
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "sources": [
+    "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/",
+    "https://www.fox5ny.com/news/brooklyn-subway-murder-jacky-liang-suspects-due-in-nyc-family-court"
+   ],
+   "text": {
+    "zh": "家事法庭法官认定，市府律师未能证明 15 岁女孩挑起了导致梁死亡的冲突；她的罪名降为未遂伤害、逃票和恐吓。法官同意检方推迟一周审理，是否继续羁押留待周一决定。",
+    "en": "A Family Court judge finds the city has not shown the 15-year-old instigated the confrontation that led to Liang's death; her charges are reduced to attempted assault, theft of services and menacing. The judge gives prosecutors a one-week delay and puts off the custody decision to Monday.",
+    "es": "Una jueza de familia concluye que la ciudad no ha demostrado que la chica de 15 años provocara el enfrentamiento; sus cargos se reducen a intento de agresión, hurto de servicios y amenazas. Concede a la fiscalía una semana más y deja la custodia para el lunes.",
+    "fr": "Une juge aux affaires familiales estime que la ville n'a pas montré que la fille de 15 ans a provoqué l'altercation ; ses charges sont réduites à tentative de coups, fraude dans les transports et menaces. Le parquet obtient une semaine de délai ; la détention sera tranchée lundi.",
+    "ko": "가정법원 판사는 15세 소녀가 량의 죽음으로 이어진 시비를 일으켰다는 점을 시 측이 입증하지 못했다고 판단한다. 혐의는 폭행 미수, 무임승차, 위협으로 낮아진다. 검찰에 1주일 연기를 허용하고 구금 여부는 월요일로 미룬다.",
+    "ja": "家庭裁判所の判事は、15歳少女が死亡につながる衝突を引き起こしたと市側が立証できていないと判断。容疑は暴行未遂、無賃乗車、脅迫に軽減される。検察に1週間の延期を認め、身柄の判断は月曜に持ち越す。",
+    "vi": "Thẩm phán tòa gia đình cho rằng thành phố chưa chứng minh được bé gái 15 tuổi gây ra cuộc xô xát dẫn đến cái chết của Liang; tội danh giảm xuống mưu toan hành hung, trốn vé và đe dọa. Công tố được hoãn một tuần; việc tạm giam để đến thứ Hai."
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "sources": [
+    "https://www.yahoo.com/news/us/articles/17-old-suspect-jacky-liang-170900284.html",
+    "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+   ],
+   "text": {
+    "zh": "布鲁克林州最高法院法官 Craig Walker 驳回把 17 岁嫌犯案件移交家事法庭的请求，裁定他按成人受审；起诉书启封，罪名包括二级谋杀、二级谋杀未遂、一级过失杀人和伤害。他不认罪，继续羁押，如被定罪最高可判 25 年至终身。检方当天公布车厢监控。家事法庭决定 15 岁女孩继续羁押。",
+    "en": "Brooklyn Supreme Court Justice Craig Walker refuses to move the 17-year-old's case to Family Court: he will be tried as an adult. The indictment is unsealed: second-degree murder, attempted murder, first-degree manslaughter and assault. He pleads not guilty and is held; if convicted he faces up to 25 years to life. Prosecutors release the subway-car footage. Family Court keeps the 15-year-old in custody.",
+    "es": "El juez Craig Walker, del Tribunal Supremo de Brooklyn, rechaza enviar el caso del chico de 17 años al tribunal de familia: será juzgado como adulto. Se desclasifica la acusación: asesinato en segundo grado, intento de asesinato, homicidio en primer grado y agresión. Se declara no culpable y sigue detenido; podría enfrentar de 25 años a cadena perpetua. La fiscalía publica el video del vagón. El tribunal de familia mantiene detenida a la chica de 15.",
+    "fr": "Le juge Craig Walker, de la Cour suprême de Brooklyn, refuse de renvoyer le dossier du garçon de 17 ans au tribunal des affaires familiales : il sera jugé comme un adulte. L'acte d'accusation est rendu public : meurtre au second degré, tentative de meurtre, homicide au premier degré et coups. Il plaide non coupable et reste détenu ; il encourt de 25 ans à la perpétuité. Le parquet publie la vidéo de la rame. La fille de 15 ans reste détenue.",
+    "ko": "브루클린 주 대법원 Craig Walker 판사는 17세 피의자 사건을 가정법원으로 넘기지 않고 성인으로 재판하기로 한다. 기소장이 공개된다: 2급 살인, 살인 미수, 1급 고살, 폭행. 그는 무죄를 주장하고 구금되며, 유죄 시 최고 25년~종신형이다. 검찰은 객차 영상을 공개한다. 가정법원은 15세 소녀의 구금을 유지한다.",
+    "ja": "ブルックリン州最高裁のCraig Walker判事は、17歳被告の事件を家庭裁判所に移さず成人として裁くと決定。起訴状が開示される：第2級殺人、殺人未遂、第1級故殺、暴行。被告は無罪を主張し勾留が続く。有罪なら最高で25年〜終身刑。検察は車内映像を公開。家庭裁判所は15歳少女の拘束を継続。",
+    "vi": "Thẩm phán Craig Walker của Tòa Tối cao Brooklyn từ chối chuyển vụ của thiếu niên 17 tuổi sang tòa gia đình: cậu sẽ bị xét xử như người lớn. Cáo trạng được công bố: giết người cấp độ hai, mưu sát, ngộ sát cấp độ một và hành hung. Cậu không nhận tội và tiếp tục bị giam; nếu bị kết án có thể lĩnh từ 25 năm đến chung thân. Công tố công bố video trong toa. Tòa gia đình tiếp tục giam bé gái 15 tuổi."
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "upcoming": true,
+   "sources": [
+    "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+   ],
+   "text": {
+    "zh": "13 岁男孩和 15 岁女孩的案件再次在家事法庭开庭。",
+    "en": "The 13-year-old's and 15-year-old's cases return to Family Court.",
+    "es": "Los casos del chico de 13 y la chica de 15 vuelven al tribunal de familia.",
+    "fr": "Les dossiers du garçon de 13 ans et de la fille de 15 ans reviennent devant le tribunal des affaires familiales.",
+    "ko": "13세 소년과 15세 소녀의 사건이 다시 가정법원에 회부된다.",
+    "ja": "13歳少年と15歳少女の審理が再び家庭裁判所で開かれる。",
+    "vi": "Vụ của cậu bé 13 tuổi và bé gái 15 tuổi trở lại tòa gia đình."
+   }
+  },
+  {
+   "date": "2027-02-08",
+   "upcoming": true,
+   "sources": [
+    "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+   ],
+   "text": {
+    "zh": "17 岁被告下次出庭。",
+    "en": "The 17-year-old's next court date.",
+    "es": "Próxima comparecencia del acusado de 17 años.",
+    "fr": "Prochaine audience du prévenu de 17 ans.",
+    "ko": "17세 피고인의 다음 재판 기일.",
+    "ja": "17歳被告の次回出廷日。",
+    "vi": "Phiên tòa tiếp theo của bị cáo 17 tuổi."
+   }
+  }
+ ],
  "videos": [
   {
    "youtube": "5FeTrFM65FU",
