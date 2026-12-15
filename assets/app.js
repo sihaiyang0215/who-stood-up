@@ -215,7 +215,7 @@ function renderToc() {
   const t = (k) => I18n.t(k);
   const items = [
     ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
-    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["photo-credits", t("creditsTitle")],
+    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
   ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
   const nav = document.getElementById("toc");
   nav.setAttribute("aria-label", t("navTitle"));

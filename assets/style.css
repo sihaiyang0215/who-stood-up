@@ -6,7 +6,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif; }
-header, main, footer { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header, main { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 header { padding-top: 24px; }
 header::after { content: ""; display: block; width: 48px; height: 2px; background: var(--fg); opacity: .5; margin-top: 20px; }
 h1 { font-size: 2.2rem; font-weight: 600; letter-spacing: .02em; margin: 24px 0 0; }
@@ -79,7 +79,7 @@ td.total .status { white-space: normal; }
 details summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
 .method, .credits { margin-top: 48px; }
 .credits { font-size: .85rem; color: var(--muted); }
-footer { color: var(--muted); font-size: .85rem; padding: 48px 20px; border-top: 1px solid var(--line); margin-top: 48px; }
+main { padding-bottom: 48px; }
 
 @media (max-width: 720px) {
   th:nth-child(4), td:nth-child(4), th:nth-child(5), td:nth-child(5), th:nth-child(6), td:nth-child(6), th:nth-child(7), td:nth-child(7) { display: none; }
@@ -157,14 +157,14 @@ blockquote .qtr { display: block; margin-top: .3em; font-style: normal; color: v
 
 /* Section index */
 html { scroll-behavior: smooth; }
-#incident, #timeline, #ranking, #notyet, #method, #photo-credits { scroll-margin-top: 16px; }
+#incident, #timeline, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 16px; }
 #toc ul { list-style: none; margin: 0; padding: 0; }
 #toc a { color: var(--muted); text-decoration: none; display: block; }
 #toc a:hover, #toc a.on { color: var(--fg); }
 .toc-title { margin: 0 0 8px; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 @media (min-width: 1100px) {
   /* Leave a left column for the index; content stays centered once there is room. */
-  header, main, footer { margin-left: max(210px, calc((100vw - 1040px) / 2)); margin-right: auto; }
+  header, main { margin-left: max(210px, calc((100vw - 1040px) / 2)); margin-right: auto; }
   #toc { position: fixed; top: 96px; left: max(16px, calc((100vw - 1040px) / 2 - 200px)); width: 180px; max-height: calc(100vh - 120px); overflow-y: auto; font-size: .88rem; }
   #toc li { margin: 2px 0; }
   #toc a { padding: 3px 0 3px 10px; border-left: 2px solid var(--line); }
@@ -174,5 +174,5 @@ html { scroll-behavior: smooth; }
   #toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-top: 16px; }
   #toc .toc-title { display: none; }
   #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
-  #incident, #timeline, #ranking, #notyet, #method, #photo-credits { scroll-margin-top: 56px; }
+  #incident, #timeline, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 56px; }
 }
