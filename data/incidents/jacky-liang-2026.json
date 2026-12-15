@@ -1670,6 +1670,52 @@
     "author": "U.S. House of Representatives",
     "license": "Public domain"
    }
+  },
+  {
+   "id": "pengzhao",
+   "name": {
+    "zh": "赵鹏",
+    "en": "Peng Zhao",
+    "es": "Peng Zhao",
+    "fr": "Peng Zhao",
+    "ko": "자오펑",
+    "ja": "ペン・ジャオ",
+    "vi": "Peng Zhao"
+   },
+   "role": "business_leader",
+   "tier": "P",
+   "note": {
+    "zh": "Citadel Securities 首席执行官，亚美基金会（TAAF）联合创始人",
+    "en": "CEO of Citadel Securities; co-founder of The Asian American Foundation (TAAF)",
+    "es": "Director ejecutivo de Citadel Securities; cofundador de The Asian American Foundation (TAAF)",
+    "fr": "PDG de Citadel Securities ; cofondateur de The Asian American Foundation (TAAF)",
+    "ko": "시타델 증권 CEO, 아시아계 미국인 재단(TAAF) 공동 창립자",
+    "ja": "シタデル・セキュリティーズCEO、アジア系アメリカ人財団（TAAF）共同創設者",
+    "vi": "CEO Citadel Securities; đồng sáng lập The Asian American Foundation (TAAF)"
+   }
+  },
+  {
+   "id": "joetsai",
+   "name": {
+    "zh": "蔡崇信",
+    "en": "Joe Tsai",
+    "es": "Joe Tsai",
+    "fr": "Joe Tsai",
+    "ko": "조 차이",
+    "ja": "ジョー・ツァイ",
+    "vi": "Joe Tsai"
+   },
+   "role": "business_leader",
+   "tier": "P",
+   "note": {
+    "zh": "阿里巴巴董事长，布鲁克林篮网队老板，亚美基金会（TAAF）联合创始人",
+    "en": "Alibaba chairman; owner of the Brooklyn Nets; co-founder of The Asian American Foundation (TAAF)",
+    "es": "Presidente de Alibaba; dueño de los Brooklyn Nets; cofundador de The Asian American Foundation (TAAF)",
+    "fr": "Président d'Alibaba ; propriétaire des Brooklyn Nets ; cofondateur de The Asian American Foundation (TAAF)",
+    "ko": "알리바바 회장, 브루클린 네츠 구단주, 아시아계 미국인 재단(TAAF) 공동 창립자",
+    "ja": "アリババ会長、ブルックリン・ネッツのオーナー、アジア系アメリカ人財団（TAAF）共同創設者",
+    "vi": "Chủ tịch Alibaba; chủ sở hữu Brooklyn Nets; đồng sáng lập The Asian American Foundation (TAAF)"
+   }
   }
  ],
  "records": [
@@ -5482,6 +5528,202 @@
     "ja": "この恐ろしい襲撃を非難し、家族が彼を弔うためニューヨークへ来られるようビザを確保したマムダニ市長を称える。",
     "vi": "Tôi lên án vụ tấn công khủng khiếp này và ghi nhận Thị trưởng Mamdani đã xin được thị thực để gia đình anh sang New York tiễn biệt anh."
    }
+  },
+  {
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "official": "sun",
+   "type": "W",
+   "date": "2026-12-08",
+   "condemn": 2,
+   "source": "https://x.com/justinsuntron/status/2130312571580489901",
+   "quote": "Eleven hours a day, Jacky Liang Jie Cai stood at a stove in a Brooklyn kitchen so that the people he loved would never go hungry. After one of those shifts, on the train back from work, he was attacked. He did not survive.",
+   "summary": {
+    "zh": "悼念梁杰财，称他下班坐车回家途中遇袭身亡",
+    "en": "Mourned Liang and said he was attacked on the train home from work and did not survive",
+    "es": "Lamentó la muerte de Liang y dijo que fue atacado en el tren de vuelta del trabajo y no sobrevivió",
+    "fr": "A rendu hommage à Liang et dit qu'il avait été agressé dans le train en rentrant du travail et n'avait pas survécu",
+    "ko": "량을 애도하며 퇴근길 열차에서 공격을 당해 숨졌다고 말함",
+    "ja": "梁さんを悼み、仕事帰りの電車で襲われ命を落としたと述べた",
+    "vi": "Tưởng nhớ Liang và nói anh bị tấn công trên tàu khi đi làm về và không qua khỏi"
+   },
+   "quote_tr": {
+    "zh": "每天 11 个小时，梁杰财站在布鲁克林一间厨房的炉灶前，只为让他爱的人永远不用挨饿。一次下班后，他在坐车回家的路上遭到袭击，没能活下来。",
+    "es": "Once horas al día, Jacky Liang Jie Cai estaba frente a una estufa en una cocina de Brooklyn para que las personas que amaba nunca pasaran hambre. Tras uno de esos turnos, en el tren de vuelta del trabajo, fue atacado. No sobrevivió.",
+    "fr": "Onze heures par jour, Jacky Liang Jie Cai se tenait devant un fourneau dans une cuisine de Brooklyn pour que ceux qu'il aimait n'aient jamais faim. Après l'un de ces services, dans le train du retour, il a été agressé. Il n'a pas survécu.",
+    "ko": "하루 11시간, 량제차이는 사랑하는 사람들이 굶지 않도록 브루클린의 한 주방 화덕 앞에 섰다. 그런 근무를 마친 어느 날, 퇴근길 열차에서 그는 공격을 당했다. 그는 살아남지 못했다.",
+    "ja": "1日11時間、梁杰財さんは愛する人たちが飢えることのないよう、ブルックリンの厨房でコンロの前に立っていた。そんな勤務を終えたある日、帰りの電車で彼は襲われた。彼は助からなかった。",
+    "vi": "Mỗi ngày 11 tiếng, Jacky Liang Jie Cai đứng bên bếp trong một gian bếp ở Brooklyn để những người anh yêu thương không bao giờ phải đói. Sau một ca làm như thế, trên chuyến tàu về nhà, anh bị tấn công. Anh đã không qua khỏi."
+   },
+   "review_note": "Checked on X 2026-12-15: @justinsuntron, Dec. 8, 09:44 ET. The same post announces the $150,000 donation already recorded. Names the attack (C2); no demand."
+  },
+  {
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "official": "sun",
+   "type": "W",
+   "date": "2026-12-12",
+   "condemn": 1,
+   "source": "https://x.com/justinsuntron/status/2131935921562132673",
+   "quote": "Jacky was a chef, a son, and a father. He had a family who loved him and a future ahead of him. He deserved to make it home.",
+   "summary": {
+    "zh": "称其团队到事发车站悼念梁杰财，并表示哀悼",
+    "en": "Said his team joined the community at the station to honor Liang, and mourned him",
+    "es": "Dijo que su equipo acudió a la estación con la comunidad para honrar a Liang, y lamentó su muerte",
+    "fr": "A dit que son équipe avait rejoint la communauté à la station pour honorer Liang, et lui a rendu hommage",
+    "ko": "자신의 팀이 역에서 지역 주민들과 함께 량을 추모했다며 애도함",
+    "ja": "自身のチームが駅で地域の人々とともに梁さんを追悼したと述べ、哀悼の意を表した",
+    "vi": "Nói nhóm của ông đã cùng cộng đồng đến nhà ga tưởng niệm Liang, và bày tỏ thương tiếc"
+   },
+   "quote_tr": {
+    "zh": "Jacky 是一个勤劳的厨师，是一个孝顺的儿子，也是一个慈爱的父亲。他有深爱他的家人，也有本该继续走下去的人生与光明的未来。他本该平安回家。",
+    "es": "Jacky era chef, hijo y padre. Tenía una familia que lo quería y un futuro por delante. Merecía llegar a casa.",
+    "fr": "Jacky était chef, fils et père. Il avait une famille qui l'aimait et un avenir devant lui. Il méritait de rentrer chez lui.",
+    "ko": "재키는 요리사였고, 아들이었고, 아버지였다. 그를 사랑하는 가족과 앞날이 있었다. 그는 집에 돌아갈 자격이 있었다.",
+    "ja": "ジャッキーは料理人であり、息子であり、父親だった。彼を愛する家族と、これからの未来があった。彼は無事に家に帰るべきだった。",
+    "vi": "Jacky là một đầu bếp, một người con và một người cha. Anh có gia đình yêu thương và một tương lai phía trước. Anh xứng đáng được về nhà."
+   },
+   "review_note": "Checked on X 2026-12-15: @justinsuntron, Dec. 12, 21:15 ET (English post; a Chinese post at the same minute, used as the zh translation). His team went, not he, so no showing-up record. Mourning only (C1)."
+  },
+  {
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "official": "pengzhao",
+   "type": "W",
+   "date": "2026-12-14",
+   "condemn": 3,
+   "demand": 2,
+   "source": "https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream",
+   "quote": "An innocent man was murdered on his way home from work.",
+   "summary": {
+    "zh": "发表公开信，称一名无辜者在下班回家途中被谋杀，要求追责，并要求 Mamdani 市长设定明确目标，公开报告袭击是否减少、市民坐地铁是否更有安全感",
+    "en": "Open letter: said an innocent man was murdered on his way home, called for accountability, and asked Mayor Mamdani to set clear goals and report publicly on whether assaults are falling and riders feel safer",
+    "es": "Carta abierta: dijo que un hombre inocente fue asesinado de camino a casa, pidió rendición de cuentas y pidió al alcalde Mamdani metas claras e informes públicos sobre si bajan las agresiones y si los pasajeros se sienten más seguros",
+    "fr": "Lettre ouverte : a dit qu'un innocent avait été assassiné en rentrant chez lui, a demandé des comptes et demandé au maire Mamdani des objectifs clairs et un bilan public sur la baisse des agressions et le sentiment de sécurité des usagers",
+    "ko": "공개 서한: 무고한 사람이 퇴근길에 살해됐다며 책임을 물어야 한다고 했고, 맘다니 시장에게 명확한 목표를 세우고 폭행 감소 여부와 승객 체감 안전을 공개 보고하라고 요구",
+    "ja": "公開書簡：無実の人が帰宅途中に殺害されたとして責任追及を求め、マムダニ市長に明確な目標を設定し、暴行が減っているか、乗客がより安全と感じているかを公に報告するよう求めた",
+    "vi": "Thư ngỏ: nói một người vô tội bị sát hại trên đường đi làm về, đòi truy cứu trách nhiệm, và yêu cầu Thị trưởng Mamdani đặt mục tiêu rõ ràng, báo cáo công khai việc các vụ hành hung có giảm và hành khách có thấy an toàn hơn không"
+   },
+   "quote_tr": {
+    "zh": "一个无辜的人在下班回家的路上被谋杀了。",
+    "es": "Un hombre inocente fue asesinado de camino a casa desde el trabajo.",
+    "fr": "Un homme innocent a été assassiné en rentrant du travail.",
+    "ko": "무고한 사람이 퇴근길에 살해당했다.",
+    "ja": "罪のない男性が仕事帰りに殺害された。",
+    "vi": "Một người vô tội đã bị sát hại trên đường đi làm về."
+   },
+   "review_note": "Open letter dated 2026-12-14, also posted by @citsecurities (x.com/citsecurities/status/2132564541733052437, 14:53 ET). Calls it murder and says those responsible must be held accountable (C3); asks the mayor to set clear goals and report publicly (Dm2). He offers to work with the NYPD and says TAAF will support programs, with no amount: not an action."
+  },
+  {
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "official": "joetsai",
+   "type": "W",
+   "date": "2026-12-14",
+   "condemn": 3,
+   "demand": 2,
+   "source": "https://x.com/joetsai1999/status/2132616117206364431",
+   "quote": "An open letter from my fellow TAAF founder and board member Peng Zhao",
+   "summary": {
+    "zh": "转发赵鹏的公开信并附评论推荐",
+    "en": "Shared Peng Zhao's open letter with a comment",
+    "es": "Compartió con un comentario la carta abierta de Peng Zhao",
+    "fr": "A partagé la lettre ouverte de Peng Zhao avec un commentaire",
+    "ko": "자오펑의 공개 서한을 코멘트와 함께 공유",
+    "ja": "ペン・ジャオ氏の公開書簡をコメント付きで共有した",
+    "vi": "Chia sẻ thư ngỏ của Peng Zhao kèm bình luận"
+   },
+   "quote_tr": {
+    "zh": "一封来自我的 TAAF 联合创始人、董事会成员赵鹏的公开信",
+    "es": "Una carta abierta de Peng Zhao, cofundador y miembro de la junta de TAAF como yo",
+    "fr": "Une lettre ouverte de Peng Zhao, cofondateur de TAAF et membre du conseil comme moi",
+    "ko": "TAAF 공동 창립자이자 이사인 자오펑의 공개 서한",
+    "ja": "TAAFの共同創設者で理事のペン・ジャオ氏による公開書簡",
+    "vi": "Thư ngỏ của Peng Zhao, đồng sáng lập và thành viên hội đồng TAAF như tôi"
+   },
+   "review_note": "Checked on X 2026-12-15: @joetsai1999, Dec. 14, 18:17 ET, linking the letter on taaf.org; a second post at 18:18 links Bloomberg's report on it. A share with a comment is graded with what it shares (METHODOLOGY §1): Peng Zhao's letter, C3 Dm2."
+  },
+  {
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "official": "hochul",
+   "type": "A",
+   "kind": "resource",
+   "date": "2026-12-15",
+   "source": "https://www.governor.ny.gov/news/safer-more-accessible-subways-governor-hochul-announces-50-additional-stations-receive-modern",
+   "summary": {
+    "zh": "承诺追加 3.5 亿美元，在另外 50 个地铁站安装新式闸机（列入 2027 年施政计划）",
+    "en": "Committed $350 million more to put modern fare gates in 50 more subway stations (2027 State of the State agenda)",
+    "es": "Comprometió 350 millones de dólares más para instalar torniquetes modernos en otras 50 estaciones de metro (agenda del Estado del Estado 2027)",
+    "fr": "S'est engagée à investir 350 millions de dollars de plus pour équiper 50 stations de métro supplémentaires de portiques modernes (programme 2027)",
+    "ko": "지하철역 50곳에 신형 개찰구를 추가 설치하는 데 3억 5천만 달러를 더 투입하겠다고 약속(2027년 주정 연설 의제)",
+    "ja": "さらに50駅に新型改札を設置するため3億5000万ドルの追加投資を表明（2027年施政方針）",
+    "vi": "Cam kết thêm 350 triệu USD để lắp cửa soát vé hiện đại tại thêm 50 ga tàu điện ngầm (chương trình nghị sự 2027)"
+   },
+   "review_note": "Press release 2026-12-15. A commitment for the 2027 budget, not money spent yet, so recorded as a claim. The release does not mention this case; CNN and the New York Post reported it as following Liang's killing. Would not change her score: her 2026-12-08 National Guard posts already count as resource."
+  },
+  {
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "official": "tenney",
+   "type": "W",
+   "date": "2026-12-14",
+   "condemn": 1,
+   "source": "https://x.com/RepTenney/status/2132506770727735751",
+   "quote": "Make no mistake: Mamdani’s decision to reject federal help after the tragic death of an American on the subway was POLITICAL.",
+   "summary": {
+    "zh": "称 Mamdani 在地铁上一名美国人不幸身亡后拒绝联邦援助，是出于政治考量",
+    "en": "Said Mamdani's rejection of federal help after the tragic death of an American on the subway was political",
+    "es": "Dijo que el rechazo de Mamdani a la ayuda federal tras la trágica muerte de un estadounidense en el metro fue político",
+    "fr": "A dit que le refus par Mamdani de l'aide fédérale après la mort tragique d'un Américain dans le métro était politique",
+    "ko": "지하철에서 미국인이 비극적으로 숨진 뒤 맘다니가 연방 지원을 거절한 것은 정치적 결정이라고 말함",
+    "ja": "地下鉄で米国人が悲劇的に亡くなった後、マムダニ氏が連邦の支援を拒んだのは政治的判断だと述べた",
+    "vi": "Nói việc Mamdani từ chối trợ giúp liên bang sau cái chết bi thảm của một người Mỹ trên tàu điện ngầm là vì chính trị"
+   },
+   "quote_tr": {
+    "zh": "别搞错了：在一名美国人在地铁上不幸身亡后，Mamdani 拒绝联邦援助的决定是出于政治考量。",
+    "es": "Que no quede duda: la decisión de Mamdani de rechazar la ayuda federal tras la trágica muerte de un estadounidense en el metro fue POLÍTICA.",
+    "fr": "Ne vous y trompez pas : la décision de Mamdani de refuser l'aide fédérale après la mort tragique d'un Américain dans le métro était POLITIQUE.",
+    "ko": "분명히 말하지만, 지하철에서 미국인이 비극적으로 숨진 뒤 연방 지원을 거절한 맘다니의 결정은 정치적이었다.",
+    "ja": "はっきり言っておく。地下鉄で米国人が悲劇的に亡くなった後、連邦の支援を拒んだマムダニ氏の決定は政治的なものだった。",
+    "vi": "Đừng nhầm lẫn: quyết định của Mamdani từ chối trợ giúp liên bang sau cái chết bi thảm của một người Mỹ trên tàu điện ngầm là vì CHÍNH TRỊ."
+   },
+   "review_note": "Checked on X 2026-12-15: @RepTenney, Dec. 14, 11:03 ET. Mentions the death, not the violence; no demand (C1). Her 2026-12-04 post stays her best."
+  },
+  {
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "official": "tenney",
+   "type": "W",
+   "date": "2026-12-15",
+   "condemn": 2,
+   "source": "https://x.com/RepTenney/status/2132842926392725641",
+   "quote": "Weeks after the brutal, deadly beating of Jacky Liang, Hochul is signing a bill that emboldens criminals over victims.",
+   "summary": {
+    "zh": "称梁杰财遭残忍殴打致死数周后，Hochul 却签署了一项让罪犯比受害者更有底气的法案",
+    "en": "Said that weeks after Liang's brutal, deadly beating, Hochul was signing a bill that emboldens criminals over victims",
+    "es": "Dijo que, semanas después de la brutal y mortal paliza a Liang, Hochul firmaba una ley que envalentona a los delincuentes frente a las víctimas",
+    "fr": "A dit que, quelques semaines après le passage à tabac brutal et mortel de Liang, Hochul signait une loi qui enhardit les criminels au détriment des victimes",
+    "ko": "량이 잔인하게 맞아 숨진 지 몇 주 만에 호컬이 피해자보다 범죄자에게 힘을 실어주는 법안에 서명한다고 말함",
+    "ja": "梁さんが残忍に殴られ死亡してから数週間後に、ホークル氏が被害者より犯罪者を勢いづける法案に署名していると述べた",
+    "vi": "Nói vài tuần sau khi Liang bị đánh chết dã man, Hochul lại ký một dự luật khiến tội phạm lấn lướt nạn nhân"
+   },
+   "quote_tr": {
+    "zh": "在梁杰财遭残忍殴打致死数周后，Hochul 却在签署一项让罪犯比受害者更有底气的法案。",
+    "es": "Semanas después de la brutal y mortal paliza a Jacky Liang, Hochul firma una ley que envalentona a los delincuentes frente a las víctimas.",
+    "fr": "Quelques semaines après le passage à tabac brutal et mortel de Jacky Liang, Hochul signe une loi qui enhardit les criminels au détriment des victimes.",
+    "ko": "재키 량이 잔인하게 맞아 숨진 지 몇 주 만에, 호컬은 피해자보다 범죄자에게 힘을 실어주는 법안에 서명하고 있다.",
+    "ja": "ジャッキー・リャンさんが残忍に殴られ死亡してから数週間後、ホークル氏は被害者より犯罪者を勢いづける法案に署名しようとしている。",
+    "vi": "Vài tuần sau vụ Jacky Liang bị đánh chết dã man, Hochul lại ký một dự luật khiến tội phạm lấn lướt nạn nhân."
+   },
+   "review_note": "Checked on X 2026-12-15: @RepTenney, Dec. 15, 09:19 ET, quote-posting the New York Post on Hochul signing a sentencing bill. Names the violence (C2); criticizes a bill but makes no demand. Her 2026-12-04 post (C2 Dm1) stays her best."
   }
  ],
  "silence_checked": [],
