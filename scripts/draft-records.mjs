@@ -112,7 +112,7 @@ ${rules}
 TASK
 Find every response to this incident that the article attributes to a specific person or organization: statements, showing up (visits, vigils, rallies), actions (formal steps, organizing, resources, outcomes), or harmful conduct (blaming the victim, downplaying, false claims).
 - Only what that person said or did, as reported here. Not the journalist's words, not paraphrases presented as quotes, not other incidents.
-- "quote": copy the person's words EXACTLY as printed in the article (max 40 words), in the article's language. Empty string if the article has no direct quote of them.
+- "quote": copy one unbroken passage of the person's words EXACTLY as printed in the article (max 60 words), in the article's language. Never join separate passages and never use "..." or "…" to skip words: choose the single passage that matters most. Empty string if the article has no direct quote of them.
 - Statements (type W) need a quote; grade condemn 0–4 and demand 0–2 strictly by the rules above, using only that quote and what the article says they asked for.
 - type P: set "light" true for a photo-op without contact with the family or community.
 - type A: kind is formal | organize | resource | outcome. Promises are not actions.
@@ -152,6 +152,7 @@ function validate(item, ids, inc, lead, text) {
   const quoteOk = quote.length >= 8 && norm(text).includes(norm(quote));
   if (t === "W") {
     if (!quoteOk) return "quote not found word for word in the article";
+    if (/\.\.\.|…/.test(quote)) return "quote shortened with an ellipsis";
     if (![0, 1, 2, 3, 4].includes(item.condemn) || ![0, 1, 2].includes(item.demand)) return "bad grade";
     if (item.condemn === 0 && item.demand === 0) return "statement with no grade";
   }

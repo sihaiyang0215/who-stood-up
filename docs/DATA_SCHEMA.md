@@ -94,4 +94,4 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 ## Quote translations
 
-`quote` stays in the speaker's own words. `quote_tr` (records and `floyd` entries) holds a translation for each other site language, keyed by language code; the page shows it under the original when that language is chosen.
+`quote` stays in the speaker's own words: one unbroken passage, never shortened with "..." or "…". `quote_tr` (records and `floyd` entries) holds a translation for each other site language, keyed by language code; the page shows it under the original when that language is chosen.
