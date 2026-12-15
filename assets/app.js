@@ -63,7 +63,9 @@ function memorial(v) {
         onerror="this.onerror=null;this.src='${esc(ph.fallback || flower)}';this.classList.add('emblem')">
        <img class="flower" src="${flower}" alt="" aria-hidden="true">`
     : `<img class="portrait emblem" src="${flower}" alt="${esc(name)}">`;
-  const credit = ph.src && ph.source ? `<figcaption>${link(ph.source, esc(ph.author || host(ph.source)))}</figcaption>` : "";
+  const via = ph.source ? link(ph.source, esc(ph.via || host(ph.source))) : "";
+  const credit = ph.src && ph.author
+    ? `<figcaption>${esc(I18n.t("photoBy"))}${esc(ph.author)}${via ? `<br>${esc(I18n.t("photoVia"))}${via}` : ""}</figcaption>` : "";
   return `<figure class="memorial">${img}${credit}</figure>`;
 }
 

@@ -41,12 +41,12 @@
   },
   "photo": {
    "src": "assets/photos/jacky-liang.jpg",
+   "author": "Jimmy Wu (GoFundMe)",
+   "via": "Fox News",
    "source": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
-   "author": "Jimmy Wu / GoFundMe",
    "license": "Family photo, not freely licensed; shown with credit by owner's decision",
-   "position": "50% 40%",
-   "fallback": "assets/photos/memorial-chrysanthemum.svg",
-   "note": "Square crop of the family photo (Jimmy Wu / GoFundMe) as published by Fox News on 2026-12-07, saved 2026-12-14."
+   "note": "Square crop of the family photo (Jimmy Wu / GoFundMe) as published by Fox News on 2026-12-07, saved 2026-12-14.",
+   "fallback": "assets/photos/memorial-chrysanthemum.svg"
   }
  },
  "sources": [
