@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.16 (2026-12-15)
+
+- New deduction `excuse` (−20): making excuses or pleading for the attackers without ever condemning the attack. Mourning and sympathy still earn points.
+
 ## v0.15 (2026-12-15)
 
 - Timeliness windows for words and showing up are twice as long for the President, Vice President and cabinet members (`reach: national`).

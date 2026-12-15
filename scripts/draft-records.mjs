@@ -116,7 +116,7 @@ Find every response to this incident that the article attributes to a specific p
 - Statements (type W) need a quote; grade condemn 0–4 and demand 0–2 strictly by the rules above, using only that quote and what the article says they asked for.
 - type P: set "light" true for a photo-op without contact with the family or community.
 - type A: kind is formal | organize | resource | outcome. Promises are not actions.
-- type D: kind is blame | false_claim.
+- type D: kind is blame | excuse | false_claim. "excuse" = the person never condemns the attack and instead pleads for the attackers, asks sympathy or leniency for them, or explains the attack away; not mourning, not stating the law, not a defense lawyer.
 - A reply or quote-post counts as a statement; grade it together with the post it answers.
 - If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person". For an elected official, "role" is the office and "district" is the state and district, e.g. "NY-11" for a U.S. Representative or state legislator, "NYC-43" for a city council member, "NY" for a U.S. Senator; leave "district" empty for anyone else.
 - "pressure": true if the article says this person was publicly criticized or pressured by name before responding.
@@ -156,7 +156,7 @@ function validate(item, ids, inc, lead, text) {
     if (item.condemn === 0 && item.demand === 0) return "statement with no grade";
   }
   if (t === "A" && !["formal", "organize", "resource", "outcome"].includes(item.kind)) return "bad action kind";
-  if (t === "D" && !["blame", "false_claim"].includes(item.kind)) return "bad deduction kind";
+  if (t === "D" && !["blame", "excuse", "false_claim"].includes(item.kind)) return "bad deduction kind";
   if (!item.summary || !item.summary.en) return "no summary";
   if (item.person_id && !ids.has(item.person_id)) return `unknown person ${item.person_id}`;
   item._quote = quoteOk ? quote : "";

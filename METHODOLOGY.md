@@ -1,4 +1,4 @@
-# Methodology (v0.15)
+# Methodology (v0.16)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -151,9 +151,12 @@ The rule applies the same way to every person and every party. Public figures ca
 | `kind` | Situation | Points |
 |---|---|---|
 | `blame` | Blaming the victim, or downplaying the attack ("an isolated incident", "don't read too much into it") | −30 |
+| `excuse` | Making excuses for the attackers without condemning the attack: no statement from that person calls it a crime or judges it morally (no C3 or C4), and instead they plead for the attackers, ask for sympathy or leniency for them, or explain the attack away | −20 |
 | `false_claim` | Spreading claims about the case that have been shown false | −15 |
 
 Harsh condemnation of the attacker is **not** penalized (§2.1).
+
+`excuse` does not cover: mourning or sympathy for the victim and family, which still earns words points (§2.1); stating what the law allows for minors; a defense lawyer doing their job; or supporting juvenile-justice policy while also condemning the attack. It needs the person's own words, not a commentator's reading of them.
 
 ### 2.7 Total
 

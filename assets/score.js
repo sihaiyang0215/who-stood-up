@@ -21,7 +21,7 @@
       C: { r: 1.0, p: 1.0, silence: 0 }, // p depends on reach, below  // politician outside A/B who chose to respond
       P: { r: 2.0, p: 1.0, silence: 0, cap: 35, sustained: true }, // public figure: no office, so words weigh more
     },
-    deduct: { blame: 30, false_claim: 15 },
+    deduct: { blame: 30, excuse: 20, false_claim: 15 },
     // A record made only after documented public pressure on that person is discounted.
     pressure: { words: 0.5, action: 0.75 },
     silenceDay: 14,

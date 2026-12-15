@@ -53,7 +53,7 @@ Missing languages fall back to `en`, then to the first value.
 | `condemn` | 0–4 | `W` only. Condemnation strength, METHODOLOGY §2.1. 1 = glosses over it. |
 | `demand` | 0–2 | `W` only. Concrete demand, METHODOLOGY §2.1. |
 | `light` | bool | `P` only. Photo-op without contact with the family or community. |
-| `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `outcome`. `D`: `blame` \| `false_claim`. |
+| `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `outcome`. `D`: `blame` \| `excuse` \| `false_claim`. |
 | `date` | `YYYY-MM-DD` | When it happened publicly. |
 | `summary` | text | One neutral sentence. |
 | `quote` | string | Exact words for statements, under 30 words, in the original language. |

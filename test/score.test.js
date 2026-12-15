@@ -48,9 +48,10 @@ test("silence penalty only for confirmed politicians, never public figures", () 
   assert.strictEqual(score({ id: "u", tier: "A" }, i).checked, false);
 });
 
-test("deductions: blame and false claims only", () => {
+test("deductions: blame, excuses and false claims only", () => {
   const i = inc([], [rec({ official: "x", type: "D", kind: "blame", date: "2026-01-02" }), rec({ official: "x", type: "D", kind: "false_claim", date: "2026-01-02" })]);
   assert.strictEqual(score({ id: "x", tier: "C" }, i).total, -45);
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [rec({ official: "x", type: "D", kind: "excuse", date: "2026-01-02" })])).total, -20);
   assert.throws(() => score({ id: "x", tier: "C" }, inc([], [rec({ official: "x", type: "D", kind: "exploit", date: "2026-01-02" })])));
 });
 
