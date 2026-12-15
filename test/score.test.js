@@ -212,3 +212,9 @@ test("politicians: every action counts, up to the cap", () => {
   assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [a(), a(), a()])).A, 45);
   assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [a(), a(), a(), a()])).A, 50);
 });
+
+test("public figures: every condemnation counts, but only the best two demands", () => {
+  const w = () => rec({ official: "x", type: "W", condemn: 3, demand: 2, date: "2026-01-02" });
+  const s = score({ id: "x", tier: "P" }, inc([], [w(), w(), w()]));
+  assert.strictEqual(s.W, 27 + 16);
+});

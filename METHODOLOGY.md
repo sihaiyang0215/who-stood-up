@@ -1,4 +1,4 @@
-# Methodology (v0.23)
+# Methodology (v0.24)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -45,7 +45,7 @@ A separate list, shown under each ranking, of people who have **no duty to respo
 
 ### 2.1 Words, W (max 20) = condemnation strength (max 12) + concrete demand (max 8)
 
-Words are graded on two separate axes. For politicians, the best two statements on each axis count, added; they do not have to be the same statements, and a third adds nothing. For public figures every statement counts (§2.8).
+Words are graded on two separate axes. For politicians, the best two statements on each axis count, added; they do not have to be the same statements, and a third adds nothing. For public figures every condemnation counts, and the best two demands (§2.8).
 
 **Condemnation strength, C** (`condemn`): how plainly the person names what happened and condemns it.
 
@@ -184,7 +184,7 @@ Public figures hold no office. Their influence is their voice, so their words we
 
 | Part | Politicians | Public figures |
 |---|---|---|
-| Words, R × W | R by tier (§2.5); best two statements per axis | **R = 2**; **every statement counts** |
+| Words, R × W | R by tier (§2.5); best two statements per axis | **R = 2**; **every condemnation counts**, best two demands |
 | Sustained voice, S | none | **+2 for each further day with a statement**, max +10 |
 | Showed up | §2.2 | unchanged, ×1.0 |
 | Action | every record counts; cap 50 | **best two per kind**; cap **35** |

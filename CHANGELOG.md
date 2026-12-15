@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.24 (2026-12-15)
+
+- Public figures: demands now count only the best two, as for politicians. Every condemnation still counts.
+- No score changes today: no public figure has more than two demands.
+
 ## v0.23 (2026-12-15)
 
 - Counting rules now differ by group. Politicians: best two statements per words axis, and every action counts (cap 50). Public figures: every statement counts, and each action kind counts its best two (cap 35).

@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.23",
+    version: "0.24",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -17,10 +17,10 @@
     // demand justice and keep full points.
     // Public figures have no office, so for them it keeps full points.
     presenceVigil: 2,
-    // How many records count (the best ones): per words axis, and per action kind.
-    // Politicians: two statements per axis, every action. Public figures: every statement,
-    // two actions per kind (overridden in their tier below).
-    count: { words: 2, action: Infinity },
+    // How many records count (the best ones): condemnation, demand, and per action kind.
+    // Politicians: two condemnations, two demands, every action. Public figures: every
+    // condemnation, two demands, two actions per kind (overridden in their tier below).
+    count: { condemn: 2, demand: 2, action: Infinity },
     // Action kinds; total capped.
     // aid = comfort for the victim's family (visas, donations, aid funds). It shares the resource slot,
     // so only the better of the two counts. For politicians it is worth less than fighting the crime;
@@ -35,7 +35,7 @@
       A: { r: 0.5, p: 0.25, silence: 20 }, // politician with direct authority over the case
       B: { r: 1.0, p: 0.25, silence: 8 },  // politician representing the location / victim's home
       C: { r: 1.0, p: 1.0, silence: 0 }, // p depends on reach, below  // politician outside A/B who chose to respond
-      P: { r: 2.0, p: 1.0, silence: 0, cap: 35, aid: 15, sustained: true, count: { words: Infinity, action: 2 } }, // public figure: no office, so words weigh more
+      P: { r: 2.0, p: 1.0, silence: 0, cap: 35, aid: 15, sustained: true, count: { condemn: Infinity, demand: 2, action: 2 } }, // public figure: no office, so words weigh more
     },
     deduct: { blame: 30, excuse: 20, false_claim: 15 },
     // A record made only after documented public pressure on that person is discounted.
@@ -84,7 +84,7 @@
       if (it.d) ds.push(it.d);
     }
     const count = tier.count || RULES.count;
-    const c = topSum(cs, count.words), d = topSum(ds, count.words);
+    const c = topSum(cs, count.condemn), d = topSum(ds, count.demand);
     out.W = c + d;
     out.Wbest = { c, d };
     // Showed up: each appearance adds, capped.
