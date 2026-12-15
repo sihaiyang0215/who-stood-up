@@ -13,7 +13,7 @@ name: Daily collector
 
 on:
   schedule:
-    - cron: "0 15 * * *"   # 15:00 UTC = 10:00 New York (11:00 during daylight saving)
+    - cron: "0 3,15 * * *"   # 15:00 and 03:00 UTC = 10:00 and 22:00 New York (11:00 and 23:00 during daylight saving)
   workflow_dispatch:
     inputs:
       days:

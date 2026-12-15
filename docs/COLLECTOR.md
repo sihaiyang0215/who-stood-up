@@ -1,6 +1,6 @@
 # Automated collector
 
-A GitHub Actions workflow (`.github/workflows/collector.yml`) runs every day at 15:00 UTC, and on demand from the Actions tab.
+A GitHub Actions workflow (`.github/workflows/collector.yml`) runs twice a day, at 10:00 and 22:00 Eastern (11:00 and 23:00 during daylight saving), and on demand from the Actions tab.
 Records it adds count toward scores as soon as they land on `main` (METHODOLOGY §3.2); there is no manual review step.
 
 ## What a run does
@@ -32,7 +32,7 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 
 - Only what news articles report is found. Statements made only on social media reach the collector when outlets quote them, or when a person adds them.
 - Paywalled or blocked articles are marked `skip` ("could not read article").
-- API use is billed per token at the batch rate (half price); the run report shows the tokens used. Records from a slow batch appear a day later.
+- API use is billed per token at the batch rate (half price); the run report shows the tokens used. Records from a slow batch appear at the next run, about 12 hours later.
 - The model can misread who said what. That is why quotes are checked word for word and bad records can be fixed or deleted with a normal commit.
 - Silence is never inferred. It is recorded only by a person through `silence_checked`.
 
