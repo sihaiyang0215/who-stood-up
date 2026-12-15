@@ -3984,7 +3984,51 @@
      },
      "source": "https://news.yahoo.com/barack-obama-calls-for-end-to-anti-asian-violence-atlanta-shootings-153803108.html"
     },
-    "silence_reported": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing"
+    "silence_reported": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "This shouldn't be 'normal' in 2020 America.",
+     "source": "https://www.pbs.org/newshour/nation/read-obamas-statement-on-george-floyd-it-cant-be-normal",
+     "more": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+     "text": {
+      "zh": "发表声明，此后三周内又发了 10 多条相关帖子",
+      "en": "Issued a statement, then more than 10 posts on it over three weeks",
+      "es": "Emitió un comunicado y más de 10 publicaciones en tres semanas",
+      "fr": "A publié une déclaration, puis plus de 10 messages en trois semaines",
+      "ko": "성명을 낸 뒤 3주 동안 관련 게시물 10건 이상",
+      "ja": "声明を出し、その後3週間で関連投稿10件以上",
+      "vi": "Ra tuyên bố, sau đó hơn 10 bài đăng trong ba tuần"
+     }
+    }
+   },
+   {
+    "id": "michelleobama",
+    "name": "Michelle Obama",
+    "role": {
+     "zh": "前第一夫人",
+     "en": "Former First Lady",
+     "es": "Ex primera dama",
+     "fr": "Ancienne Première dame",
+     "ko": "전 영부인",
+     "ja": "元大統領夫人",
+     "vi": "Cựu Đệ nhất phu nhân"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "I'm exhausted by a heartbreak that never seems to stop.",
+     "source": "https://amp.cnn.com/cnn/2020/05/30/politics/michelle-obama-george-floyd-statement-trnd",
+     "text": {
+      "zh": "发文悼念弗洛伊德等遇害黑人",
+      "en": "Posted about Floyd and other Black Americans who were killed",
+      "es": "Publicó sobre Floyd y otros afroestadounidenses asesinados",
+      "fr": "A publié un message sur Floyd et d'autres Afro-Américains tués",
+      "ko": "플로이드 등 숨진 흑인들에 대해 게시",
+      "ja": "フロイド氏ら殺害された黒人について投稿",
+      "vi": "Đăng bài về Floyd và những người da đen khác bị giết"
+     }
+    }
    },
    {
     "id": "biden",
@@ -4013,7 +4057,21 @@
      },
      "source": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2021/05/20/remarks-by-president-biden-at-signing-of-the-covid-19-hate-crimes-act"
     },
-    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death",
+    "floyd": {
+     "date": "2020-06-09",
+     "quote": "Now is the time for racial justice.",
+     "source": "https://www.nbcnews.com/politics/2020-election/biden-calls-racial-justice-during-emotional-george-floyd-funeral-speech-n1228566",
+     "text": {
+      "zh": "在弗洛伊德葬礼上播放视频讲话",
+      "en": "Video address played at Floyd's funeral",
+      "es": "Mensaje en video en el funeral de Floyd",
+      "fr": "Message vidéo diffusé aux obsèques de Floyd",
+      "ko": "플로이드 장례식에서 영상 연설",
+      "ja": "フロイド氏の葬儀でビデオ演説",
+      "vi": "Bài phát biểu video tại tang lễ Floyd"
+     }
+    }
    },
    {
     "id": "harris",
@@ -4041,7 +4099,81 @@
       "vi": "Sau vụ xả súng ở Atlanta, cùng Biden gặp lãnh đạo người Mỹ gốc Á và lên tiếng chống thù ghét"
      },
      "source": "https://www.goodmorningamerica.com/news/story/biden-harris-meet-aapi-leaders-georgia-deadly-spa-76535810"
+    },
+    "floyd": {
+     "date": "2020-06-08",
+     "quote": "In the wake of George Floyd and Breonna Taylor's murders",
+     "source": "https://democrats-judiciary.house.gov/media-center/press-releases/chair-bass-senators-booker-and-harris-and-chair-nadler-introduce-the-justice-in-policing-act-of-2020",
+     "text": {
+      "zh": "联合提出《警务公正法案》",
+      "en": "Co-introduced the Justice in Policing Act",
+      "es": "Copresentó la Ley de Justicia en la Policía",
+      "fr": "A codéposé le Justice in Policing Act",
+      "ko": "경찰 정의법 공동 발의",
+      "ja": "警察司法法案を共同提出",
+      "vi": "Đồng đề xuất Đạo luật Công lý trong Cảnh sát"
+     }
     }
+   },
+   {
+    "id": "bush",
+    "name": "George W. Bush",
+    "role": {
+     "zh": "前总统",
+     "en": "Former President",
+     "es": "Expresidente",
+     "fr": "Ancien président",
+     "ko": "전 대통령",
+     "ja": "元大統領",
+     "vi": "Cựu Tổng thống"
+    },
+    "category": "politician",
+    "party": "R",
+    "floyd": {
+     "date": "2020-06-02",
+     "quote": "Laura and I are anguished by the brutal suffocation of George Floyd",
+     "source": "https://www.cnbc.com/2020/06/02/george-w-bush-calls-for-unity-during-george-floyd-protests.html",
+     "text": {
+      "zh": "发表声明",
+      "en": "Issued a statement",
+      "es": "Emitió un comunicado",
+      "fr": "A publié une déclaration",
+      "ko": "성명 발표",
+      "ja": "声明を発表",
+      "vi": "Ra tuyên bố"
+     }
+    },
+    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+   },
+   {
+    "id": "clinton",
+    "name": "Bill Clinton",
+    "role": {
+     "zh": "前总统",
+     "en": "Former President",
+     "es": "Expresidente",
+     "fr": "Ancien président",
+     "ko": "전 대통령",
+     "ja": "元大統領",
+     "vi": "Cựu Tổng thống"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-30",
+     "quote": "No one deserves to die the way George Floyd did.",
+     "source": "https://www.clintonfoundation.org/?p=4378",
+     "text": {
+      "zh": "发表声明",
+      "en": "Issued a statement",
+      "es": "Emitió un comunicado",
+      "fr": "A publié une déclaration",
+      "ko": "성명 발표",
+      "ja": "声明を発表",
+      "vi": "Ra tuyên bố"
+     }
+    },
+    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
    },
    {
     "id": "grassley",
@@ -4062,6 +4194,20 @@
       "vi": "Dẫn đầu nghị quyết Thượng viện lên án tội phạm thù ghét nhắm vào người Mỹ gốc Á"
      },
      "source": "https://www.grassley.senate.gov/news/news-releases/senators-introduce-resolution-condemning-hate-crimes-targeting-asian-americans-and-pacific-islanders"
+    },
+    "floyd": {
+     "date": "2020-06-01",
+     "quote": "George Floyd's death was horrific, and justice must be served.",
+     "source": "https://www.grassley.senate.gov/news/news-releases/grassley-nationwide-protests-and-george-floyd",
+     "text": {
+      "zh": "在参议院发言",
+      "en": "Senate floor remarks",
+      "es": "Intervención en el Senado",
+      "fr": "Intervention au Sénat",
+      "ko": "상원 본회의 발언",
+      "ja": "上院本会議での発言",
+      "vi": "Phát biểu tại Thượng viện"
+     }
     }
    },
    {

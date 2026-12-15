@@ -137,3 +137,6 @@ body.panel-open { overflow: hidden; }
 .timeline li.upcoming .ttext { color: var(--muted); }
 .timeline .tdate { display: block; font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .timeline .src { font-size: .75rem; color: var(--muted); margin-left: .3em; }
+#notyet q { font-style: italic; }
+#notyet .said.now { color: var(--fg); }
+#notyet .src { font-size: .75rem; color: var(--muted); margin-left: .3em; }

@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.12 (2026-12-15)
+
+- "Not yet heard from" also lists people who spoke out after George Floyd was killed, with their words then quoted and linked. Adds Michelle Obama, George W. Bush and Bill Clinton.
+
 ## v0.11 (2026-12-15)
 
 - New "Not yet heard from" list (§1): people who spoke out after earlier major attacks on Asian Americans and have not responded to this case. Not scored.

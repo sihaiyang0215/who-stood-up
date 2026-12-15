@@ -217,8 +217,11 @@ function renderNotYet() {
     <li>
       <span class="name">${esc(I18n.pick(p.name))}</span>${state.party && p.party ? " " + partyTag(p.party) : ""}
       <span class="muted"> · ${esc(I18n.role(p.role, p.district))}</span><br>
-      <span class="said">${esc(t("priorSaid"))}${esc(p.prior.date)} · ${link(p.prior.source, esc(I18n.pick(p.prior.event)))}</span>
-      ${p.silence_reported ? `<br><span class="said">${link(p.silence_reported, esc(t("silenceReported")))}</span>` : ""}
+      ${p.floyd ? `<span class="said then">${esc(t("floydSaid"))}${esc(p.floyd.date)} · ${esc(I18n.pick(p.floyd.text))}${p.floyd.quote ? `: <q>${esc(p.floyd.quote)}</q>` : ""}
+        ${link(p.floyd.source, esc(host(p.floyd.source)), "src")}${p.floyd.more ? " " + link(p.floyd.more, esc(host(p.floyd.more)), "src") : ""}</span><br>` : ""}
+      ${p.prior ? `<span class="said then">${esc(t("priorSaid"))}${esc(p.prior.date)} · ${link(p.prior.source, esc(I18n.pick(p.prior.event)))}</span><br>` : ""}
+      <span class="said now">${esc(t("nowSaid")).replace("{date}", esc(ny.checked))}</span>
+      ${p.silence_reported ? ` · <span class="said">${link(p.silence_reported, esc(t("silenceReported")))}</span>` : ""}
     </li>`).join("");
 }
 
