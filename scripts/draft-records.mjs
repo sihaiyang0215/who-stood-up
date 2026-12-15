@@ -31,7 +31,9 @@ const BATCHES = path.join(ROOT, "data/leads/_batches.json");
 const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
 const UA = "Mozilla/5.0 (compatible; WhoStoodUpBot/1.0; +https://github.com/who-stood-up/who-stood-up.github.io)";
 const LANGS = ["zh", "en", "es", "fr", "ko", "ja", "vi"];
-const today = new Date().toISOString().slice(0, 10);
+// Dates are calendar days in US Eastern time (America/New_York), not UTC.
+const etDate = (d = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(d);
+const today = etDate();
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
 
 if (!process.env.ANTHROPIC_API_KEY && !FAKE) { console.error("ANTHROPIC_API_KEY is not set."); process.exit(1); }
@@ -152,7 +154,7 @@ Find every response to this incident that the article attributes to a specific p
 - If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person". For an elected official, "role" is the office and "district" is the state and district, e.g. "NY-11" for a U.S. Representative or state legislator, "NYC-43" for a city council member, "NY" for a U.S. Senator; leave "district" empty for anyone else.
 - "pressure": true if the article says this person was publicly criticized or pressured by name before responding.
 - "summary": one neutral sentence describing what they said or did, no adjectives about the person, in all of: ${LANGS.join(", ")}.
-- "date": the day the person said or did it (YYYY-MM-DD), NOT the article's publication date. Work it out from the article ("on Sunday", "last week"); if you cannot, use ${lead.published} and say so in "reason".
+- "date": the day the person said or did it (YYYY-MM-DD, US Eastern time: a post at 00:30 Eastern on Dec. 9 is Dec. 9 even though it is still Dec. 8 elsewhere), NOT the article's publication date. Work it out from the article ("on Sunday", "last week"); if you cannot, use ${lead.published} and say so in "reason".
 - type A kind: "formal" = an official act within their own powers (charges, an order, a formal request or letter, a bill); "resource" = money, staff, patrols or a donation; "organize" = convening a rally, meeting or campaign; "outcome" = a verifiable result that came from their action. One event gets one item with one kind.
 - Return each event once per person, even if the article mentions it several times.
 - If the article has no such responses, return {"items": []}.

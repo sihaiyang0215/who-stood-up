@@ -16,7 +16,9 @@ const opt = (name, dflt) => { const i = args.indexOf(name); return i >= 0 ? args
 const DAYS = Number(opt("--days", 3));
 const SUMMARY = opt("--summary", null);
 const UA = "WhoStoodUp-LeadCollector/1.0 (+https://github.com/who-stood-up/who-stood-up.github.io)";
-const today = new Date().toISOString().slice(0, 10);
+// Dates are calendar days in US Eastern time (America/New_York), not UTC.
+const etDate = (d = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(d);
+const today = etDate();
 
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -60,7 +62,7 @@ async function googleNews(term) {
         title: tag(item, "title"),
         url: tag(item, "link"),
         outlet: tag(item, "source"),
-        published: new Date(tag(item, "pubDate") || Date.now()).toISOString().slice(0, 10),
+        published: etDate(new Date(tag(item, "pubDate") || Date.now())),
         snippet: tag(item, "description").slice(0, 300),
         via: `google-news:${ed.hl}`,
         query: term,
@@ -78,13 +80,13 @@ async function bingNews(term) {
   // qft interval 8 = past week; the date filter below narrows it to --days.
   const xml = await get(`https://www.bing.com/news/search?q=${q}&format=rss&qft=interval%3d%228%22`, { ua: "Mozilla/5.0" });
   if (!xml) return [];
-  const since = new Date(Date.now() - DAYS * 86400000).toISOString().slice(0, 10);
+  const since = etDate(new Date(Date.now() - DAYS * 86400000));
   const out = [];
   for (const item of xml.split("<item>").slice(1)) {
     const link = tag(item, "link");
     let url = link;
     try { url = new URL(link).searchParams.get("url") || link; } catch {}
-    const published = new Date(tag(item, "pubDate") || Date.now()).toISOString().slice(0, 10);
+    const published = etDate(new Date(tag(item, "pubDate") || Date.now()));
     if (published < since) continue;
     out.push({ title: tag(item, "title"), url, outlet: tag(item, "News:Source") || new URL(url).hostname.replace(/^www\./, ""),
       published, snippet: tag(item, "description").slice(0, 300), via: "bing-news", query: term });
@@ -110,7 +112,7 @@ async function gdelt(terms) {
     title: a.title,
     url: a.url,
     outlet: a.domain,
-    published: a.seendate ? `${a.seendate.slice(0, 4)}-${a.seendate.slice(4, 6)}-${a.seendate.slice(6, 8)}` : today,
+    published: a.seendate ? etDate(new Date(a.seendate.replace(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/, "$1-$2-$3T$4:$5:$6Z"))) : today,
     snippet: "",
     via: "gdelt",
     query: term,
