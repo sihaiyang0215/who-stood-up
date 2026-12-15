@@ -3764,8 +3764,18 @@
     "vi": "Tái kêu gọi bổ sung 580 cảnh sát NYPD trong ngân sách"
    },
    "source": "https://council.nyc.gov/press/2026/12/09/3419/",
-   "condemn": 1,
+   "quote": "The murder of Jacky Jie Cai Liang is beyond tragic",
+   "quote_tr": {
+    "zh": "梁杰财遭谋杀一事，已远非“悲剧”二字所能形容",
+    "es": "El asesinato de Jacky Jie Cai Liang es más que trágico",
+    "fr": "Le meurtre de Jacky Jie Cai Liang est plus que tragique",
+    "ko": "재키 제 차이 량의 살해는 비극이라는 말로는 부족하다",
+    "ja": "ジャッキー・ジエ・ツァイ・リャンの殺害は悲劇という言葉では言い尽くせない",
+    "vi": "Vụ sát hại Jacky Jie Cai Liang còn hơn cả một bi kịch"
+   },
+   "condemn": 3,
    "demand": 2,
+   "review_note": "Calls the killing a murder, so C3 (§2.1), not C1.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -4013,27 +4023,27 @@
    "type": "W",
    "date": "2026-12-09",
    "summary": {
-    "zh": "表达哀悼",
-    "en": "Expressed sympathy",
-    "es": "Expresó sus condolencias",
-    "fr": "A exprimé ses condoléances",
-    "ko": "위로를 표함",
-    "ja": "同情の意を表明",
-    "vi": "Bày tỏ sự cảm thông"
+    "zh": "称这是一起骇人的谋杀",
+    "en": "Called it a horrific murder",
+    "es": "Lo calificó de asesinato horrible",
+    "fr": "A parlé d’un meurtre horrible",
+    "ko": "끔찍한 살인이라고 말함",
+    "ja": "「恐ろしい殺人」と述べた",
+    "vi": "Gọi đây là một vụ sát hại kinh hoàng"
    },
    "source": "https://council.nyc.gov/press/2026/12/09/3419/",
-   "quote": "Preventing another tragedy like this is not about protecting just one community",
-   "condemn": 1,
+   "quote": "in the wake of the horrific murder of Jacky Jie Cai Liang",
+   "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "quote_tr": {
-    "zh": "防止此类悲剧重演，不只是为了保护某一个社区",
-    "es": "Evitar otra tragedia como esta no se trata de proteger a una sola comunidad",
-    "fr": "Empêcher une autre tragédie comme celle-ci ne consiste pas à protéger une seule communauté",
-    "ko": "이런 비극의 재발을 막는 것은 한 공동체만 지키는 일이 아니다",
-    "ja": "このような悲劇を繰り返さないことは、一つのコミュニティだけを守る話ではない",
-    "vi": "Ngăn chặn một thảm kịch như thế này không chỉ là bảo vệ một cộng đồng"
+    "zh": "在梁杰财遭骇人谋杀之后",
+    "es": "tras el horrible asesinato de Jacky Jie Cai Liang",
+    "fr": "après le meurtre horrible de Jacky Jie Cai Liang",
+    "ko": "재키 제 차이 량의 끔찍한 살해 이후",
+    "ja": "ジャッキー・ジエ・ツァイ・リャンの恐ろしい殺害を受けて",
+    "vi": "sau vụ sát hại kinh hoàng Jacky Jie Cai Liang"
    }
   },
   {
