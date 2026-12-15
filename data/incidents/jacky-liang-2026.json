@@ -681,15 +681,7 @@
   },
   {
    "id": "chu",
-   "name": {
-    "zh": "赵美心",
-    "en": "Judy Chu",
-    "es": "Judy Chu",
-    "fr": "Judy Chu",
-    "ko": "주디 추",
-    "ja": "ジュディ・チュー",
-    "vi": "Judy Chu"
-   },
+   "name": "Judy Chu",
    "role": "us_rep",
    "district": "CA-28",
    "tier": "C",
@@ -704,15 +696,7 @@
   },
   {
    "id": "lieu",
-   "name": {
-    "zh": "刘云平",
-    "en": "Ted Lieu",
-    "es": "Ted Lieu",
-    "fr": "Ted Lieu",
-    "ko": "테드 류",
-    "ja": "テッド・リュウ",
-    "vi": "Ted Lieu"
-   },
+   "name": "Ted Lieu",
    "role": "us_rep",
    "district": "CA-36",
    "tier": "C",
@@ -3726,19 +3710,30 @@
    "type": "W",
    "date": "2026-12-04",
    "summary": {
-    "zh": "发文悼念",
-    "en": "Posted a tribute",
-    "es": "Publicó un homenaje",
-    "fr": "A publié un hommage",
-    "ko": "추모 글 게시",
-    "ja": "追悼の投稿",
-    "vi": "Đăng bài tưởng niệm"
+    "zh": "称他死于残暴的地铁袭击，要求以可能的仇恨罪调查",
+    "en": "Said he died from a brutal subway assault; said the killing must be investigated as a possible hate crime",
+    "es": "Dijo que murió por una brutal agresión en el metro; pidió investigarla como posible delito de odio",
+    "fr": "A dit qu’il est mort d’une agression brutale dans le métro ; a demandé une enquête pour possible crime de haine",
+    "ko": "잔혹한 지하철 폭행으로 숨졌다며 증오범죄 가능성을 수사해야 한다고 말함",
+    "ja": "地下鉄での残忍な暴行で亡くなったとし、ヘイトクライムの可能性として捜査すべきだと述べた",
+    "vi": "Nói anh chết vì vụ hành hung tàn bạo trên tàu điện ngầm; yêu cầu điều tra như một tội ác thù hận có thể xảy ra"
    },
    "source": "https://x.com/MarkLevineNYC/status/2129048305552228838",
-   "condemn": 1,
+   "condemn": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "demand": 2,
+   "quote": "They deserve justice, and this killing must be investigated as a possible hate crime.",
+   "quote_tr": {
+    "zh": "他们应得到公正，这起杀戮必须作为可能的仇恨犯罪进行调查。",
+    "es": "Merecen justicia, y este asesinato debe investigarse como un posible delito de odio.",
+    "fr": "Ils méritent justice, et ce meurtre doit faire l’objet d’une enquête pour possible crime de haine.",
+    "ko": "그들은 정의를 누려야 하며, 이 살해는 증오범죄 가능성을 두고 수사되어야 한다.",
+    "ja": "彼らは正義を受けるべきであり、この殺害はヘイトクライムの可能性として捜査されなければならない。",
+    "vi": "Họ xứng đáng được công lý, và vụ giết người này phải được điều tra như một tội ác thù hận có thể xảy ra."
+   },
+   "review_note": "\"A brutal subway assault\" names the violence without calling it a crime (C2); asks for a hate-crime investigation (Dm2)."
   },
   {
    "official": "menin",
@@ -3851,19 +3846,30 @@
    "type": "W",
    "date": "2026-12-04",
    "summary": {
-    "zh": "表达哀悼",
-    "en": "Expressed sympathy",
-    "es": "Expresó sus condolencias",
-    "fr": "A exprimé ses condoléances",
-    "ko": "위로를 표함",
-    "ja": "同情の意を表明",
-    "vi": "Bày tỏ sự cảm thông"
+    "zh": "称这是“令人发指的罪行”，要求追究责任者",
+    "en": "Called it a heinous crime; said those responsible must be held accountable",
+    "es": "Lo calificó de crimen atroz; dijo que los responsables deben rendir cuentas",
+    "fr": "A parlé d’un crime odieux ; a dit que les responsables doivent rendre des comptes",
+    "ko": "극악한 범죄라며 책임자들이 책임져야 한다고 말함",
+    "ja": "凶悪な犯罪だとし、責任者の責任を問うべきだと述べた",
+    "vi": "Gọi đây là tội ác tày trời; nói những kẻ chịu trách nhiệm phải bị truy cứu"
    },
    "source": "https://x.com/RepGraceMeng/status/2129007734250975281",
-   "condemn": 1,
+   "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "demand": 1,
+   "quote": "Violence has no place in our city and those responsible for this heinous crime need to be held accountable.",
+   "quote_tr": {
+    "zh": "暴力在我们的城市没有容身之地，这一令人发指罪行的责任者必须被追究。",
+    "es": "La violencia no tiene cabida en nuestra ciudad y los responsables de este crimen atroz deben rendir cuentas.",
+    "fr": "La violence n’a pas sa place dans notre ville et les responsables de ce crime odieux doivent rendre des comptes.",
+    "ko": "폭력은 우리 도시에 설 자리가 없으며 이 극악한 범죄의 책임자들은 책임을 져야 한다.",
+    "ja": "暴力は私たちの街にあってはならず、この凶悪な犯罪の責任者は責任を問われなければならない。",
+    "vi": "Bạo lực không có chỗ trong thành phố chúng ta và những kẻ gây ra tội ác tày trời này phải bị truy cứu."
+   },
+   "review_note": "Calls it a heinous crime (C3); asks that those responsible be held accountable (Dm1)."
   },
   {
    "official": "meng",
@@ -3897,10 +3903,21 @@
     "vi": "Phát biểu tại Hạ viện và dẫn đầu phút mặc niệm với tư cách chủ tịch Nhóm Nghị sĩ Người Mỹ gốc Á - Thái Bình Dương"
    },
    "source": "https://x.com/RepGraceMeng/status/2130481365590180344",
-   "condemn": 1,
+   "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "demand": 1,
+   "quote": "The murder of Jacky Liang is a crime against humanity, and it demands a federal response.",
+   "quote_tr": {
+    "zh": "梁杰财遭谋杀是反人类的罪行，需要联邦层面作出回应。",
+    "es": "El asesinato de Jacky Liang es un crimen contra la humanidad y exige una respuesta federal.",
+    "fr": "Le meurtre de Jacky Liang est un crime contre l’humanité, et il exige une réponse fédérale.",
+    "ko": "재키 량 살해는 인류에 대한 범죄이며 연방 차원의 대응을 요구한다.",
+    "ja": "ジャッキー・リャンの殺害は人道に対する罪であり、連邦政府の対応を必要としている。",
+    "vi": "Vụ sát hại Jacky Liang là tội ác chống lại loài người, và đòi hỏi phản ứng ở cấp liên bang."
+   },
+   "review_note": "Calls it a murder and a crime against humanity (C3); \"a federal response\" is a general demand (Dm1)."
   },
   {
    "official": "meng",
@@ -3982,19 +3999,30 @@
    "type": "W",
    "date": "2026-12-08",
    "summary": {
-    "zh": "参加众议院默哀",
-    "en": "Joined the House moment of silence",
-    "es": "Participó en el minuto de silencio de la Cámara",
-    "fr": "A participé à la minute de silence à la Chambre",
-    "ko": "하원 묵념에 동참",
-    "ja": "下院の黙とうに参加",
-    "vi": "Tham gia phút mặc niệm tại Hạ viện"
+    "zh": "参加众议院默哀，称他遭“无谓地杀害”，要求将责任者绳之以法",
+    "en": "Joined the House moment of silence; said he was senselessly murdered and those responsible must be brought to justice",
+    "es": "Participó en el minuto de silencio de la Cámara; dijo que fue asesinado sin sentido y que los responsables deben ser llevados ante la justicia",
+    "fr": "A participé à la minute de silence à la Chambre ; a dit qu’il a été assassiné gratuitement et que les responsables doivent être traduits en justice",
+    "ko": "하원 묵념에 참여하고, 그가 무참히 살해됐으며 책임자들을 법의 심판대에 세워야 한다고 말함",
+    "ja": "下院の黙祷に参加し、彼は無意味に殺害されたとして責任者を裁くよう求めた",
+    "vi": "Tham gia phút mặc niệm tại Hạ viện; nói anh bị sát hại vô nghĩa và những kẻ chịu trách nhiệm phải bị đưa ra công lý"
    },
    "source": "https://x.com/NydiaVelazquez/status/2130530172411498937",
-   "condemn": 1,
+   "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "demand": 1,
+   "quote": "Tonight, I joined my colleagues in a moment of silence for Jacky Liang, who was senselessly murdered at a Brooklyn subway station.",
+   "quote_tr": {
+    "zh": "今晚，我与同事们一起为在布鲁克林地铁站遭无谓杀害的梁杰财默哀。",
+    "es": "Esta noche me uní a mis colegas en un minuto de silencio por Jacky Liang, asesinado sin sentido en una estación del metro de Brooklyn.",
+    "fr": "Ce soir, j’ai observé avec mes collègues une minute de silence pour Jacky Liang, assassiné gratuitement dans une station de métro de Brooklyn.",
+    "ko": "오늘 밤 동료들과 함께 브루클린 지하철역에서 무참히 살해된 재키 량을 위해 묵념했다.",
+    "ja": "今夜、ブルックリンの地下鉄駅で無意味に殺害されたジャッキー・リャンのため、同僚とともに黙祷した。",
+    "vi": "Tối nay, tôi cùng các đồng nghiệp mặc niệm Jacky Liang, người bị sát hại vô nghĩa tại một ga tàu điện ngầm ở Brooklyn."
+   },
+   "review_note": "Calls it a murder (C3); asks that those responsible for this horrific attack be brought to justice (Dm1)."
   },
   {
    "official": "sairitupac",
@@ -4013,7 +4041,17 @@
    "condemn": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote": "梁傑財和余金花本應活著，梁欽理應享有安全。",
+   "quote_tr": {
+    "en": "Liang Jie Cai and Yu Jin Hua should be alive, and Liang Qin deserves to be safe.",
+    "es": "Liang Jie Cai y Yu Jin Hua deberían estar vivos, y Liang Qin merece estar a salvo.",
+    "fr": "Liang Jie Cai et Yu Jin Hua devraient être en vie, et Liang Qin mérite d’être en sécurité.",
+    "ko": "량제차이와 위진화는 살아 있어야 했고, 량친은 안전할 권리가 있다.",
+    "ja": "梁傑財さんと余金花さんは生きているべきだった。梁欽さんは安全であるべきだ。",
+    "vi": "Lương Kiệt Tài và Dư Kim Hoa lẽ ra vẫn còn sống, và Lương Khâm xứng đáng được an toàn."
+   },
+   "review_note": "Mourns the victims without naming the violence and makes no demand: C1 (mourning)."
   },
   {
    "official": "aoc",
