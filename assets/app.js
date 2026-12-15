@@ -81,6 +81,7 @@ function render() {
     <div class="victim">
       ${inc.victim ? avatar(inc.victim, "lg") : ""}
       <div>
+        <p class="in-memory">${esc(t("inMemory"))}</p>
         <h2>${esc(I18n.pick(inc.title))}</h2>
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>

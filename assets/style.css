@@ -46,6 +46,8 @@ th { font-size: .8rem; color: var(--muted); font-weight: 500; white-space: nowra
 .avatar { border-radius: 50%; object-fit: cover; flex: none; background: var(--line); }
 .avatar.sm { width: 40px; height: 40px; }
 .avatar.lg { width: 96px; height: 96px; }
+.victim img.avatar.lg { background: #000; box-shadow: 0 0 0 1px var(--line), 0 0 24px rgba(236, 235, 232, .06); }
+.in-memory { margin: 0 0 2px; font-size: .8rem; letter-spacing: .2em; color: var(--muted); }
 .avatar.fallback { display: inline-flex; align-items: center; justify-content: center; color: var(--muted); font-weight: 600; }
 .avatar.lg.fallback { font-size: 2rem; background: #000; color: var(--fg); border: 1px solid var(--line); }
 .avatar[hidden] { display: none; }
