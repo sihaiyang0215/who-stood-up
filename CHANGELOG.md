@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.20 (2026-12-15)
+
+- C4 is now strong moral condemnation of the attackers themselves ("animal", "monster", "thug"). Before, C4 needed responsibility named and the harm to the community recognized; that now stays C3.
+- Effect: Trump 35.4 to 38.4, Paladino 17 to 20, Vernikov 9 to 12, Fallon 7.2 to 9.6, Chan 36 to 33.
+
 ## v0.19 (2026-12-15)
 
 - New action kind `aid`: comfort for the victim's family, such as visas, donations and aid funds in the victim's name. Politicians get 5 for it (was 15 as `resource`, or 20 when a visa was recorded as `outcome`); acting against the crime keeps 15 to 20. `aid` and `resource` share one slot. Public figures, who have no powers, keep 15 for donations.

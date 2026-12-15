@@ -1,4 +1,4 @@
-# Methodology (v0.19)
+# Methodology (v0.20)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -56,7 +56,7 @@ Words are graded on two separate axes. For each axis, the best statement counts.
 | 1, `platitude` | **Platitudes.** No violence named, no mourning of this victim, no demand: only general appeals (unity, peace, love, healing) or another topic. | "We must come together in solidarity." | 0 |
 | 2 | **Acknowledges the violence**, in a neutral or sympathetic tone, without condemning it. | "shocked and saddened by the violent attack" | 5 |
 | 3 | **Clear condemnation.** Calls it a crime or murder and judges it morally. | "horrific and despicable", "a brutal, cold-hearted murder" | 9 |
-| 4 | **Strong condemnation that names responsibility.** C3, plus it puts responsibility squarely on the attackers and recognizes the harm to the community. | "Every one of them must answer for what they did." | 12 |
+| 4 | **Strong condemnation of the attackers themselves.** C3, plus it condemns the attackers as people in strong moral terms. | "This kid is an animal", "this monster", "thugs" | 12 |
 
 **Concrete demand, Dm** (`demand`): what the person asks for.
 
@@ -68,7 +68,8 @@ Words are graded on two separate axes. For each axis, the best statement counts.
 
 Rules:
 - Condemnation must target the attacker or the act.
-- Harsh language about the attackers is never penalized and never capped: it is graded like any other condemnation.
+- Harsh language about the attackers is never penalized. Condemning the attackers themselves in strong moral terms is the top grade, C4.
+- Naming who is responsible ("every one of them must answer for what they did") or the harm to the community adds nothing beyond C3.
 - **C2 vs C3.** Words that only describe the act ("horrific", "brutal", "senseless") are C2. C3 needs the act called a crime or murder, or an explicit moral judgment ("despicable", "inhumane", "must be condemned").
 - Asserting a hate-crime motive as fact before the evidence supports it is not extra credit. Asking for an investigation is (Dm 2).
 - **Platitudes.** A C1 statement is marked `platitude` only when it does none of these: name the violence, grieve for this victim or the family, or make a demand. A tribute post, a memorial image or a moment of silence counts as mourning. The test is the words alone, the same for everyone.

@@ -172,3 +172,11 @@ test("timeliness: national officials get windows twice as long", () => {
   assert.strictEqual(score({ id: "x", tier: "C", reach: "elsewhere" }, i).P, 6.4);
   assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).P, 8);
 });
+
+test("strong condemnation of the attackers (C4) outranks clear condemnation (C3)", () => {
+  const c4 = inc([], [rec({ official: "x", type: "W", condemn: 4, date: "2026-01-02" })]);
+  const c3 = inc([], [rec({ official: "x", type: "W", condemn: 3, date: "2026-01-02" })]);
+  const o = { id: "x", tier: "B" };
+  assert.strictEqual(score(o, c4).W, 12);
+  assert.strictEqual(score(o, c3).W, 9);
+});
