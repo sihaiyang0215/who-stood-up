@@ -65,7 +65,9 @@ th { font-size: .8rem; color: var(--muted); font-weight: 500; white-space: nowra
 .party::before { content: ""; display: inline-block; width: .6em; height: .6em; border-radius: 50%; margin-right: .3em; vertical-align: .05em; background: var(--muted); }
 .who-text { display: flex; flex-direction: column; min-width: 0; }
 .who-text .party { white-space: nowrap; }
-.who-text .said { font-size: .72rem; color: var(--muted); white-space: nowrap; }
+.who-text .said { font-size: .72rem; color: var(--muted); }
+/* Small lines wrap, so the table always fits its scroll box and the total column stays in view. */
+td.total .status { white-space: normal; }
 .party.p-R::before { background: #d93a3a; }
 .party.p-D::before { background: #3a6fd9; }
 .total .status { font-weight: 400; }
@@ -81,8 +83,8 @@ footer { color: var(--muted); font-size: .85rem; padding: 48px 20px; border-top:
 
 @media (max-width: 720px) {
   th:nth-child(4), td:nth-child(4), th:nth-child(5), td:nth-child(5), th:nth-child(6), td:nth-child(6), th:nth-child(7), td:nth-child(7) { display: none; }
-  /* Let the name column's small lines wrap so the table fits the phone and the total stays in view. */
-  .who-text .said, td.total .status { white-space: normal; }
+  th, td { padding: 8px 5px; }
+  td { overflow-wrap: anywhere; }
   .avatar.lg { width: 64px; height: 64px; }
   .memorial, .memorial .portrait { width: 72px; height: 72px; }
   .memorial { height: auto; }
