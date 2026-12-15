@@ -27,6 +27,15 @@ async function load() {
     if (tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(tr.dataset.id); }
   };
   document.getElementById("scrim").onclick = () => select(null);
+  document.getElementById("incident").onclick = (e) => {
+    const b = e.target.closest("button[data-yt]");
+    if (!b) return;
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+    f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true;
+    f.title = b.closest(".video").querySelector(".vcap").textContent;
+    b.replaceWith(f);
+  };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && state.sel) select(null); });
   render();
 }
@@ -67,6 +76,24 @@ function memorial(v) {
   const credit = ph.src && ph.author
     ? `<figcaption>${esc(I18n.t("photoBy"))}${esc(ph.author)}${via ? `<br>${esc(I18n.t("photoVia"))}${via}` : ""}</figcaption>` : "";
   return `<figure class="memorial">${img}${credit}</figure>`;
+}
+
+// Videos under the summary, folded, behind a warning. YouTube embeds load only on click (privacy-enhanced
+// domain); anything else is a link. No video file is stored here.
+function videos(list) {
+  if (!list?.length) return "";
+  const t = (k) => I18n.t(k);
+  const item = (v) => {
+    const cap = `<p class="vcap">${esc(I18n.pick(v.title))} <span class="muted">· ${esc(v.by)} · ${esc(v.date)}</span></p>`;
+    if (v.youtube) {
+      const id = encodeURIComponent(v.youtube);
+      return `<div class="video">${cap}<button class="vload" data-yt="${esc(id)}">▶ ${esc(t("videoPlay"))}</button>
+        ${v.source ? `<p class="muted">${link(v.source, esc(t("videoReport")))}</p>` : ""}</div>`;
+    }
+    return `<div class="video">${cap}<p>${link(v.url, esc(t("videoOpen")))}</p></div>`;
+  };
+  return `<details class="videos"><summary>${esc(t("videosTitle"))}</summary>
+    <p class="warn">${esc(t("videoWarn"))}</p>${list.map(item).join("")}</details>`;
 }
 
 // First public statement (date) and number of statements, shown under the name.
@@ -114,6 +141,7 @@ function render() {
         <h2>${esc(I18n.pick(inc.title))}</h2>
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>
+        ${videos(inc.videos)}
         ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
           `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
       </div>

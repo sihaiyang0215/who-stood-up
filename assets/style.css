@@ -119,3 +119,10 @@ body.panel-open { overflow: hidden; }
 #notyet li { padding: .6rem 0; border-bottom: 1px solid var(--line, #333); }
 #notyet .name { font-weight: 600; }
 #notyet .said { font-size: .85rem; color: var(--muted); }
+
+/* Incident videos: folded, warning first, YouTube loads only on click. */
+.videos { margin: .6rem 0; }
+.videos .video { margin: .8rem 0; }
+.videos .vcap { margin: 0 0 .4rem; }
+.videos .vload { font: inherit; background: var(--soft); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 16px; cursor: pointer; }
+.videos iframe { width: 100%; max-width: 640px; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }

@@ -82,3 +82,7 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 ## Not yet heard from
 
 `not_yet` on the incident: `{ checked, people: [...] }`. `checked` is the date of the last search. Each person has `id`, `name`, `role`, `district` (optional), `category` (`politician` or `public`), `party` (politicians), `prior: { date, event, source }` (the earlier public statement on an attack on Asian Americans), and optionally `silence_reported` (a mainstream report of their silence on this case). Not scored. See METHODOLOGY §1.
+
+## Videos
+
+`videos` on the incident, shown folded under the summary behind a content warning. Each item: `title` (text), `by` (publisher), `date`, and either `youtube` (a video ID from the publisher's own channel, embedded from youtube-nocookie.com and loaded only on click) with an optional `source` report, or `url` (link only). Never store a video file in the repo: the footage belongs to its publisher.

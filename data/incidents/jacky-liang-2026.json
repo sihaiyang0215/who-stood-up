@@ -29,6 +29,37 @@
   "ja": "2026年11月25日夜、42歳の料理人リャンさんがブルックリンのD線Fort Hamilton Parkway駅のホームで10代の若者らに暴行された。12月4日、負傷により死亡した。未成年者3人が逮捕され、17歳の少年が殺人罪で起訴された。12月14日時点でヘイトクライムの罪には問われていない。",
   "vi": "Tối ngày 25/11/2026, Liang, một đầu bếp 42 tuổi, bị một nhóm thiếu niên đánh trên sân ga Fort Hamilton Parkway tuyến D ở Brooklyn. Ông qua đời vì thương tích vào ngày 4/12. Ba trẻ vị thành niên bị bắt; nghi phạm 17 tuổi đã bị truy tố tội giết người. Tính đến ngày 14/12, chưa có cáo buộc tội thù ghét."
  },
+ "videos": [
+  {
+   "youtube": "5FeTrFM65FU",
+   "by": "Eyewitness News ABC7NY",
+   "date": "2026-12-14",
+   "source": "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/",
+   "title": {
+    "zh": "地铁监控：殴打发生前车厢内的冲突（布鲁克林检察官办公室公布）",
+    "en": "Subway footage: the confrontation in the car before the beating (released by the Brooklyn DA)",
+    "es": "Video del metro: el enfrentamiento en el vagón antes de la golpiza (publicado por la fiscalía de Brooklyn)",
+    "fr": "Vidéo du métro : l'altercation dans la rame avant le passage à tabac (publiée par le procureur de Brooklyn)",
+    "ko": "지하철 영상: 폭행 전 객차 안의 대치 (브루클린 검찰 공개)",
+    "ja": "地下鉄の映像：暴行前の車内でのもみ合い（ブルックリン地区検察局が公開）",
+    "vi": "Video tàu điện ngầm: xung đột trong toa trước khi bị đánh (Văn phòng Công tố Brooklyn công bố)"
+   }
+  },
+  {
+   "url": "https://www.ibtimes.co.uk/shocking-video-shows-12-year-old-boy-stomp-unconscious-nyc-chefs-head-subway-attack-three-minors-charged-1836588",
+   "by": "IBTimes UK",
+   "date": "2026-12-06",
+   "title": {
+    "zh": "旁观者手机视频：站台上的殴打（画面极度暴力，仅提供链接）",
+    "en": "Bystander phone video: the beating on the platform (extremely violent; link only)",
+    "es": "Video de un testigo: la golpiza en el andén (extremadamente violento; solo enlace)",
+    "fr": "Vidéo d'un témoin : le passage à tabac sur le quai (extrêmement violent ; lien uniquement)",
+    "ko": "목격자 휴대폰 영상: 승강장 폭행 (매우 폭력적, 링크만 제공)",
+    "ja": "目撃者の携帯動画：ホームでの暴行（極めて暴力的なためリンクのみ）",
+    "vi": "Video điện thoại của người chứng kiến: vụ đánh trên sân ga (cực kỳ bạo lực; chỉ có liên kết)"
+   }
+  }
+ ],
  "victim": {
   "name": {
    "zh": "梁杰财",
