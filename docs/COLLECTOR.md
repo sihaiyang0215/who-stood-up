@@ -9,6 +9,7 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 2. **Drafts** (`scripts/draft-records.mjs`, needs `ANTHROPIC_API_KEY`; model from `CLAUDE_MODEL`, default `claude-opus-5-5`).
    - Google News links are redirects a script cannot follow. Those leads become `"manual"`, and the ones that name a listed person go into the run report for a person to open.
    - For leads with a direct link (Bing News, GDELT), it reads the article and asks Claude what people said or did according to it, with METHODOLOGY §2.1–2.6 in the prompt. At most 40 articles a run; leads naming listed people first.
+   - The articles go to Claude as one Message Batch (half the price of single requests). The run waits up to 30 minutes for it. If it is not done by then, its leads stay `queued`, the batch is kept in `data/leads/_batches.json`, and the next run collects the results (reading each article again to check quotes). A batch takes at most 24 hours; requests that expire or fail on the server go back to `new`.
    - A draft is kept only if:
      - the person is on the list;
      - the type and grades are valid;
@@ -31,7 +32,7 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 
 - Only what news articles report is found. Statements made only on social media reach the collector when outlets quote them, or when a person adds them.
 - Paywalled or blocked articles are marked `skip` ("could not read article").
-- API use is billed per token; the run report shows the tokens used. If the API rate limit is still hit after retries, the remaining leads stay `new` for the next run.
+- API use is billed per token at the batch rate (half price); the run report shows the tokens used. Records from a slow batch appear a day later.
 - The model can misread who said what. That is why quotes are checked word for word and bad records can be fixed or deleted with a normal commit.
 - Silence is never inferred. It is recorded only by a person through `silence_checked`.
 

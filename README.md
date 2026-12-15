@@ -63,7 +63,7 @@ Details: [docs/COLLECTOR.md](docs/COLLECTOR.md).
 
 One-time setup:
 
-1. Create an API key in the Claude Console (https://platform.claude.com, Settings → API keys) and add credit under Billing. Use is billed per token; each run's report shows the tokens used.
+1. Create an API key in the Claude Console (https://platform.claude.com, Settings → API keys) and add credit under Billing. Articles are sent as a Message Batch, billed per token at half the normal rate; each run's report shows the tokens used.
 2. Settings → Secrets and variables → Actions → New repository secret: name `ANTHROPIC_API_KEY`, value the key.
    Or: `gh secret set ANTHROPIC_API_KEY --repo who-stood-up/who-stood-up.github.io` (it prompts for the value).
 3. Settings → Actions → General → Workflow permissions: "Read and write permissions" (the workflow pushes to `main`, so `main` must not require pull requests).

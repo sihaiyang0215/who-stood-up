@@ -1,15 +1,22 @@
 #!/usr/bin/env node
-// Drafts records from new leads with the Claude API (Anthropic).
+// Drafts records from new leads with the Claude API (Anthropic), through the Message
+// Batches API (half price; results usually within an hour, at most 24 hours).
+//
+// Each run: (1) collects results of batches submitted by earlier runs, (2) submits the new
+// leads as one batch, (3) waits up to --wait minutes for it. A batch still running is kept in
+// data/leads/_batches.json and collected by the next run; its leads have status "queued".
 //
 // For each lead with a direct article link it fetches the article text, asks Claude what
 // listed people said or did according to the article, and keeps a draft only if it passes
 // strict checks: known person, valid grades, and (for statements) a quote that appears
 // word for word in the article. Records are scored as soon as they land (METHODOLOGY §3.2).
 //
-// Usage: ANTHROPIC_API_KEY=... node scripts/draft-records.mjs [--max N] [--report path]
+// Usage: ANTHROPIC_API_KEY=... node scripts/draft-records.mjs [--max N] [--wait MIN] [--report path]
 // CLAUDE_MODEL picks the model (default claude-opus-5-5).
-// Testing without a key: --fake reply.json uses that file as Claude's reply for every lead.
+// Testing without a key: --fake reply.json uses that file as Claude's reply for every lead;
+// with FAKE_PENDING=1 the fake batch stays "in progress" so the next run collects it.
 import fs from "node:fs";
+import crypto from "node:crypto";
 import path from "node:path";
 import { findDuplicate } from "./dedupe.mjs";
 
@@ -19,6 +26,8 @@ const opt = (name, dflt) => { const i = args.indexOf(name); return i >= 0 ? args
 const MAX = Number(opt("--max", 40));
 const REPORT = opt("--report", null);
 const FAKE = opt("--fake", null);
+const WAIT = Number(opt("--wait", 30));
+const BATCHES = path.join(ROOT, "data/leads/_batches.json");
 const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
 const UA = "Mozilla/5.0 (compatible; WhoStoodUpBot/1.0; +https://github.com/who-stood-up/who-stood-up.github.io)";
 const LANGS = ["zh", "en", "es", "fr", "ko", "ja", "vi"];
@@ -47,41 +56,53 @@ async function articleText(url) {
   } catch (e) { return { error: e.name === "TimeoutError" ? "timeout" : e.message }; }
 }
 
-// ---------- Claude ----------
+// ---------- Claude (Message Batches) ----------
 // The SDK is loaded only for real runs, so --fake works without `npm ci`.
 const usage = { input: 0, cacheRead: 0, cacheWrite: 0, output: 0 };
-let client, Anthropic;
-async function claude({ context, article }) {
-  if (FAKE) return readJSON(FAKE);
-  if (!client) {
-    Anthropic = (await import("@anthropic-ai/sdk")).default;
-    client = new Anthropic({ maxRetries: 4 });
+let client;
+async function sdk() {
+  if (!client) client = new (await import("@anthropic-ai/sdk")).default({ maxRetries: 4 });
+  return client;
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+const params = ({ context, article }) => ({
+  model: MODEL,
+  max_tokens: 16000,
+  output_config: { effort: "medium" },
+  messages: [{
+    role: "user",
+    content: [
+      // Instructions, people, known records and timeline are the same for every article
+      // in a batch, so they are cached between requests.
+      { type: "text", text: context, cache_control: { type: "ephemeral" } },
+      { type: "text", text: article },
+    ],
+  }],
+});
+
+const batchApi = FAKE ? {
+  async create(requests) { return `fake_batch_${Date.now()}`; },
+  async ended(id) { return !process.env.FAKE_PENDING; },
+  async *results(id, customIds) {
+    const text = fs.readFileSync(FAKE, "utf8");
+    for (const custom_id of customIds) yield { custom_id, result: { type: "succeeded", message: { model: "fake", stop_reason: "end_turn", usage: {}, content: [{ type: "text", text }] } } };
+  },
+} : {
+  async create(requests) { return (await (await sdk()).messages.batches.create({ requests })).id; },
+  async ended(id) { return (await (await sdk()).messages.batches.retrieve(id)).processing_status === "ended"; },
+  async *results(id) { yield* await (await sdk()).messages.batches.results(id); },
+};
+
+// One batch result -> { items, case_updates, _model, _error } or { _retry: true }.
+function readResult(result) {
+  if (result.type === "expired" || result.type === "canceled") return { _retry: true };
+  if (result.type === "errored") {
+    // Server-side errors can be retried; a rejected request would fail again.
+    return result.error?.error?.type === "invalid_request_error" ? { items: [], _error: "request rejected by the API" } : { _retry: true };
   }
-  let res;
-  try {
-    res = await client.beta.messages.create({
-      model: MODEL,
-      max_tokens: 16000,
-      output_config: { effort: "medium" },
-      // If the model declines (safety classifier), the API retries on a fallback model.
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
-      messages: [{
-        role: "user",
-        content: [
-          // Instructions, people, known records and timeline are the same for every article
-          // until a record is added, so they are cached between requests.
-          { type: "text", text: context, cache_control: { type: "ephemeral" } },
-          { type: "text", text: article },
-        ],
-      }],
-    });
-  } catch (e) {
-    // Rate limit still hit after the SDK's retries: stop and leave the rest for the next run.
-    if (e instanceof Anthropic.RateLimitError) throw new Error("QUOTA");
-    throw e;
-  }
-  const u = res.usage;
+  const res = result.message;
+  const u = res.usage || {};
   usage.input += u.input_tokens || 0; usage.output += u.output_tokens || 0;
   usage.cacheRead += u.cache_read_input_tokens || 0; usage.cacheWrite += u.cache_creation_input_tokens || 0;
   if (res.stop_reason === "refusal") return { items: [], _model: res.model, _error: "model declined" };
@@ -194,73 +215,134 @@ function toRecord(item, lead, model) {
 const isDirect = (l) => !/^https?:\/\/news\.google\.com\//.test(l.url);
 const rules = methodologyRules();
 const { incidents } = readJSON(path.join(ROOT, "data/index.json"));
-const report = { records: [], people: [], rejected: [], duplicates: [], manual: [], failed: [], updates: [], updatesHeld: [] };
-let handled = 0, quotaHit = false;
+const report = { records: [], people: [], rejected: [], duplicates: [], manual: [], failed: [], updates: [], updatesHeld: [],
+  submitted: 0, collected: 0, waiting: [], retried: 0 };
+const customId = (incId, url) => "l" + crypto.createHash("sha1").update(`${incId} ${url}`).digest("hex").slice(0, 40);
 
+// Load every tracked incident with its leads.
+const ctx = {};
 for (const id of incidents) {
   const incFile = path.join(ROOT, "data/incidents", `${id}.json`);
   const leadsFile = path.join(ROOT, "data/leads", `${id}.json`);
   const inc = readJSON(incFile);
   if (!inc.tracking || !fs.existsSync(leadsFile)) continue;
-  const leads = readJSON(leadsFile);
-  const ids = new Set(inc.officials.map((o) => o.id));
-  const nameOf = (pid) => { const o = inc.officials.find((x) => x.id === pid); return !o ? pid : typeof o.name === "string" ? o.name : o.name.en; };
-
-  // Google News links are JavaScript redirects a script cannot follow: hand those to a person.
-  for (const l of leads.filter((l) => l.status === "new" && !isDirect(l))) {
-    l.status = "manual"; l.note = "Google News link; open by hand";
-    if (l.mentions?.length) report.manual.push({ id, ...l, who: l.mentions.map(nameOf).join(", ") });
-  }
-
-  const queue = leads.filter((l) => l.status === "new" && isDirect(l))
-    .sort((a, b) => (b.mentions?.length > 0) - (a.mentions?.length > 0) || b.published.localeCompare(a.published));
-
-  for (const lead of queue) {
-    if (handled >= MAX || quotaHit) break;
-    handled++;
-    console.log(`${id}: ${lead.title.slice(0, 80)}`);
-    const art = await articleText(lead.url);
-    if (art.error) { lead.status = "skip"; lead.note = `could not read article: ${art.error}`; report.failed.push({ id, ...lead }); continue; }
-    let reply;
-    try { reply = await claude(buildPrompt(inc, lead, art.text, rules)); }
-    catch (e) { if (e.message === "QUOTA") { quotaHit = true; handled--; break; } throw e; }
-    // Case developments go straight into the timeline unless that date already has an entry
-    // (then a person decides whether it is new).
-    const later = new Date(Date.parse(today) + 365 * 86400000).toISOString().slice(0, 10);
-    for (const u of reply.case_updates || []) {
-      if (!inRange(u.date || "", inc.date, later) || !u.text?.en) continue;
-      const entry = { date: u.date, text: u.text, sources: [lead.url], drafted: true, ...(u.date > today ? { upcoming: true } : {}) };
-      inc.timeline ||= [];
-      if (inc.timeline.some((e) => e.date === u.date)) { report.updatesHeld.push({ id, ...entry }); continue; }
-      inc.timeline.push(entry);
-      inc.timeline.sort((a, b) => a.date.localeCompare(b.date));
-      report.updates.push({ id, ...entry });
-    }
-    const added = [];
-    for (const item of reply.items || []) {
-      const why = validate(item, ids, inc, lead, art.text);
-      const who = item.person_id ? nameOf(item.person_id) || item.person_id : item.new_person?.name || "?";
-      if (why) { report.rejected.push({ id, who, type: item.type, why, url: lead.url }); continue; }
-      if (!item.person_id) { if (item.new_person?.name) report.people.push({ id, ...item.new_person, type: item.type, quote: item._quote, url: lead.url }); continue; }
-      const r = toRecord(item, lead, reply._model);
-      const dup = findDuplicate(r, inc.records);
-      if (dup) {
-        if (dup.source !== r.source) report.duplicates.push({ id, who, type: r.type, kind: r.kind, date: r.date, text: r.quote || r.summary.en, url: r.source, of: `${dup.date} ${dup.summary?.en || ""}` });
-        continue;
-      }
-      inc.records.push(r);
-      added.push(r.official);
-      report.records.push({ id, who, ...r });
-    }
-    lead.status = added.length ? "done" : "skip";
-    lead.note = added.length ? `records: ${added.join(", ")}` : reply._error || "no attributable response";
-  }
-
-  for (const e of inc.timeline || []) if (e.upcoming && e.date <= today) delete e.upcoming;
-  inc.last_collected = today;
-  fs.writeFileSync(incFile, JSON.stringify(inc, null, 1) + "\n");
-  fs.writeFileSync(leadsFile, JSON.stringify(leads, null, 1) + "\n");
+  const c = ctx[id] = { id, inc, incFile, leadsFile, leads: readJSON(leadsFile), ids: new Set(inc.officials.map((o) => o.id)) };
+  c.nameOf = (pid) => { const o = inc.officials.find((x) => x.id === pid); return !o ? pid : typeof o.name === "string" ? o.name : o.name.en; };
 }
+
+// Apply one model reply for one lead: timeline updates, then checked records.
+function applyReply(c, lead, text, reply) {
+  const { id, inc, ids, nameOf } = c;
+  // Case developments go straight into the timeline unless that date already has an entry
+  // (then a person decides whether it is new).
+  const later = new Date(Date.parse(today) + 365 * 86400000).toISOString().slice(0, 10);
+  for (const u of reply.case_updates || []) {
+    if (!inRange(u.date || "", inc.date, later) || !u.text?.en) continue;
+    const entry = { date: u.date, text: u.text, sources: [lead.url], drafted: true, ...(u.date > today ? { upcoming: true } : {}) };
+    inc.timeline ||= [];
+    if (inc.timeline.some((e) => e.date === u.date)) { report.updatesHeld.push({ id, ...entry }); continue; }
+    inc.timeline.push(entry);
+    inc.timeline.sort((a, b) => a.date.localeCompare(b.date));
+    report.updates.push({ id, ...entry });
+  }
+  const added = [];
+  for (const item of reply.items || []) {
+    const why = validate(item, ids, inc, lead, text);
+    const who = item.person_id ? nameOf(item.person_id) || item.person_id : item.new_person?.name || "?";
+    if (why) { report.rejected.push({ id, who, type: item.type, why, url: lead.url }); continue; }
+    if (!item.person_id) { if (item.new_person?.name) report.people.push({ id, ...item.new_person, type: item.type, quote: item._quote, url: lead.url }); continue; }
+    const r = toRecord(item, lead, reply._model);
+    const dup = findDuplicate(r, inc.records);
+    if (dup) {
+      if (dup.source !== r.source) report.duplicates.push({ id, who, type: r.type, kind: r.kind, date: r.date, text: r.quote || r.summary.en, url: r.source, of: `${dup.date} ${dup.summary?.en || ""}` });
+      continue;
+    }
+    inc.records.push(r);
+    added.push(r.official);
+    report.records.push({ id, who, ...r });
+  }
+  lead.status = added.length ? "done" : "skip";
+  lead.note = added.length ? `records: ${added.join(", ")}` : reply._error || "no attributable response";
+  delete lead.batch;
+}
+
+// Collect an ended batch. texts: article text by custom id (this run's batch); for earlier
+// runs' batches the article is read again.
+async function collect(batch, texts = {}) {
+  for await (const r of batchApi.results(batch.id, Object.keys(batch.items))) {
+    const ref = batch.items[r.custom_id];
+    const c = ref && ctx[ref.incident];
+    const lead = c?.leads.find((l) => l.url === ref.url);
+    if (!lead) continue;
+    const reply = readResult(r.result);
+    if (reply._retry) { lead.status = "new"; delete lead.batch; report.retried++; continue; }
+    let text = texts[r.custom_id];
+    if (!text) {
+      const art = await articleText(lead.url);
+      if (art.error) { lead.status = "skip"; lead.note = `could not read article again: ${art.error}`; delete lead.batch; report.failed.push({ id: c.id, ...lead }); continue; }
+      text = art.text;
+    }
+    applyReply(c, lead, text, reply);
+    report.collected++;
+  }
+}
+
+let pending = fs.existsSync(BATCHES) ? readJSON(BATCHES) : [];
+
+// 1. Batches from earlier runs.
+for (const b of [...pending]) {
+  if (!(await batchApi.ended(b.id))) { report.waiting.push(b); continue; }
+  console.log(`Collecting batch ${b.id} (submitted ${b.submitted})`);
+  await collect(b);
+  pending = pending.filter((x) => x !== b);
+}
+
+// 2. New leads -> one batch.
+const requests = [], texts = {}, items = {};
+for (const c of Object.values(ctx)) {
+  // Google News links are JavaScript redirects a script cannot follow: hand those to a person.
+  for (const l of c.leads.filter((l) => l.status === "new" && !isDirect(l))) {
+    l.status = "manual"; l.note = "Google News link; open by hand";
+    if (l.mentions?.length) report.manual.push({ id: c.id, ...l, who: l.mentions.map(c.nameOf).join(", ") });
+  }
+  const queue = c.leads.filter((l) => l.status === "new" && isDirect(l))
+    .sort((a, b) => (b.mentions?.length > 0) - (a.mentions?.length > 0) || b.published.localeCompare(a.published));
+  for (const lead of queue) {
+    if (requests.length >= MAX) break;
+    console.log(`${c.id}: ${lead.title.slice(0, 80)}`);
+    const art = await articleText(lead.url);
+    if (art.error) { lead.status = "skip"; lead.note = `could not read article: ${art.error}`; report.failed.push({ id: c.id, ...lead }); continue; }
+    const cid = customId(c.id, lead.url);
+    requests.push({ custom_id: cid, params: params(buildPrompt(c.inc, lead, art.text, rules)) });
+    texts[cid] = art.text;
+    items[cid] = { incident: c.id, url: lead.url };
+  }
+}
+if (requests.length) {
+  const batch = { id: await batchApi.create(requests), submitted: new Date().toISOString(), model: MODEL, items };
+  for (const { incident, url } of Object.values(items)) {
+    const lead = ctx[incident].leads.find((l) => l.url === url);
+    lead.status = "queued"; lead.batch = batch.id;
+  }
+  report.submitted = requests.length;
+  console.log(`Submitted batch ${batch.id} with ${requests.length} articles; waiting up to ${WAIT} minutes`);
+
+  // 3. Wait for it, then collect; if it is still running, the next run collects it.
+  const deadline = Date.now() + WAIT * 60000;
+  let done = await batchApi.ended(batch.id);
+  while (!done && Date.now() < deadline) { await sleep(FAKE ? 10 : 60000); done = await batchApi.ended(batch.id); }
+  if (done) await collect(batch, texts);
+  else { pending.push(batch); report.waiting.push(batch); }
+}
+
+for (const c of Object.values(ctx)) {
+  for (const e of c.inc.timeline || []) if (e.upcoming && e.date <= today) delete e.upcoming;
+  c.inc.last_collected = today;
+  fs.writeFileSync(c.incFile, JSON.stringify(c.inc, null, 1) + "\n");
+  fs.writeFileSync(c.leadsFile, JSON.stringify(c.leads, null, 1) + "\n");
+}
+if (pending.length) fs.writeFileSync(BATCHES, JSON.stringify(pending, null, 1) + "\n");
+else if (fs.existsSync(BATCHES)) fs.unlinkSync(BATCHES);
 
 // ---------- Run report ----------
 const esc = (s) => String(s || "").replace(/\|/g, "\\|").replace(/\n/g, " ");
@@ -297,7 +379,10 @@ if (report.rejected.length) {
   md += `\n</details>\n`;
 }
 if (report.failed.length) md += `\n${report.failed.length} article(s) could not be read (paywall or blocked); they are marked \`skip\` in data/leads.\n`;
-if (quotaHit) md += `\nThe Claude API rate limit was hit; remaining leads stay \`new\` for the next run.\n`;
+md += `\nBatch: ${report.submitted} article(s) submitted this run, ${report.collected} result(s) applied`;
+md += report.waiting.length ? `; ${report.waiting.reduce((n, b) => n + Object.keys(b.items).length, 0)} article(s) still being processed (next run collects them)` : "";
+md += report.retried ? `; ${report.retried} expired or failed, back in the queue` : "";
+md += ".\n";
 if (usage.input + usage.output) md += `\nTokens used: ${usage.input + usage.cacheRead + usage.cacheWrite} input (${usage.cacheRead} from cache), ${usage.output} output.\n`;
 if (REPORT) fs.writeFileSync(REPORT, md);
-console.log(`Drafted ${report.records.length} records from ${handled} articles; ${report.duplicates.length} likely repeats skipped, ${report.people.length} new people, ${report.rejected.length} rejected, ${report.manual.length} manual.`);
+console.log(`Drafted ${report.records.length} records; ${report.submitted} submitted, ${report.collected} collected, ${report.waiting.length} batch(es) waiting; ${report.duplicates.length} likely repeats skipped, ${report.people.length} new people, ${report.rejected.length} rejected, ${report.manual.length} manual.`);

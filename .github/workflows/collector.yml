@@ -33,7 +33,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v7
 
@@ -54,7 +54,7 @@ jobs:
             echo "_ANTHROPIC_API_KEY is not set, so no records were drafted._" > drafted.md
           else
             npm ci --no-audit --no-fund
-            node scripts/draft-records.mjs --max "${{ inputs.max || '40' }}" --report drafted.md
+            node scripts/draft-records.mjs --max "${{ inputs.max || '40' }}" --wait 30 --report drafted.md
           fi
 
       - name: Check data
