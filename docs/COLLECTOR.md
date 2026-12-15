@@ -1,7 +1,7 @@
 # Automated collector
 
 A GitHub Actions workflow (`.github/workflows/collector.yml`) runs every day at 15:00 UTC, and on demand from the Actions tab.
-It never publishes a score: everything it adds is `unverified`, and a person decides what becomes `verified`.
+Records it adds count toward scores as soon as they land on `main` (METHODOLOGY §3.2); there is no manual review step.
 
 ## What a run does
 
@@ -19,13 +19,12 @@ It never publishes a score: everything it adds is `unverified`, and a person dec
    - It sets the lead to `done` or `skip` with a note, and sets the incident's `last_collected`.
 3. **Check and commit.** `node --test` must pass. If `data/` changed, the workflow commits `data/` straight to `main` (rebasing first if `main` moved) with a link to the run. There is no pull request. The run's summary page (Actions → the run) has tables of the drafts, new people, manual leads, rejected drafts, and all new leads.
 
-## Reviewing collector commits
+## Checking collector commits
 
-- Find new drafts with `git log --author=who-stood-up-collector`, or filter records by `collected_by: "auto"` and `status: "unverified"`. The run link in each commit message leads to its report.
+- Optional: there is no required review. To spot-check, find new drafts with `git log --author=who-stood-up-collector`, or filter records by `collected_by: "auto"` and `status: "unverified"`. The run link in each commit message leads to its report.
 - Open each source. Check the quote, the date, and the grade against METHODOLOGY §2.1. Gemini's grades are suggestions.
 - Set `under_pressure` and `pressure_source` where a documented pressure event came first. Apply the same test to every person, whatever their party.
 - Open the manual Google News leads that name listed people, and add records by hand where they show a response.
-- To promote a record to `verified`, add two `reviewers`.
 - Fix or delete a bad draft with a normal commit on `main`. Since the leads file is committed too, the next run will not draft the same items again.
 
 ## Limits
@@ -33,5 +32,5 @@ It never publishes a score: everything it adds is `unverified`, and a person dec
 - Only what news articles report is found. Statements made only on social media reach the collector when outlets quote them, or when a person adds them.
 - Paywalled or blocked articles are marked `skip` ("could not read article").
 - Free Gemini quotas are per day. When they run out, the remaining leads stay `new` for the next run.
-- The model can misread who said what. That is why quotes are checked word for word and every record is reviewed.
+- The model can misread who said what. That is why quotes are checked word for word and bad records can be fixed or deleted with a normal commit.
 - Silence is never inferred. It is recorded only by a person through `silence_checked`.

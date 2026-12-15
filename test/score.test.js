@@ -55,9 +55,11 @@ test("exploit deduction dropped when the person acted", () => {
   assert.strictEqual(score({ id: "x", tier: "C" }, inc([], acted)).total, 15);
 });
 
-test("unverified records are ignored", () => {
-  const i = inc([], [{ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02", status: "claim" }]);
-  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 0);
+test("claims are ignored; unverified records count", () => {
+  const claim = inc([], [{ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02", status: "claim" }]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, claim).total, 0);
+  const unverified = inc([], [{ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02", status: "unverified" }]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, unverified).total, 20);
 });
 
 test("action cap and timeliness", () => {

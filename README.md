@@ -47,7 +47,7 @@ node --test
 
 1. Create `data/incidents/<id>.json` following [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md).
 2. Add the id to `data/index.json`.
-3. Every record needs a source URL. Only records with `"status": "verified"` are scored.
+3. Every record needs a source URL. Every record except a `"claim"` is scored.
 4. Run the tests and check the page locally before opening a pull request.
 
 ## Add a language
@@ -58,7 +58,7 @@ Text in data files is a `{ "zh": ..., "en": ..., ... }` object; missing language
 ## Daily collector
 
 `.github/workflows/collector.yml` runs every day at 15:00 UTC, and on demand from the Actions tab ("Run workflow").
-It collects news leads without any key, uses Google's Gemini API (free tier) to draft **unverified** records whose quotes are checked word for word against the article, and commits them straight to `main` (no pull request). The run's report is on its Actions summary page.
+It collects news leads without any key, uses Google's Gemini API (free tier) to draft records whose quotes are checked word for word against the article, and commits them straight to `main` (no pull request). The run's report is on its Actions summary page.
 Details: [docs/COLLECTOR.md](docs/COLLECTOR.md).
 
 One-time setup:

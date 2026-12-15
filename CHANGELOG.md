@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.6 (2026-12-14)
+
+- No manual review step: every record except a `claim` is scored. The "preliminary" toggle is removed and the site states that records are not reviewed by a person. §3.2 "Two reviewers" is replaced.
+
 ## v0.5 (2026-12-14)
 
 - Tiers: A is now only officials with direct power over the case (mayor, police commissioner, governor, DA). B covers every elected representative whose constituency includes the attack site or the victim's home, including citywide offices; the attack site is everything within 400 m. Federal officials and the state AG move to C.

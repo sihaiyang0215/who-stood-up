@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// Drafts *unverified* records from new leads with Google's Gemini API (free tier works).
+// Drafts records from new leads with Google's Gemini API (free tier works).
 //
 // For each lead with a direct article link it fetches the article text, asks Gemini what
 // listed people said or did according to the article, and keeps a draft only if it passes
 // strict checks: known person, valid grades, and (for statements) a quote that appears
-// word for word in the article. Every record is "unverified" until a person verifies it.
+// word for word in the article. Records are scored as soon as they land (METHODOLOGY §3.2).
 //
 // Usage: GEMINI_API_KEY=... node scripts/draft-records.mjs [--max N] [--report path]
 // Testing without a key: --fake reply.json uses that file as Gemini's reply for every lead.
@@ -235,7 +235,7 @@ for (const id of incidents) {
 // ---------- Run report ----------
 const esc = (s) => String(s || "").replace(/\|/g, "\\|").replace(/\n/g, " ");
 let md = `## Drafted records (${today}): ${report.records.length}\n\n`;
-md += `Drafted by Gemini from news articles and checked by script: known person, valid grades, and every statement's quote appears word for word in the article. All are **unverified**: open each source, fix the grade if needed, and check \`under_pressure\` where the note says so.\n`;
+md += `Drafted by Gemini from news articles and checked by script: known person, valid grades, and every statement's quote appears word for word in the article. These count toward scores right away. To spot-check, open the source, fix the grade if needed, and check \`under_pressure\` where the note says so.\n`;
 if (report.records.length) {
   md += `\n| Person | Type | Grade | Date | Quote / summary | Source |\n|---|---|---|---|---|---|\n`;
   for (const r of report.records) {

@@ -2,10 +2,10 @@
 # 1. scripts/collect-leads.mjs searches Google News and GDELT (no key) and appends new leads
 #    to data/leads/.
 # 2. scripts/draft-records.mjs (needs the GEMINI_API_KEY secret; the free tier is enough)
-#    reads each article and drafts *unverified* records; statements are kept only if the
+#    reads each article and drafts records; statements are kept only if the
 #    quote appears word for word in the article.
 # 3. If anything changed, the workflow commits straight to main (no pull request). Drafted
-#    records stay `unverified`, so default scores do not change until a person verifies them.
+#    records count toward scores right away (no manual review; METHODOLOGY §3.2).
 #    The run's report (drafts, rejects, manual leads) is in the run's summary page.
 #
 # Setup: see README "Daily collector".

@@ -4,7 +4,7 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const link = (u, text, cls = "") => `<a class="${cls}" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${text}</a>`;
 
-const state = { inc: null, cat: "all", party: false, prelim: false, sel: null };
+const state = { inc: null, cat: "all", party: false, sel: null };
 
 async function load() {
   I18n.init();
@@ -18,7 +18,6 @@ async function load() {
     if (cat) { state.cat = cat; render(); }
   };
   document.getElementById("showParty").onchange = (e) => { state.party = e.target.checked; render(); };
-  document.getElementById("prelim").onchange = (e) => { state.prelim = e.target.checked; render(); };
   document.querySelector("#board tbody").onclick = (e) => {
     const tr = e.target.closest("tr[data-id]");
     if (tr) select(tr.dataset.id === state.sel ? null : tr.dataset.id);
@@ -68,8 +67,8 @@ function renderStatic() {
   document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.cat === state.cat));
 }
 
-const pending = (o) => state.inc.records.filter((r) => r.official === o.id && r.status !== "verified").length;
-const scoreOf = (o) => Score.scoreOfficial(o, state.inc, { prelim: state.prelim });
+const claims = (o) => state.inc.records.filter((r) => r.official === o.id && r.status === "claim").length;
+const scoreOf = (o) => Score.scoreOfficial(o, state.inc);
 
 function render() {
   renderStatic();
@@ -78,7 +77,7 @@ function render() {
 
   document.getElementById("incident").innerHTML = `
     ${inc.example ? `<p class="warn">⚠️ ${esc(t("exampleBanner"))}</p>` : ""}
-    ${state.prelim ? `<p class="warn">⚠️ ${esc(t("prelimBanner"))}</p>` : ""}
+    <p class="note">${esc(t("notice"))}</p>
     <div class="victim">
       ${inc.victim ? avatar(inc.victim, "lg") : ""}
       <div>
@@ -107,7 +106,7 @@ function render() {
         <td class="num">${fmt(s.W * r)}</td><td class="num">${fmt(s.P * r)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
         <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}</td>
-        <td><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span>${pending(o) ? `<br><span class="status">+${pending(o)} ${esc(t("status").unverified)}</span>` : ""}</td>
+        <td><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span>${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
       </tr>`;
   }).join("");
 
@@ -154,13 +153,13 @@ function renderPanel() {
   const stat = (label, v, neg) => `<div><span class="muted">${esc(label)}</span><b>${v ? (neg ? "−" : "") + fmt(v) : "–"}</b></div>`;
 
   const items = recs.map((x) => `
-    <li class="rec ${x.status === "verified" ? "" : "pending"} t${x.type}">
+    <li class="rec ${x.status === "claim" ? "pending" : ""} t${x.type}">
       <div class="rec-head">
         <span class="muted">${esc(x.date)}</span>
         <b>${esc(typeLabel[x.type] || x.type)}</b>
         ${x.type === "W" && x.condemn ? `<span class="grade c${x.condemn}">${esc(t("condemn")[x.condemn])}</span>` : ""}
         ${x.type === "W" && x.demand ? `<span class="grade">${esc(t("demand")[x.demand])}</span>` : ""}
-        ${x.status === "verified" ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
+        ${x.status !== "claim" ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
         ${x.under_pressure ? link(x.pressure_source, esc(t("pressure")), "pressure") : ""}
       </div>
       ${x.quote ? `<blockquote>${esc(x.quote)}</blockquote>` : ""}

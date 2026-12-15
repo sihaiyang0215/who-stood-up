@@ -57,8 +57,8 @@ Missing languages fall back to `en`, then to the first value.
 | `quote` | string | Exact words for statements, under 30 words, in the original language. |
 | `source` | url | Primary source or a mainstream report. |
 | `archive` | url | archive.org snapshot of `source`. |
-| `status` | `verified` \| `unverified` \| `claim` | Only `verified` is scored. |
-| `reviewers` | string[] | At least two for `verified`. |
+| `status` | `unverified` \| `claim` | Every record except `claim` is scored. `verified` is still accepted but means the same as `unverified`. |
+| `reviewers` | string[] | Optional: who checked the record, if anyone did. |
 | `under_pressure` | bool | Made only after documented public pressure on this person (METHODOLOGY §2.5a). |
 | `pressure_source` | url | Required with `under_pressure`: the source for the pressure event, dated before the record. |
 | `review_note` | string | Disagreements, edge cases. |

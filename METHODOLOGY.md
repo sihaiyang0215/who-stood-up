@@ -1,4 +1,4 @@
-# Methodology (v0.5)
+# Methodology (v0.6)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -29,7 +29,7 @@ The implementation is [`assets/score.js`](assets/score.js). If this document and
 Tier **P**: athletes, actors, musicians, business leaders, journalists, online creators, community leaders.
 They hold no office and have no duty to respond, so:
 
-- They are listed only once there is a verified public response.
+- They are listed only once there is a sourced public response.
 - They are **never** penalized for silence.
 - They are scored on the same rules and the same 100-point scale as politicians, so a **combined ranking** is meaningful.
 
@@ -93,7 +93,7 @@ Action takes time, so it gets a longer window: 1.0 up to day 30, 0.7 after.
 
 ### 2.5 Position weight, R: more power, less credit for talk
 
-| Tier | Multiplier on W + P | Silence penalty (no verified response by day 14) |
+| Tier | Multiplier on W + P | Silence penalty (no response by day 14) |
 |---|---|---|
 | A | 0.5 | −20 (−10 if the first response came after day 14) |
 | B | 1.0 | −8 (−4 if late) |
@@ -149,12 +149,12 @@ W, P, and A already include their timeliness factor (§2.4) and any pressure fac
 | 30–59 | Some action |
 | 1–29 | Token gesture |
 | ≤ 0 | Failed / harmful |
-| no verified search | Not yet checked |
+| no record, silence not confirmed | Not yet checked |
 
 ## 3. Process safeguards
 
-1. **Blind entry.** Reviewers enter and grade records without seeing party. Party is joined for display only.
-2. **Two reviewers.** A record becomes `verified` only after two different reviewers confirm it. Disagreements go in `review_note`.
+1. **Blind entry.** Records are entered and graded without looking at party. Party is joined for display only.
+2. **No manual review step.** Records are compiled from news reports and official posts, partly with AI, and are scored as soon as they are added. They are not reviewed one by one by a person, and the site says so. Safeguards instead: every record links its source; the collector keeps a statement only if its quote appears word for word in the article; promises with nothing to check (`claim`) are never scored; anyone can dispute a record (item 5). Edge cases go in `review_note`.
 3. **Sources.** Accepted: the person's own website or official account, or at least one mainstream outlet. Left, center, and right outlets are all accepted. Opinion pieces and Wikipedia are not. Archive every source on archive.org.
 4. **Symmetry check.** With "Show party" on, the site shows the average politician score per party with the sample size, so anyone can check for one-sided scoring.
 5. **Public corrections.** Every change goes through a Git commit. Rule changes bump the version here and are logged in `CHANGELOG.md`. Anyone can open an issue to add a source or dispute a score.

@@ -10,6 +10,6 @@ Whenever the owner decides something (a rule, a process, a setting, what to keep
 ## Working here
 
 - The owner talks in Chinese. Docs, code comments, and commit messages are in English.
-- Ask before anything public or hard to undo: enabling GitHub Pages, changing scoring rules, marking records `verified`.
+- Ask before anything public or hard to undo: enabling GitHub Pages, changing scoring rules.
 - Tests: `node --test`. Run locally: `python3 -m http.server 8765` in the repo root.
 - The daily collector commits to `main` by itself; pull before you push.
