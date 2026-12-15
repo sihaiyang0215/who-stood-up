@@ -198,7 +198,7 @@ function render() {
       `<li>${partyTag(p)}: ${esc(t("avg"))} ${(v.reduce((a, b) => a + b, 0) / v.length).toFixed(1)} (n=${v.length})</li>`).join("");
   }
 
-  const people = [inc.victim, ...inc.officials].filter((p) => p?.photo?.src);
+  const people = [inc.victim, ...inc.officials, ...(inc.not_yet?.people || [])].filter((p) => p?.photo?.src);
   document.querySelector(".credits").hidden = people.length === 0;
   document.getElementById("credits").innerHTML = people.map((p) => {
     const ph = p.photo;
@@ -207,7 +207,7 @@ function render() {
   }).join("");
 }
 
-// People who spoke out after earlier anti-Asian attacks and have not responded to this one. Not scored.
+// People who spoke out after other serious violence and have not responded to this one. Not scored.
 function renderNotYet() {
   const ny = state.inc.not_yet;
   const t = (k) => I18n.t(k);
@@ -217,15 +217,15 @@ function renderNotYet() {
   if (!people.length) return;
   document.getElementById("notYetIntro").textContent = t("notYetIntro").replace("{date}", ny.checked);
   sec.querySelector("ul").innerHTML = people.map((p) => `
-    <li>
-      <span class="name">${esc(I18n.pick(p.name))}</span>${state.party && p.party ? " " + partyTag(p.party) : ""}
+    <li>${avatar(p)}<div class="ny-text">
+      <span class="name">${esc(I18n.pick(p.name))}</span>${p.party ? " " + partyTag(p.party) : ""}
       <span class="muted"> · ${esc(I18n.role(p.role, p.district))}</span><br>
       ${p.floyd ? `<span class="said then">${esc(t("floydSaid"))}${esc(p.floyd.date)} · ${esc(I18n.pick(p.floyd.text))}${p.floyd.quote ? `: <q>${esc(p.floyd.quote)}</q>` : ""}
         ${link(p.floyd.source, esc(host(p.floyd.source)), "src")}${p.floyd.more ? " " + link(p.floyd.more, esc(host(p.floyd.more)), "src") : ""}</span><br>` : ""}
       ${p.prior ? `<span class="said then">${esc(t("priorSaid"))}${esc(p.prior.date)} · ${link(p.prior.source, esc(I18n.pick(p.prior.event)))}</span><br>` : ""}
       <span class="said now">${esc(t("nowSaid")).replace("{date}", esc(ny.checked))}</span>
       ${p.silence_reported ? ` · <span class="said">${link(p.silence_reported, esc(t("silenceReported")))}</span>` : ""}
-    </li>`).join("");
+    </div></li>`).join("");
 }
 
 // Side panel: everything recorded about one person, quotes first, every item linked to its source.

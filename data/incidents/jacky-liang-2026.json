@@ -3986,6 +3986,12 @@
       "ja": "声明を出し、その後3週間で関連投稿10件以上",
       "vi": "Ra tuyên bố, sau đó hơn 10 bài đăng trong ba tuần"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/250px-President_Barack_Obama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+     "author": "Official White House Photo by Pete Souza",
+     "license": "Public domain"
     }
    },
    {
@@ -4015,6 +4021,12 @@
       "ja": "フロイド氏ら殺害された黒人について投稿",
       "vi": "Đăng bài về Floyd và những người da đen khác bị giết"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Michelle_Obama_2013_official_portrait.jpg/250px-Michelle_Obama_2013_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Michelle_Obama_2013_official_portrait.jpg",
+     "author": "Official White House Photo by Chuck Kennedy",
+     "license": "Public domain"
     }
    },
    {
@@ -4045,6 +4057,12 @@
       "ja": "フロイド氏の葬儀でビデオ演説",
       "vi": "Bài phát biểu video tại tang lễ Floyd"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/250px-Joe_Biden_presidential_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
+     "author": "Adam Schultz",
+     "license": "Public domain"
     }
    },
    {
@@ -4074,6 +4092,12 @@
       "ja": "警察司法法案を共同提出",
       "vi": "Đồng đề xuất Đạo luật Công lý trong Cảnh sát"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kamala_Harris_Vice_Presidential_Portrait.jpg/250px-Kamala_Harris_Vice_Presidential_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Kamala_Harris_Vice_Presidential_Portrait.jpg",
+     "author": "Lawrence Jackson",
+     "license": "Public domain"
     }
    },
    {
@@ -4104,7 +4128,13 @@
       "vi": "Ra tuyên bố"
      }
     },
-    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/George-W-Bush.jpeg/250px-George-W-Bush.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg",
+     "author": "Eric Draper",
+     "license": "Public domain"
+    }
    },
    {
     "id": "clinton",
@@ -4134,7 +4164,13 @@
       "vi": "Ra tuyên bố"
      }
     },
-    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death"
+    "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death",
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/250px-Bill_Clinton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg",
+     "author": "Bob McNeely, The White House",
+     "license": "Public domain"
+    }
    },
    {
     "id": "grassley",
@@ -4156,6 +4192,69 @@
       "ja": "上院本会議での発言",
       "vi": "Phát biểu tại Thượng viện"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Chuck_Grassley_official_photo_2017.jpg/250px-Chuck_Grassley_official_photo_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Chuck_Grassley_official_photo_2017.jpg",
+     "author": "United States Congress",
+     "license": "Public domain"
+    }
+   },
+   {
+    "id": "omar",
+    "name": "Ilhan Omar",
+    "role": "us_rep",
+    "district": "MN-5",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-27",
+     "quote": "Watching that video was one of the most sickening things I've ever seen in my entire life",
+     "source": "https://www.foxnews.com/politics/ilhan-omar-minnesota-officer-should-be-charged-murder-george-floyd-death",
+     "more": "https://omar.house.gov/media/press-releases/omar-klobuchar-smith-mccollum-call-accountability-george-floyds-death",
+     "text": {
+      "zh": "要求以谋杀罪起诉涉事警察",
+      "en": "Called for the officer to be charged with murder",
+      "es": "Pidió que se acusara de asesinato al policía",
+      "fr": "A demandé que le policier soit inculpé de meurtre",
+      "ko": "해당 경찰관을 살인죄로 기소하라고 요구",
+      "ja": "警察官を殺人罪で起訴するよう要求",
+      "vi": "Yêu cầu truy tố viên cảnh sát tội giết người"
+     }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg/250px-Ilhan_Omar%2C_official_portrait%2C_116th_Congress_%28cropped%29_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Ilhan_Omar,_official_portrait,_116th_Congress_(cropped)_A.jpg",
+     "author": "Kristie Boyd; U.S. House Office of Photography",
+     "license": "Public domain"
+    }
+   },
+   {
+    "id": "warren",
+    "name": "Elizabeth Warren",
+    "role": "us_senator",
+    "district": "MA",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "George Floyd should still be alive today.",
+     "source": "https://elizabethwarren.com/news/george-floyd",
+     "text": {
+      "zh": "发表声明，要求追究所有责任人",
+      "en": "Issued a statement calling for everyone responsible to be held accountable",
+      "es": "Emitió un comunicado pidiendo que todos los responsables rindan cuentas",
+      "fr": "A publié une déclaration demandant que tous les responsables rendent des comptes",
+      "ko": "모든 책임자에게 책임을 물으라는 성명 발표",
+      "ja": "責任者全員の責任を問うよう求める声明を発表",
+      "vi": "Ra tuyên bố yêu cầu mọi người có trách nhiệm phải chịu trách nhiệm"
+     }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Elizabeth_Warren_%2849375200863%29_%28cropped%29.jpg/250px-Elizabeth_Warren_%2849375200863%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_(49375200863)_(cropped).jpg",
+     "author": "Gage Skidmore",
+     "license": "CC BY-SA 2.0"
     }
    },
    {
@@ -4176,6 +4275,12 @@
       "ja": "押さえつけられたフロイド氏と片膝をつくキャパニック氏の写真を並べ「This... Is Why」と投稿",
       "vi": "Đăng ảnh Floyd bị ghì xuống cạnh ảnh Kaepernick quỳ gối, kèm chữ “This... Is Why”"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/250px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
+     "author": "Erik Drost",
+     "license": "CC BY 2.0"
     }
    },
    {
@@ -4196,6 +4301,12 @@
       "ja": "X（ツイッター）に投稿",
       "vi": "Đăng trên X (Twitter)"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Colin_Kaepernick_August_2025_%28cropped%29.jpg/250px-Colin_Kaepernick_August_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Colin_Kaepernick_August_2025_(cropped).jpg",
+     "author": "MDGovpics",
+     "license": "CC BY 4.0"
     }
    },
    {
@@ -4216,6 +4327,12 @@
       "ja": "インスタグラムに動画を投稿",
       "vi": "Đăng video trên Instagram"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/250px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "source": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+     "author": "Raph_PH",
+     "license": "CC BY 2.0"
     }
    }
   ]
