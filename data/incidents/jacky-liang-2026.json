@@ -327,6 +327,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul_2026.jpg",
     "author": "Colleen Sturtevant",
     "license": "CC BY-SA 4.0"
+   },
+   "floyd": {
+    "date": "2020-06-05",
+    "source": "https://x.com/GovKathyHochul/status/1268925430674980865",
+    "quote": "Breonna Taylor’s life mattered. Rest in power. #SayHerName",
+    "text": {
+     "zh": "时任副州长，在 Breonna Taylor 生日当天发推纪念她",
+     "en": "As Lieutenant Governor, posted on Breonna Taylor's birthday in her memory",
+     "es": "Como vicegobernadora, publicó en el cumpleaños de Breonna Taylor en su memoria",
+     "fr": "Alors lieutenante-gouverneure, a publié un message en mémoire de Breonna Taylor le jour de son anniversaire",
+     "ko": "당시 부지사로서 브리오나 테일러의 생일에 그를 추모하는 글을 게시",
+     "ja": "当時副知事として、ブリオナ・テイラーさんの誕生日に追悼の投稿をした",
+     "vi": "Khi là phó thống đốc, đăng bài tưởng nhớ Breonna Taylor vào ngày sinh nhật của cô"
+    },
+    "quote_tr": {
+     "zh": "Breonna Taylor 的生命很重要。安息吧。#说出她的名字",
+     "es": "La vida de Breonna Taylor importaba. Descansa en poder. #SayHerName",
+     "fr": "La vie de Breonna Taylor comptait. Repose en puissance. #SayHerName",
+     "ko": "브리오나 테일러의 생명은 소중했다. 편히 잠들길. #SayHerName",
+     "ja": "ブリオナ・テイラーの命は大切だった。安らかに。#SayHerName",
+     "vi": "Mạng sống của Breonna Taylor quan trọng. Hãy yên nghỉ. #SayHerName"
+    }
    }
   },
   {
@@ -349,6 +371,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Eric_Gonzalez,_2023_(cropped).jpg",
     "author": "NYC Mayor's Office",
     "license": "CC BY 3.0"
+   },
+   "floyd": {
+    "date": "2020-06-09",
+    "source": "https://brooklynda.org/?p=12736",
+    "quote": "I am deeply troubled by this unnecessary assault.",
+    "text": {
+     "zh": "以布鲁克林检察官身份，起诉一名在 George Floyd 抗议游行中推倒女示威者的纽约警察",
+     "en": "As Brooklyn DA, charged an NYPD officer who shoved a woman to the ground at a George Floyd protest march",
+     "es": "Como fiscal de Brooklyn, acusó a un agente del NYPD que derribó a una mujer en una marcha por George Floyd",
+     "fr": "Procureur de Brooklyn, a inculpé un policier du NYPD qui avait jeté au sol une manifestante lors d'une marche pour George Floyd",
+     "ko": "브루클린 검사장으로서 조지 플로이드 항의 행진에서 여성 시위자를 밀쳐 넘어뜨린 뉴욕 경찰관을 기소",
+     "ja": "ブルックリン地区検事として、ジョージ・フロイド氏の抗議デモで女性を突き倒したニューヨーク市警の警官を起訴",
+     "vi": "Với tư cách công tố viên Brooklyn, truy tố một cảnh sát NYPD xô ngã một phụ nữ trong cuộc tuần hành vì George Floyd"
+    },
+    "quote_tr": {
+     "zh": "这次不必要的袭击让我深感不安。",
+     "es": "Esta agresión innecesaria me preocupa profundamente.",
+     "fr": "Cette agression inutile me trouble profondément.",
+     "ko": "이 불필요한 폭행에 깊이 우려한다.",
+     "ja": "この不必要な暴行に深く心を痛めている。",
+     "vi": "Tôi vô cùng lo ngại trước vụ hành hung không cần thiết này."
+    }
    }
   },
   {
@@ -372,7 +416,29 @@
     "ja": "この地域の殺人事件に管轄権はなく、自発的な対応として評価。",
     "vi": "Không có thẩm quyền đối với vụ án mạng địa phương này; được chấm điểm là phản hồi tự nguyện."
    },
-   "reach": "local"
+   "reach": "local",
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://qns.com/2020/05/new-york-leaders-call-for-justice-peace-and-end-to-racism-after-george-floyd-murder/",
+    "quote": "Mr. Floyd’s family and communities in Minneapolis and across the country deserve answers and some semblance of justice for this horribly unjust act.",
+    "text": {
+     "zh": "以纽约州总检察长身份，敦促明尼苏达州长任命州总检察长 Ellison 为特别检察官调查 Floyd 之死",
+     "en": "As New York Attorney General, urged Minnesota's governor to appoint Attorney General Ellison as special prosecutor in Floyd's death",
+     "es": "Como fiscal general de Nueva York, instó al gobernador de Minnesota a nombrar al fiscal general Ellison fiscal especial en el caso Floyd",
+     "fr": "Procureure générale de New York, a pressé le gouverneur du Minnesota de nommer le procureur général Ellison procureur spécial dans l'affaire Floyd",
+     "ko": "뉴욕주 법무장관으로서 미네소타 주지사에게 엘리슨 법무장관을 플로이드 사건 특별검사로 임명하라고 촉구",
+     "ja": "ニューヨーク州司法長官として、ミネソタ州知事にエリソン司法長官をフロイド氏の事件の特別検察官に任命するよう求めた",
+     "vi": "Với tư cách Tổng chưởng lý New York, kêu gọi thống đốc Minnesota bổ nhiệm Tổng chưởng lý Ellison làm công tố viên đặc biệt vụ Floyd"
+    },
+    "quote_tr": {
+     "zh": "Floyd 先生的家人以及明尼阿波利斯和全国各地的社区，理应为这一极其不公的行为得到答案和某种程度的公正。",
+     "es": "La familia del Sr. Floyd y las comunidades de Mineápolis y de todo el país merecen respuestas y cierta justicia por este acto terriblemente injusto.",
+     "fr": "La famille de M. Floyd et les communautés de Minneapolis et de tout le pays méritent des réponses et un semblant de justice pour cet acte horriblement injuste.",
+     "ko": "플로이드 씨의 가족과 미니애폴리스 및 전국의 지역사회는 이 끔찍하게 부당한 행위에 대해 답과 최소한의 정의를 받을 자격이 있다.",
+     "ja": "フロイド氏の家族とミネアポリス、そして全米の地域社会は、このひどく不当な行為について答えと幾ばくかの正義を得るに値する。",
+     "vi": "Gia đình ông Floyd và cộng đồng ở Minneapolis cũng như khắp cả nước xứng đáng có câu trả lời và chút công lý cho hành động vô cùng bất công này."
+    }
+   }
   },
   {
    "id": "tisch",
@@ -407,7 +473,29 @@
     "author": "Daniel Torok",
     "license": "Public domain"
    },
-   "reach": "national"
+   "reach": "national",
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://x.com/realDonaldTrump/status/1266434155543506945",
+    "quote": "Honor the memory of George Floyd!",
+    "text": {
+     "zh": "时任总统，在为“抢劫一开始，枪击就开始”一帖辩护的推文中写下此句",
+     "en": "As President, wrote this in posts defending his \"when the looting starts, the shooting starts\" tweet",
+     "es": "Como presidente, lo escribió en mensajes en defensa de su tuit «cuando empieza el saqueo, empiezan los disparos»",
+     "fr": "Alors président, l'a écrit dans des messages défendant son tweet « quand les pillages commencent, les tirs commencent »",
+     "ko": "당시 대통령으로서 '약탈이 시작되면 총격이 시작된다'는 트윗을 변호하는 글에 이 문장을 씀",
+     "ja": "当時大統領として、「略奪が始まれば発砲が始まる」という投稿を弁護する投稿の中でこう書いた",
+     "vi": "Khi là tổng thống, viết câu này trong loạt bài bảo vệ dòng tweet \"khi cướp bóc bắt đầu, nổ súng bắt đầu\""
+    },
+    "quote_tr": {
+     "zh": "缅怀 George Floyd！",
+     "es": "¡Honren la memoria de George Floyd!",
+     "fr": "Honorez la mémoire de George Floyd !",
+     "ko": "조지 플로이드를 추모하라!",
+     "ja": "ジョージ・フロイドの記憶をたたえよ！",
+     "vi": "Hãy tôn vinh ký ức về George Floyd!"
+    }
+   }
   },
   {
    "id": "blanche",
@@ -468,6 +556,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:(03-20-19)_NY_State_Senator_Simcha_Felder_during_Senate_Session_at_the_NY_State_Capitol,_Albany_NY_(cropped).jpg",
     "author": "New York Senate Photo",
     "license": "CC BY 2.0"
+   },
+   "floyd": {
+    "date": "2020-06-04",
+    "source": "https://jewishjournal.com/culture/316998/for-orthodox-jews-george-floyd-protests-stir-complicated-feelings/",
+    "quote": "So let’s protest what we see is wrong and let’s inspire change without vilifying every member of the NYPD- they are people, too. Let’s not trade one evil for another,",
+    "text": {
+     "zh": "致选民信中称 Floyd 之死是“纯粹的邪恶”，同时谴责抢劫和针对警察的暴力（据报道）",
+     "en": "In a letter to constituents called Floyd's death an \"act of pure evil\" while condemning looting and violence against police (as reported)",
+     "es": "En una carta a sus electores llamó a la muerte de Floyd «un acto de pura maldad» y condenó los saqueos y la violencia contra la policía (según la prensa)",
+     "fr": "Dans une lettre aux électeurs, a qualifié la mort de Floyd d'« acte de pur mal » tout en condamnant pillages et violences contre la police (selon la presse)",
+     "ko": "유권자 서한에서 플로이드의 죽음을 '순수한 악'이라 하면서 약탈과 경찰에 대한 폭력도 규탄(보도 기준)",
+     "ja": "有権者への書簡でフロイド氏の死を「純然たる悪」と呼びつつ、略奪と警察への暴力も非難（報道による）",
+     "vi": "Trong thư gửi cử tri gọi cái chết của Floyd là \"hành động của cái ác thuần túy\", đồng thời lên án cướp bóc và bạo lực nhắm vào cảnh sát (theo báo chí)"
+    },
+    "quote_tr": {
+     "zh": "所以让我们抗议我们认为错误的事，激励变革，但不要妖魔化每一位纽约警察——他们也是人。不要用一种邪恶换另一种邪恶。",
+     "es": "Así que protestemos contra lo que vemos mal e impulsemos el cambio sin demonizar a cada miembro del NYPD; también son personas. No cambiemos un mal por otro.",
+     "fr": "Alors protestons contre ce que nous jugeons mauvais et inspirons le changement sans diaboliser chaque membre du NYPD — ce sont des personnes aussi. N'échangeons pas un mal contre un autre.",
+     "ko": "그러니 잘못이라 여기는 것에 항의하고 변화를 이끌되 뉴욕 경찰 모두를 악마화하지는 말자. 그들도 사람이다. 하나의 악을 다른 악과 맞바꾸지 말자.",
+     "ja": "だから、間違っていると思うことに抗議し、ニューヨーク市警の全員を悪者にすることなく変化を促そう。彼らも人間だ。一つの悪を別の悪と取り替えるのはやめよう。",
+     "vi": "Vậy hãy phản đối điều chúng ta thấy là sai và thúc đẩy thay đổi mà không bôi nhọ mọi thành viên NYPD — họ cũng là con người. Đừng đổi cái ác này lấy cái ác khác."
+    }
    }
   },
   {
@@ -498,6 +608,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Antonio_Delgado_and_Simcha_Eichenstein_(cropped).jpg",
     "author": "Lieutenant Governor Antonio Delgado",
     "license": "CC0"
+   },
+   "floyd": {
+    "date": "2020-06-04",
+    "source": "https://jewishjournal.com/culture/316998/for-orthodox-jews-george-floyd-protests-stir-complicated-feelings/",
+    "quote": "As a Hasidic Orthodox Jew, my message is we, the Orthodox Jewish people, stand with you in solidarity, we must eliminate hate wherever it exists,",
+    "text": {
+     "zh": "发布视频向黑人社区表达哀悼与声援（据报道）",
+     "en": "Posted a video expressing mourning and solidarity with the Black community (as reported)",
+     "es": "Publicó un vídeo expresando duelo y solidaridad con la comunidad negra (según la prensa)",
+     "fr": "A publié une vidéo exprimant deuil et solidarité avec la communauté noire (selon la presse)",
+     "ko": "흑인 공동체에 애도와 연대를 표하는 영상 게시(보도 기준)",
+     "ja": "黒人社会への哀悼と連帯を示す動画を投稿（報道による）",
+     "vi": "Đăng video bày tỏ thương tiếc và đoàn kết với cộng đồng người da đen (theo báo chí)"
+    },
+    "quote_tr": {
+     "zh": "作为一名哈西德派正统犹太人，我的信息是：我们正统犹太人与你们团结在一起，我们必须消除一切仇恨。",
+     "es": "Como judío ortodoxo jasídico, mi mensaje es que nosotros, el pueblo judío ortodoxo, estamos con ustedes en solidaridad; debemos eliminar el odio dondequiera que exista.",
+     "fr": "En tant que juif orthodoxe hassidique, mon message est que nous, le peuple juif orthodoxe, sommes solidaires avec vous ; nous devons éliminer la haine partout où elle existe.",
+     "ko": "하시드파 정통파 유대인으로서 내 메시지는 우리 정통파 유대인이 여러분과 연대한다는 것, 증오가 있는 곳 어디서든 없애야 한다는 것이다.",
+     "ja": "ハシディズムの正統派ユダヤ教徒として、私のメッセージは、私たち正統派ユダヤ人はあなたがたと連帯し、どこであれ憎しみをなくさねばならないということだ。",
+     "vi": "Là một người Do Thái Chính thống phái Hasid, thông điệp của tôi là chúng tôi, người Do Thái Chính thống, đoàn kết với các bạn; chúng ta phải xóa bỏ thù hận ở bất cứ đâu."
+    }
    }
   },
   {
@@ -528,6 +660,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dan_Goldman,_official_portrait_(119th_Congress)_(1).jpg",
     "author": "Brendan O'Hara",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2023-01-27",
+    "source": "https://x.com/RepDanGoldman/status/1619130212196954112",
+    "quote": "Tyre Nichols’ death was horrific, tragic, and entirely avoidable.",
+    "text": {
+     "zh": "孟菲斯警察殴打 Tyre Nichols 致死的视频公布后发帖",
+     "en": "Posted after video of Memphis police beating Tyre Nichols to death was released",
+     "es": "Publicó tras difundirse el vídeo de la policía de Memphis golpeando hasta la muerte a Tyre Nichols",
+     "fr": "A publié après la diffusion de la vidéo de policiers de Memphis battant à mort Tyre Nichols",
+     "ko": "멤피스 경찰이 타이어 니컬스를 폭행해 숨지게 한 영상 공개 후 글 게시",
+     "ja": "メンフィス警察がタイア・ニコルズさんを暴行死させた映像の公開後に投稿",
+     "vi": "Đăng bài sau khi video cảnh sát Memphis đánh chết Tyre Nichols được công bố"
+    },
+    "quote_tr": {
+     "zh": "Tyre Nichols 之死骇人、悲惨，而且完全可以避免。",
+     "es": "La muerte de Tyre Nichols fue horrible, trágica y totalmente evitable.",
+     "fr": "La mort de Tyre Nichols était horrible, tragique et entièrement évitable.",
+     "ko": "타이어 니컬스의 죽음은 끔찍하고 비극적이며 전적으로 피할 수 있었다.",
+     "ja": "タイア・ニコルズの死は恐ろしく、悲劇的で、完全に避けられた。",
+     "vi": "Cái chết của Tyre Nichols thật kinh hoàng, bi thảm và hoàn toàn có thể tránh được."
+    }
    }
   },
   {
@@ -542,6 +696,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Antonio_Reynoso.jpg",
     "author": "Regional Plan Association",
     "license": "CC BY 2.0"
+   },
+   "floyd": {
+    "date": "2020-05-27",
+    "source": "https://x.com/CMReynoso34/status/1265755786732605447",
+    "quote": "It took MN less than 24 hours to fire all of the officers responsible for killing George Floyd after he uttered the words, \"I can't breathe\".",
+    "text": {
+     "zh": "时任市议员，把明尼苏达迅速解雇涉事警察与纽约拖了近 6 年处理 Eric Garner 案对比",
+     "en": "As a City Council member, contrasted Minnesota's quick firings with NYC taking nearly six years over Eric Garner",
+     "es": "Como concejal, comparó los despidos rápidos en Minnesota con los casi seis años de Nueva York en el caso Eric Garner",
+     "fr": "Conseiller municipal, a comparé les renvois rapides au Minnesota aux près de six ans de New York dans l'affaire Eric Garner",
+     "ko": "당시 시의원으로서 미네소타의 신속한 해고와 에릭 가너 사건에 6년 가까이 걸린 뉴욕을 대비",
+     "ja": "当時市議として、ミネソタの迅速な解雇とエリック・ガーナー事件に6年近くかけたニューヨークを対比",
+     "vi": "Khi là ủy viên hội đồng thành phố, so sánh việc Minnesota sa thải nhanh với việc New York mất gần sáu năm trong vụ Eric Garner"
+    },
+    "quote_tr": {
+     "zh": "明尼苏达不到 24 小时就解雇了所有对 George Floyd 之死负责的警察，他死前说了“我无法呼吸”。",
+     "es": "Minnesota tardó menos de 24 horas en despedir a todos los agentes responsables de matar a George Floyd después de que dijera «No puedo respirar».",
+     "fr": "Le Minnesota a mis moins de 24 heures à renvoyer tous les policiers responsables de la mort de George Floyd après qu'il a dit « Je ne peux pas respirer ».",
+     "ko": "미네소타는 '숨을 쉴 수 없다'고 말한 조지 플로이드를 숨지게 한 경찰관 전원을 24시간도 안 돼 해고했다.",
+     "ja": "ミネソタは「息ができない」と言ったジョージ・フロイドを死なせた警官全員を24時間以内に解雇した。",
+     "vi": "Minnesota mất chưa đầy 24 giờ để sa thải tất cả cảnh sát chịu trách nhiệm giết George Floyd sau khi anh nói \"Tôi không thở được\"."
+    }
    }
   },
   {
@@ -556,6 +732,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
     "author": "U.S. Senate Photographic Studio/Jeff McEvoy",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2020-06-01",
+    "source": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-floor-remarks-on-the-killing-of-george-floyd-the-need-for-bold-action-on-systemic-racism-and-demanding-leader-mcconnell-put-a-law-enforcement-reform-bill-on-the-senate-floor-before-the-fourth-of-july",
+    "quote": "Reeling over the injustice and senselessness of George Floyd’s death.",
+    "text": {
+     "zh": "在参议院发言谈 George Floyd 之死与系统性种族主义，要求在 7 月 4 日前表决警务改革法案",
+     "en": "Spoke on the Senate floor about George Floyd's killing and systemic racism, and demanded a vote on police reform before July 4",
+     "es": "En el pleno del Senado habló de la muerte de George Floyd y el racismo sistémico, y exigió votar una reforma policial antes del 4 de julio",
+     "fr": "Au Sénat, a parlé de la mort de George Floyd et du racisme systémique, et a exigé un vote sur la réforme de la police avant le 4 juillet",
+     "ko": "상원 연설에서 조지 플로이드 사망과 구조적 인종차별을 언급하고 7월 4일 전 경찰 개혁 법안 표결을 요구",
+     "ja": "上院本会議でジョージ・フロイド氏の死と構造的人種差別について演説し、7月4日までに警察改革法案の採決を求めた",
+     "vi": "Phát biểu tại Thượng viện về cái chết của George Floyd và phân biệt chủng tộc hệ thống, yêu cầu bỏ phiếu cải cách cảnh sát trước ngày 4/7"
+    },
+    "quote_tr": {
+     "zh": "为 George Floyd 之死的不公与荒谬而震惊。",
+     "es": "Conmocionados por la injusticia y el sinsentido de la muerte de George Floyd.",
+     "fr": "Sous le choc de l'injustice et de l'absurdité de la mort de George Floyd.",
+     "ko": "조지 플로이드 죽음의 부당함과 무의미함에 휘청이고 있다.",
+     "ja": "ジョージ・フロイド氏の死の不正と理不尽さに揺れている。",
+     "vi": "Chấn động trước sự bất công và vô nghĩa của cái chết của George Floyd."
+    }
    }
   },
   {
@@ -570,6 +768,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Kirsten_Gillibrand,_official_photo,_116th_Congress.jpg",
     "author": "US Senate Photography",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2020-06-09",
+    "source": "https://x.com/SenGillibrand/status/1270445910326218756",
+    "quote": "At this moment of moral reckoning, it’s time for systemic change.",
+    "text": {
+     "zh": "称受到全国呼吁“黑人的命也是命”的示威者鼓舞",
+     "en": "Said she was inspired by protesters marching for the recognition that Black Lives Matter",
+     "es": "Dijo sentirse inspirada por quienes marchaban para que se reconozca que Black Lives Matter",
+     "fr": "S'est dite inspirée par les manifestants qui défilaient pour faire reconnaître que Black Lives Matter",
+     "ko": "Black Lives Matter를 인정하라며 행진하는 시위대에 감명받았다고 밝힘",
+     "ja": "Black Lives Matterの承認を求めて行進する人々に励まされたと述べた",
+     "vi": "Nói rằng bà được truyền cảm hứng từ những người tuần hành đòi công nhận Black Lives Matter"
+    },
+    "quote_tr": {
+     "zh": "在这个道德清算的时刻，是进行系统性变革的时候了。",
+     "es": "En este momento de examen moral, es hora de un cambio sistémico.",
+     "fr": "En ce moment de prise de conscience morale, il est temps d'un changement systémique.",
+     "ko": "이 도덕적 성찰의 순간, 이제 구조적 변화가 필요하다.",
+     "ja": "道徳的な清算のこの時、構造的な変革の時だ。",
+     "vi": "Vào thời khắc phán xét đạo đức này, đã đến lúc thay đổi có hệ thống."
+    }
    }
   },
   {
@@ -678,7 +898,29 @@
     "author": "Office of Congresswoman Nicole Malliotakis ‎",
     "license": "Public domain"
    },
-   "district_source": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws"
+   "district_source": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+   "floyd": {
+    "date": "2021-05-27",
+    "source": "https://x.com/NMalliotakis/status/1397966062017257476",
+    "quote": "Only the American Flag 🇺🇸 should be flown at our embassies.",
+    "text": {
+     "zh": "针对美国驻外使馆悬挂 Black Lives Matter 旗帜，称将提出法案只允许悬挂美国国旗",
+     "en": "Responding to U.S. embassies flying Black Lives Matter flags, said she would introduce a bill allowing only the American flag",
+     "es": "Ante embajadas de EE. UU. que izaban banderas de Black Lives Matter, anunció un proyecto de ley para permitir solo la bandera estadounidense",
+     "fr": "Face aux ambassades américaines arborant le drapeau Black Lives Matter, a annoncé un projet de loi n'autorisant que le drapeau américain",
+     "ko": "미국 대사관에 Black Lives Matter 깃발이 걸린 데 대해 미국 국기만 허용하는 법안을 내겠다고 밝힘",
+     "ja": "米大使館がBlack Lives Matterの旗を掲げたことに対し、米国旗だけを認める法案を出すと表明",
+     "vi": "Trước việc các đại sứ quán Mỹ treo cờ Black Lives Matter, tuyên bố sẽ đưa ra dự luật chỉ cho phép treo cờ Mỹ"
+    },
+    "quote_tr": {
+     "zh": "我们的使馆只应悬挂美国国旗 🇺🇸。",
+     "es": "Solo la bandera estadounidense 🇺🇸 debería ondear en nuestras embajadas.",
+     "fr": "Seul le drapeau américain 🇺🇸 devrait flotter sur nos ambassades.",
+     "ko": "우리 대사관에는 미국 국기 🇺🇸만 걸려야 한다.",
+     "ja": "大使館に掲げるのは米国旗 🇺🇸 だけであるべきだ。",
+     "vi": "Chỉ có cờ Mỹ 🇺🇸 mới nên được treo tại các đại sứ quán của chúng ta."
+    }
+   }
   },
   {
    "id": "lander",
@@ -700,7 +942,29 @@
     "author": "Tessa Bury",
     "license": "CC BY 4.0"
    },
-   "reach": "local"
+   "reach": "local",
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://x.com/bradlander/status/1266551356057358338",
+    "quote": "Pepper spraying, shoving, and beating demonstrators and elected officials -- this is how the NYPD is treating protesters. Unacceptable.",
+    "text": {
+     "zh": "时任市议员，批评纽约警察对待 Floyd 抗议者的方式",
+     "en": "As a City Council member, criticized how the NYPD treated Floyd protesters",
+     "es": "Como concejal, criticó el trato del NYPD a los manifestantes por Floyd",
+     "fr": "Conseiller municipal, a critiqué la façon dont le NYPD traitait les manifestants pour Floyd",
+     "ko": "당시 시의원으로서 뉴욕 경찰의 플로이드 시위대 대응을 비판",
+     "ja": "当時市議として、フロイド氏の抗議者に対するニューヨーク市警の扱いを批判",
+     "vi": "Khi là ủy viên hội đồng thành phố, chỉ trích cách NYPD đối xử với người biểu tình vì Floyd"
+    },
+    "quote_tr": {
+     "zh": "喷胡椒喷雾、推搡、殴打示威者和民选官员——纽约警察就是这样对待抗议者的。不可接受。",
+     "es": "Rociar con gas pimienta, empujar y golpear a manifestantes y cargos electos: así trata el NYPD a quienes protestan. Inaceptable.",
+     "fr": "Gaz poivré, bousculades, coups contre manifestants et élus : voilà comment le NYPD traite les manifestants. Inacceptable.",
+     "ko": "시위대와 선출직 공직자에게 후추 스프레이를 뿌리고 밀치고 때리는 것, 이것이 뉴욕 경찰이 시위대를 대하는 방식이다. 용납할 수 없다.",
+     "ja": "デモ参加者や議員に催涙スプレーをかけ、突き飛ばし、殴る――これがニューヨーク市警の抗議者への扱いだ。容認できない。",
+     "vi": "Xịt hơi cay, xô đẩy và đánh người biểu tình lẫn quan chức dân cử — đó là cách NYPD đối xử với người biểu tình. Không thể chấp nhận."
+    }
+   }
   },
   {
    "id": "andykim",
@@ -1059,6 +1323,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W,_November_2023.jpg",
     "author": "K-POPIT 케이팝잇",
     "license": "CC BY 3.0"
+   },
+   "floyd": {
+    "date": "2020-06-04",
+    "source": "https://x.com/BTS_twt/status/1268422690336935943",
+    "quote": "We stand against racial discrimination.",
+    "text": {
+     "zh": "所在团体 BTS 发表支持 Black Lives Matter 的声明；BTS 与经纪公司随后捐款 100 万美元",
+     "en": "His group BTS posted a statement supporting Black Lives Matter; BTS and their label then donated $1 million",
+     "es": "Su grupo BTS publicó un comunicado de apoyo a Black Lives Matter; BTS y su sello donaron después 1 millón de dólares",
+     "fr": "Son groupe BTS a publié un message de soutien à Black Lives Matter ; BTS et leur label ont ensuite donné 1 million de dollars",
+     "ko": "소속 그룹 BTS가 Black Lives Matter 지지 성명을 게시했고, 이후 BTS와 소속사가 100만 달러를 기부",
+     "ja": "所属するBTSがBlack Lives Matterを支持する声明を投稿し、その後BTSと所属事務所が100万ドルを寄付",
+     "vi": "Nhóm BTS của anh đăng tuyên bố ủng hộ Black Lives Matter; BTS và công ty quản lý sau đó quyên góp 1 triệu USD"
+    },
+    "quote_tr": {
+     "zh": "我们反对种族歧视。",
+     "es": "Estamos en contra de la discriminación racial.",
+     "fr": "Nous sommes contre la discrimination raciale.",
+     "ko": "우리는 인종차별에 반대합니다.",
+     "ja": "私たちは人種差別に反対します。",
+     "vi": "Chúng tôi phản đối phân biệt chủng tộc."
+    }
    }
   },
   {
@@ -1159,6 +1445,19 @@
     "source": "https://commons.wikimedia.org/wiki/File:Edward_Lee_(cropped)_(cropped).jpg",
     "author": "Zachariah Chou",
     "license": "CC BY-SA 4.0"
+   },
+   "floyd": {
+    "date": "2020-07-08",
+    "source": "https://blog.resy.com/2020/07/a-louisville-community-kitchen-aims-to-heal-a-divide-its-best-known-chef-and-a-rising-star-are-behind-it/",
+    "text": {
+     "zh": "在路易斯维尔抗议期间，参与创办以 David McAtee（抗议期间被国民警卫队枪杀的黑人厨师）命名的社区厨房",
+     "en": "During the Louisville protests, helped start a community kitchen named for David McAtee, a Black cook shot dead by the National Guard during the protests",
+     "es": "Durante las protestas de Louisville, ayudó a crear una cocina comunitaria con el nombre de David McAtee, cocinero negro muerto a tiros por la Guardia Nacional durante las protestas",
+     "fr": "Pendant les manifestations de Louisville, a aidé à lancer une cuisine communautaire au nom de David McAtee, cuisinier noir tué par la Garde nationale pendant les manifestations",
+     "ko": "루이빌 시위 기간에 시위 중 주방위군 총격으로 숨진 흑인 요리사 데이비드 매커티의 이름을 딴 공동체 주방 설립에 참여",
+     "ja": "ルイビルの抗議活動中、州兵に射殺された黒人料理人デービッド・マカティー氏の名を冠したコミュニティキッチンの立ち上げに参加",
+     "vi": "Trong các cuộc biểu tình ở Louisville, góp phần lập bếp cộng đồng mang tên David McAtee, đầu bếp da đen bị Vệ binh Quốc gia bắn chết trong biểu tình"
+    }
    }
   },
   {
@@ -1259,6 +1558,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
     "author": "Gage Skidmore",
     "license": "CC BY-SA 4.0"
+   },
+   "floyd": {
+    "date": "2020-06-01",
+    "source": "https://www.yahoo.com/news/elon-musk-says-not-other-142851112.html",
+    "quote": "What message does this send in general to officers who stand by while another does wrong?",
+    "text": {
+     "zh": "称另外三名涉事警察未被起诉“绝对不对”（2025 年又转发了呼吁特赦 Chauvin 的帖子）",
+     "en": "Said it was \"definitely not right\" that the other three officers had not been charged (in 2025 he shared a post calling for a pardon for Chauvin)",
+     "es": "Dijo que «definitivamente no está bien» que los otros tres agentes no fueran acusados (en 2025 compartió un mensaje que pedía indultar a Chauvin)",
+     "fr": "A jugé « vraiment pas normal » que les trois autres policiers ne soient pas inculpés (en 2025, il a relayé un appel à gracier Chauvin)",
+     "ko": "다른 경찰관 3명이 기소되지 않은 것은 '분명히 옳지 않다'고 밝힘(2025년에는 쇼빈 사면을 촉구하는 글을 공유)",
+     "ja": "ほかの警官3人が起訴されていないのは「明らかに正しくない」と述べた（2025年にはショーヴィン被告の恩赦を求める投稿を共有）",
+     "vi": "Nói rằng việc ba cảnh sát còn lại không bị truy tố là \"chắc chắn không đúng\" (năm 2025 ông chia sẻ bài kêu gọi ân xá cho Chauvin)"
+    },
+    "quote_tr": {
+     "zh": "这对那些眼看同事作恶却袖手旁观的警察传递了什么信息？",
+     "es": "¿Qué mensaje envía esto a los agentes que se quedan mirando mientras otro hace algo malo?",
+     "fr": "Quel message cela envoie-t-il aux policiers qui restent passifs quand un autre fait le mal ?",
+     "ko": "다른 이가 잘못을 저지르는데 방관하는 경찰관들에게 이것은 어떤 메시지를 주는가?",
+     "ja": "他人が過ちを犯すのを傍観する警官たちに、これはどんなメッセージを送るのか？",
+     "vi": "Điều này gửi thông điệp gì tới những cảnh sát đứng nhìn khi người khác làm sai?"
+    }
    }
   },
   {
@@ -1279,7 +1600,29 @@
     "vi": "Hiệp hội Luật sư Người Mỹ gốc Á New York"
    },
    "role": "organization",
-   "tier": "P"
+   "tier": "P",
+   "floyd": {
+    "date": "2021-04-22",
+    "source": "https://blog.aabany.org/?p=10901",
+    "quote": "AABANY recognizes this guilty verdict as only a first step towards fighting for a future where justice prevails.",
+    "text": {
+     "zh": "就 Chauvin 被判有罪发表声明，并提到 2020 年 Floyd、Arbery、Taylor 遇害后曾声援黑人社区",
+     "en": "Issued a statement on Chauvin's guilty verdict, noting it had expressed solidarity with the Black community after the 2020 deaths of Floyd, Arbery and Taylor",
+     "es": "Emitió un comunicado sobre el veredicto contra Chauvin, recordando su solidaridad con la comunidad negra tras las muertes de Floyd, Arbery y Taylor en 2020",
+     "fr": "A publié un communiqué sur le verdict contre Chauvin, rappelant sa solidarité avec la communauté noire après les morts de Floyd, Arbery et Taylor en 2020",
+     "ko": "쇼빈 유죄 평결에 성명을 내고, 2020년 플로이드·아버리·테일러 사망 후 흑인 공동체와 연대했다고 언급",
+     "ja": "ショーヴィン被告の有罪評決について声明を出し、2020年のフロイド氏、アーベリー氏、テイラーさんの死後に黒人社会と連帯したことに触れた",
+     "vi": "Ra tuyên bố về phán quyết có tội đối với Chauvin, nhắc lại sự đoàn kết với cộng đồng người da đen sau cái chết của Floyd, Arbery và Taylor năm 2020"
+    },
+    "quote_tr": {
+     "zh": "AABANY 认为这一有罪判决只是为争取正义得以伸张的未来而奋斗的第一步。",
+     "es": "AABANY considera este veredicto de culpabilidad solo un primer paso en la lucha por un futuro donde prevalezca la justicia.",
+     "fr": "L'AABANY voit dans ce verdict de culpabilité seulement un premier pas vers un avenir où la justice l'emporte.",
+     "ko": "AABANY는 이 유죄 평결을 정의가 승리하는 미래를 위한 싸움의 첫걸음일 뿐이라고 본다.",
+     "ja": "AABANYは、この有罪評決を正義が勝つ未来に向けた闘いの第一歩にすぎないと受け止める。",
+     "vi": "AABANY coi phán quyết có tội này chỉ là bước đầu tiên hướng tới một tương lai nơi công lý chiến thắng."
+    }
+   }
   },
   {
    "id": "stopaapi",
@@ -1312,6 +1655,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Jumaane_Williams.jpg",
     "author": "Tessa Bury",
     "license": "CC BY 4.0"
+   },
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://x.com/JumaaneWilliams/status/1266461566834216961",
+    "quote": "One arrest — out of four officers. This is a tepid beginning, not an end.",
+    "text": {
+     "zh": "对涉事四名警察仅一人被捕表示不满",
+     "en": "Said one arrest out of four officers was not enough",
+     "es": "Dijo que un arresto de cuatro agentes no bastaba",
+     "fr": "A jugé qu'une seule arrestation sur quatre policiers ne suffisait pas",
+     "ko": "경찰관 4명 중 1명만 체포된 것은 부족하다고 밝힘",
+     "ja": "4人の警官のうち逮捕が1人だけでは不十分だと述べた",
+     "vi": "Nói rằng chỉ bắt một trong bốn cảnh sát là chưa đủ"
+    },
+    "quote_tr": {
+     "zh": "四名警察只逮捕了一人。这只是不温不火的开始，不是结束。",
+     "es": "Un arresto, de cuatro agentes. Es un comienzo tibio, no un final.",
+     "fr": "Une arrestation, sur quatre policiers. C'est un début timide, pas une fin.",
+     "ko": "경찰관 4명 중 1명 체포. 미지근한 시작일 뿐 끝이 아니다.",
+     "ja": "4人の警官のうち逮捕は1人。生ぬるい始まりであって、終わりではない。",
+     "vi": "Một vụ bắt giữ — trong bốn cảnh sát. Đây là khởi đầu nhạt nhẽo, không phải kết thúc."
+    }
    }
   },
   {
@@ -1325,6 +1690,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Mark_Levine,_2023.jpg",
     "author": "Metropolitan Transportation Authority",
     "license": "CC BY 2.0"
+   },
+   "floyd": {
+    "date": "2020-05-28",
+    "source": "https://x.com/MarkLevineNYC/status/1266175126380347392",
+    "quote": "It's not \"rushing\" when you immediately charge a crime of this magnitude-- captured on video no less. It's doing your job.",
+    "text": {
+     "zh": "回应明尼阿波利斯检方称不会仓促起诉，要求立即起诉",
+     "en": "Responding to Minneapolis prosecutors saying they would not rush charges, called for immediate charges",
+     "es": "Ante la fiscalía de Mineápolis que dijo que no se apresuraría, pidió cargos inmediatos",
+     "fr": "Face aux procureurs de Minneapolis qui disaient ne pas se précipiter, a réclamé des poursuites immédiates",
+     "ko": "서두르지 않겠다는 미니애폴리스 검찰에 즉각 기소를 요구",
+     "ja": "急がないとしたミネアポリスの検察に即時起訴を求めた",
+     "vi": "Trước việc công tố Minneapolis nói sẽ không vội truy tố, yêu cầu truy tố ngay"
+    },
+    "quote_tr": {
+     "zh": "对一桩如此严重、还被拍下的罪行立即起诉不叫“仓促”，那是在尽职。",
+     "es": "No es «precipitarse» acusar de inmediato un delito de esta magnitud, y encima grabado en vídeo. Es hacer tu trabajo.",
+     "fr": "Inculper immédiatement un crime de cette ampleur, filmé qui plus est, ce n'est pas « se précipiter ». C'est faire son travail.",
+     "ko": "이 정도 규모의 범죄를, 그것도 영상에 찍힌 범죄를 즉시 기소하는 것은 '서두르는' 것이 아니다. 할 일을 하는 것이다.",
+     "ja": "これほど重大な、しかも映像に残った犯罪を直ちに起訴するのは「拙速」ではない。職務を果たすことだ。",
+     "vi": "Truy tố ngay một tội ác nghiêm trọng như vậy — lại còn bị quay video — không phải là \"vội vàng\". Đó là làm đúng việc của mình."
+    }
    }
   },
   {
@@ -1397,7 +1784,29 @@
     "author": "Metropolitan Transportation Authority",
     "license": "CC BY 2.0"
    },
-   "district_source": "https://council.nyc.gov/"
+   "district_source": "https://council.nyc.gov/",
+   "floyd": {
+    "date": "2020-06-05",
+    "source": "https://x.com/JulieMenin/status/1269109146344972288",
+    "quote": "The violence against protestors, journalists and even lawyers monitoring the protests must end.",
+    "text": {
+     "zh": "支持和平抗议，批评宵禁期间对示威者的暴力（附 #BlackLivesMatter）",
+     "en": "Backed peaceful protest and criticized violence against protesters during the curfew (tagged #BlackLivesMatter)",
+     "es": "Defendió la protesta pacífica y criticó la violencia contra manifestantes durante el toque de queda (con #BlackLivesMatter)",
+     "fr": "A défendu le droit de manifester et critiqué les violences contre les manifestants pendant le couvre-feu (avec #BlackLivesMatter)",
+     "ko": "평화 시위를 지지하고 통행금지 중 시위대에 대한 폭력을 비판(#BlackLivesMatter 표기)",
+     "ja": "平和的な抗議を支持し、外出禁止令下での抗議者への暴力を批判（#BlackLivesMatter付き）",
+     "vi": "Ủng hộ biểu tình ôn hòa và chỉ trích bạo lực với người biểu tình trong giờ giới nghiêm (kèm #BlackLivesMatter)"
+    },
+    "quote_tr": {
+     "zh": "对示威者、记者乃至监督抗议的律师的暴力必须停止。",
+     "es": "La violencia contra manifestantes, periodistas e incluso abogados que observan las protestas debe terminar.",
+     "fr": "Les violences contre les manifestants, les journalistes et même les avocats qui observent les manifestations doivent cesser.",
+     "ko": "시위대와 기자, 심지어 시위를 감시하는 변호사에 대한 폭력은 끝나야 한다.",
+     "ja": "抗議者、記者、さらには抗議を監視する弁護士への暴力は終わらせなければならない。",
+     "vi": "Bạo lực nhắm vào người biểu tình, nhà báo và cả luật sư giám sát biểu tình phải chấm dứt."
+    }
+   }
   },
   {
    "id": "heastie",
@@ -1419,6 +1828,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:CarlHeastie2017_(cropped).jpg",
     "author": "Amirabbady00",
     "license": "CC BY-SA 4.0"
+   },
+   "floyd": {
+    "date": "2021-04-20",
+    "source": "https://www.cityandstateny.com/articles/politics/news-politics/chauvin-guilty-all-counts.html",
+    "quote": "George Floyd’s death was a tragedy.",
+    "text": {
+     "zh": "Chauvin 被判有罪后发表声明，称要继续挑战导致谋杀的体制",
+     "en": "After Chauvin's guilty verdict, said the system that enabled the murder must still be challenged",
+     "es": "Tras el veredicto contra Chauvin, dijo que hay que seguir desafiando el sistema que permitió el asesinato",
+     "fr": "Après le verdict contre Chauvin, a dit qu'il fallait continuer à contester le système qui a permis le meurtre",
+     "ko": "쇼빈 유죄 평결 후 살인을 가능하게 한 체제에 계속 맞서야 한다고 밝힘",
+     "ja": "ショーヴィン被告の有罪評決後、殺人を可能にした制度に引き続き立ち向かうべきだと述べた",
+     "vi": "Sau phán quyết có tội đối với Chauvin, nói rằng vẫn phải tiếp tục thách thức hệ thống đã tạo điều kiện cho vụ giết người"
+    },
+    "quote_tr": {
+     "zh": "George Floyd 之死是一场悲剧。",
+     "es": "La muerte de George Floyd fue una tragedia.",
+     "fr": "La mort de George Floyd a été une tragédie.",
+     "ko": "조지 플로이드의 죽음은 비극이었다.",
+     "ja": "ジョージ・フロイドの死は悲劇だった。",
+     "vi": "Cái chết của George Floyd là một bi kịch."
+    }
    }
   },
   {
@@ -1512,7 +1943,29 @@
     "author": "Office of Representative Hakeem Jeffries",
     "license": "Public domain"
    },
-   "reach": "local"
+   "reach": "local",
+   "floyd": {
+    "date": "2020-05-28",
+    "source": "https://x.com/RepJeffries/status/1266106648436903937",
+    "quote": "Amadou Diallo. Sean Bell. Eric Garner. George Floyd. When will it end?",
+    "text": {
+     "zh": "把 George Floyd 与纽约警察致死的黑人并列",
+     "en": "Listed George Floyd with Black men killed by New York police",
+     "es": "Puso a George Floyd junto a hombres negros muertos por la policía de Nueva York",
+     "fr": "A cité George Floyd aux côtés d'hommes noirs tués par la police de New York",
+     "ko": "조지 플로이드를 뉴욕 경찰에 숨진 흑인 남성들과 나란히 언급",
+     "ja": "ジョージ・フロイド氏をニューヨーク市警に殺された黒人男性たちと並べて挙げた",
+     "vi": "Nêu George Floyd cùng những người đàn ông da đen bị cảnh sát New York giết"
+    },
+    "quote_tr": {
+     "zh": "Amadou Diallo。Sean Bell。Eric Garner。George Floyd。何时才是尽头？",
+     "es": "Amadou Diallo. Sean Bell. Eric Garner. George Floyd. ¿Cuándo terminará?",
+     "fr": "Amadou Diallo. Sean Bell. Eric Garner. George Floyd. Quand cela finira-t-il ?",
+     "ko": "아마두 디알로. 숀 벨. 에릭 가너. 조지 플로이드. 언제 끝날 것인가?",
+     "ja": "アマドゥ・ディアロ。ショーン・ベル。エリック・ガーナー。ジョージ・フロイド。いつ終わるのか？",
+     "vi": "Amadou Diallo. Sean Bell. Eric Garner. George Floyd. Bao giờ mới chấm dứt?"
+    }
+   }
   },
   {
    "id": "velazquez",
@@ -1527,7 +1980,29 @@
     "author": "US House Office of Photography",
     "license": "Public domain"
    },
-   "reach": "local"
+   "reach": "local",
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://qns.com/2020/05/new-york-leaders-call-for-justice-peace-and-end-to-racism-after-george-floyd-murder/",
+    "quote": "Every single American should feel anger and outrage.",
+    "text": {
+     "zh": "发表声明谴责 George Floyd 被杀，并批评特朗普威胁示威者的推文",
+     "en": "Issued a statement condemning George Floyd's killing and criticizing Trump's tweets threatening protesters",
+     "es": "Emitió un comunicado condenando la muerte de George Floyd y criticando los tuits de Trump que amenazaban a los manifestantes",
+     "fr": "A publié un communiqué condamnant la mort de George Floyd et critiquant les tweets de Trump menaçant les manifestants",
+     "ko": "조지 플로이드 살해를 규탄하고 시위대를 위협한 트럼프의 트윗을 비판하는 성명 발표",
+     "ja": "ジョージ・フロイド氏の殺害を非難し、抗議者を脅すトランプ氏の投稿を批判する声明を出した",
+     "vi": "Ra tuyên bố lên án vụ giết George Floyd và chỉ trích các dòng tweet đe dọa người biểu tình của Trump"
+    },
+    "quote_tr": {
+     "zh": "每一个美国人都应当感到愤怒和义愤。",
+     "es": "Cada estadounidense debería sentir ira e indignación.",
+     "fr": "Chaque Américain devrait ressentir colère et indignation.",
+     "ko": "모든 미국인이 분노와 격분을 느껴야 한다.",
+     "ja": "すべてのアメリカ人が怒りと憤りを感じるべきだ。",
+     "vi": "Mọi người Mỹ đều nên cảm thấy giận dữ và phẫn nộ."
+    }
+   }
   },
   {
    "id": "sairitupac",
@@ -1558,7 +2033,29 @@
     "author": "Franmarie Metzler; U.S. House Office of Photography",
     "license": "Public domain"
    },
-   "reach": "local"
+   "reach": "local",
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://x.com/AOC/status/1266422625032642563",
+    "quote": "We need answers. And we need to defund.",
+    "text": {
+     "zh": "针对海关与边境保护局派无人机飞越 Floyd 抗议现场，呼吁削减警察经费",
+     "en": "On reports of border-patrol drones over the Floyd protests, called for defunding",
+     "es": "Ante informes de drones de la patrulla fronteriza sobre las protestas por Floyd, pidió recortar fondos",
+     "fr": "Face aux drones de la police des frontières au-dessus des manifestations pour Floyd, a appelé à couper les financements",
+     "ko": "플로이드 시위 상공에 국경순찰대 드론이 떴다는 보도에 예산 삭감을 촉구",
+     "ja": "フロイド氏の抗議デモ上空に国境警備隊のドローンが飛んだとの報道を受け、予算削減を求めた",
+     "vi": "Trước tin máy bay không người lái của lực lượng biên phòng bay trên các cuộc biểu tình vì Floyd, kêu gọi cắt ngân sách"
+    },
+    "quote_tr": {
+     "zh": "我们需要答案。我们也需要削减经费。",
+     "es": "Necesitamos respuestas. Y necesitamos recortar fondos.",
+     "fr": "Il nous faut des réponses. Et il faut couper les financements.",
+     "ko": "우리는 답이 필요하다. 그리고 예산을 삭감해야 한다.",
+     "ja": "私たちには答えが必要だ。そして予算を削る必要がある。",
+     "vi": "Chúng ta cần câu trả lời. Và chúng ta cần cắt ngân sách."
+    }
+   }
   },
   {
    "id": "linda-lee",
@@ -1639,7 +2136,29 @@
     "author": "Brian Thorpe",
     "license": "Public domain"
    },
-   "reach": "local"
+   "reach": "local",
+   "floyd": {
+    "date": "2020-05-28",
+    "source": "https://x.com/RepYvetteClarke/status/1266048420772548611",
+    "quote": "Now it's time to charge them with MURDER.",
+    "text": {
+     "zh": "涉事警察被解雇后，要求以谋杀罪起诉",
+     "en": "After the officers were fired, called for murder charges",
+     "es": "Tras el despido de los agentes, pidió acusarlos de asesinato",
+     "fr": "Après le renvoi des policiers, a demandé des poursuites pour meurtre",
+     "ko": "경찰관들이 해고된 뒤 살인 혐의 기소를 요구",
+     "ja": "警官らの解雇後、殺人罪での起訴を求めた",
+     "vi": "Sau khi các cảnh sát bị sa thải, yêu cầu truy tố tội giết người"
+    },
+    "quote_tr": {
+     "zh": "现在该以谋杀罪起诉他们了。",
+     "es": "Ahora es momento de acusarlos de ASESINATO.",
+     "fr": "Il est temps maintenant de les inculper de MEURTRE.",
+     "ko": "이제 그들을 살인 혐의로 기소할 때다.",
+     "ja": "今こそ彼らを殺人罪で起訴する時だ。",
+     "vi": "Giờ là lúc truy tố họ tội GIẾT NGƯỜI."
+    }
+   }
   },
   {
    "id": "ejae",
@@ -1690,6 +2209,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Claudia_Tenney,_115th_official_photo.jpg",
     "author": "United States Congress",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2021-08-06",
+    "source": "https://x.com/claudiatenney/status/1423697820310249475",
+    "quote": "When you’ve lost the company that raised money for the bail funds of the BLM rioters, you know you’re done.",
+    "text": {
+     "zh": "评论科莫丑闻时，把 BLM 抗议者称为“暴徒”",
+     "en": "Commenting on the Cuomo scandal, called BLM protesters \"rioters\"",
+     "es": "Al comentar el escándalo de Cuomo, llamó «alborotadores» a los manifestantes de BLM",
+     "fr": "En commentant le scandale Cuomo, a qualifié les manifestants BLM d'« émeutiers »",
+     "ko": "쿠오모 스캔들을 언급하며 BLM 시위대를 '폭도'라고 부름",
+     "ja": "クオモ氏のスキャンダルに触れ、BLMの抗議者を「暴徒」と呼んだ",
+     "vi": "Khi bình luận về bê bối của Cuomo, gọi người biểu tình BLM là \"kẻ bạo loạn\""
+    },
+    "quote_tr": {
+     "zh": "连给 BLM 暴徒保释基金筹钱的公司都抛弃你了，你就知道自己完了。",
+     "es": "Cuando pierdes a la empresa que recaudó dinero para las fianzas de los alborotadores de BLM, sabes que estás acabado.",
+     "fr": "Quand vous perdez l'entreprise qui a levé des fonds pour les cautions des émeutiers de BLM, vous savez que c'est fini.",
+     "ko": "BLM 폭도들의 보석금 기금을 모아 준 회사마저 등을 돌리면 끝난 것이다.",
+     "ja": "BLMの暴徒の保釈金を集めた会社にまで見放されたら、もう終わりだ。",
+     "vi": "Khi đến cả công ty từng quyên tiền bảo lãnh cho những kẻ bạo loạn BLM cũng bỏ rơi bạn, bạn biết mình tiêu rồi."
+    }
    }
   },
   {
@@ -1769,6 +2310,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Rep._Mike_Lawler_-_118th_Congress.jpg",
     "author": "U.S. House of Representatives",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2023-01-27",
+    "source": "https://x.com/lawler4ny/status/1619156274272423936",
+    "quote": "The video released by the Memphis Police Department showing the beating and murder of Tyre Nichols is horrific and tragic.",
+    "text": {
+     "zh": "Tyre Nichols 视频公布后发帖，称涉事警察被解雇并以谋杀罪起诉是正确的",
+     "en": "After the Tyre Nichols video was released, said the officers were rightly fired and charged with murder",
+     "es": "Tras difundirse el vídeo de Tyre Nichols, dijo que era justo despedir a los agentes y acusarlos de asesinato",
+     "fr": "Après la diffusion de la vidéo de Tyre Nichols, a jugé justes le renvoi et l'inculpation pour meurtre des policiers",
+     "ko": "타이어 니컬스 영상 공개 후 경찰관들의 해고와 살인 혐의 기소가 옳다고 밝힘",
+     "ja": "タイア・ニコルズさんの映像公開後、警官らの解雇と殺人罪での起訴は当然だと述べた",
+     "vi": "Sau khi video Tyre Nichols được công bố, nói việc sa thải và truy tố tội giết người các cảnh sát là đúng"
+    },
+    "quote_tr": {
+     "zh": "孟菲斯警察局公布的 Tyre Nichols 遭殴打和谋杀的视频骇人而悲惨。",
+     "es": "El vídeo difundido por la policía de Memphis que muestra la paliza y el asesinato de Tyre Nichols es horrible y trágico.",
+     "fr": "La vidéo publiée par la police de Memphis montrant le passage à tabac et le meurtre de Tyre Nichols est horrible et tragique.",
+     "ko": "멤피스 경찰이 공개한 타이어 니컬스 폭행·살해 영상은 끔찍하고 비극적이다.",
+     "ja": "メンフィス警察が公開した、タイア・ニコルズさんが暴行され殺害される映像は恐ろしく悲劇的だ。",
+     "vi": "Video do cảnh sát Memphis công bố cho thấy Tyre Nichols bị đánh và sát hại thật kinh hoàng và bi thảm."
+    }
    }
   },
   {
@@ -1799,6 +2362,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Nancy_Mace.jpg",
     "author": "Office of Congresswoman Nancy Mace",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2021-03-03",
+    "source": "https://mace.house.gov/media/press-releases/mace-rejects-democrats-attempts-defund-police",
+    "quote": "We saw this play out in the devastating murder of George Floyd and countless others.",
+    "text": {
+     "zh": "投票反对以 George Floyd 命名的民主党警务改革法案后发表声明，称其为“削减警察经费”",
+     "en": "After voting against the Democrats' police reform bill named for George Floyd, which she called a bill to defund the police, issued a statement",
+     "es": "Tras votar contra el proyecto demócrata de reforma policial con el nombre de George Floyd, al que llamó un proyecto para recortar fondos a la policía, emitió un comunicado",
+     "fr": "Après avoir voté contre le projet démocrate de réforme de la police portant le nom de George Floyd, qu'elle a qualifié de texte pour couper les fonds de la police, a publié un communiqué",
+     "ko": "조지 플로이드의 이름을 딴 민주당 경찰 개혁 법안('경찰 예산 삭감' 법안이라 부름)에 반대표를 던진 뒤 성명 발표",
+     "ja": "ジョージ・フロイド氏の名を冠した民主党の警察改革法案（彼女は「警察予算削減」法案と呼んだ）に反対票を投じた後に声明",
+     "vi": "Sau khi bỏ phiếu chống dự luật cải cách cảnh sát mang tên George Floyd của Đảng Dân chủ, mà bà gọi là dự luật cắt ngân sách cảnh sát, ra tuyên bố"
+    },
+    "quote_tr": {
+     "zh": "我们在 George Floyd 和无数其他人惨遭谋杀中看到了这一点。",
+     "es": "Lo vimos en el devastador asesinato de George Floyd y de muchos otros.",
+     "fr": "Nous l'avons vu avec le meurtre dévastateur de George Floyd et de tant d'autres.",
+     "ko": "우리는 조지 플로이드와 수많은 이들의 참혹한 살해에서 이를 보았다.",
+     "ja": "私たちはジョージ・フロイドをはじめ数え切れない人々の痛ましい殺害でそれを目にした。",
+     "vi": "Chúng ta đã thấy điều đó trong vụ sát hại đau lòng George Floyd và vô số người khác."
+    }
    }
   },
   {
@@ -1838,7 +2423,20 @@
    "district": "FL-6",
    "tier": "C",
    "party": "R",
-   "reach": "elsewhere"
+   "reach": "elsewhere",
+   "floyd": {
+    "date": "2024-12-16",
+    "source": "https://wjla.com/news/nation-world/florida-lawmaker-proposes-banning-palestinian-blm-flags-in-government-buildings-randy-fine-sb100-political-pride-flag-black-lives-matter-palestine",
+    "text": {
+     "zh": "时任佛州参议员，提出法案禁止政府建筑悬挂 Black Lives Matter 等“政治”旗帜",
+     "en": "As a Florida state senator, proposed a bill banning Black Lives Matter and other \"political\" flags in government buildings",
+     "es": "Como senador estatal de Florida, propuso prohibir banderas de Black Lives Matter y otras «políticas» en edificios públicos",
+     "fr": "Sénateur de Floride, a proposé d'interdire les drapeaux Black Lives Matter et autres drapeaux « politiques » dans les bâtiments publics",
+     "ko": "당시 플로리다주 상원의원으로서 정부 건물에 Black Lives Matter 등 '정치적' 깃발 게양을 금지하는 법안 발의",
+     "ja": "当時フロリダ州上院議員として、政府庁舎でBlack Lives Matterなど「政治的」な旗の掲揚を禁じる法案を提出",
+     "vi": "Khi là thượng nghị sĩ bang Florida, đề xuất dự luật cấm treo cờ Black Lives Matter và các cờ \"chính trị\" khác trong tòa nhà chính phủ"
+    }
+   }
   },
   {
    "id": "newsom",
@@ -1860,6 +2458,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_2026_(cropped_3x4).jpg",
     "author": "Charles Ommanney – Office of the Governor of California",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2021-05-25",
+    "source": "https://x.com/CAgovernor/status/1397214501397831684",
+    "quote": "As we reflect on the murder of George Floyd, we are reminded that each of us must strive to do better.",
+    "text": {
+     "zh": "以加州州长身份在 Floyd 遇害一周年发帖，承诺对抗系统性种族主义、终结警察过度用武",
+     "en": "As California governor, posted on the first anniversary of Floyd's murder, pledging to fight systemic racism and end excessive police force",
+     "es": "Como gobernador de California, publicó en el primer aniversario del asesinato de Floyd, prometiendo combatir el racismo sistémico y el uso excesivo de la fuerza policial",
+     "fr": "Gouverneur de Californie, a publié au premier anniversaire du meurtre de Floyd, promettant de combattre le racisme systémique et l'usage excessif de la force",
+     "ko": "캘리포니아 주지사로서 플로이드 살해 1주기에 구조적 인종차별과 경찰의 과잉 무력 근절을 다짐",
+     "ja": "カリフォルニア州知事として、フロイド氏殺害から1年の日に、構造的人種差別と警察の過剰な実力行使をなくすと投稿",
+     "vi": "Với tư cách thống đốc California, đăng bài nhân một năm vụ sát hại Floyd, cam kết chống phân biệt chủng tộc hệ thống và chấm dứt việc cảnh sát dùng vũ lực quá mức"
+    },
+    "quote_tr": {
+     "zh": "回顾 George Floyd 被谋杀，我们被提醒每个人都必须努力做得更好。",
+     "es": "Al recordar el asesinato de George Floyd, recordamos que cada uno de nosotros debe esforzarse por hacerlo mejor.",
+     "fr": "En repensant au meurtre de George Floyd, nous nous rappelons que chacun de nous doit s'efforcer de faire mieux.",
+     "ko": "조지 플로이드 살해를 돌아보며, 우리 각자가 더 나아지려 노력해야 함을 되새긴다.",
+     "ja": "ジョージ・フロイド殺害を振り返り、私たち一人ひとりがより良くあるよう努めねばならないと改めて思う。",
+     "vi": "Khi nhìn lại vụ sát hại George Floyd, chúng ta được nhắc rằng mỗi người phải cố gắng làm tốt hơn."
+    }
    }
   },
   {
@@ -1875,6 +2495,28 @@
     "source": "https://commons.wikimedia.org/wiki/File:Ayanna_Pressley_117_cropped.jpg",
     "author": "U.S. House of Representatives",
     "license": "Public domain"
+   },
+   "floyd": {
+    "date": "2020-06-07",
+    "source": "https://x.com/AyannaPressley/status/1269781295799906305",
+    "quote": "Breonna Taylor’s killers are still at large.",
+    "text": {
+     "zh": "指出杀害 Breonna Taylor 的警察仍未被追责",
+     "en": "Pointed out that the officers who killed Breonna Taylor had not been held to account",
+     "es": "Señaló que los agentes que mataron a Breonna Taylor seguían sin rendir cuentas",
+     "fr": "A souligné que les policiers qui ont tué Breonna Taylor n'avaient pas été poursuivis",
+     "ko": "브리오나 테일러를 숨지게 한 경찰관들이 책임지지 않았다고 지적",
+     "ja": "ブリオナ・テイラーさんを殺した警官らが責任を問われていないと指摘",
+     "vi": "Chỉ ra rằng những cảnh sát giết Breonna Taylor vẫn chưa bị truy cứu"
+    },
+    "quote_tr": {
+     "zh": "杀害 Breonna Taylor 的人仍逍遥法外。",
+     "es": "Los asesinos de Breonna Taylor siguen libres.",
+     "fr": "Les meurtriers de Breonna Taylor sont toujours en liberté.",
+     "ko": "브리오나 테일러를 죽인 자들은 아직 활개치고 있다.",
+     "ja": "ブリオナ・テイラーを殺した者たちはいまだ野放しだ。",
+     "vi": "Những kẻ giết Breonna Taylor vẫn đang nhởn nhơ."
+    }
    }
   },
   {
@@ -1921,6 +2563,19 @@
     "ko": "알리바바 회장, 브루클린 네츠 구단주, 아시아계 미국인 재단(TAAF) 공동 창립자",
     "ja": "アリババ会長、ブルックリン・ネッツのオーナー、アジア系アメリカ人財団（TAAF）共同創設者",
     "vi": "Chủ tịch Alibaba; chủ sở hữu Brooklyn Nets; đồng sáng lập The Asian American Foundation (TAAF)"
+   },
+   "floyd": {
+    "date": "2020-08-25",
+    "source": "https://www.cnbc.com/2020/08/25/brooklyn-nets-nba-owners-50-million-create-economic-mobility-black-community.html",
+    "text": {
+     "zh": "与妻子 Clara Wu Tsai 承诺 10 年出资 5000 万美元，支持黑人社区的经济流动",
+     "en": "With his wife Clara Wu Tsai, pledged $50 million over 10 years for economic mobility in the Black community",
+     "es": "Con su esposa Clara Wu Tsai, prometió 50 millones de dólares en 10 años para la movilidad económica de la comunidad negra",
+     "fr": "Avec son épouse Clara Wu Tsai, a promis 50 millions de dollars sur 10 ans pour la mobilité économique de la communauté noire",
+     "ko": "아내 클라라 우 차이와 함께 흑인 공동체의 경제적 이동성을 위해 10년간 5000만 달러를 약정",
+     "ja": "妻クララ・ウー・ツァイ氏とともに、黒人社会の経済的な上昇を支えるため10年で5000万ドルを拠出すると表明",
+     "vi": "Cùng vợ Clara Wu Tsai cam kết 50 triệu USD trong 10 năm cho cơ hội kinh tế của cộng đồng người da đen"
+    }
    }
   }
  ],
