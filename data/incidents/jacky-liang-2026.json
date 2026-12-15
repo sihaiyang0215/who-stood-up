@@ -1633,6 +1633,43 @@
    "tier": "C",
    "party": "R",
    "reach": "elsewhere"
+  },
+  {
+   "id": "newsom",
+   "name": "Gavin Newsom",
+   "role": {
+    "zh": "加州州长",
+    "en": "Governor of California",
+    "es": "Gobernador de California",
+    "fr": "Gouverneur de Californie",
+    "ko": "캘리포니아 주지사",
+    "ja": "カリフォルニア州知事",
+    "vi": "Thống đốc California"
+   },
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Gavin_Newsom_2026_%28cropped_3x4%29.jpg/250px-Gavin_Newsom_2026_%28cropped_3x4%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gavin_Newsom_2026_(cropped_3x4).jpg",
+    "author": "Charles Ommanney – Office of the Governor of California",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pressley",
+   "name": "Ayanna Pressley",
+   "role": "us_rep",
+   "district": "MA-7",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ayanna_Pressley_117_cropped.jpg/250px-Ayanna_Pressley_117_cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayanna_Pressley_117_cropped.jpg",
+    "author": "U.S. House of Representatives",
+    "license": "Public domain"
+   }
   }
  ],
  "records": [
@@ -5296,6 +5333,65 @@
     "ko": "살해된 사람은 이민자였다",
     "ja": "殺害されたのは移民だった",
     "vi": "người bị sát hại là một người nhập cư"
+   }
+  },
+  {
+   "official": "newsom",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "称与梁杰财的家人和为他“可怕的遇害”而悲痛的亚太裔社区同在，加州支持所有要求公道的人",
+    "en": "Said his heart is with Liang’s family and the AAPI community grieving his horrific killing, and that California stands with all those demanding justice",
+    "es": "Dijo estar con la familia de Liang y con la comunidad asiático-americana que llora su horrible muerte, y que California apoya a quienes exigen justicia",
+    "fr": "A dit être aux côtés de la famille de Liang et de la communauté asio-américaine endeuillée par sa mort horrible, et que la Californie soutient ceux qui réclament justice",
+    "ko": "량의 가족과 그의 끔찍한 죽음을 애도하는 아시아태평양계 공동체와 함께한다며, 캘리포니아는 정의를 요구하는 모든 이들과 함께한다고 말함",
+    "ja": "梁さんの家族と、その凄惨な死を悼むアジア太平洋系コミュニティに寄り添い、カリフォルニアは正義を求める全ての人を支持すると述べた",
+    "vi": "Nói lòng mình hướng về gia đình anh Liang và cộng đồng gốc Á đang đau buồn vì cái chết khủng khiếp của anh, và California đứng về phía những ai đòi công lý"
+   },
+   "source": "https://x.com/CAgovernor/status/2130349543925686439",
+   "quote": "Our hearts are with the family of Jacky Liang Jie Cai and the AAPI community grieving his horrific killing.",
+   "condemn": 2,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"Horrific killing\" describes the violence without calling it a crime or judging it (C2). \"Stands with all those demanding justice\" is a general demand (Dm1).",
+   "quote_tr": {
+    "zh": "我们的心与梁杰财的家人，以及为他惨遭杀害而悲痛的亚太裔社区同在。",
+    "es": "Nuestro corazón está con la familia de Jacky Liang Jie Cai y con la comunidad AAPI que llora su horrible muerte.",
+    "fr": "Nos pensées vont à la famille de Jacky Liang Jie Cai et à la communauté AAPI endeuillée par sa mort horrible.",
+    "ko": "우리의 마음은 재키 량제차이의 가족, 그리고 그의 끔찍한 죽음을 애도하는 아시아태평양계 공동체와 함께한다.",
+    "ja": "私たちの心は、ジャッキー・リャン・ジエツァイさんの家族と、その凄惨な死を悼むAAPIコミュニティと共にある。",
+    "vi": "Trái tim chúng tôi hướng về gia đình Jacky Liang Jie Cai và cộng đồng AAPI đang đau buồn vì cái chết khủng khiếp của anh."
+   }
+  },
+  {
+   "official": "pressley",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称梁杰财遭残忍袭击后身亡，“我谴责这起可怕的袭击”，表示深切哀悼",
+    "en": "Said Liang was brutally attacked and died of his injuries; “I condemn this horrific attack”; grieved for his family",
+    "es": "Dijo que Liang fue atacado brutalmente y murió; «Condeno este horrible ataque»; lamentó la pérdida con su familia",
+    "fr": "A dit que Liang a été brutalement agressé et est mort de ses blessures ; « Je condamne cette horrible agression » ; a exprimé son deuil à sa famille",
+    "ko": "량이 잔혹하게 공격당해 숨졌다며 \"이 끔찍한 공격을 규탄한다\"고 말하고 가족에게 깊은 애도를 표함",
+    "ja": "梁さんは残忍に襲われて亡くなったとし、「この恐ろしい襲撃を非難する」と述べ、家族に深い哀悼を示した",
+    "vi": "Nói anh Liang bị tấn công tàn bạo và qua đời; “Tôi lên án vụ tấn công khủng khiếp này”; bày tỏ thương tiếc với gia đình"
+   },
+   "source": "https://x.com/RepPressley/status/2130128757751005500",
+   "quote": "I condemn this horrific attack and commend Mayor Mamdani for securing visas for his family to travel to New York City to lay him to rest.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"I condemn this horrific attack\" is an explicit moral judgment (C3). No demand.",
+   "quote_tr": {
+    "zh": "我谴责这起可怕的袭击，并赞扬曼达尼市长为他的家人争取到签证，让他们来纽约为他送别。",
+    "es": "Condeno este horrible ataque y elogio al alcalde Mamdani por conseguir visados para que su familia viaje a Nueva York a despedirlo.",
+    "fr": "Je condamne cette horrible agression et salue le maire Mamdani, qui a obtenu des visas pour que sa famille vienne à New York lui dire adieu.",
+    "ko": "이 끔찍한 공격을 규탄하며, 그의 가족이 장례를 위해 뉴욕에 올 수 있도록 비자를 확보한 맘다니 시장에게 감사한다.",
+    "ja": "この恐ろしい襲撃を非難し、家族が彼を弔うためニューヨークへ来られるようビザを確保したマムダニ市長を称える。",
+    "vi": "Tôi lên án vụ tấn công khủng khiếp này và ghi nhận Thị trưởng Mamdani đã xin được thị thực để gia đình anh sang New York tiễn biệt anh."
    }
   }
  ],
