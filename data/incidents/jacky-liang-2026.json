@@ -6360,36 +6360,6 @@
     }
    },
    {
-    "id": "cruz",
-    "name": "Ted Cruz",
-    "role": "us_senator",
-    "district": "TX",
-    "category": "politician",
-    "party": "R",
-    "floyd": {
-     "date": "2020-06-03",
-     "quote": "There are zero legitimate law enforcement justifications for what happened to George Floyd. None.",
-     "source": "https://www.cruz.senate.gov/newsroom/press-releases/2020/06/03/sen-cruz-and-145there-are-zero-legitimate-law-enforcement-justifications-for-what-happened-to-george-floyd-none-and-146",
-     "text": {
-      "zh": "在参议院发言，称警察对弗洛伊德的所作所为是滥用暴力",
-      "en": "Said on the Senate floor that what police did to Floyd was brutality and abuse of power",
-      "es": "Dijo en el Senado que lo que la policía le hizo a Floyd fue brutalidad y abuso de poder",
-      "fr": "A déclaré au Sénat que ce que la police a fait à Floyd était une brutalité et un abus de pouvoir",
-      "ko": "상원에서 경찰이 플로이드에게 한 일은 폭력과 권력 남용이라고 발언",
-      "ja": "上院で、警察がフロイド氏にしたことは暴力と権力の乱用だと発言",
-      "vi": "Phát biểu tại Thượng viện rằng điều cảnh sát làm với Floyd là bạo lực và lạm quyền"
-     },
-     "quote_tr": {
-      "zh": "对乔治·弗洛伊德遭遇的事，执法上没有任何正当理由。一个都没有。",
-      "es": "No hay ninguna justificación policial legítima para lo que le pasó a George Floyd. Ninguna.",
-      "fr": "Il n’y a aucune justification policière légitime à ce qui est arrivé à George Floyd. Aucune.",
-      "ko": "조지 플로이드에게 일어난 일에 정당한 법 집행상의 근거는 전혀 없다. 단 하나도.",
-      "ja": "ジョージ・フロイド氏に起きたことに、正当な法執行上の理由は一つもない。一つもだ。",
-      "vi": "Không có bất kỳ lý do thực thi pháp luật chính đáng nào cho những gì đã xảy ra với George Floyd. Không có."
-     }
-    }
-   },
-   {
     "id": "pence",
     "name": "Mike Pence",
     "role": {
@@ -6728,6 +6698,12 @@
       "ja": "彼の首に押し付けられた膝の映像が頭から離れない。",
       "vi": "Tôi không thể xóa khỏi đầu hình ảnh đầu gối đè lên cổ anh ấy."
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Oprah_Winfrey_2016.jpg/250px-Oprah_Winfrey_2016.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_2016.jpg",
+     "author": "US Embassy  South Africa",
+     "license": "Public domain"
     }
    },
    {
@@ -6756,6 +6732,12 @@
       "ja": "そうだ、私は人間で、父親で、苦しむ黒人男性だ。そして私だけではない",
       "vi": "ĐÚNG, tôi là con người, một người cha và một người đàn ông da đen đang đau đớn, và tôi không phải người duy nhất"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jay_Z_in_2017.png/250px-Jay_Z_in_2017.png",
+     "source": "https://commons.wikimedia.org/wiki/File:Jay_Z_in_2017.png",
+     "author": "The New York Times",
+     "license": "CC BY 3.0"
     }
    },
    {
@@ -6784,6 +6766,12 @@
       "ja": "同胞が毎日のように殺され、リンチされるのを見て、心がひどく重くなった！",
       "vi": "Chứng kiến người của tôi bị sát hại và hành hình ngày này qua ngày khác khiến lòng tôi vô cùng nặng nề!"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2021_Rihanna_meeting_U.S._Ambassador_01.jpg/250px-2021_Rihanna_meeting_U.S._Ambassador_01.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:2021_Rihanna_meeting_U.S._Ambassador_01.jpg",
+     "author": "U.S. Embassy Bridgetown",
+     "license": "Public domain"
     }
    },
    {
@@ -6812,6 +6800,12 @@
       "ja": "ジョージ・フロイド氏の死に、あまりにも多くの黒人の死に対してと同じように憤っている",
       "vi": "Tôi phẫn nộ trước cái chết của George Floyd như tôi đã phẫn nộ trước cái chết của quá nhiều người da đen"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lady_Gaga_at_the_White_House_in_2023_%283%29.jpg/250px-Lady_Gaga_at_the_White_House_in_2023_%283%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_the_White_House_in_2023_(3).jpg",
+     "author": "The White House",
+     "license": "Public domain"
     }
    },
    {
@@ -6848,6 +6842,12 @@
       "ja": "母、父、姉妹、兄弟、子どもたちが苦しむのを見て感じる悲しみに疲れ果てた",
       "vi": "Tôi kiệt sức vì đau lòng khi thấy những người mẹ, người cha, chị em, anh em và trẻ em đau khổ"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kim_Kardashian_2018_5.png/250px-Kim_Kardashian_2018_5.png",
+     "source": "https://commons.wikimedia.org/wiki/File:Kim_Kardashian_2018_5.png",
+     "author": "Ashley Graham",
+     "license": "CC BY 3.0"
     }
    },
    {
@@ -6876,6 +6876,12 @@
       "ja": "人間の尊厳に関わる問題では、傍観は許されない。",
       "vi": "Những vấn đề về phẩm giá con người không cho phép đứng ngoài cuộc."
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Tim_Cook_%282017%2C_cropped%29.jpg/250px-Tim_Cook_%282017%2C_cropped%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Tim_Cook_(2017,_cropped).jpg",
+     "author": "Austin Community College",
+     "license": "CC BY 2.0"
     }
    },
    {
@@ -6904,6 +6910,12 @@
       "ja": "BLMは、人種差別と、黒人が法執行と司法制度で直面する不均衡なリスクについて語っている。",
       "vi": "Black Lives Matter nói về phân biệt chủng tộc và rủi ro không cân xứng mà người da đen phải đối mặt trong hệ thống thực thi pháp luật và tư pháp."
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jeff_Bezos_2016.jpg/250px-Jeff_Bezos_2016.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2016.jpg",
+     "author": "U.S. Department of Defense photo by Senior Master Sgt. Adrian Cadiz",
+     "license": "CC BY 2.0"
     }
    },
    {
@@ -6932,6 +6944,12 @@
       "ja": "私たちは黒人コミュニティ、そしてジョージ・フロイド氏をしのび正義のために働く全ての人々と共にある",
       "vi": "Chúng tôi đứng về phía cộng đồng người da đen và tất cả những ai đấu tranh cho công lý để tưởng nhớ George Floyd"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg/250px-Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg",
+     "author": "Anthony Quintano from Westminster, United States",
+     "license": "CC BY 2.0"
     }
    },
    {
@@ -6968,6 +6986,12 @@
       "ja": "この件について考えや立場を投稿してきたが、何を言えばいいかわからず、直接話してはいなかった。",
       "vi": "Tôi đã đăng suy nghĩ và lập trường của mình, nhưng chưa nói trực tiếp vì tôi không biết phải nói gì."
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ellen_DeGeneres-2009.jpg/250px-Ellen_DeGeneres-2009.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Ellen_DeGeneres-2009.jpg",
+     "author": "Tulane Public Relations",
+     "license": "CC BY 2.0"
     }
    },
    {
@@ -6996,6 +7020,12 @@
       "ja": "人々には怒る権利も、抗議する権利も十分にあった",
       "vi": "Mọi người hoàn toàn có quyền phẫn nộ và có quyền biểu tình"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/John_Legend_2019_by_Glenn_Francis_%28cropped%29_%282%29.jpg/250px-John_Legend_2019_by_Glenn_Francis_%28cropped%29_%282%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:John_Legend_2019_by_Glenn_Francis_(cropped)_(2).jpg",
+     "author": "Toglenn",
+     "license": "CC BY-SA 4.0"
     }
    },
    {
@@ -7024,6 +7054,12 @@
       "ja": "ジョージには家族がいる。ジョージは死ぬべきではなかった、",
       "vi": "George có gia đình. George không đáng phải chết,"
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stephen_Curry_Shooting_%28cropped%29_%28cropped%29.jpg/250px-Stephen_Curry_Shooting_%28cropped%29_%28cropped%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
+     "author": "Cyrus Saatsaz",
+     "license": "CC BY-SA 4.0"
     }
    },
    {
@@ -7052,6 +7088,12 @@
       "ja": "何でも自分の話にするのはやめて。あなたは困窮していないし、危険にさらされてもいない。",
       "vi": "Đừng biến mọi thứ thành chuyện của bạn. Bạn không thiếu thốn. Bạn không gặp nguy hiểm."
      }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Billie_Eilish_2019_by_Glenn_Francis.jpg/250px-Billie_Eilish_2019_by_Glenn_Francis.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Billie_Eilish_2019_by_Glenn_Francis.jpg",
+     "author": "Toglenn",
+     "license": "CC BY-SA 4.0"
     }
    }
   ]
