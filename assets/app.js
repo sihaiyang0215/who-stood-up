@@ -138,10 +138,11 @@ const asianOnly = () => state.asian && state.cat === "politician";
 function floydLine(o) {
   const t = (k) => I18n.t(k);
   const f = o.floyd;
-  const said = !state.other ? "" : f
-    ? `${esc(t("floyd2020"))}${esc(f.date)} · ${esc(I18n.pick(f.text))}${f.quote ? `: <q>${esc(f.quote)}</q>${quoteTr(f.quote_tr) ? ` (${quoteTr(f.quote_tr)})` : ""}` : ""} ${link(f.source, esc(host(f.source)), "src")}`
-    : "";
-  const more = asianOnly() ? otherLines(o) : "";
+  const one = (f) => `${esc(t("floyd2020"))}${esc(f.date)} · ${esc(I18n.pick(f.text))}${f.quote ? `: <q>${esc(f.quote)}</q>${quoteTr(f.quote_tr) ? ` (${quoteTr(f.quote_tr)})` : ""}` : ""} ${link(f.source, esc(host(f.source)), "src")}${f.more ? " " + link(f.more, esc(host(f.more)), "src") : ""}`;
+  const said = state.other && f ? one(f) : "";
+  // Further BLM-related statements (floyd_more), each on its own line.
+  const extra = state.other && f ? (o.floyd_more || []).map((x) => `<br><span class="said then">${one(x)}</span>`).join("") : "";
+  const more = extra + (asianOnly() ? otherLines(o) : "");
   const her = asianOnly() && o.heritage?.source ? link(o.heritage.source, esc(t("heritageSrc")), "src") : "";
   if (!said && !her && !more) return "";
   return `<br><span class="said then">${said}${said && her ? " · " : ""}${her}</span>${more}`;

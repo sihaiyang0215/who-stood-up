@@ -886,7 +886,76 @@
    "heritage": {
     "group": "asian",
     "source": "https://en.wikipedia.org/wiki/Susan_Zhuang"
-   }
+   },
+   "floyd": {
+    "date": "2016-02-13",
+    "source": "https://x.com/susanzhuangnyc/status/698699819561414656",
+    "more": "https://www.cbsnews.com/newyork/news/peter-liang-rally-nyc/",
+    "quote": "let's all wear blue ribbons! Let support NYPD! Let's demand justice! Let's support Peter Liang!",
+    "text": {
+     "zh": "任公职前，在布鲁克林大游行前夕呼吁支持华裔警员梁彼得。梁彼得 2014 年在公屋楼梯间开枪打死非裔男子 Akai Gurley，被判过失杀人；游行当天街对面有支持 Gurley 一方的小规模反示威",
+     "en": "Before holding office, on the eve of the big Brooklyn rally, urged support for NYPD officer Peter Liang, convicted of manslaughter for fatally shooting Akai Gurley, a Black man, in a housing project stairwell in 2014; a smaller counter-protest in support of Gurley was held across the street",
+     "es": "Antes de ocupar un cargo, en vísperas de la gran marcha de Brooklyn, pidió apoyar al policía Peter Liang, condenado por homicidio involuntario por matar en 2014 a Akai Gurley, un hombre negro, en la escalera de un edificio público; enfrente hubo una contramanifestación más pequeña en apoyo a Gurley",
+     "fr": "Avant d’occuper un mandat, à la veille du grand rassemblement de Brooklyn, a appelé à soutenir le policier Peter Liang, condamné pour homicide involontaire pour avoir tué en 2014 Akai Gurley, un homme noir, dans une cage d’escalier de logement social ; une contre-manifestation plus petite en soutien à Gurley s’est tenue en face",
+     "ko": "공직에 오르기 전, 브루클린 대규모 집회 전날 경찰관 피터 량 지지를 호소함. 량은 2014년 공공주택 계단에서 흑인 남성 아카이 걸리를 총으로 쏴 숨지게 해 과실치사로 유죄 판결을 받았고, 집회 당일 길 건너편에서 걸리를 지지하는 소규모 맞불 시위가 열림",
+     "ja": "公職に就く前、ブルックリンの大規模集会の前夜に、警察官ピーター・リャン氏への支持を呼びかけた。リャン氏は2014年に公営住宅の階段で黒人男性アカイ・ガーリー氏を射殺し過失致死で有罪となり、集会当日は通りの向かいでガーリー氏を支持する小規模な対抗デモが行われた",
+     "vi": "Trước khi giữ chức vụ, vào đêm trước cuộc tuần hành lớn ở Brooklyn, kêu gọi ủng hộ cảnh sát Peter Liang, người bị kết tội ngộ sát vì bắn chết Akai Gurley, một người da đen, ở cầu thang khu nhà công cộng năm 2014; bên kia đường có một cuộc phản biểu tình nhỏ hơn ủng hộ Gurley"
+    },
+    "quote_tr": {
+     "zh": "大家都戴上蓝丝带！支持纽约警察局！要求公道！支持梁彼得！",
+     "es": "¡Pongámonos todos cintas azules! ¡Apoyemos al NYPD! ¡Exijamos justicia! ¡Apoyemos a Peter Liang!",
+     "fr": "Portons tous des rubans bleus ! Soutenons le NYPD ! Exigeons justice ! Soutenons Peter Liang !",
+     "ko": "모두 파란 리본을 달자! 뉴욕경찰을 지지하자! 정의를 요구하자! 피터 량을 지지하자!",
+     "ja": "みんなで青いリボンをつけよう！NYPDを支持しよう！正義を求めよう！ピーター・リャンを支持しよう！",
+     "vi": "Hãy cùng đeo ruy băng xanh! Ủng hộ NYPD! Đòi công lý! Ủng hộ Peter Liang!"
+    }
+   },
+   "floyd_more": [
+    {
+     "date": "2023-01-12",
+     "source": "https://x.com/susanzhuangnyc/status/1613710102502023170",
+     "quote": "Defunding police is not the result for public safety!",
+     "text": {
+      "zh": "竞选市议员期间，反对 BLM 运动提出的削减警察经费主张",
+      "en": "While running for City Council, opposed defunding the police, a Black Lives Matter demand",
+      "es": "Durante su campaña al Concejo, se opuso a recortar fondos a la policía, una demanda de Black Lives Matter",
+      "fr": "En campagne pour le conseil municipal, s’est opposée à la baisse du budget de la police, une revendication de Black Lives Matter",
+      "ko": "시의원 선거 운동 중, BLM 운동의 경찰 예산 삭감 요구에 반대",
+      "ja": "市議選の選挙運動中、BLM運動が掲げた警察予算削減に反対",
+      "vi": "Khi tranh cử Hội đồng thành phố, phản đối cắt ngân sách cảnh sát, một yêu cầu của Black Lives Matter"
+     },
+     "quote_tr": {
+      "zh": "削减警察经费换不来公共安全！",
+      "es": "¡Recortar fondos a la policía no trae seguridad pública!",
+      "fr": "Couper les fonds de la police n’apporte pas la sécurité publique !",
+      "ko": "경찰 예산 삭감은 공공 안전의 해법이 아니다!",
+      "ja": "警察予算の削減では公共の安全は得られない！",
+      "vi": "Cắt ngân sách cảnh sát không mang lại an toàn công cộng!"
+     }
+    },
+    {
+     "date": "2024-01-30",
+     "source": "https://x.com/susanzhuangnyc/status/1752524429697986850",
+     "quote": "We need to focus on public safety and the strength of the #NYPD police force as the first priority of our community, not on unnecessary paperwork!",
+     "text": {
+      "zh": "就任市议员后，投票反对推翻市长对《How Many Stops Act》的否决。该法要求警察记录并公开所有拦查，包括拦查对象的种族",
+      "en": "As a Council Member, voted against overriding the mayor’s veto of the How Many Stops Act, which requires police to record and report all stops, including the race of the person stopped",
+      "es": "Como concejala, votó en contra de anular el veto del alcalde a la ley How Many Stops, que obliga a la policía a registrar e informar todas las paradas, incluida la raza de la persona",
+      "fr": "Conseillère municipale, a voté contre la levée du veto du maire sur la loi How Many Stops, qui oblige la police à consigner et publier tous les contrôles, y compris la race de la personne contrôlée",
+      "ko": "시의원으로서 경찰이 모든 검문과 검문 대상자의 인종을 기록·공개하도록 한 「How Many Stops Act」에 대한 시장 거부권을 뒤집는 데 반대표를 던짐",
+      "ja": "市議として、警察にすべての職務質問と対象者の人種の記録・公表を義務づける「How Many Stops Act」への市長の拒否権を覆すことに反対票を投じた",
+      "vi": "Khi là ủy viên Hội đồng, bỏ phiếu chống việc bác quyền phủ quyết của thị trưởng với Luật How Many Stops, luật buộc cảnh sát ghi lại và công bố mọi lần chặn hỏi, kể cả chủng tộc của người bị chặn"
+     },
+     "quote_tr": {
+      "zh": "我们需要把公共安全和纽约警察局的力量作为社区的首要任务，而不是不必要的文书工作！",
+      "es": "¡Debemos centrarnos en la seguridad pública y en la fuerza del NYPD como primera prioridad de nuestra comunidad, no en papeleo innecesario!",
+      "fr": "Nous devons faire de la sécurité publique et de la force du NYPD la priorité de notre communauté, pas de la paperasse inutile !",
+      "ko": "불필요한 서류 작업이 아니라 공공 안전과 뉴욕경찰의 역량을 우리 지역의 최우선 과제로 삼아야 한다!",
+      "ja": "不要な書類仕事ではなく、公共の安全とNYPDの力を地域の最優先にすべきだ！",
+      "vi": "Chúng ta cần đặt an toàn công cộng và sức mạnh của NYPD lên hàng đầu cho cộng đồng, không phải giấy tờ không cần thiết!"
+     }
+    }
+   ]
   },
   {
    "id": "chan",
