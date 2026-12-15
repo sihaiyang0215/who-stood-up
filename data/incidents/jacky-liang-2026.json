@@ -4823,7 +4823,7 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Names the violence (\"horrific act of violence\", \"senseless killing\") but does not call it a crime or condemn the attackers: C2. A thorough investigation and accountability is a general demand: Dm1.",
    "quote_tr": {
     "zh": "要求对这一骇人的暴力行为展开彻底调查并全面追责",
@@ -4851,7 +4851,7 @@
    "quote": "Today, everybody across the country must say his name, Jacky Liang",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "quote_tr": {
     "zh": "今天，全国每一个人都必须说出他的名字：梁杰财",
     "es": "Hoy, todos en el país deben decir su nombre, Jacky Liang",
@@ -4880,7 +4880,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Quote-post of Rep. Jeffries's 2026-12-04 post, graded together with it (METHODOLOGY §2.8): that post says Liang was brutally assaulted (C2) and asks for a hate-crime investigation (Dm2).",
    "quote_tr": {
     "zh": "我向梁杰财的家人和朋友致以慰问。调查必须继续，行凶者必须被追究责任。",
@@ -4910,7 +4910,7 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Quote-post of the Governor's 2026-12-02 post. Names the violence (C2); longer sentences are a general demand (Dm1).",
    "quote_tr": {
     "zh": "只有当那些在地铁上把一位勤劳的父亲打得几乎丧命的人真的被长期关押时，纽约人才安全。",
@@ -4940,7 +4940,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Calls it a heinous act and the attackers murderers (C3). Asks for the most severe punishment and a heavier police presence on the subway (Dm2).",
    "quote_tr": {
     "zh": "犯下这一令人发指罪行的年轻人知道，他们不会受到任何真正的惩罚。",
@@ -4969,7 +4969,7 @@
    "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "\"Monster\" and \"brutally assaulted an innocent man\" morally condemn the attacker (C3). No demand.",
    "quote_tr": {
     "zh": "这个怪物残忍地殴打了无辜的梁杰财，我不在乎他多大。",
@@ -4999,7 +4999,7 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Calls it \"the tragic murder of Jacky Jie Cai Liang\" (C3). Asks the state to fix its policies, no named measure (Dm1).",
    "quote_tr": {
     "zh": "我们需要州政府立即纠正失败的政策，别再让更多人在列车上死于罪犯之手。",
@@ -5028,7 +5028,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Reported by TIME as a paraphrase; no quote of his own words found. A named safety measure (federal resources for subway policing) is Dm2; no violence named (C1). Date is the report's."
   },
   {
@@ -5050,7 +5050,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Points to the Assembly Republicans' youth-crime and subway-safety measures (Dm2); no violence named in this post (C1).",
    "quote_tr": {
     "zh": "本周末，数千人为梁杰财游行讨公道。这份痛苦与愤怒值得我们重视。",
@@ -5080,7 +5080,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Calls it a brutal murder (C3); cites a transit-safety bill (Dm2).",
    "quote_tr": {
     "zh": "这起残忍的谋杀不能白白发生。必须改变，必须追责。",
@@ -5110,7 +5110,7 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "\"The brutal killing\" names the violence (C2). Justice, accountability and a general overhaul are a general demand (Dm1).",
    "quote_tr": {
     "zh": "梁杰财的家人应得到公正，所有被查明对这起袭击负有责任的人都必须被追究。",
@@ -5140,7 +5140,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "\"Brutally beaten to death\" names the violence (C2). Asks the city to drop two named policies (Dm2).",
    "quote_tr": {
     "zh": "纽约市官员该醒醒了，放弃削减警察经费、关闭监狱的错误做法，把公共安全放在首位。",
@@ -5169,7 +5169,7 @@
    "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Reply to a post that calls Jacky Liang and Iryna Zarutska immigrants who were murdered; graded together with it (METHODOLOGY §2.8): C3. No demand.",
    "quote_tr": {
     "zh": "真有意思，那些什么都游行的人，为 Jacky 和 Iryna 却一个都不见。",
@@ -5198,7 +5198,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "TMZ reports her words mostly as paraphrase. A specific punishment is a specific demand (Dm2); condemnation is graded from her own posts."
   },
   {
@@ -5220,7 +5220,7 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Calls it murder (C3); age should not lessen the consequence is a general demand (Dm1).",
    "quote_tr": {
     "zh": "梁杰财再也回不了家了。年龄抹不掉谋杀。",
@@ -5249,7 +5249,7 @@
    "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Quote-post of the Attorney General's 2026-12-04 post about Liang, graded together with it (METHODOLOGY §2.8). In that context \"thugs and criminals\" means the attackers: it calls them criminals (C3). No demand.",
    "quote_tr": {
     "zh": "像 Letitia James 和 Alvin Bragg 这样的激进民主党人站在暴徒和罪犯一边。",
@@ -5279,7 +5279,7 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Calls it murder (C3); age should not lessen the consequence is a general demand (Dm1).",
    "quote_tr": {
     "zh": "梁杰财的遭遇太可怕了。谋杀就是谋杀，不论年龄。",
@@ -5308,7 +5308,7 @@
    "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14",
+   "retrieved": "2026-12-15",
    "review_note": "Calls it a murder (C3). No demand. Date is the article's.",
    "quote_tr": {
     "zh": "被谋杀的人是一名移民",
