@@ -196,8 +196,7 @@ Under pressure (§2.5a), timeliness (§2.4) and deductions (§2.6) apply as for 
 1. **Blind entry.** Records are entered and graded without looking at party. Party is joined for display only.
 2. **No manual review step.** Records are compiled from news reports and official posts, partly with AI, and are scored as soon as they are added. They are not reviewed one by one by a person, and the site says so. Safeguards instead: every record links its source; the collector keeps a statement only if its quote appears word for word in the article; promises with nothing to check (`claim`) are never scored; anyone can dispute a record (item 5). Edge cases go in `review_note`.
 3. **Sources.** Accepted: the person's own website or official account, or at least one mainstream outlet. Left, center, and right outlets are all accepted. Opinion pieces and Wikipedia are not. Archive every source on archive.org.
-4. **Symmetry check.** With "Show party" on, the site shows the average politician score per party with the sample size, so anyone can check for one-sided scoring.
-5. **Public corrections.** Every change goes through a Git commit. Rule changes bump the version here and are logged in `CHANGELOG.md`. Anyone can open an issue to add a source or dispute a score.
+4. **Public corrections.** Every change goes through a Git commit. Rule changes bump the version here and are logged in `CHANGELOG.md`. Anyone can open an issue to add a source or dispute a score.
 
 ## 4. Photos
 

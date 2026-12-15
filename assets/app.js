@@ -198,20 +198,6 @@ function render() {
   renderNotYet();
   fitBoxes();
 
-  // Symmetry check: politicians only (public figures have no party affiliation to compare).
-  const bal = document.getElementById("balance");
-  bal.hidden = !state.party;
-  if (state.party) {
-    const g = {};
-    for (const o of inc.officials) {
-      if (Score.category(o) !== "politician" || !o.party) continue;
-      const s = scoreOf(o);
-      if (s.checked) (g[o.party] ||= []).push(s.total);
-    }
-    bal.querySelector("ul").innerHTML = Object.entries(g).map(([p, v]) =>
-      `<li>${partyTag(p)}: ${esc(t("avg"))} ${(v.reduce((a, b) => a + b, 0) / v.length).toFixed(1)} (n=${v.length})</li>`).join("");
-  }
-
   const people = [inc.victim, ...inc.officials, ...(inc.not_yet?.people || [])].filter((p) => p?.photo?.src);
   document.querySelector(".credits").hidden = people.length === 0;
   document.getElementById("credits").innerHTML = people.map((p) => {
@@ -229,7 +215,7 @@ function renderToc() {
   const t = (k) => I18n.t(k);
   const items = [
     ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
-    ["notyet", t("notYetTitle")], ["balance", t("balanceTitle")], ["method", t("methodTitle")], ["photo-credits", t("creditsTitle")],
+    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["photo-credits", t("creditsTitle")],
   ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
   const nav = document.getElementById("toc");
   nav.setAttribute("aria-label", t("navTitle"));

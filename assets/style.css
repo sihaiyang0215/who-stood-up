@@ -157,7 +157,7 @@ blockquote .qtr { display: block; margin-top: .3em; font-style: normal; color: v
 
 /* Section index */
 html { scroll-behavior: smooth; }
-#incident, #timeline, #ranking, #notyet, #balance, #method, #photo-credits { scroll-margin-top: 16px; }
+#incident, #timeline, #ranking, #notyet, #method, #photo-credits { scroll-margin-top: 16px; }
 #toc ul { list-style: none; margin: 0; padding: 0; }
 #toc a { color: var(--muted); text-decoration: none; display: block; }
 #toc a:hover, #toc a.on { color: var(--fg); }
@@ -174,5 +174,5 @@ html { scroll-behavior: smooth; }
   #toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-top: 16px; }
   #toc .toc-title { display: none; }
   #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
-  #incident, #timeline, #ranking, #notyet, #balance, #method, #photo-credits { scroll-margin-top: 56px; }
+  #incident, #timeline, #ranking, #notyet, #method, #photo-credits { scroll-margin-top: 56px; }
 }
