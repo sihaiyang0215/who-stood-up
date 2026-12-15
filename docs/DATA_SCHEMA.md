@@ -81,7 +81,7 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 ## Not yet heard from
 
-`not_yet` on the incident: `{ checked, people: [...] }`. `checked` is the date of the last search. Each person has `id`, `name`, `role`, `district` (optional), `category` (`politician` or `public`), `party` (politicians), `prior: { date, event, source }` (an earlier statement on an attack on Asian Americans) and/or `floyd: { date, text, quote, source, more }` (their statement after George Floyd was killed; `more` is an optional second source), and optionally `silence_reported` (a mainstream report of their silence on this case). Not scored. See METHODOLOGY §1.
+`not_yet` on the incident: `{ checked, people: [...] }`. `checked` is the date of the last search. Each person has `id`, `name`, `role`, `district` (optional), `category` (`politician` or `public`), `party` (politicians), `floyd: { date, text, quote, source, more }` (what they said after George Floyd was killed or during the Black Lives Matter protests; `more` is an optional second source), and optionally `silence_reported` (a mainstream report of their silence on this case). Not scored. See METHODOLOGY §1.
 
 ## Videos
 

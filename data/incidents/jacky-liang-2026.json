@@ -3971,19 +3971,6 @@
     },
     "category": "politician",
     "party": "D",
-    "prior": {
-     "date": "2021-03-17",
-     "event": {
-      "zh": "亚特兰大按摩店枪击案后发表声明，称针对亚裔的暴力“必须结束”",
-      "en": "After the Atlanta spa shootings, said anti-Asian violence \"must end\"",
-      "es": "Tras los tiroteos de Atlanta, dijo que la violencia contra los asiáticos «debe terminar»",
-      "fr": "Après les fusillades d'Atlanta, a déclaré que la violence anti-asiatique « doit cesser »",
-      "ko": "애틀랜타 총격 사건 후 아시아계 대상 폭력은 “끝나야 한다”고 성명",
-      "ja": "アトランタの銃撃事件後、アジア系への暴力は「終わらせなければならない」と声明",
-      "vi": "Sau vụ xả súng ở Atlanta, tuyên bố bạo lực nhắm vào người gốc Á “phải chấm dứt”"
-     },
-     "source": "https://news.yahoo.com/barack-obama-calls-for-end-to-anti-asian-violence-atlanta-shootings-153803108.html"
-    },
     "silence_reported": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
     "floyd": {
      "date": "2020-05-29",
@@ -4044,19 +4031,6 @@
     },
     "category": "politician",
     "party": "D",
-    "prior": {
-     "date": "2021-05-20",
-     "event": {
-      "zh": "签署《新冠仇恨犯罪法》；此前曾赴亚特兰大会见亚裔社区领袖",
-      "en": "Signed the COVID-19 Hate Crimes Act; earlier met Asian American leaders in Atlanta",
-      "es": "Firmó la Ley de Crímenes de Odio COVID-19; antes se reunió con líderes asiático-estadounidenses en Atlanta",
-      "fr": "A signé la loi sur les crimes de haine liés au COVID-19 ; avait rencontré des responsables américano-asiatiques à Atlanta",
-      "ko": "코로나19 증오범죄법 서명, 앞서 애틀랜타에서 아시아계 지도자들과 면담",
-      "ja": "新型コロナ・ヘイトクライム法に署名。その前にアトランタでアジア系指導者と面会",
-      "vi": "Ký Đạo luật Tội phạm Thù ghét COVID-19; trước đó gặp lãnh đạo người Mỹ gốc Á ở Atlanta"
-     },
-     "source": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2021/05/20/remarks-by-president-biden-at-signing-of-the-covid-19-hate-crimes-act"
-    },
     "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death",
     "floyd": {
      "date": "2020-06-09",
@@ -4087,19 +4061,6 @@
     },
     "category": "politician",
     "party": "D",
-    "prior": {
-     "date": "2021-03-19",
-     "event": {
-      "zh": "亚特兰大枪击案后与拜登一同会见亚裔社区领袖并发表讲话",
-      "en": "After the Atlanta shootings, met Asian American leaders with Biden and spoke against anti-Asian hate",
-      "es": "Tras los tiroteos de Atlanta, se reunió con líderes asiático-estadounidenses junto a Biden y habló contra el odio",
-      "fr": "Après les fusillades d'Atlanta, a rencontré avec Biden des responsables américano-asiatiques et dénoncé la haine",
-      "ko": "애틀랜타 총격 후 바이든과 함께 아시아계 지도자들을 만나 증오 반대 연설",
-      "ja": "アトランタ銃撃後、バイデン氏とアジア系指導者に面会し憎悪に反対する演説",
-      "vi": "Sau vụ xả súng ở Atlanta, cùng Biden gặp lãnh đạo người Mỹ gốc Á và lên tiếng chống thù ghét"
-     },
-     "source": "https://www.goodmorningamerica.com/news/story/biden-harris-meet-aapi-leaders-georgia-deadly-spa-76535810"
-    },
     "floyd": {
      "date": "2020-06-08",
      "quote": "In the wake of George Floyd and Breonna Taylor's murders",
@@ -4182,19 +4143,6 @@
     "district": "IA",
     "category": "politician",
     "party": "R",
-    "prior": {
-     "date": "2021-04-15",
-     "event": {
-      "zh": "牵头提出参议院决议，谴责针对亚裔和太平洋岛民的仇恨犯罪",
-      "en": "Led a Senate resolution condemning hate crimes against Asian Americans and Pacific Islanders",
-      "es": "Encabezó una resolución del Senado que condena los crímenes de odio contra asiático-estadounidenses",
-      "fr": "A porté une résolution du Sénat condamnant les crimes de haine contre les Américains d'origine asiatique",
-      "ko": "아시아계·태평양계 대상 증오범죄를 규탄하는 상원 결의안을 주도",
-      "ja": "アジア系・太平洋諸島系へのヘイトクライムを非難する上院決議を主導",
-      "vi": "Dẫn đầu nghị quyết Thượng viện lên án tội phạm thù ghét nhắm vào người Mỹ gốc Á"
-     },
-     "source": "https://www.grassley.senate.gov/news/news-releases/senators-introduce-resolution-condemning-hate-crimes-targeting-asian-americans-and-pacific-islanders"
-    },
     "floyd": {
      "date": "2020-06-01",
      "quote": "George Floyd's death was horrific, and justice must be served.",
@@ -4211,43 +4159,63 @@
     }
    },
    {
-    "id": "youngkim",
-    "name": "Young Kim",
-    "role": "us_rep",
-    "district": "CA-40",
-    "category": "politician",
-    "party": "R",
-    "prior": {
-     "date": "2021-03-18",
-     "event": {
-      "zh": "在众议院听证会上作证，谴责针对亚裔的仇恨；联署谴责反亚裔仇恨犯罪的决议",
-      "en": "Testified at a House hearing against anti-Asian hate; cosponsored a resolution condemning it",
-      "es": "Testificó en una audiencia de la Cámara contra el odio antiasiático y copatrocinó una resolución que lo condena",
-      "fr": "A témoigné devant la Chambre contre la haine anti-asiatique et coparrainé une résolution la condamnant",
-      "ko": "하원 청문회에서 반아시아 증오에 대해 증언하고 규탄 결의안 공동 발의",
-      "ja": "下院公聴会で反アジア憎悪について証言し、非難決議を共同提出",
-      "vi": "Điều trần tại Hạ viện chống thù ghét người gốc Á; đồng bảo trợ nghị quyết lên án"
-     },
-     "source": "https://youngkim.house.gov/2021/03/21/dont-mess-us-history-making-korean-american-congresswomen-fight-back-against/"
+    "id": "lebron",
+    "name": "LeBron James",
+    "role": "athlete",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-26",
+     "quote": "Do you understand NOW!!??!!??",
+     "source": "https://www.espn.com/espn/story/_/id/29229092/lebron-james-colin-kaepernick-athletes-speaking-george-floyd-death",
+     "text": {
+      "zh": "把弗洛伊德被压颈的照片和 Kaepernick 下跪抗议的照片并排发出，配文“This... Is Why”",
+      "en": "Posted the photo of Floyd pinned down beside Kaepernick kneeling, captioned \"This... Is Why\"",
+      "es": "Publicó la foto de Floyd inmovilizado junto a Kaepernick arrodillado, con el texto «This... Is Why»",
+      "fr": "A publié la photo de Floyd plaqué au sol à côté de Kaepernick à genoux, avec « This... Is Why »",
+      "ko": "제압당한 플로이드 사진과 무릎 꿇은 캐퍼닉 사진을 나란히 올리고 “This... Is Why”라고 씀",
+      "ja": "押さえつけられたフロイド氏と片膝をつくキャパニック氏の写真を並べ「This... Is Why」と投稿",
+      "vi": "Đăng ảnh Floyd bị ghì xuống cạnh ảnh Kaepernick quỳ gối, kèm chữ “This... Is Why”"
+     }
     }
    },
    {
-    "id": "munn",
-    "name": "Olivia Munn",
-    "role": "actor",
+    "id": "kaepernick",
+    "name": "Colin Kaepernick",
+    "role": "athlete",
     "category": "public",
-    "prior": {
-     "date": "2021-02",
-     "event": {
-      "zh": "在纽约一名亚裔老人遇袭后公开呼吁制止针对亚裔老人的仇恨犯罪",
-      "en": "After an elderly Asian woman was attacked in New York, publicly called for an end to hate crimes against Asian elders",
-      "es": "Tras la agresión a una anciana asiática en Nueva York, pidió públicamente acabar con los crímenes de odio",
-      "fr": "Après l'agression d'une Asiatique âgée à New York, a appelé publiquement à faire cesser les crimes de haine",
-      "ko": "뉴욕에서 아시아계 노인이 폭행당한 뒤 증오범죄를 멈추라고 공개 호소",
-      "ja": "ニューヨークでアジア系高齢女性が襲われた後、ヘイトクライムをやめるよう公に訴えた",
-      "vi": "Sau khi một phụ nữ lớn tuổi gốc Á bị tấn công ở New York, công khai kêu gọi chấm dứt tội phạm thù ghét"
-     },
-     "source": "https://www.nbcnews.com/news/asian-america/olivia-munn-speaks-out-wake-violence-against-asian-americans-n1259005"
+    "floyd": {
+     "date": "2020-05-28",
+     "quote": "When civility leads to death, revolting is the only logical reaction.",
+     "source": "https://www.espn.com/espn/story/_/id/29229092/lebron-james-colin-kaepernick-athletes-speaking-george-floyd-death",
+     "text": {
+      "zh": "在 X（推特）上发文",
+      "en": "Posted on X (Twitter)",
+      "es": "Publicó en X (Twitter)",
+      "fr": "A publié sur X (Twitter)",
+      "ko": "X(트위터)에 게시",
+      "ja": "X（ツイッター）に投稿",
+      "vi": "Đăng trên X (Twitter)"
+     }
+    }
+   },
+   {
+    "id": "beyonce",
+    "name": "Beyoncé",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "We need justice for George Floyd.",
+     "source": "https://www.etonline.com/beyonce-kim-kardashian-cardi-b-and-more-react-to-fatal-arrest-of-george-floyd-147286",
+     "text": {
+      "zh": "在 Instagram 发视频",
+      "en": "Posted a video on Instagram",
+      "es": "Publicó un video en Instagram",
+      "fr": "A publié une vidéo sur Instagram",
+      "ko": "인스타그램에 영상 게시",
+      "ja": "インスタグラムに動画を投稿",
+      "vi": "Đăng video trên Instagram"
+     }
     }
    }
   ]

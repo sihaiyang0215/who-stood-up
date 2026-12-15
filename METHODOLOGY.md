@@ -1,4 +1,4 @@
-# Methodology (v0.12)
+# Methodology (v0.13)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -35,9 +35,9 @@ They hold no office and have no duty to respond, so:
 
 ### Not yet heard from (not scored)
 
-A separate list, shown under each ranking, of people who have **no duty to respond** but **spoke out publicly after an earlier high-profile killing or attack**: the killing of George Floyd in 2020, or a major attack on Asian Americans (for example the 2021 Atlanta spa shootings, the 2021–22 attacks on Asian elders in New York). They have not responded to this case. Each entry shows what they said then, quoted with a link, next to the date of our last search.
+A separate list, shown under each ranking, of people who have **no duty to respond** but **spoke out publicly after major violence against non-Asian victims**, such as the killing of George Floyd in 2020 and the Black Lives Matter protests that followed, and have not responded to this case. It puts how they reacted then next to how they reacted to this one.
 
-- The same test for everyone, from every party and field. Each entry links to the earlier statement and gives the date of our last search.
+- The same test for everyone, from every party and field. Each entry quotes what they said then, with the date and a link, and gives the date of our last search for a response to this case.
 - Not scored, and no silence penalty. It records a fact: they spoke then, and we found nothing now.
 - Anyone who responds moves to the ranking. A search can miss things, so corrections are welcome.
 

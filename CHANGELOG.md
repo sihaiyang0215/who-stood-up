@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.13 (2026-12-15)
+
+- "Not yet heard from" is now about one comparison only: what people said after George Floyd was killed and during the Black Lives Matter protests. The earlier-attacks-on-Asian-Americans test is dropped (Young Kim and Olivia Munn leave the list). Adds LeBron James, Colin Kaepernick and Beyoncé.
+
 ## v0.12 (2026-12-15)
 
 - "Not yet heard from" also lists people who spoke out after George Floyd was killed, with their words then quoted and linked. Adds Michelle Obama, George W. Bush and Bill Clinton.
