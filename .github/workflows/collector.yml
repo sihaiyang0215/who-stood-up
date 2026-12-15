@@ -1,8 +1,8 @@
 # Daily collector.
 # 1. scripts/collect-leads.mjs searches Google News and GDELT (no key) and appends new leads
 #    to data/leads/.
-# 2. scripts/draft-records.mjs (needs the GEMINI_API_KEY secret; the free tier is enough)
-#    reads each article and drafts records; statements are kept only if the
+# 2. scripts/draft-records.mjs (needs the ANTHROPIC_API_KEY secret; billed per use)
+#    reads each article and drafts records with Claude; statements are kept only if the
 #    quote appears word for word in the article.
 # 3. If anything changed, the workflow commits straight to main (no pull request). Drafted
 #    records count toward scores right away (no manual review; METHODOLOGY §3.2).
@@ -20,7 +20,7 @@ on:
         description: "How many days back to search"
         default: "3"
       max:
-        description: "Most articles to send to Gemini"
+        description: "Most articles to send to Claude"
         default: "40"
 
 permissions:
@@ -44,15 +44,16 @@ jobs:
       - name: Collect leads (no key)
         run: node scripts/collect-leads.mjs --days "${{ inputs.days || '3' }}" --summary leads-summary.md
 
-      - name: Draft records with Gemini
+      - name: Draft records with Claude
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
         run: |
-          if [ -z "$GEMINI_API_KEY" ]; then
-            echo "::warning::GEMINI_API_KEY is not set; only leads were collected (see README)."
-            echo "_GEMINI_API_KEY is not set, so no records were drafted._" > drafted.md
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::warning::ANTHROPIC_API_KEY is not set; only leads were collected (see README)."
+            echo "_ANTHROPIC_API_KEY is not set, so no records were drafted._" > drafted.md
           else
+            npm ci --no-audit --no-fund
             node scripts/draft-records.mjs --max "${{ inputs.max || '40' }}" --report drafted.md
           fi
 

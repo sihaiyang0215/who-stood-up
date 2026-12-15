@@ -1,13 +1,14 @@
 #!/usr/bin/env node
-// Drafts records from new leads with Google's Gemini API (free tier works).
+// Drafts records from new leads with the Claude API (Anthropic).
 //
-// For each lead with a direct article link it fetches the article text, asks Gemini what
+// For each lead with a direct article link it fetches the article text, asks Claude what
 // listed people said or did according to the article, and keeps a draft only if it passes
 // strict checks: known person, valid grades, and (for statements) a quote that appears
 // word for word in the article. Records are scored as soon as they land (METHODOLOGY §3.2).
 //
-// Usage: GEMINI_API_KEY=... node scripts/draft-records.mjs [--max N] [--report path]
-// Testing without a key: --fake reply.json uses that file as Gemini's reply for every lead.
+// Usage: ANTHROPIC_API_KEY=... node scripts/draft-records.mjs [--max N] [--report path]
+// CLAUDE_MODEL picks the model (default claude-opus-5-5).
+// Testing without a key: --fake reply.json uses that file as Claude's reply for every lead.
 import fs from "node:fs";
 import path from "node:path";
 import { findDuplicate } from "./dedupe.mjs";
@@ -18,15 +19,13 @@ const opt = (name, dflt) => { const i = args.indexOf(name); return i >= 0 ? args
 const MAX = Number(opt("--max", 40));
 const REPORT = opt("--report", null);
 const FAKE = opt("--fake", null);
-const KEY = process.env.GEMINI_API_KEY;
-const MODELS = (process.env.GEMINI_MODEL || "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").split(",");
+const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
 const UA = "Mozilla/5.0 (compatible; WhoStoodUpBot/1.0; +https://github.com/sihaiyang0215/who-stood-up)";
 const LANGS = ["zh", "en", "es", "fr", "ko", "ja", "vi"];
 const today = new Date().toISOString().slice(0, 10);
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
 
-if (!KEY && !FAKE) { console.error("GEMINI_API_KEY is not set."); process.exit(1); }
+if (!process.env.ANTHROPIC_API_KEY && !FAKE) { console.error("ANTHROPIC_API_KEY is not set."); process.exit(1); }
 
 // ---------- article text ----------
 const decodeEntities = (s) => s
@@ -48,37 +47,48 @@ async function articleText(url) {
   } catch (e) { return { error: e.name === "TimeoutError" ? "timeout" : e.message }; }
 }
 
-// ---------- Gemini ----------
-let modelIdx = 0;
-async function gemini(prompt) {
+// ---------- Claude ----------
+// The SDK is loaded only for real runs, so --fake works without `npm ci`.
+const usage = { input: 0, cacheRead: 0, cacheWrite: 0, output: 0 };
+let client, Anthropic;
+async function claude({ context, article }) {
   if (FAKE) return readJSON(FAKE);
-  while (modelIdx < MODELS.length) {
-    const model = MODELS[modelIdx].trim();
-    for (let attempt = 0; attempt < 4; attempt++) {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "x-goog-api-key": KEY },
-        body: JSON.stringify({
-          contents: [{ role: "user", parts: [{ text: prompt }] }],
-          generationConfig: { temperature: 0.1, responseMimeType: "application/json" },
-        }),
-      });
-      if (res.status === 404) {
-        console.warn(`  model ${model} unavailable, trying the next one`); break;
-      }
-      if (res.status === 429 || res.status >= 500) {
-        const body = await res.text();
-        if (res.status === 429 && /per day|PerDay/i.test(body)) { console.warn(`  daily quota reached for ${model}`); break; }
-        await sleep(15000 * (attempt + 1)); continue;
-      }
-      if (!res.ok) throw new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
-      const data = await res.json();
-      const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "";
-      try { return { ...JSON.parse(text), _model: model }; } catch { return { items: [], _model: model, _error: "unparseable reply" }; }
-    }
-    modelIdx++;
+  if (!client) {
+    Anthropic = (await import("@anthropic-ai/sdk")).default;
+    client = new Anthropic({ maxRetries: 4 });
   }
-  throw new Error("QUOTA");
+  let res;
+  try {
+    res = await client.beta.messages.create({
+      model: MODEL,
+      max_tokens: 16000,
+      output_config: { effort: "medium" },
+      // If the model declines (safety classifier), the API retries on a fallback model.
+      betas: ["server-side-fallback-2026-07-01"],
+      fallbacks: "default",
+      messages: [{
+        role: "user",
+        content: [
+          // Instructions, people, known records and timeline are the same for every article
+          // until a record is added, so they are cached between requests.
+          { type: "text", text: context, cache_control: { type: "ephemeral" } },
+          { type: "text", text: article },
+        ],
+      }],
+    });
+  } catch (e) {
+    // Rate limit still hit after the SDK's retries: stop and leave the rest for the next run.
+    if (e instanceof Anthropic.RateLimitError) throw new Error("QUOTA");
+    throw e;
+  }
+  const u = res.usage;
+  usage.input += u.input_tokens || 0; usage.output += u.output_tokens || 0;
+  usage.cacheRead += u.cache_read_input_tokens || 0; usage.cacheWrite += u.cache_creation_input_tokens || 0;
+  if (res.stop_reason === "refusal") return { items: [], _model: res.model, _error: "model declined" };
+  if (res.stop_reason === "max_tokens") return { items: [], _model: res.model, _error: "reply cut off" };
+  const text = res.content.filter((b) => b.type === "text").map((b) => b.text).join("");
+  const json = text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1);
+  try { return { ...JSON.parse(json), _model: res.model }; } catch { return { items: [], _model: res.model, _error: "unparseable reply" }; }
 }
 
 function methodologyRules() {
@@ -96,7 +106,7 @@ function buildPrompt(inc, lead, text, rules) {
   const known = inc.records.filter((r) => r.status !== "claim").map((r) =>
     `${r.official} | ${r.type}${r.kind ? " " + r.kind : ""} | ${r.date} | ${r.summary?.en || ""}${r.quote ? ` | "${r.quote.slice(0, 80)}"` : ""}`).join("\n");
   const timeline = (inc.timeline || []).map((e) => `${e.date} | ${e.text?.en || ""}`).join("\n");
-  return `You extract public responses to a violent incident from one news article, for a non-partisan accountability site. Party never matters.
+  const context = `You extract public responses to a violent incident from one news article, for a non-partisan accountability site. Party never matters.
 
 INCIDENT (${inc.date}): ${incSummary}
 
@@ -131,11 +141,11 @@ ${timeline}
 
 Also return "case_updates": developments in the legal case that this article reports and the timeline above does not have yet: arrests, charges, court rulings (name the judge and the court when the article does), pleas, custody decisions, and scheduled court dates. One item per event, dated the day it happened or is scheduled (YYYY-MM-DD). "text": one neutral, factual sentence in all of: ${LANGS.join(", ")}. Do not name suspects who are minors. Empty list if none.
 
-Return JSON only:
-{"case_updates":[{"date":"YYYY-MM-DD","text":{${LANGS.map((l) => `"${l}":""`).join(",")}}}],"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}
-
-ARTICLE (${lead.outlet || ""}, ${lead.published}): ${lead.title}
+Return JSON only, no other text:
+{"case_updates":[{"date":"YYYY-MM-DD","text":{${LANGS.map((l) => `"${l}":""`).join(",")}}}],"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}`;
+  const article = `ARTICLE (${lead.outlet || ""}, ${lead.published}): ${lead.title}
 ${text}`;
+  return { context, article };
 }
 
 // ---------- validation ----------
@@ -212,7 +222,7 @@ for (const id of incidents) {
     const art = await articleText(lead.url);
     if (art.error) { lead.status = "skip"; lead.note = `could not read article: ${art.error}`; report.failed.push({ id, ...lead }); continue; }
     let reply;
-    try { reply = await gemini(buildPrompt(inc, lead, art.text, rules)); }
+    try { reply = await claude(buildPrompt(inc, lead, art.text, rules)); }
     catch (e) { if (e.message === "QUOTA") { quotaHit = true; handled--; break; } throw e; }
     // Case developments go straight into the timeline unless that date already has an entry
     // (then a person decides whether it is new).
@@ -244,7 +254,6 @@ for (const id of incidents) {
     }
     lead.status = added.length ? "done" : "skip";
     lead.note = added.length ? `records: ${added.join(", ")}` : reply._error || "no attributable response";
-    await sleep(4500); // stay under free-tier requests per minute
   }
 
   for (const e of inc.timeline || []) if (e.upcoming && e.date <= today) delete e.upcoming;
@@ -256,7 +265,7 @@ for (const id of incidents) {
 // ---------- Run report ----------
 const esc = (s) => String(s || "").replace(/\|/g, "\\|").replace(/\n/g, " ");
 let md = `## Drafted records (${today}): ${report.records.length}\n\n`;
-md += `Drafted by Gemini from news articles and checked by script: known person, valid grades, and every statement's quote appears word for word in the article. These count toward scores right away. To spot-check, open the source, fix the grade if needed, and check \`under_pressure\` where the note says so.\n`;
+md += `Drafted by ${FAKE ? "a test reply" : MODEL} from news articles and checked by script: known person, valid grades, and every statement's quote appears word for word in the article. These count toward scores right away. To spot-check, open the source, fix the grade if needed, and check \`under_pressure\` where the note says so.\n`;
 if (report.records.length) {
   md += `\n| Person | Type | Grade | Date | Quote / summary | Source |\n|---|---|---|---|---|---|\n`;
   for (const r of report.records) {
@@ -288,6 +297,7 @@ if (report.rejected.length) {
   md += `\n</details>\n`;
 }
 if (report.failed.length) md += `\n${report.failed.length} article(s) could not be read (paywall or blocked); they are marked \`skip\` in data/leads.\n`;
-if (quotaHit) md += `\nGemini's daily free quota ran out; remaining leads stay \`new\` for the next run.\n`;
+if (quotaHit) md += `\nThe Claude API rate limit was hit; remaining leads stay \`new\` for the next run.\n`;
+if (usage.input + usage.output) md += `\nTokens used: ${usage.input + usage.cacheRead + usage.cacheWrite} input (${usage.cacheRead} from cache), ${usage.output} output.\n`;
 if (REPORT) fs.writeFileSync(REPORT, md);
 console.log(`Drafted ${report.records.length} records from ${handled} articles; ${report.duplicates.length} likely repeats skipped, ${report.people.length} new people, ${report.rejected.length} rejected, ${report.manual.length} manual.`);

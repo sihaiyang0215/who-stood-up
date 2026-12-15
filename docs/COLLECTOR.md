@@ -6,9 +6,9 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 ## What a run does
 
 1. **Leads** (`scripts/collect-leads.mjs`, no key). For each incident with `"tracking": true`, it searches Google News (English, Traditional and Simplified Chinese) and GDELT for the incident's `search_terms`, skips anything already recorded, and appends new items to `data/leads/<incident>.json` with `"status": "new"` and the listed people named in the headline (`mentions`).
-2. **Drafts** (`scripts/draft-records.mjs`, needs `GEMINI_API_KEY`; the free tier is enough).
+2. **Drafts** (`scripts/draft-records.mjs`, needs `ANTHROPIC_API_KEY`; model from `CLAUDE_MODEL`, default `claude-opus-5-5`).
    - Google News links are redirects a script cannot follow. Those leads become `"manual"`, and the ones that name a listed person go into the run report for a person to open.
-   - For leads with a direct link (GDELT), it reads the article and asks Gemini what people said or did according to it, with METHODOLOGY §2.1–2.6 in the prompt. At most 40 articles a run; leads naming listed people first.
+   - For leads with a direct link (GDELT), it reads the article and asks Claude what people said or did according to it, with METHODOLOGY §2.1–2.6 in the prompt. At most 40 articles a run; leads naming listed people first.
    - A draft is kept only if:
      - the person is on the list;
      - the type and grades are valid;
@@ -22,7 +22,7 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 ## Checking collector commits
 
 - Optional: there is no required review. To spot-check, find new drafts with `git log --author=who-stood-up-collector`, or filter records by `collected_by: "auto"` and `status: "unverified"`. The run link in each commit message leads to its report.
-- Open each source. Check the quote, the date, and the grade against METHODOLOGY §2.1. Gemini's grades are suggestions.
+- Open each source. Check the quote, the date, and the grade against METHODOLOGY §2.1. The model's grades are suggestions.
 - Set `under_pressure` and `pressure_source` where a documented pressure event came first. Apply the same test to every person, whatever their party.
 - Open the manual Google News leads that name listed people, and add records by hand where they show a response.
 - Fix or delete a bad draft with a normal commit on `main`. Since the leads file is committed too, the next run will not draft the same items again.
@@ -31,7 +31,7 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 
 - Only what news articles report is found. Statements made only on social media reach the collector when outlets quote them, or when a person adds them.
 - Paywalled or blocked articles are marked `skip` ("could not read article").
-- Free Gemini quotas are per day. When they run out, the remaining leads stay `new` for the next run.
+- API use is billed per token; the run report shows the tokens used. If the API rate limit is still hit after retries, the remaining leads stay `new` for the next run.
 - The model can misread who said what. That is why quotes are checked word for word and bad records can be fixed or deleted with a normal commit.
 - Silence is never inferred. It is recorded only by a person through `silence_checked`.
 

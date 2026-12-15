@@ -1,0 +1,11 @@
+{
+  "name": "who-stood-up",
+  "private": true,
+  "description": "Static site; the only dependency is the Anthropic SDK used by the daily collector.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  }
+}
