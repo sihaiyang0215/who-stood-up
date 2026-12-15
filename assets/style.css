@@ -153,13 +153,15 @@ html { scroll-behavior: smooth; }
 #toc a { color: var(--muted); text-decoration: none; display: block; }
 #toc a:hover, #toc a.on { color: var(--fg); }
 .toc-title { margin: 0 0 8px; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-@media (min-width: 1440px) {
-  #toc { position: fixed; top: 96px; left: max(16px, calc((100vw - 1040px) / 2 - 200px)); width: 180px; font-size: .88rem; }
+@media (min-width: 1100px) {
+  /* Leave a left column for the index; content stays centered once there is room. */
+  header, main, footer { margin-left: max(210px, calc((100vw - 1040px) / 2)); margin-right: auto; }
+  #toc { position: fixed; top: 96px; left: max(16px, calc((100vw - 1040px) / 2 - 200px)); width: 180px; max-height: calc(100vh - 120px); overflow-y: auto; font-size: .88rem; }
   #toc li { margin: 2px 0; }
   #toc a { padding: 3px 0 3px 10px; border-left: 2px solid var(--line); }
   #toc a.on { border-left-color: var(--fg); }
 }
-@media (max-width: 1439px) {
+@media (max-width: 1099px) {
   #toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-top: 16px; }
   #toc .toc-title { display: none; }
   #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
