@@ -143,7 +143,7 @@ ${rules}
 TASK
 Find every response to this incident that the article attributes to a specific person or organization: statements, showing up (visits, vigils, rallies), actions (formal steps, organizing, resources, outcomes), or harmful conduct (blaming the victim, downplaying, false claims).
 - Only what that person said or did, as reported here. Not the journalist's words, not paraphrases presented as quotes, not other incidents.
-- "quote": copy one unbroken passage of the person's words EXACTLY as printed in the article (max 60 words), in the article's language. Never join separate passages and never use "..." or "…" to skip words: choose the single passage that matters most. Empty string if the article has no direct quote of them.
+- "quote": copy one unbroken passage of the person's words EXACTLY as printed in the article (max 60 words), in the article's language. Never join separate passages and never use "..." or "…" to skip words: choose the single passage that matters most. Empty string if the article has no direct quote of them. If the article gives the person's words only in translation (for example an English post quoted in a Chinese article), copy the translation and set "translated": true; a person will find the original wording.
 - Statements (type W) need a quote; grade condemn 0–4 and demand 0–2 strictly by the rules above, using only that quote and what the article says they asked for.
 - type P: set "light" true for a photo-op without contact with the family or community.
 - type A: kind is formal | organize | resource | outcome. Promises are not actions.
@@ -163,7 +163,7 @@ ${timeline}
 Also return "case_updates": developments in the legal case that this article reports and the timeline above does not have yet: arrests, charges, court rulings (name the judge and the court when the article does), pleas, custody decisions, and scheduled court dates. One item per event, dated the day it happened or is scheduled (YYYY-MM-DD). "text": one neutral, factual sentence in all of: ${LANGS.join(", ")}. Do not name suspects who are minors. Empty list if none.
 
 Return JSON only, no other text:
-{"case_updates":[{"date":"YYYY-MM-DD","text":{${LANGS.map((l) => `"${l}":""`).join(",")}}}],"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}`;
+{"case_updates":[{"date":"YYYY-MM-DD","text":{${LANGS.map((l) => `"${l}":""`).join(",")}}}],"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"translated":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}`;
   const article = `ARTICLE (${lead.outlet || ""}, ${lead.published}): ${lead.title}
 ${text}`;
   return { context, article };
@@ -184,6 +184,7 @@ function validate(item, ids, inc, lead, text) {
   if (t === "W") {
     if (!quoteOk) return "quote not found word for word in the article";
     if (/\.\.\.|…/.test(quote)) return "quote shortened with an ellipsis";
+    if (item.translated) return "quote is a translation; add the original wording by hand";
     if (![0, 1, 2, 3, 4].includes(item.condemn) || ![0, 1, 2].includes(item.demand)) return "bad grade";
     if (item.condemn === 0 && item.demand === 0) return "statement with no grade";
   }

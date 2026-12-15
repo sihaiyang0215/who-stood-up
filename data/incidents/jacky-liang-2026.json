@@ -4545,28 +4545,6 @@
    "collected_by": "auto",
    "retrieved": "2026-12-15",
    "review_note": "Drafted by claude-sonnet-5-5. Rejects the defense's characterization of the attackers' behavior as lighthearted; describes it as harassment but does not call the act a crime or murder in this quote; no new demand."
-  },
-  {
-   "official": "trump",
-   "type": "W",
-   "date": "2026-12-13",
-   "summary": {
-    "zh": "川普在Truth Social上痛批13歲嫌犯是「不定時炸彈」，並要求改變少年司法制度、給予更嚴厲的懲罰。",
-    "en": "Trump posted on Truth Social calling the 13-year-old a \"time bomb\" and demanding changes to the juvenile justice system and a harsher punishment.",
-    "es": "Trump publicó en Truth Social que el joven de 13 años es una \"bomba de tiempo\" y exigió cambiar el sistema de justicia juvenil y un castigo más severo.",
-    "fr": "Trump a écrit sur Truth Social que le garçon de 13 ans est une \"bombe à retardement\" et a exigé de changer la justice des mineurs et une peine plus sévère.",
-    "ko": "트럼프는 트루스소셜에서 13세 용의자를 \"시한폭탄\"이라 부르며 소년사법제도 개정과 더 엄중한 처벌을 요구했다.",
-    "ja": "トランプ氏はTruth Socialで13歳の容疑者を「時限爆弾」と呼び、少年司法制度の改正とより厳しい処罰を求めた。",
-    "vi": "Trump đăng trên Truth Social gọi nghi phạm 13 tuổi là \"quả bom hẹn giờ\" và yêu cầu thay đổi hệ thống tư pháp vị thành niên cùng hình phạt nặng hơn."
-   },
-   "source": "https://news.tvbs.com.tw/world/4064895",
-   "quote": "5年後、10年後、15年後，甚至更久以後，我們都會看到他的身影，他絕非善類。現在就解決這個問題，而不是眼睜睜地看著他在未來很長一段時間裡印證我的觀點。",
-   "condemn": 4,
-   "demand": 2,
-   "status": "unverified",
-   "collected_by": "auto",
-   "retrieved": "2026-12-15",
-   "review_note": "Drafted by claude-sonnet-5-5. Calls the 13-year-old a sick, deranged thug who bears responsibility and demands harsher punishment and a change to the juvenile law; date unknown, so the day before publication was used (published 12"
   }
  ],
  "silence_checked": [],
