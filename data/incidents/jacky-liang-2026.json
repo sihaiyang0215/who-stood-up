@@ -26,7 +26,7 @@
   "es": "La noche del 25 de noviembre de 2026, Liang, cocinero de 42 años, fue golpeado por un grupo de adolescentes en el andén de la estación Fort Hamilton Parkway (línea D) en Brooklyn. Murió el 4 de diciembre. Tres menores fueron detenidos; el de 17 años fue acusado de asesinato. Al 14 de diciembre no hay cargos por delito de odio.",
   "fr": "Le soir du 25 novembre 2026, Liang, cuisinier de 42 ans, a été frappé par un groupe d'adolescents sur le quai de la station Fort Hamilton Parkway (ligne D) à Brooklyn. Il est mort le 4 décembre. Trois mineurs ont été arrêtés ; celui de 17 ans a été inculpé de meurtre. Au 14 décembre, aucune inculpation pour crime de haine.",
   "ko": "2026년 11월 25일 밤, 42세 요리사 재키 량이 브루클린 D선 Fort Hamilton Parkway역 승강장에서 10대 무리에게 폭행당했다. 그는 12월 4일 부상으로 숨졌다. 미성년자 3명이 체포됐으며, 17세 용의자는 살인 혐의로 기소됐다. 12월 14일 현재 증오범죄 혐의는 적용되지 않았다.",
-  "ja": "2026年11月25日夜、42歳の料理人リャンさんがブルックリンのD線Fort Hamilton Parkway駅のホームで10代の若者らに暴行された。12月4日、負傷により死亡した。未成年者3人が逮捕され、17歳の少年が殺人罪で起訴された。12月14日時点でヘイトクライムの罪には問われていない。",
+  "ja": "2026年11月25日夜、42歳の料理人リャンさんがブルックリンのD線Fort Hamilton Parkway駅のホームで10代の若者らに暴行された。12月4日、負傷により死亡した。未成年者3人が逮捕され、17歳の容疑者が殺人罪で起訴された。12月14日時点でヘイトクライムの罪には問われていない。",
   "vi": "Tối ngày 25/11/2026, Liang, một đầu bếp 42 tuổi, bị một nhóm thiếu niên đánh trên sân ga Fort Hamilton Parkway tuyến D ở Brooklyn. Ông qua đời vì thương tích vào ngày 4/12. Ba trẻ vị thành niên bị bắt; nghi phạm 17 tuổi đã bị truy tố tội giết người. Tính đến ngày 14/12, chưa có cáo buộc tội thù ghét."
  },
  "timeline": [
@@ -51,13 +51,13 @@
     "https://www.cbsnews.com/newyork/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
    ],
    "text": {
-    "zh": "警方先后逮捕三名未成年人：11 月 27 日一名 12 岁男孩，12 月 1 日一名 17 岁男孩，12 月 2 日一名 15 岁女孩。",
-    "en": "Police arrest three minors: a 12-year-old boy on Nov. 27, a 17-year-old boy on Dec. 1 and a 15-year-old girl on Dec. 2.",
-    "es": "La policía detiene a tres menores: un niño de 12 años el 27 de noviembre, un chico de 17 el 1 de diciembre y una chica de 15 el 2 de diciembre.",
-    "fr": "La police arrête trois mineurs : un garçon de 12 ans le 27 novembre, un garçon de 17 ans le 1er décembre et une fille de 15 ans le 2 décembre.",
-    "ko": "경찰이 미성년자 3명을 체포한다: 11월 27일 12세 소년, 12월 1일 17세 소년, 12월 2일 15세 소녀.",
-    "ja": "警察が未成年3人を逮捕：11月27日に12歳の少年、12月1日に17歳の少年、12月2日に15歳の少女。",
-    "vi": "Cảnh sát bắt ba trẻ vị thành niên: bé trai 12 tuổi ngày 27/11, nam thiếu niên 17 tuổi ngày 1/12 và nữ 15 tuổi ngày 2/12."
+    "zh": "警方先后逮捕三名未成年嫌犯：11 月 27 日一名 12 岁男性嫌犯，12 月 1 日一名 17 岁男性嫌犯，12 月 2 日一名 15 岁女性嫌犯。",
+    "en": "Police arrest three minor suspects: a 12-year-old male suspect on Nov. 27, a 17-year-old male suspect on Dec. 1 and a 15-year-old female suspect on Dec. 2.",
+    "es": "La policía detiene a tres sospechosos menores de edad: uno de 12 años el 27 de noviembre, uno de 17 el 1 de diciembre y una de 15 el 2 de diciembre.",
+    "fr": "La police arrête trois suspects mineurs : un suspect de 12 ans le 27 novembre, un suspect de 17 ans le 1er décembre et une suspecte de 15 ans le 2 décembre.",
+    "ko": "경찰이 미성년 용의자 3명을 체포한다: 11월 27일 12세 남성 용의자, 12월 1일 17세 남성 용의자, 12월 2일 15세 여성 용의자.",
+    "ja": "警察が未成年の容疑者3人を逮捕：11月27日に12歳の男性容疑者、12月1日に17歳の男性容疑者、12月2日に15歳の女性容疑者。",
+    "vi": "Cảnh sát bắt ba nghi phạm vị thành niên: nghi phạm nam 12 tuổi ngày 27/11, nghi phạm nam 17 tuổi ngày 1/12 và nghi phạm nữ 15 tuổi ngày 2/12."
    }
   },
   {
@@ -82,13 +82,13 @@
     "https://abc7.com/story/youngest-suspect-killing-brooklyn-chef-jacky-liang-due-family-court-monday/20127979/"
    ],
    "text": {
-    "zh": "两名男孩的罪名升级为二级谋杀和一级过失杀人。家事法庭法官 Raymi Ramseur-Usher 驳回检方把 13 岁男孩转到封闭式少年拘留所的请求，同时驳回 15 岁女孩交由母亲看管的请求，她继续羁押。",
-    "en": "Charges against both boys are upgraded to second-degree murder and first-degree manslaughter. Family Court Judge Raymi Ramseur-Usher denies prosecutors' request to move the 13-year-old to a secure facility, and denies releasing the 15-year-old to her mother.",
-    "es": "Los cargos contra ambos chicos se elevan a asesinato en segundo grado y homicidio en primer grado. La jueza de familia Raymi Ramseur-Usher rechaza trasladar al de 13 años a un centro cerrado y niega entregar a la de 15 a su madre.",
-    "fr": "Les charges contre les deux garçons passent à meurtre au second degré et homicide involontaire au premier degré. La juge aux affaires familiales Raymi Ramseur-Usher refuse de placer le garçon de 13 ans en centre fermé et de remettre la fille de 15 ans à sa mère.",
-    "ko": "두 소년의 혐의가 2급 살인과 1급 고살로 격상된다. 가정법원 Raymi Ramseur-Usher 판사는 13세 소년을 보안 시설로 옮겨 달라는 검찰 요청을 기각하고, 15세 소녀를 어머니에게 인도해 달라는 요청도 기각한다.",
-    "ja": "少年2人の容疑が第2級殺人と第1級故殺に引き上げられる。家庭裁判所のRaymi Ramseur-Usher判事は13歳少年を閉鎖施設に移す検察の請求を退け、15歳少女を母親に引き渡す請求も退ける。",
-    "vi": "Tội danh của hai cậu bé được nâng lên giết người cấp độ hai và ngộ sát cấp độ một. Thẩm phán tòa gia đình Raymi Ramseur-Usher bác đề nghị chuyển cậu bé 13 tuổi vào cơ sở khép kín và bác việc giao bé gái 15 tuổi cho mẹ."
+    "zh": "两名男性嫌犯的罪名升级为二级谋杀和一级过失杀人。家事法庭法官 Raymi Ramseur-Usher 驳回检方把 13 岁嫌犯转到封闭式少年拘留所的请求，同时驳回 15 岁嫌犯交由母亲看管的请求，她继续羁押。",
+    "en": "Charges against both male suspects are upgraded to second-degree murder and first-degree manslaughter. Family Court Judge Raymi Ramseur-Usher denies prosecutors' request to move the 13-year-old suspect to a secure facility, and denies releasing the 15-year-old suspect to her mother.",
+    "es": "Los cargos contra los dos sospechosos varones se elevan a asesinato en segundo grado y homicidio en primer grado. La jueza de familia Raymi Ramseur-Usher rechaza trasladar al sospechoso de 13 años a un centro cerrado y niega entregar a la sospechosa de 15 a su madre.",
+    "fr": "Les charges contre les deux suspects masculins passent à meurtre au second degré et homicide involontaire au premier degré. La juge aux affaires familiales Raymi Ramseur-Usher refuse de placer le suspect de 13 ans en centre fermé et de remettre la suspecte de 15 ans à sa mère.",
+    "ko": "두 남성 용의자의 혐의가 2급 살인과 1급 고살로 격상된다. 가정법원 Raymi Ramseur-Usher 판사는 13세 용의자를 보안 시설로 옮겨 달라는 검찰 요청을 기각하고, 15세 용의자를 어머니에게 인도해 달라는 요청도 기각한다.",
+    "ja": "男性容疑者2人の容疑が第2級殺人と第1級故殺に引き上げられる。家庭裁判所のRaymi Ramseur-Usher判事は13歳の容疑者を閉鎖施設に移す検察の請求を退け、15歳の容疑者を母親に引き渡す請求も退ける。",
+    "vi": "Tội danh của hai nghi phạm nam được nâng lên giết người cấp độ hai và ngộ sát cấp độ một. Thẩm phán tòa gia đình Raymi Ramseur-Usher bác đề nghị chuyển nghi phạm 13 tuổi vào cơ sở khép kín và bác việc giao nghi phạm nữ 15 tuổi cho mẹ."
    }
   },
   {
@@ -97,13 +97,13 @@
     "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
    ],
    "text": {
-    "zh": "家事法庭准许 13 岁男孩缺席出庭，并再次驳回检方把他关进封闭式拘留所的请求。",
-    "en": "Family Court excuses the 13-year-old from appearing and again denies prosecutors' request for locked detention.",
-    "es": "El tribunal de familia exime al de 13 años de comparecer y vuelve a negar la detención en centro cerrado que pedía la fiscalía.",
-    "fr": "Le tribunal des affaires familiales dispense le garçon de 13 ans de comparaître et refuse à nouveau la détention en centre fermé demandée par le parquet.",
-    "ko": "가정법원은 13세 소년의 출석을 면제하고, 보안 구금 요청을 다시 기각한다.",
-    "ja": "家庭裁判所は13歳少年の出廷を免除し、閉鎖施設での拘束を求める検察の請求を再び退ける。",
-    "vi": "Tòa gia đình miễn cho cậu bé 13 tuổi phải ra tòa và lại bác đề nghị tạm giam khép kín của công tố."
+    "zh": "家事法庭准许 13 岁嫌犯缺席出庭，并再次驳回检方把他关进封闭式拘留所的请求。",
+    "en": "Family Court excuses the 13-year-old suspect from appearing and again denies prosecutors' request for locked detention.",
+    "es": "El tribunal de familia exime al sospechoso de 13 años de comparecer y vuelve a negar la detención en centro cerrado que pedía la fiscalía.",
+    "fr": "Le tribunal des affaires familiales dispense le suspect de 13 ans de comparaître et refuse à nouveau la détention en centre fermé demandée par le parquet.",
+    "ko": "가정법원은 13세 용의자의 출석을 면제하고, 보안 구금 요청을 다시 기각한다.",
+    "ja": "家庭裁判所は13歳の容疑者の出廷を免除し、閉鎖施設での拘束を求める検察の請求を再び退ける。",
+    "vi": "Tòa gia đình miễn cho nghi phạm 13 tuổi phải ra tòa và lại bác đề nghị tạm giam khép kín của công tố."
    }
   },
   {
@@ -113,13 +113,13 @@
     "https://www.fox5ny.com/news/brooklyn-subway-murder-jacky-liang-suspects-due-in-nyc-family-court"
    ],
    "text": {
-    "zh": "家事法庭法官认定，市府律师未能证明 15 岁女孩挑起了导致梁死亡的冲突；她的罪名降为未遂伤害、逃票和恐吓。法官同意检方推迟一周审理，是否继续羁押留待周一决定。",
-    "en": "A Family Court judge finds the city has not shown the 15-year-old instigated the confrontation that led to Liang's death; her charges are reduced to attempted assault, theft of services and menacing. The judge gives prosecutors a one-week delay and puts off the custody decision to Monday.",
-    "es": "Una jueza de familia concluye que la ciudad no ha demostrado que la chica de 15 años provocara el enfrentamiento; sus cargos se reducen a intento de agresión, hurto de servicios y amenazas. Concede a la fiscalía una semana más y deja la custodia para el lunes.",
-    "fr": "Une juge aux affaires familiales estime que la ville n'a pas montré que la fille de 15 ans a provoqué l'altercation ; ses charges sont réduites à tentative de coups, fraude dans les transports et menaces. Le parquet obtient une semaine de délai ; la détention sera tranchée lundi.",
-    "ko": "가정법원 판사는 15세 소녀가 량의 죽음으로 이어진 시비를 일으켰다는 점을 시 측이 입증하지 못했다고 판단한다. 혐의는 폭행 미수, 무임승차, 위협으로 낮아진다. 검찰에 1주일 연기를 허용하고 구금 여부는 월요일로 미룬다.",
-    "ja": "家庭裁判所の判事は、15歳少女が死亡につながる衝突を引き起こしたと市側が立証できていないと判断。容疑は暴行未遂、無賃乗車、脅迫に軽減される。検察に1週間の延期を認め、身柄の判断は月曜に持ち越す。",
-    "vi": "Thẩm phán tòa gia đình cho rằng thành phố chưa chứng minh được bé gái 15 tuổi gây ra cuộc xô xát dẫn đến cái chết của Liang; tội danh giảm xuống mưu toan hành hung, trốn vé và đe dọa. Công tố được hoãn một tuần; việc tạm giam để đến thứ Hai."
+    "zh": "家事法庭法官认定，市府律师未能证明 15 岁嫌犯挑起了导致梁死亡的冲突；她的罪名降为未遂伤害、逃票和恐吓。法官同意检方推迟一周审理，是否继续羁押留待周一决定。",
+    "en": "A Family Court judge finds the city has not shown the 15-year-old suspect instigated the confrontation that led to Liang's death; her charges are reduced to attempted assault, theft of services and menacing. The judge gives prosecutors a one-week delay and puts off the custody decision to Monday.",
+    "es": "Una jueza de familia concluye que la ciudad no ha demostrado que la sospechosa de 15 años provocara el enfrentamiento; sus cargos se reducen a intento de agresión, hurto de servicios y amenazas. Concede a la fiscalía una semana más y deja la custodia para el lunes.",
+    "fr": "Une juge aux affaires familiales estime que la ville n'a pas montré que la suspecte de 15 ans a provoqué l'altercation ; ses charges sont réduites à tentative de coups, fraude dans les transports et menaces. Le parquet obtient une semaine de délai ; la détention sera tranchée lundi.",
+    "ko": "가정법원 판사는 15세 용의자가 량의 죽음으로 이어진 시비를 일으켰다는 점을 시 측이 입증하지 못했다고 판단한다. 혐의는 폭행 미수, 무임승차, 위협으로 낮아진다. 검찰에 1주일 연기를 허용하고 구금 여부는 월요일로 미룬다.",
+    "ja": "家庭裁判所の判事は、15歳の容疑者が死亡につながる衝突を引き起こしたと市側が立証できていないと判断。容疑は暴行未遂、無賃乗車、脅迫に軽減される。検察に1週間の延期を認め、身柄の判断は月曜に持ち越す。",
+    "vi": "Thẩm phán tòa gia đình cho rằng thành phố chưa chứng minh được nghi phạm nữ 15 tuổi gây ra cuộc xô xát dẫn đến cái chết của Liang; tội danh giảm xuống mưu toan hành hung, trốn vé và đe dọa. Công tố được hoãn một tuần; việc tạm giam để đến thứ Hai."
    }
   },
   {
@@ -129,13 +129,13 @@
     "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
    ],
    "text": {
-    "zh": "布鲁克林州最高法院法官 Craig Walker 驳回把 17 岁嫌犯案件移交家事法庭的请求，裁定他按成人受审；起诉书启封，罪名包括二级谋杀、二级谋杀未遂、一级过失杀人和伤害。他不认罪，继续羁押，如被定罪最高可判 25 年至终身。检方当天公布车厢监控。家事法庭决定 15 岁女孩继续羁押。",
-    "en": "Brooklyn Supreme Court Justice Craig Walker refuses to move the 17-year-old's case to Family Court: he will be tried as an adult. The indictment is unsealed: second-degree murder, attempted murder, first-degree manslaughter and assault. He pleads not guilty and is held; if convicted he faces up to 25 years to life. Prosecutors release the subway-car footage. Family Court keeps the 15-year-old in custody.",
-    "es": "El juez Craig Walker, del Tribunal Supremo de Brooklyn, rechaza enviar el caso del chico de 17 años al tribunal de familia: será juzgado como adulto. Se desclasifica la acusación: asesinato en segundo grado, intento de asesinato, homicidio en primer grado y agresión. Se declara no culpable y sigue detenido; podría enfrentar de 25 años a cadena perpetua. La fiscalía publica el video del vagón. El tribunal de familia mantiene detenida a la chica de 15.",
-    "fr": "Le juge Craig Walker, de la Cour suprême de Brooklyn, refuse de renvoyer le dossier du garçon de 17 ans au tribunal des affaires familiales : il sera jugé comme un adulte. L'acte d'accusation est rendu public : meurtre au second degré, tentative de meurtre, homicide au premier degré et coups. Il plaide non coupable et reste détenu ; il encourt de 25 ans à la perpétuité. Le parquet publie la vidéo de la rame. La fille de 15 ans reste détenue.",
-    "ko": "브루클린 주 대법원 Craig Walker 판사는 17세 피의자 사건을 가정법원으로 넘기지 않고 성인으로 재판하기로 한다. 기소장이 공개된다: 2급 살인, 살인 미수, 1급 고살, 폭행. 그는 무죄를 주장하고 구금되며, 유죄 시 최고 25년~종신형이다. 검찰은 객차 영상을 공개한다. 가정법원은 15세 소녀의 구금을 유지한다.",
-    "ja": "ブルックリン州最高裁のCraig Walker判事は、17歳被告の事件を家庭裁判所に移さず成人として裁くと決定。起訴状が開示される：第2級殺人、殺人未遂、第1級故殺、暴行。被告は無罪を主張し勾留が続く。有罪なら最高で25年〜終身刑。検察は車内映像を公開。家庭裁判所は15歳少女の拘束を継続。",
-    "vi": "Thẩm phán Craig Walker của Tòa Tối cao Brooklyn từ chối chuyển vụ của thiếu niên 17 tuổi sang tòa gia đình: cậu sẽ bị xét xử như người lớn. Cáo trạng được công bố: giết người cấp độ hai, mưu sát, ngộ sát cấp độ một và hành hung. Cậu không nhận tội và tiếp tục bị giam; nếu bị kết án có thể lĩnh từ 25 năm đến chung thân. Công tố công bố video trong toa. Tòa gia đình tiếp tục giam bé gái 15 tuổi."
+    "zh": "布鲁克林州最高法院法官 Craig Walker 驳回把 17 岁嫌犯案件移交家事法庭的请求，裁定他按成人受审；起诉书启封，罪名包括二级谋杀、二级谋杀未遂、一级过失杀人和伤害。他不认罪，继续羁押，如被定罪最高可判 25 年至终身。检方当天公布车厢监控。家事法庭决定 15 岁嫌犯继续羁押。",
+    "en": "Brooklyn Supreme Court Justice Craig Walker refuses to move the 17-year-old's case to Family Court: he will be tried as an adult. The indictment is unsealed: second-degree murder, attempted murder, first-degree manslaughter and assault. He pleads not guilty and is held; if convicted he faces up to 25 years to life. Prosecutors release the subway-car footage. Family Court keeps the 15-year-old suspect in custody.",
+    "es": "El juez Craig Walker, del Tribunal Supremo de Brooklyn, rechaza enviar el caso del sospechoso de 17 años al tribunal de familia: será juzgado como adulto. Se desclasifica la acusación: asesinato en segundo grado, intento de asesinato, homicidio en primer grado y agresión. Se declara no culpable y sigue detenido; podría enfrentar de 25 años a cadena perpetua. La fiscalía publica el video del vagón. El tribunal de familia mantiene detenida a la sospechosa de 15.",
+    "fr": "Le juge Craig Walker, de la Cour suprême de Brooklyn, refuse de renvoyer le dossier du suspect de 17 ans au tribunal des affaires familiales : il sera jugé comme un adulte. L'acte d'accusation est rendu public : meurtre au second degré, tentative de meurtre, homicide au premier degré et coups. Il plaide non coupable et reste détenu ; il encourt de 25 ans à la perpétuité. Le parquet publie la vidéo de la rame. La suspecte de 15 ans reste détenue.",
+    "ko": "브루클린 주 대법원 Craig Walker 판사는 17세 피의자 사건을 가정법원으로 넘기지 않고 성인으로 재판하기로 한다. 기소장이 공개된다: 2급 살인, 살인 미수, 1급 고살, 폭행. 그는 무죄를 주장하고 구금되며, 유죄 시 최고 25년~종신형이다. 검찰은 객차 영상을 공개한다. 가정법원은 15세 용의자의 구금을 유지한다.",
+    "ja": "ブルックリン州最高裁のCraig Walker判事は、17歳被告の事件を家庭裁判所に移さず成人として裁くと決定。起訴状が開示される：第2級殺人、殺人未遂、第1級故殺、暴行。被告は無罪を主張し勾留が続く。有罪なら最高で25年〜終身刑。検察は車内映像を公開。家庭裁判所は15歳の容疑者の拘束を継続。",
+    "vi": "Thẩm phán Craig Walker của Tòa Tối cao Brooklyn từ chối chuyển vụ của nghi phạm 17 tuổi sang tòa gia đình: cậu sẽ bị xét xử như người lớn. Cáo trạng được công bố: giết người cấp độ hai, mưu sát, ngộ sát cấp độ một và hành hung. Cậu không nhận tội và tiếp tục bị giam; nếu bị kết án có thể lĩnh từ 25 năm đến chung thân. Công tố công bố video trong toa. Tòa gia đình tiếp tục giam nghi phạm nữ 15 tuổi."
    }
   },
   {
@@ -145,13 +145,13 @@
     "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
    ],
    "text": {
-    "zh": "13 岁男孩和 15 岁女孩的案件再次在家事法庭开庭。",
-    "en": "The 13-year-old's and 15-year-old's cases return to Family Court.",
-    "es": "Los casos del chico de 13 y la chica de 15 vuelven al tribunal de familia.",
-    "fr": "Les dossiers du garçon de 13 ans et de la fille de 15 ans reviennent devant le tribunal des affaires familiales.",
-    "ko": "13세 소년과 15세 소녀의 사건이 다시 가정법원에 회부된다.",
-    "ja": "13歳少年と15歳少女の審理が再び家庭裁判所で開かれる。",
-    "vi": "Vụ của cậu bé 13 tuổi và bé gái 15 tuổi trở lại tòa gia đình."
+    "zh": "13 岁和 15 岁两名嫌犯的案件再次在家事法庭开庭。",
+    "en": "The 13-year-old and 15-year-old suspects' cases return to Family Court.",
+    "es": "Los casos de los sospechosos de 13 y 15 años vuelven al tribunal de familia.",
+    "fr": "Les dossiers des suspects de 13 et 15 ans reviennent devant le tribunal des affaires familiales.",
+    "ko": "13세와 15세 용의자의 사건이 다시 가정법원에 회부된다.",
+    "ja": "13歳と15歳の容疑者の審理が再び家庭裁判所で開かれる。",
+    "vi": "Vụ của hai nghi phạm 13 tuổi và 15 tuổi trở lại tòa gia đình."
    }
   },
   {
@@ -1863,7 +1863,7 @@
     "es": "Un gran jurado acusó al joven de 17 años de intento de asesinato",
     "fr": "Un grand jury a inculpé l'adolescent de 17 ans pour tentative de meurtre",
     "ko": "대배심, 17세 용의자를 살인미수 혐의로 기소",
-    "ja": "大陪審が17歳の少年を殺人未遂罪で起訴",
+    "ja": "大陪審が17歳の容疑者を殺人未遂罪で起訴",
     "vi": "Đại bồi thẩm đoàn truy tố nghi phạm 17 tuổi tội giết người không thành"
    },
    "source": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
@@ -1882,7 +1882,7 @@
     "es": "El joven de 17 años fue acusado de asesinato; la fiscalía busca juzgarlo como adulto",
     "fr": "L'adolescent de 17 ans a été inculpé de meurtre ; le parquet veut le juger comme un adulte",
     "ko": "17세 용의자는 살인 혐의로 기소됐으며, 검찰은 그를 성인으로 재판하려 함",
-    "ja": "17歳の少年は殺人罪で起訴され、検察は成人として裁判にかけることを求めている",
+    "ja": "17歳の容疑者は殺人罪で起訴され、検察は成人として裁判にかけることを求めている",
     "vi": "Nghi phạm 17 tuổi bị truy tố tội giết người; công tố viên muốn xét xử cậu như người trưởng thành"
    },
    "source": "https://www.amny.com/news/jacky-liang-teens-charges-upgraded-brooklyn-subway/",
@@ -3547,13 +3547,13 @@
    "type": "W",
    "date": "2026-12-07",
    "summary": {
-    "zh": "称涉案男孩“是个畜生”，要求他付出更大代价",
-    "en": "Called the boy \"an animal\" and said he should pay a much bigger price",
-    "es": "Llamó al niño «un animal» y dijo que debería pagar un precio mucho mayor",
-    "fr": "A qualifié le garçon d'« animal » et dit qu'il devrait payer bien plus cher",
-    "ko": "소년을 “짐승”이라고 부르며 훨씬 더 큰 대가를 치러야 한다고 말함",
-    "ja": "少年を「動物」と呼び、はるかに大きな代償を払うべきだと述べた",
-    "vi": "Gọi cậu thiếu niên là “một con thú” và nói cậu ta phải trả giá đắt hơn nhiều"
+    "zh": "称涉案嫌犯“是个畜生”，要求他付出更大代价",
+    "en": "Called the suspect \"an animal\" and said he should pay a much bigger price",
+    "es": "Llamó al sospechoso «un animal» y dijo que debería pagar un precio mucho mayor",
+    "fr": "A qualifié le suspect d'« animal » et dit qu'il devrait payer bien plus cher",
+    "ko": "용의자를 “짐승”이라고 부르며 훨씬 더 큰 대가를 치러야 한다고 말함",
+    "ja": "容疑者を「動物」と呼び、はるかに大きな代償を払うべきだと述べた",
+    "vi": "Gọi nghi phạm là “một con thú” và nói hắn phải trả giá đắt hơn nhiều"
    },
    "source": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700",
    "quote": "This kid is an animal. OK, I don't care if he's 12 years old or if he's 100 years old. He's an animal. What he did, and he should pay a much bigger price.",
@@ -4738,13 +4738,13 @@
    "type": "W",
    "date": "2026-12-10",
    "summary": {
-    "zh": "在匡蒂科 FBI 学院毕业典礼上再次谈到此案，称涉案男孩“是个病态的孩子”",
-    "en": "Spoke about the case again at the FBI Academy graduation in Quantico, calling the boy \"a sick kid\"",
-    "es": "Volvió a hablar del caso en la graduación de la Academia del FBI en Quantico y llamó al chico «un niño enfermo»",
-    "fr": "A de nouveau évoqué l'affaire lors de la remise des diplômes de l'Académie du FBI à Quantico, qualifiant le garçon d'« enfant malade »",
-    "ko": "콴티코 FBI 아카데미 졸업식에서 다시 사건을 언급하며 소년을 “병든 아이”라고 함",
-    "ja": "クアンティコのFBIアカデミー卒業式で再び事件に触れ、少年を「病んだ子」と呼んだ",
-    "vi": "Lại nói về vụ án tại lễ tốt nghiệp Học viện FBI ở Quantico, gọi cậu bé là “một đứa trẻ bệnh hoạn”"
+    "zh": "在匡蒂科 FBI 学院毕业典礼上再次谈到此案，称涉案嫌犯“是个病态的孩子”",
+    "en": "Spoke about the case again at the FBI Academy graduation in Quantico, calling the suspect \"a sick kid\"",
+    "es": "Volvió a hablar del caso en la graduación de la Academia del FBI en Quantico y llamó al sospechoso «un niño enfermo»",
+    "fr": "A de nouveau évoqué l'affaire lors de la remise des diplômes de l'Académie du FBI à Quantico, qualifiant le suspect d'« enfant malade »",
+    "ko": "콴티코 FBI 아카데미 졸업식에서 다시 사건을 언급하며 용의자를 “병든 아이”라고 함",
+    "ja": "クアンティコのFBIアカデミー卒業式で再び事件に触れ、容疑者を「病んだ子」と呼んだ",
+    "vi": "Lại nói về vụ án tại lễ tốt nghiệp Học viện FBI ở Quantico, gọi nghi phạm là “một đứa trẻ bệnh hoạn”"
    },
    "quote": "I don't care if he is 12-years-old or 100-years-old, he is a sick kid.",
    "quote_tr": {
@@ -4768,13 +4768,13 @@
    "type": "W",
    "date": "2026-12-14",
    "summary": {
-    "zh": "冈萨雷斯在庭审后驳斥辩方称少年们“轻松玩闹”的说法，称其为骚扰行为。",
-    "en": "After the hearing, Gonzalez rejected the defense's claim that the teens were lighthearted, calling their behavior harassment.",
-    "es": "Tras la audiencia, Gonzalez rechazó que los jóvenes estuvieran en actitud ligera y calificó su conducta de acoso.",
-    "fr": "Après l'audience, Gonzalez a rejeté l'idée que les jeunes plaisantaient et a qualifié leur comportement de harcèlement.",
-    "ko": "곤살레스는 재판 후 청소년들이 가볍게 행동했다는 변호인 주장을 일축하고 괴롭힘 행위라고 말했다.",
-    "ja": "ゴンザレス氏は審理後、少年らが気軽に振る舞っていたという弁護側の主張を退け、嫌がらせ行為だと述べた。",
-    "vi": "Sau phiên tòa, Gonzalez bác bỏ lập luận của bên bào chữa rằng các thiếu niên đùa giỡn và gọi hành vi đó là quấy rối."
+    "zh": "冈萨雷斯在庭审后驳斥辩方称嫌犯们“轻松玩闹”的说法，称其为骚扰行为。",
+    "en": "After the hearing, Gonzalez rejected the defense's claim that the suspects were lighthearted, calling their behavior harassment.",
+    "es": "Tras la audiencia, Gonzalez rechazó que los sospechosos estuvieran en actitud ligera y calificó su conducta de acoso.",
+    "fr": "Après l'audience, Gonzalez a rejeté l'idée que les suspects plaisantaient et a qualifié leur comportement de harcèlement.",
+    "ko": "곤살레스는 재판 후 용의자들이 가볍게 행동했다는 변호인 주장을 일축하고 괴롭힘 행위라고 말했다.",
+    "ja": "ゴンザレス氏は審理後、容疑者らが気軽に振る舞っていたという弁護側の主張を退け、嫌がらせ行為だと述べた。",
+    "vi": "Sau phiên tòa, Gonzalez bác bỏ lập luận của bên bào chữa rằng các nghi phạm đùa giỡn và gọi hành vi đó là quấy rối."
    },
    "source": "https://westchester.news12.com/17-year-old-facing-murder-charges-in-death-of-brooklyn-chef-to-make-first-formal-court-appearance",
    "quote": "I don't think it's lighthearted. I think it's harassing behavior",
