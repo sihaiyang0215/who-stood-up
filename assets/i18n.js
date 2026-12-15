@@ -289,6 +289,8 @@ const PLACES = {
   FL:  { zh: "佛罗里达州", en: "Florida", es: "Florida", fr: "Floride", ko: "플로리다주", ja: "フロリダ州", vi: "Florida" },
   VT:  { zh: "佛蒙特州", en: "Vermont", es: "Vermont", fr: "Vermont", ko: "버몬트주", ja: "バーモント州", vi: "Vermont" },
   MI:  { zh: "密歇根州", en: "Michigan", es: "Míchigan", fr: "Michigan", ko: "미시간주", ja: "ミシガン州", vi: "Michigan" },
+  CT:  { zh: "康涅狄格州", en: "Connecticut", es: "Connecticut", fr: "Connecticut", ko: "코네티컷주", ja: "コネチカット州", vi: "Connecticut" },
+  AK:  { zh: "阿拉斯加州", en: "Alaska", es: "Alaska", fr: "Alaska", ko: "알래스카주", ja: "アラスカ州", vi: "Alaska" },
   BK:  { zh: "布鲁克林", en: "Brooklyn", es: "Brooklyn", fr: "Brooklyn", ko: "브루클린", ja: "ブルックリン", vi: "Brooklyn" },
 };
 const DISTRICT_ROLES = {

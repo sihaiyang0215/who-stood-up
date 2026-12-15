@@ -6041,6 +6041,459 @@
     }
    },
    {
+    "id": "deblasio",
+    "name": "Bill de Blasio",
+    "role": {
+     "zh": "前纽约市长",
+     "en": "Former Mayor of New York City",
+     "es": "Exalcalde de Nueva York",
+     "fr": "Ancien maire de New York",
+     "ko": "전 뉴욕시장",
+     "ja": "元ニューヨーク市長",
+     "vi": "Cựu Thị trưởng New York"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "I watched that video and my heart broke.",
+     "source": "https://www.cnbc.com/2020/05/29/new-york-city-mayor-condemns-minneapolis-officers-in-george-floyd-killing.html",
+     "text": {
+      "zh": "时任纽约市长，公开谴责涉案的明尼阿波利斯警察",
+      "en": "As NYC mayor, publicly condemned the Minneapolis officers",
+      "es": "Como alcalde de Nueva York, condenó públicamente a los agentes de Minneapolis",
+      "fr": "Maire de New York, a condamné publiquement les policiers de Minneapolis",
+      "ko": "뉴욕시장으로서 미니애폴리스 경찰관들을 공개 규탄",
+      "ja": "ニューヨーク市長としてミネアポリスの警官を公に非難",
+      "vi": "Khi là Thị trưởng New York, công khai lên án các cảnh sát Minneapolis"
+     },
+     "quote_tr": {
+      "zh": "我看了那段视频，心都碎了。",
+      "es": "Vi ese video y se me rompió el corazón.",
+      "fr": "J’ai regardé cette vidéo et j’ai eu le cœur brisé.",
+      "ko": "그 영상을 보고 가슴이 무너졌다.",
+      "ja": "あの動画を見て胸が張り裂けた。",
+      "vi": "Tôi đã xem đoạn video đó và trái tim tôi tan vỡ."
+     }
+    }
+   },
+   {
+    "id": "cuomo",
+    "name": "Andrew Cuomo",
+    "role": {
+     "zh": "前纽约州长",
+     "en": "Former Governor of New York",
+     "es": "Exgobernador de Nueva York",
+     "fr": "Ancien gouverneur de l’État de New York",
+     "ko": "전 뉴욕주지사",
+     "ja": "元ニューヨーク州知事",
+     "vi": "Cựu Thống đốc New York"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "Our thoughts and prayers are with George Floyd's family, all New Yorkers join me in that, as I'm sure all Americans do.",
+     "source": "https://www.governor.ny.gov/news/audio-rush-transcript-governor-cuomo-guest-msnbc-brian-williams",
+     "text": {
+      "zh": "时任纽约州长，在电视采访中表示理解抗议者的愤怒",
+      "en": "As NY governor, said on TV that he understood the protesters’ frustration",
+      "es": "Como gobernador de Nueva York, dijo en televisión que entendía la frustración de los manifestantes",
+      "fr": "Gouverneur de New York, a dit à la télévision comprendre la frustration des manifestants",
+      "ko": "뉴욕주지사로서 TV 인터뷰에서 시위대의 좌절에 공감한다고 말함",
+      "ja": "ニューヨーク州知事としてテレビで抗議者の苛立ちに理解を示した",
+      "vi": "Khi là Thống đốc New York, nói trên truyền hình rằng ông hiểu sự bức xúc của người biểu tình"
+     },
+     "quote_tr": {
+      "zh": "我们的心与乔治·弗洛伊德的家人同在，所有纽约人都和我一样，我相信所有美国人也是如此。",
+      "es": "Nuestros pensamientos y oraciones están con la familia de George Floyd; todos los neoyorquinos se unen a mí, como estoy seguro de que lo hacen todos los estadounidenses.",
+      "fr": "Nos pensées et nos prières vont à la famille de George Floyd ; tous les New-Yorkais s’y joignent, comme sans doute tous les Américains.",
+      "ko": "조지 플로이드의 가족을 위해 기도한다. 모든 뉴요커가, 그리고 분명 모든 미국인이 함께할 것이다.",
+      "ja": "ジョージ・フロイド氏の家族に思いと祈りを捧げる。全てのニューヨーカーが、そしてきっと全てのアメリカ人が同じ思いだ。",
+      "vi": "Chúng tôi cầu nguyện cho gia đình George Floyd; mọi người New York cùng tôi, và tôi tin mọi người Mỹ cũng vậy."
+     }
+    }
+   },
+   {
+    "id": "bass",
+    "name": "Karen Bass",
+    "role": {
+     "zh": "前洛杉矶市长",
+     "en": "Former Mayor of Los Angeles",
+     "es": "Exalcaldesa de Los Ángeles",
+     "fr": "Ancienne maire de Los Angeles",
+     "ko": "전 로스앤젤레스 시장",
+     "ja": "元ロサンゼルス市長",
+     "vi": "Cựu Thị trưởng Los Angeles"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "We can not move forward as a nation until what has broken is fixed.",
+     "source": "https://pressley.house.gov/2020/05/29/following-george-floyd-murder-reps-pressley-omar-bass-lee-introduce-house",
+     "text": {
+      "zh": "时任国会黑人党团主席，联合提出谴责警察暴力的众议院决议",
+      "en": "As chair of the Congressional Black Caucus, co-introduced a House resolution condemning police brutality",
+      "es": "Como presidenta del Caucus Negro del Congreso, copresentó una resolución contra la brutalidad policial",
+      "fr": "Présidente du caucus noir du Congrès, a codéposé une résolution condamnant les violences policières",
+      "ko": "의회 흑인 코커스 의장으로서 경찰 폭력 규탄 결의안을 공동 발의",
+      "ja": "議会黒人議員連盟の議長として警察暴力を非難する下院決議を共同提出",
+      "vi": "Khi là Chủ tịch Nhóm Nghị sĩ Da đen, đồng đệ trình nghị quyết lên án bạo lực cảnh sát"
+     },
+     "quote_tr": {
+      "zh": "破碎的东西不修好，我们这个国家就无法向前。",
+      "es": "No podemos avanzar como nación hasta que se arregle lo que está roto.",
+      "fr": "Nous ne pourrons pas avancer en tant que nation tant que ce qui est brisé n’est pas réparé.",
+      "ko": "망가진 것이 고쳐지기 전까지 우리는 국가로서 나아갈 수 없다.",
+      "ja": "壊れたものが直されるまで、私たちは国として前に進めない。",
+      "vi": "Chúng ta không thể tiến lên như một quốc gia cho đến khi những gì đã đổ vỡ được sửa chữa."
+     }
+    }
+   },
+   {
+    "id": "walz",
+    "name": "Tim Walz",
+    "role": {
+     "zh": "明尼苏达州州长",
+     "en": "Governor of Minnesota",
+     "es": "Gobernador de Minnesota",
+     "fr": "Gouverneur du Minnesota",
+     "ko": "미네소타 주지사",
+     "ja": "ミネソタ州知事",
+     "vi": "Thống đốc Minnesota"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-28",
+     "quote": "George Floyd’s death should lead to justice and systemic change, not more death and destruction.",
+     "source": "https://mn.gov/governor/newsroom/press-releases/?id=1055-433799",
+     "text": {
+      "zh": "签署行政令调动国民警卫队，并发表声明",
+      "en": "Signed an order calling up the National Guard and issued a statement",
+      "es": "Firmó una orden para movilizar a la Guardia Nacional y emitió un comunicado",
+      "fr": "A signé un décret mobilisant la Garde nationale et publié une déclaration",
+      "ko": "주방위군 투입 행정명령에 서명하고 성명 발표",
+      "ja": "州兵を動員する行政命令に署名し声明を発表",
+      "vi": "Ký lệnh huy động Vệ binh Quốc gia và ra tuyên bố"
+     },
+     "quote_tr": {
+      "zh": "乔治·弗洛伊德之死应当带来公正和制度变革，而不是更多死亡和破坏。",
+      "es": "La muerte de George Floyd debe llevar a la justicia y al cambio sistémico, no a más muerte y destrucción.",
+      "fr": "La mort de George Floyd doit mener à la justice et à un changement systémique, pas à davantage de morts et de destructions.",
+      "ko": "조지 플로이드의 죽음은 더 많은 죽음과 파괴가 아니라 정의와 제도적 변화로 이어져야 한다.",
+      "ja": "ジョージ・フロイド氏の死は、さらなる死と破壊ではなく、正義と制度の変革につながるべきだ。",
+      "vi": "Cái chết của George Floyd phải dẫn đến công lý và thay đổi hệ thống, chứ không phải thêm chết chóc và tàn phá."
+     }
+    }
+   },
+   {
+    "id": "ellison",
+    "name": "Keith Ellison",
+    "role": {
+     "zh": "明尼苏达州总检察长",
+     "en": "Minnesota Attorney General",
+     "es": "Fiscal general de Minnesota",
+     "fr": "Procureur général du Minnesota",
+     "ko": "미네소타주 법무장관",
+     "ja": "ミネソタ州司法長官",
+     "vi": "Tổng chưởng lý Minnesota"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-06-03",
+     "quote": "We will seek justice for him and for you and we will find it.",
+     "source": "https://www.ag.state.mn.us/Office/Communications/2020/06/03_GeorgeFloyd.asp",
+     "text": {
+      "zh": "把涉案警察的罪名升级为二级谋杀，并起诉另外三名警察",
+      "en": "Upgraded the charge against the officer to second-degree murder and charged the three other officers",
+      "es": "Elevó el cargo contra el agente a homicidio en segundo grado y acusó a los otros tres agentes",
+      "fr": "A requalifié l’accusation contre le policier en meurtre au second degré et inculpé les trois autres",
+      "ko": "경찰관 혐의를 2급 살인으로 격상하고 나머지 경찰관 3명도 기소",
+      "ja": "警官の容疑を第2級殺人に引き上げ、他の3人の警官も起訴",
+      "vi": "Nâng tội danh viên cảnh sát lên giết người cấp độ hai và truy tố ba cảnh sát còn lại"
+     },
+     "quote_tr": {
+      "zh": "我们将为他、也为你们讨回公道，我们一定会做到。",
+      "es": "Buscaremos justicia para él y para ustedes, y la encontraremos.",
+      "fr": "Nous chercherons justice pour lui et pour vous, et nous l’obtiendrons.",
+      "ko": "우리는 그와 여러분을 위해 정의를 구할 것이고, 반드시 찾을 것이다.",
+      "ja": "私たちは彼のため、そして皆さんのために正義を求め、必ず実現する。",
+      "vi": "Chúng tôi sẽ đòi công lý cho anh ấy và cho các bạn, và chúng tôi sẽ đạt được."
+     }
+    }
+   },
+   {
+    "id": "clyburn",
+    "name": "Jim Clyburn",
+    "role": "us_rep",
+    "district": "SC-6",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-06-03",
+     "quote": "Peaceful protest is our game. Violence is their game.",
+     "source": "https://www.foxnews.com/politics/top-house-dem-calls-protests-defining-historical-moment-but-condemns-looting",
+     "text": {
+      "zh": "时任众议院多数党党鞭，称抗议是“决定性的历史时刻”，同时谴责打砸抢",
+      "en": "As House Majority Whip, called the protests a defining moment while condemning looting",
+      "es": "Como líder de la mayoría, calificó las protestas de momento decisivo y condenó los saqueos",
+      "fr": "Whip de la majorité, a qualifié les manifestations de moment décisif tout en condamnant les pillages",
+      "ko": "하원 다수당 원내총무로서 시위를 역사적 순간이라 부르며 약탈은 규탄",
+      "ja": "下院多数党院内幹事として抗議を歴史的瞬間と呼びつつ略奪を非難",
+      "vi": "Khi là Phó lãnh đạo đa số Hạ viện, gọi các cuộc biểu tình là thời khắc quyết định, đồng thời lên án cướp bóc"
+     },
+     "quote_tr": {
+      "zh": "和平抗议是我们的方式，暴力是他们的方式。",
+      "es": "La protesta pacífica es lo nuestro. La violencia es lo suyo.",
+      "fr": "La manifestation pacifique, c’est notre façon de faire. La violence, c’est la leur.",
+      "ko": "평화 시위가 우리의 방식이다. 폭력은 그들의 방식이다.",
+      "ja": "平和的な抗議が私たちのやり方だ。暴力は彼らのやり方だ。",
+      "vi": "Biểu tình ôn hòa là cách của chúng ta. Bạo lực là cách của họ."
+     }
+    }
+   },
+   {
+    "id": "whitmer",
+    "name": "Gretchen Whitmer",
+    "role": {
+     "zh": "密歇根州州长",
+     "en": "Governor of Michigan",
+     "es": "Gobernadora de Míchigan",
+     "fr": "Gouverneure du Michigan",
+     "ko": "미시간 주지사",
+     "ja": "ミシガン州知事",
+     "vi": "Thống đốc Michigan"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-31",
+     "quote": "I am angry. Not at the peaceful demonstrators, who largely convened thoughtfully, with the conviction of their cause.",
+     "source": "https://www.cbsnews.com/detroit/news/whitmer-gilchrist-release-video-in-response-to-death-of-george-floyd-protests/",
+     "text": {
+      "zh": "与副州长发布视频回应弗洛伊德之死，之后参加团结游行",
+      "en": "Released a video with her lieutenant governor on Floyd’s death and later joined a unity march",
+      "es": "Publicó un video con su vicegobernador sobre la muerte de Floyd y luego se unió a una marcha",
+      "fr": "A publié une vidéo avec son lieutenant-gouverneur sur la mort de Floyd, puis a rejoint une marche",
+      "ko": "부지사와 함께 플로이드 사망에 대한 영상을 내고 이후 연대 행진에 참여",
+      "ja": "副知事と共にフロイド氏の死について動画を公開し、その後連帯の行進に参加",
+      "vi": "Cùng phó thống đốc đăng video về cái chết của Floyd, sau đó tham gia cuộc tuần hành đoàn kết"
+     },
+     "quote_tr": {
+      "zh": "我很愤怒。但不是对和平示威者，他们大多理性地聚集，怀着对自己诉求的信念。",
+      "es": "Estoy enojada. No con los manifestantes pacíficos, que en su mayoría se reunieron con reflexión y convicción en su causa.",
+      "fr": "Je suis en colère. Pas contre les manifestants pacifiques, qui se sont surtout réunis avec réflexion et conviction.",
+      "ko": "나는 화가 난다. 평화로운 시위대에게가 아니다. 그들은 대체로 사려 깊게, 대의에 대한 확신을 갖고 모였다.",
+      "ja": "私は怒っている。平和的なデモ参加者にではない。彼らの多くは思慮深く、信念を持って集まった。",
+      "vi": "Tôi tức giận. Không phải với những người biểu tình ôn hòa, phần lớn họ tụ họp một cách chín chắn, với niềm tin vào lý tưởng của mình."
+     }
+    }
+   },
+   {
+    "id": "pritzker",
+    "name": "JB Pritzker",
+    "role": {
+     "zh": "伊利诺伊州州长",
+     "en": "Governor of Illinois",
+     "es": "Gobernador de Illinois",
+     "fr": "Gouverneur de l’Illinois",
+     "ko": "일리노이 주지사",
+     "ja": "イリノイ州知事",
+     "vi": "Thống đốc Illinois"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-06-01",
+     "quote": "that's not OK for that officer to choke George Floyd to death. But we have to call for calm.",
+     "source": "https://abc7chicago.com/chicago-protest-news-jb-prtizker-trump/6226006/",
+     "text": {
+      "zh": "在州长电话会议上谈弗洛伊德之死并呼吁冷静，向芝加哥派出国民警卫队",
+      "en": "On a governors’ call, spoke about Floyd’s death and called for calm; sent the National Guard to Chicago",
+      "es": "En una llamada de gobernadores habló de la muerte de Floyd y pidió calma; envió a la Guardia Nacional a Chicago",
+      "fr": "Lors d’un appel entre gouverneurs, a parlé de la mort de Floyd et appelé au calme ; a envoyé la Garde nationale à Chicago",
+      "ko": "주지사 회의 통화에서 플로이드 사망을 언급하며 진정을 촉구, 시카고에 주방위군 파견",
+      "ja": "知事の電話会議でフロイド氏の死に触れて冷静を呼びかけ、シカゴに州兵を派遣",
+      "vi": "Trong cuộc gọi của các thống đốc, nói về cái chết của Floyd và kêu gọi bình tĩnh; điều Vệ binh Quốc gia tới Chicago"
+     },
+     "quote_tr": {
+      "zh": "那个警察把乔治·弗洛伊德掐死，这是不对的。但我们必须呼吁冷静。",
+      "es": "no está bien que ese agente estrangulara a George Floyd hasta matarlo. Pero tenemos que pedir calma.",
+      "fr": "ce n’est pas acceptable que ce policier ait étranglé George Floyd à mort. Mais nous devons appeler au calme.",
+      "ko": "그 경찰관이 조지 플로이드를 목 졸라 죽게 한 것은 옳지 않다. 하지만 우리는 진정을 촉구해야 한다.",
+      "ja": "あの警官がジョージ・フロイド氏を窒息死させたのは許されない。だが冷静を呼びかけなければならない。",
+      "vi": "việc viên cảnh sát đó siết cổ George Floyd đến chết là không thể chấp nhận. Nhưng chúng ta phải kêu gọi bình tĩnh."
+     }
+    }
+   },
+   {
+    "id": "murphy",
+    "name": "Chris Murphy",
+    "role": "us_senator",
+    "district": "CT",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-06-04",
+     "quote": "These new charges brought against the officers responsible for George Floyd's death are an important step toward justice.",
+     "source": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-statement-on-new-charges-against-the-officers-responsible-for-george-floyds-death-peaceful-protests-across-the-country",
+     "text": {
+      "zh": "发表声明支持抗议者，要求立即改革警务",
+      "en": "Issued a statement backing the protesters and calling for immediate police reform",
+      "es": "Emitió un comunicado de apoyo a los manifestantes y pidió una reforma policial inmediata",
+      "fr": "A publié une déclaration soutenant les manifestants et réclamant une réforme immédiate de la police",
+      "ko": "시위대를 지지하고 즉각적인 경찰 개혁을 요구하는 성명 발표",
+      "ja": "抗議者を支持し、警察の即時改革を求める声明を発表",
+      "vi": "Ra tuyên bố ủng hộ người biểu tình và kêu gọi cải cách cảnh sát ngay lập tức"
+     },
+     "quote_tr": {
+      "zh": "对造成乔治·弗洛伊德死亡的警察提出的新指控，是迈向公正的重要一步。",
+      "es": "Los nuevos cargos contra los agentes responsables de la muerte de George Floyd son un paso importante hacia la justicia.",
+      "fr": "Les nouvelles accusations contre les policiers responsables de la mort de George Floyd sont un pas important vers la justice.",
+      "ko": "조지 플로이드의 죽음에 책임 있는 경찰관들에 대한 새 기소는 정의를 향한 중요한 한 걸음이다.",
+      "ja": "ジョージ・フロイド氏の死に責任のある警官への新たな起訴は、正義への重要な一歩だ。",
+      "vi": "Các cáo buộc mới đối với những cảnh sát chịu trách nhiệm cho cái chết của George Floyd là bước quan trọng hướng tới công lý."
+     }
+    }
+   },
+   {
+    "id": "cruz",
+    "name": "Ted Cruz",
+    "role": "us_senator",
+    "district": "TX",
+    "category": "politician",
+    "party": "R",
+    "floyd": {
+     "date": "2020-06-03",
+     "quote": "There are zero legitimate law enforcement justifications for what happened to George Floyd. None.",
+     "source": "https://www.cruz.senate.gov/newsroom/press-releases/2020/06/03/sen-cruz-and-145there-are-zero-legitimate-law-enforcement-justifications-for-what-happened-to-george-floyd-none-and-146",
+     "text": {
+      "zh": "在参议院发言，称警察对弗洛伊德的所作所为是滥用暴力",
+      "en": "Said on the Senate floor that what police did to Floyd was brutality and abuse of power",
+      "es": "Dijo en el Senado que lo que la policía le hizo a Floyd fue brutalidad y abuso de poder",
+      "fr": "A déclaré au Sénat que ce que la police a fait à Floyd était une brutalité et un abus de pouvoir",
+      "ko": "상원에서 경찰이 플로이드에게 한 일은 폭력과 권력 남용이라고 발언",
+      "ja": "上院で、警察がフロイド氏にしたことは暴力と権力の乱用だと発言",
+      "vi": "Phát biểu tại Thượng viện rằng điều cảnh sát làm với Floyd là bạo lực và lạm quyền"
+     },
+     "quote_tr": {
+      "zh": "对乔治·弗洛伊德遭遇的事，执法上没有任何正当理由。一个都没有。",
+      "es": "No hay ninguna justificación policial legítima para lo que le pasó a George Floyd. Ninguna.",
+      "fr": "Il n’y a aucune justification policière légitime à ce qui est arrivé à George Floyd. Aucune.",
+      "ko": "조지 플로이드에게 일어난 일에 정당한 법 집행상의 근거는 전혀 없다. 단 하나도.",
+      "ja": "ジョージ・フロイド氏に起きたことに、正当な法執行上の理由は一つもない。一つもだ。",
+      "vi": "Không có bất kỳ lý do thực thi pháp luật chính đáng nào cho những gì đã xảy ra với George Floyd. Không có."
+     }
+    }
+   },
+   {
+    "id": "pence",
+    "name": "Mike Pence",
+    "role": {
+     "zh": "前副总统",
+     "en": "Former Vice President",
+     "es": "Exvicepresidente",
+     "fr": "Ancien vice-président",
+     "ko": "전 부통령",
+     "ja": "元副大統領",
+     "vi": "Cựu Phó Tổng thống"
+    },
+    "category": "politician",
+    "party": "R",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "We have no tolerance for racism in America. We have no tolerance for violence inspired by racism.",
+     "source": "https://digital-release.thehill.com/?p=500151",
+     "text": {
+      "zh": "时任副总统，向弗洛伊德和 Arbery 的家人致哀并谴责种族主义",
+      "en": "As Vice President, offered condolences to the Floyd and Arbery families and condemned racism",
+      "es": "Como vicepresidente, dio el pésame a las familias de Floyd y Arbery y condenó el racismo",
+      "fr": "Vice-président, a présenté ses condoléances aux familles Floyd et Arbery et condamné le racisme",
+      "ko": "부통령으로서 플로이드와 아버리 가족에게 애도를 표하고 인종차별을 규탄",
+      "ja": "副大統領としてフロイド氏とアーベリー氏の家族に弔意を示し、人種差別を非難",
+      "vi": "Khi là Phó Tổng thống, chia buồn với gia đình Floyd và Arbery, lên án phân biệt chủng tộc"
+     },
+     "quote_tr": {
+      "zh": "在美国，我们绝不容忍种族主义，绝不容忍种族主义驱动的暴力。",
+      "es": "En Estados Unidos no toleramos el racismo. No toleramos la violencia inspirada por el racismo.",
+      "fr": "En Amérique, nous ne tolérons pas le racisme. Nous ne tolérons pas la violence inspirée par le racisme.",
+      "ko": "미국에서 인종차별은 용납되지 않는다. 인종차별에서 비롯된 폭력도 용납되지 않는다.",
+      "ja": "アメリカでは人種差別を容認しない。人種差別に基づく暴力も容認しない。",
+      "vi": "Ở Mỹ, chúng ta không dung thứ phân biệt chủng tộc. Không dung thứ bạo lực do phân biệt chủng tộc."
+     }
+    }
+   },
+   {
+    "id": "murkowski",
+    "name": "Lisa Murkowski",
+    "role": "us_senator",
+    "district": "AK",
+    "category": "politician",
+    "party": "R",
+    "floyd": {
+     "date": "2020-06-04",
+     "quote": "I haven't lived their life. But I can listen, and I can educate myself.",
+     "source": "https://adn.com/politics/2020/06/04/murkowski-calls-mattis-rebuke-of-trump-necessary-and-overdue-says-shes-struggling-with-whether-to-support-president",
+     "text": {
+      "zh": "谈弗洛伊德之死后的抗议，称“制止打砸抢并不能弥合这道伤口”",
+      "en": "Spoke on the protests after Floyd’s death, saying stopping the looting will not close this wound",
+      "es": "Habló de las protestas tras la muerte de Floyd y dijo que frenar los saqueos no cerrará esta herida",
+      "fr": "A parlé des manifestations après la mort de Floyd : arrêter les pillages ne refermera pas cette blessure",
+      "ko": "플로이드 사망 후 시위에 대해 약탈을 막는다고 이 상처가 아물지 않는다고 말함",
+      "ja": "フロイド氏の死後の抗議について、略奪を止めてもこの傷は癒えないと述べた",
+      "vi": "Nói về các cuộc biểu tình sau cái chết của Floyd: ngăn cướp bóc không làm lành vết thương này"
+     },
+     "quote_tr": {
+      "zh": "我没有过他们那样的人生。但我可以倾听，可以自我学习。",
+      "es": "No he vivido su vida. Pero puedo escuchar y puedo informarme.",
+      "fr": "Je n’ai pas vécu leur vie. Mais je peux écouter et m’instruire.",
+      "ko": "나는 그들의 삶을 살아보지 않았다. 하지만 들을 수 있고, 배울 수 있다.",
+      "ja": "私は彼らの人生を生きてはいない。だが耳を傾け、学ぶことはできる。",
+      "vi": "Tôi chưa sống cuộc đời của họ. Nhưng tôi có thể lắng nghe và tự học hỏi."
+     }
+    }
+   },
+   {
+    "id": "rubio",
+    "name": "Marco Rubio",
+    "role": {
+     "zh": "美国国务卿",
+     "en": "U.S. Secretary of State",
+     "es": "Secretario de Estado de EE. UU.",
+     "fr": "Secrétaire d’État des États-Unis",
+     "ko": "미국 국무장관",
+     "ja": "米国務長官",
+     "vi": "Ngoại trưởng Hoa Kỳ"
+    },
+    "category": "politician",
+    "party": "R",
+    "floyd": {
+     "date": "2020-06-23",
+     "quote": "Mr. Floyd's horrific murder at the hands of a man sworn to uphold the law, our Nation has seen justified anger.",
+     "source": "https://www.govinfo.gov/content/pkg/CREC-2020-06-23/html/CREC-2020-06-23-pt1-PgS3153.htm",
+     "text": {
+      "zh": "时任联邦参议员，在参议院就抗议发言",
+      "en": "As a U.S. Senator, spoke on the Senate floor about the protests",
+      "es": "Como senador, habló en el Senado sobre las protestas",
+      "fr": "Sénateur, s’est exprimé au Sénat sur les manifestations",
+      "ko": "연방 상원의원으로서 상원에서 시위에 대해 연설",
+      "ja": "上院議員として上院で抗議について演説",
+      "vi": "Khi là Thượng nghị sĩ, phát biểu tại Thượng viện về các cuộc biểu tình"
+     },
+     "quote_tr": {
+      "zh": "弗洛伊德先生死于一个宣誓执法之人的手下，这是可怕的谋杀，我们的国家出现了正当的愤怒。",
+      "es": "El horrible asesinato del Sr. Floyd a manos de un hombre que juró hacer cumplir la ley; nuestra nación ha visto una ira justificada.",
+      "fr": "Le meurtre horrible de M. Floyd par un homme qui avait juré de faire respecter la loi ; notre nation a connu une colère justifiée.",
+      "ko": "법을 지키겠다고 맹세한 자의 손에 플로이드 씨가 끔찍하게 살해되었고, 우리나라는 정당한 분노를 보았다.",
+      "ja": "法を守ると誓った男の手によるフロイド氏の恐ろしい殺害に、わが国は正当な怒りを見た。",
+      "vi": "Vụ sát hại khủng khiếp ông Floyd dưới tay một người đã tuyên thệ thực thi pháp luật; đất nước ta đã chứng kiến cơn giận chính đáng."
+     }
+    }
+   },
+   {
     "id": "lebron",
     "name": "LeBron James",
     "role": "athlete",
@@ -6276,6 +6729,366 @@
      "source": "https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_(crop_1).jpg",
      "author": "PhilipRomano",
      "license": "CC BY-SA 4.0"
+    }
+   },
+   {
+    "id": "oprah",
+    "name": "Oprah Winfrey",
+    "role": {
+     "zh": "电视主持人",
+     "en": "TV host",
+     "es": "Presentadora de televisión",
+     "fr": "Animatrice de télévision",
+     "ko": "TV 진행자",
+     "ja": "テレビ司会者",
+     "vi": "Người dẫn chương trình truyền hình"
+    },
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "I haven't been able to get the image of the knee on his neck out of my head.",
+     "source": "https://abc7.com/george-floyd-death-video-obama-beyonce/6221161/",
+     "text": {
+      "zh": "发文回应，之后主持特别节目《我们该何去何从》",
+      "en": "Posted a statement, then hosted the special “Where Do We Go From Here?”",
+      "es": "Publicó un mensaje y luego presentó el especial «Where Do We Go From Here?»",
+      "fr": "A publié un message, puis animé l’émission spéciale « Where Do We Go From Here? »",
+      "ko": "성명을 게시하고 이후 특별 프로그램 \"Where Do We Go From Here?\"를 진행",
+      "ja": "声明を投稿し、その後特別番組「Where Do We Go From Here?」の司会を務めた",
+      "vi": "Đăng tuyên bố, sau đó dẫn chương trình đặc biệt “Where Do We Go From Here?”"
+     },
+     "quote_tr": {
+      "zh": "膝盖压在他脖子上的那个画面，我一直无法从脑海中抹去。",
+      "es": "No he podido sacarme de la cabeza la imagen de la rodilla sobre su cuello.",
+      "fr": "Je n’arrive pas à chasser de mon esprit l’image du genou sur son cou.",
+      "ko": "그의 목을 누르던 무릎의 모습이 머릿속에서 떠나지 않는다.",
+      "ja": "彼の首に押し付けられた膝の映像が頭から離れない。",
+      "vi": "Tôi không thể xóa khỏi đầu hình ảnh đầu gối đè lên cổ anh ấy."
+     }
+    }
+   },
+   {
+    "id": "jayz",
+    "name": "Jay-Z",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-31",
+     "quote": "YES, I am human, a father and a black man in pain and I am not the only one",
+     "source": "https://www.goodmorningamerica.com/culture/story/jay-calls-minnesota-attorney-general-prosecute-responsible-george-70994982",
+     "text": {
+      "zh": "给明尼苏达州长打电话，并发声明要求起诉所有责任人",
+      "en": "Called Minnesota’s governor and issued a statement urging prosecution of everyone responsible",
+      "es": "Llamó al gobernador de Minnesota y pidió procesar a todos los responsables",
+      "fr": "A appelé le gouverneur du Minnesota et demandé des poursuites contre tous les responsables",
+      "ko": "미네소타 주지사에게 전화하고 모든 책임자 기소를 촉구하는 성명 발표",
+      "ja": "ミネソタ州知事に電話し、責任者全員の起訴を求める声明を出した",
+      "vi": "Gọi điện cho thống đốc Minnesota và ra tuyên bố yêu cầu truy tố mọi người chịu trách nhiệm"
+     },
+     "quote_tr": {
+      "zh": "是的，我是一个人，一个父亲，一个痛苦的黑人，而且我不是唯一一个",
+      "es": "SÍ, soy humano, padre y un hombre negro que sufre, y no soy el único",
+      "fr": "OUI, je suis humain, un père et un homme noir qui souffre, et je ne suis pas le seul",
+      "ko": "그렇다, 나는 인간이고 아버지이며 고통받는 흑인 남성이다. 그리고 나만 그런 게 아니다",
+      "ja": "そうだ、私は人間で、父親で、苦しむ黒人男性だ。そして私だけではない",
+      "vi": "ĐÚNG, tôi là con người, một người cha và một người đàn ông da đen đang đau đớn, và tôi không phải người duy nhất"
+     }
+    }
+   },
+   {
+    "id": "rihanna",
+    "name": "Rihanna",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "Watching my people get murdered and lynched day after day pushed me to a heavy place in my heart!",
+     "source": "https://www.revolt.tv/article/2020-05-30/75833/rihanna-demands-justice-for-george-floyd",
+     "text": {
+      "zh": "在 Instagram 发文要求为弗洛伊德讨回公道",
+      "en": "Posted on Instagram demanding justice for Floyd",
+      "es": "Publicó en Instagram exigiendo justicia para Floyd",
+      "fr": "A exigé sur Instagram justice pour Floyd",
+      "ko": "인스타그램에 플로이드를 위한 정의를 요구하는 글 게시",
+      "ja": "インスタグラムでフロイド氏への正義を求める投稿",
+      "vi": "Đăng trên Instagram đòi công lý cho Floyd"
+     },
+     "quote_tr": {
+      "zh": "眼看我的同胞日复一日地被杀害、被私刑处死，我的心情无比沉重！",
+      "es": "¡Ver cómo asesinan y linchan a mi gente día tras día me ha llevado a un lugar muy pesado en mi corazón!",
+      "fr": "Voir les miens assassinés et lynchés jour après jour m’a plongée dans une grande tristesse !",
+      "ko": "내 사람들이 날마다 살해되고 린치당하는 것을 보며 마음이 너무나 무거워졌다!",
+      "ja": "同胞が毎日のように殺され、リンチされるのを見て、心がひどく重くなった！",
+      "vi": "Chứng kiến người của tôi bị sát hại và hành hình ngày này qua ngày khác khiến lòng tôi vô cùng nặng nề!"
+     }
+    }
+   },
+   {
+    "id": "gaga",
+    "name": "Lady Gaga",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-31",
+     "quote": "I am as outraged by the death of George Floyd as I have been by the deaths of exponentially too many black lives",
+     "source": "https://www.foxnews.com/entertainment/lady-gaga-donald-trump-fool-racist-solidarity-protesters",
+     "text": {
+      "zh": "在 Instagram 发表长篇声明，呼吁制度变革",
+      "en": "Posted a long Instagram statement calling for systemic change",
+      "es": "Publicó un largo mensaje en Instagram pidiendo un cambio sistémico",
+      "fr": "A publié un long message sur Instagram appelant à un changement systémique",
+      "ko": "인스타그램에 제도적 변화를 촉구하는 긴 성명 게시",
+      "ja": "インスタグラムに制度改革を求める長文の声明を投稿",
+      "vi": "Đăng tuyên bố dài trên Instagram kêu gọi thay đổi hệ thống"
+     },
+     "quote_tr": {
+      "zh": "我对乔治·弗洛伊德之死感到愤怒，正如我对太多太多黑人的死亡感到愤怒",
+      "es": "Me indigna la muerte de George Floyd tanto como me han indignado las muertes de demasiadas vidas negras",
+      "fr": "Je suis aussi révoltée par la mort de George Floyd que par celles de bien trop de vies noires",
+      "ko": "나는 조지 플로이드의 죽음에, 너무나 많은 흑인들의 죽음에 그래왔던 것처럼 분노한다",
+      "ja": "ジョージ・フロイド氏の死に、あまりにも多くの黒人の死に対してと同じように憤っている",
+      "vi": "Tôi phẫn nộ trước cái chết của George Floyd như tôi đã phẫn nộ trước cái chết của quá nhiều người da đen"
+     }
+    }
+   },
+   {
+    "id": "kim",
+    "name": "Kim Kardashian",
+    "role": {
+     "zh": "媒体名人、企业家",
+     "en": "Media personality and businesswoman",
+     "es": "Personalidad mediática y empresaria",
+     "fr": "Personnalité médiatique et femme d’affaires",
+     "ko": "방송인·사업가",
+     "ja": "タレント・実業家",
+     "vi": "Người nổi tiếng truyền thông, doanh nhân"
+    },
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-30",
+     "quote": "I am exhausted by the heartbreak I feel seeing mothers, fathers, sisters, brothers and children suffering",
+     "source": "https://www.yahoo.com/news/kim-kardashian-infuriated-exhausted-systemic-103510555.html",
+     "text": {
+      "zh": "在 Instagram 发声明，呼吁支持逮捕涉案警察的请愿",
+      "en": "Posted an Instagram statement urging support for a petition to arrest the officers",
+      "es": "Publicó en Instagram pidiendo apoyar una petición para arrestar a los agentes",
+      "fr": "A publié sur Instagram un appel à soutenir une pétition pour arrêter les policiers",
+      "ko": "인스타그램에 경찰관 체포 청원 지지를 호소하는 성명 게시",
+      "ja": "インスタグラムで警官逮捕を求める請願への支持を呼びかけた",
+      "vi": "Đăng tuyên bố trên Instagram kêu gọi ủng hộ kiến nghị bắt các cảnh sát"
+     },
+     "quote_tr": {
+      "zh": "看到母亲、父亲、姐妹、兄弟和孩子们受苦，那种心碎让我身心俱疲",
+      "es": "Estoy agotada por el dolor que siento al ver sufrir a madres, padres, hermanas, hermanos e hijos",
+      "fr": "Je suis épuisée par le chagrin que je ressens en voyant souffrir des mères, des pères, des sœurs, des frères et des enfants",
+      "ko": "어머니, 아버지, 자매, 형제, 아이들이 고통받는 모습을 보며 느끼는 비통함에 지쳤다",
+      "ja": "母、父、姉妹、兄弟、子どもたちが苦しむのを見て感じる悲しみに疲れ果てた",
+      "vi": "Tôi kiệt sức vì đau lòng khi thấy những người mẹ, người cha, chị em, anh em và trẻ em đau khổ"
+     }
+    }
+   },
+   {
+    "id": "cook",
+    "name": "Tim Cook",
+    "role": "business_leader",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-31",
+     "quote": "Issues of human dignity will not abide standing on the sidelines.",
+     "source": "https://www.cnbc.com/2020/05/31/apple-ceo-tim-cook-email-to-employees-about-george-floyd.html",
+     "text": {
+      "zh": "致信苹果员工，宣布向人权组织捐款",
+      "en": "Wrote to Apple employees and announced donations to human-rights groups",
+      "es": "Escribió a los empleados de Apple y anunció donaciones a grupos de derechos humanos",
+      "fr": "A écrit aux employés d’Apple et annoncé des dons à des associations de défense des droits",
+      "ko": "애플 직원들에게 서한을 보내 인권 단체 기부를 발표",
+      "ja": "アップル社員に書簡を送り、人権団体への寄付を発表",
+      "vi": "Viết thư cho nhân viên Apple và công bố quyên góp cho các nhóm nhân quyền"
+     },
+     "quote_tr": {
+      "zh": "涉及人的尊严的问题，不容袖手旁观。",
+      "es": "Las cuestiones de dignidad humana no admiten quedarse al margen.",
+      "fr": "Les questions de dignité humaine ne tolèrent pas qu’on reste sur la touche.",
+      "ko": "인간 존엄의 문제는 방관을 허용하지 않는다.",
+      "ja": "人間の尊厳に関わる問題では、傍観は許されない。",
+      "vi": "Những vấn đề về phẩm giá con người không cho phép đứng ngoài cuộc."
+     }
+    }
+   },
+   {
+    "id": "bezos",
+    "name": "Jeff Bezos",
+    "role": "business_leader",
+    "category": "public",
+    "floyd": {
+     "date": "2020-06-05",
+     "quote": "Black lives matter speaks to racism and the disproportionate risk that Black people face in our law enforcement and justice system.",
+     "source": "https://www.cnbc.com/2020/06/05/jeff-bezos-amazon-customer-angry-over-black-lives-matter-message.html",
+     "text": {
+      "zh": "在 Instagram 公开回复一位反对亚马逊支持“黑命贵”的顾客",
+      "en": "On Instagram, publicly answered a customer who objected to Amazon’s Black Lives Matter message",
+      "es": "En Instagram respondió públicamente a un cliente que se oponía al mensaje de Amazon sobre Black Lives Matter",
+      "fr": "Sur Instagram, a répondu publiquement à un client hostile au message d’Amazon sur Black Lives Matter",
+      "ko": "인스타그램에서 아마존의 BLM 메시지에 반대한 고객에게 공개 답변",
+      "ja": "インスタグラムで、アマゾンのBLMメッセージに反対した顧客に公開で返信",
+      "vi": "Trên Instagram, trả lời công khai một khách hàng phản đối thông điệp Black Lives Matter của Amazon"
+     },
+     "quote_tr": {
+      "zh": "“黑命贵”说的是种族主义，以及黑人在执法和司法体系中面临的不成比例的风险。",
+      "es": "Black Lives Matter habla del racismo y del riesgo desproporcionado que enfrentan las personas negras en nuestro sistema policial y judicial.",
+      "fr": "Black Lives Matter parle du racisme et du risque disproportionné auquel les Noirs font face dans nos systèmes policier et judiciaire.",
+      "ko": "BLM은 인종차별, 그리고 흑인이 법 집행과 사법 체계에서 겪는 불균형한 위험을 말한다.",
+      "ja": "BLMは、人種差別と、黒人が法執行と司法制度で直面する不均衡なリスクについて語っている。",
+      "vi": "Black Lives Matter nói về phân biệt chủng tộc và rủi ro không cân xứng mà người da đen phải đối mặt trong hệ thống thực thi pháp luật và tư pháp."
+     }
+    }
+   },
+   {
+    "id": "zuckerberg",
+    "name": "Mark Zuckerberg",
+    "role": "business_leader",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-31",
+     "quote": "We stand with the Black community – and all those working towards justice in honor of George Floyd",
+     "source": "https://www.amny.com/business/facebook-snapchat-join-chorus-of-companies-condemning-george-floyd-death-racism/",
+     "text": {
+      "zh": "在 Facebook 发文，次日宣布向种族正义组织捐款 1000 万美元",
+      "en": "Posted on Facebook; announced $10 million for racial-justice groups the next day",
+      "es": "Publicó en Facebook; al día siguiente anunció 10 millones de dólares para grupos de justicia racial",
+      "fr": "A publié sur Facebook ; a annoncé le lendemain 10 millions de dollars pour des associations",
+      "ko": "페이스북에 글을 올리고 다음 날 인종 정의 단체에 1천만 달러 기부 발표",
+      "ja": "フェイスブックに投稿し、翌日に人種的正義の団体へ1000万ドルの寄付を発表",
+      "vi": "Đăng trên Facebook; hôm sau công bố 10 triệu USD cho các nhóm công bằng chủng tộc"
+     },
+     "quote_tr": {
+      "zh": "我们与黑人社区站在一起，也与所有为纪念乔治·弗洛伊德而争取公正的人站在一起",
+      "es": "Estamos con la comunidad negra y con todos los que trabajan por la justicia en honor a George Floyd",
+      "fr": "Nous sommes aux côtés de la communauté noire et de tous ceux qui œuvrent pour la justice en mémoire de George Floyd",
+      "ko": "우리는 흑인 공동체, 그리고 조지 플로이드를 기리며 정의를 위해 일하는 모든 이들과 함께한다",
+      "ja": "私たちは黒人コミュニティ、そしてジョージ・フロイド氏をしのび正義のために働く全ての人々と共にある",
+      "vi": "Chúng tôi đứng về phía cộng đồng người da đen và tất cả những ai đấu tranh cho công lý để tưởng nhớ George Floyd"
+     }
+    }
+   },
+   {
+    "id": "ellen",
+    "name": "Ellen DeGeneres",
+    "role": {
+     "zh": "电视主持人",
+     "en": "TV host",
+     "es": "Presentadora de televisión",
+     "fr": "Animatrice de télévision",
+     "ko": "TV 진행자",
+     "ja": "テレビ司会者",
+     "vi": "Người dẫn chương trình truyền hình"
+    },
+    "category": "public",
+    "floyd": {
+     "date": "2020-06-01",
+     "quote": "I have been posting my thoughts and my stance on this, but I haven't spoken directly because I don't know what to say.",
+     "source": "https://www.foxnews.com/entertainment/ellen-degeneres-urges-fans-send-a-whole-bunch-of-love-out-there-amid-civil-unrest-protests",
+     "text": {
+      "zh": "在 Instagram 发视频回应抗议",
+      "en": "Posted an Instagram video on the protests",
+      "es": "Publicó un video en Instagram sobre las protestas",
+      "fr": "A publié une vidéo sur Instagram au sujet des manifestations",
+      "ko": "시위에 대해 인스타그램 영상 게시",
+      "ja": "抗議についてインスタグラムに動画を投稿",
+      "vi": "Đăng video trên Instagram về các cuộc biểu tình"
+     },
+     "quote_tr": {
+      "zh": "我一直在发表我对此事的想法和立场，但一直没有直接开口，因为我不知道该说什么。",
+      "es": "He publicado mis ideas y mi postura sobre esto, pero no he hablado directamente porque no sé qué decir.",
+      "fr": "J’ai publié mes réflexions et ma position, mais je n’ai pas parlé directement parce que je ne sais pas quoi dire.",
+      "ko": "이에 대한 생각과 입장을 게시해 왔지만, 무슨 말을 해야 할지 몰라 직접 말하지는 않았다.",
+      "ja": "この件について考えや立場を投稿してきたが、何を言えばいいかわからず、直接話してはいなかった。",
+      "vi": "Tôi đã đăng suy nghĩ và lập trường của mình, nhưng chưa nói trực tiếp vì tôi không biết phải nói gì."
+     }
+    }
+   },
+   {
+    "id": "legend",
+    "name": "John Legend",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-06-19",
+     "quote": "People had every right to be outraged and every right to protest",
+     "source": "https://goodmorningamerica.com/culture/story/john-legend-nationwide-black-lives-matter-protests-people-71341233",
+     "text": {
+      "zh": "在电视采访中支持全国的“黑命贵”抗议",
+      "en": "Backed the nationwide Black Lives Matter protests in a TV interview",
+      "es": "Apoyó las protestas de Black Lives Matter en una entrevista de televisión",
+      "fr": "A soutenu les manifestations Black Lives Matter lors d’une interview télévisée",
+      "ko": "TV 인터뷰에서 전국적인 BLM 시위를 지지",
+      "ja": "テレビのインタビューで全米のBLM抗議を支持",
+      "vi": "Ủng hộ các cuộc biểu tình Black Lives Matter trong một cuộc phỏng vấn truyền hình"
+     },
+     "quote_tr": {
+      "zh": "人们完全有权愤怒，也完全有权抗议",
+      "es": "La gente tenía todo el derecho a indignarse y a protestar",
+      "fr": "Les gens avaient tout à fait le droit d’être indignés et de manifester",
+      "ko": "사람들은 분노할 권리도, 시위할 권리도 충분히 있었다",
+      "ja": "人々には怒る権利も、抗議する権利も十分にあった",
+      "vi": "Mọi người hoàn toàn có quyền phẫn nộ và có quyền biểu tình"
+     }
+    }
+   },
+   {
+    "id": "curry",
+    "name": "Stephen Curry",
+    "role": "athlete",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-28",
+     "quote": "George has a family. George didn't deserve to die,",
+     "source": "https://cbsnews.com/news/lebron-james-colin-kaepernick-stephen-curry-athletes-speaking-out-george-floyd-death/",
+     "text": {
+      "zh": "在 Instagram 发文，之后参加奥克兰的团结游行",
+      "en": "Posted on Instagram, then joined a unity march in Oakland",
+      "es": "Publicó en Instagram y luego se unió a una marcha en Oakland",
+      "fr": "A publié sur Instagram, puis rejoint une marche à Oakland",
+      "ko": "인스타그램에 글을 올리고 이후 오클랜드 연대 행진에 참여",
+      "ja": "インスタグラムに投稿し、その後オークランドの連帯行進に参加",
+      "vi": "Đăng trên Instagram, sau đó tham gia cuộc tuần hành ở Oakland"
+     },
+     "quote_tr": {
+      "zh": "乔治有家人。乔治不该死，",
+      "es": "George tiene una familia. George no merecía morir,",
+      "fr": "George a une famille. George ne méritait pas de mourir,",
+      "ko": "조지에게는 가족이 있다. 조지는 죽어서는 안 됐다,",
+      "ja": "ジョージには家族がいる。ジョージは死ぬべきではなかった、",
+      "vi": "George có gia đình. George không đáng phải chết,"
+     }
+    }
+   },
+   {
+    "id": "eilish",
+    "name": "Billie Eilish",
+    "role": "musician",
+    "category": "public",
+    "floyd": {
+     "date": "2020-05-30",
+     "quote": "Stop making everything about you. You are not in need. You are not in danger.",
+     "source": "https://www.nbcnews.com/pop-culture/celebrity/stop-making-everything-about-you-billie-eilish-denounces-all-lives-n1221216",
+     "text": {
+      "zh": "在 Instagram 发长文批评“所有人的命都重要”的说法",
+      "en": "Posted a long Instagram message criticizing “All Lives Matter”",
+      "es": "Publicó un largo mensaje en Instagram criticando «All Lives Matter»",
+      "fr": "A publié un long message sur Instagram critiquant « All Lives Matter »",
+      "ko": "인스타그램에 \"모든 생명이 소중하다\"는 말을 비판하는 긴 글 게시",
+      "ja": "インスタグラムに「オール・ライヴズ・マター」を批判する長文を投稿",
+      "vi": "Đăng bài dài trên Instagram chỉ trích khẩu hiệu “All Lives Matter”"
+     },
+     "quote_tr": {
+      "zh": "别什么都扯到你自己身上。你没有陷入困境，你没有身处危险。",
+      "es": "Deja de hacer que todo gire en torno a ti. No estás necesitado. No estás en peligro.",
+      "fr": "Arrête de tout ramener à toi. Tu n’es pas dans le besoin. Tu n’es pas en danger.",
+      "ko": "모든 걸 너에 관한 일로 만들지 마라. 너는 궁핍하지 않다. 위험에 처해 있지도 않다.",
+      "ja": "何でも自分の話にするのはやめて。あなたは困窮していないし、危険にさらされてもいない。",
+      "vi": "Đừng biến mọi thứ thành chuyện của bạn. Bạn không thiếu thốn. Bạn không gặp nguy hiểm."
+     }
     }
    }
   ]
