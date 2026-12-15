@@ -41,6 +41,7 @@ Missing languages fall back to `en`, then to the first value.
 | `tier` | `A` \| `B` \| `C` \| `P` | `A`/`B`/`C` are politicians, `P` is a public figure. See METHODOLOGY §1. |
 | `party` | string | Politicians only: `D`, `R`, `I`, or another code. Display only; never used in scoring. |
 | `district_source` | url | Tier A/B: proof that the person's jurisdiction covers the site or the victim's home. |
+| `reach` | string | Tier C only: `local` (holds office in the same city or state), `elsewhere`, or `national` (President, Vice President, cabinet). Sets the showing-up multiplier. |
 | `photo` | object | `{ src, source, author, license }`. `src` is a path under `assets/photos/` or an https URL. Leave out when no licensed photo exists. |
 
 ## Record

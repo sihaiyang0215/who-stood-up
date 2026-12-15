@@ -24,7 +24,7 @@ const UI = {
     method: [
       "<b>名单</b>：市长、警察局长、州长、事发地检察官负直接责任；事发地 400 米内及受害人住址所在选区的市、州、联邦各级民选代表负属地责任，市议会议长、州众议会议长和州参议会多数党领袖也负属地责任，不论党派。总统等其他官员和公众人物公开回应后才收录，不因沉默扣分。",
       "<b>言辞</b>分两项打分：<b>谴责力度</b>（轻描淡写、不提暴力 2 分；承认是暴力 5 分；明确谴责、称之为犯罪 9 分；强烈谴责并点明行凶者责任 12 分），加上<b>具体诉求</b>（一般性要求公正 4 分；具体可执行的要求，如仇恨罪调查、具体安全措施 8 分）。",
-      "<b>到场</b>：探望家属、出席守夜或到事发地，每次 8 分，上限 15。负直接责任和属地责任的官员到场是应尽之责，只算一半；其他官员主动到场乘 1.5。",
+      "<b>到场</b>：探望家属、出席守夜或到事发地，每次 8 分，上限 15。属地和负直接责任的官员到场是应尽之责，乘 0.25；纽约市、州的其他官员乘 0.5；外地官员乘 1；总统、副总统和内阁成员乘 2。",
       "<b>行动</b>：正式程序、组织动员、资源投入各 15 分，可验证的结果 20 分，上限 50。只是承诺不计分。",
       "<b>职位越高，空话越不值钱</b>：对案件有直接权力的官员，言辞和到场只算一半，沉默扣 20 分。",
       "<b>压力之下才回应</b>：如果某人是在被点名施压之后才回应（游行中被点名、主流媒体报道其沉默受批评、公开信），这条记录的言辞和到场只算一半，行动算 75%。",
@@ -60,7 +60,7 @@ const UI = {
     method: [
       "<b>Who is listed</b>: the mayor, police commissioner, governor and local DA have direct authority. Every elected representative, city, state or federal, whose district is within 400 m of the attack or includes the victim's home is responsible, as are the City Council Speaker, Assembly Speaker and Senate Majority Leader, whatever their party. Others, including the President, and public figures are listed once they respond, and are never penalized for silence.",
       "<b>Words</b> are graded on two axes. <b>Condemnation strength</b>: glossing over it without naming the violence 2, acknowledging the violence 5, clearly condemning it as a crime 9, strongly condemning it and naming the attackers' responsibility 12. Plus a <b>concrete demand</b>: a general call for justice 4, a specific, actionable demand such as a hate-crime investigation or a named safety measure 8.",
-      "<b>Showed up</b>: visiting the family, a vigil or the site, 8 each, up to 15. For officials responsible for the case or the area it is part of the job, so it counts half; other officials who choose to come get ×1.5.",
+      "<b>Showed up</b>: visiting the family, a vigil or the site, 8 each, up to 15. For officials responsible for the case or the area it is part of the job: ×0.25. Other New York City and State officials ×0.5, officials from elsewhere ×1, the President, Vice President and cabinet ×2.",
       "<b>Action</b>: a formal step, organizing, or committing resources 15 each; a verifiable outcome 20; up to 50. Promises alone score nothing.",
       "<b>More power, less credit for talk</b>: officials with direct authority over the case get half credit for words and showing up, and lose 20 for silence.",
       "<b>Only under pressure</b>: if someone responded only after being publicly pressured by name (a march calling them out, mainstream reports criticizing their silence, an open letter), that record gets half credit for words and showing up, and 75% for action.",
@@ -96,7 +96,7 @@ const UI = {
     method: [
       "<b>Quién aparece</b>: el alcalde, el comisionado de policía, la gobernadora y el fiscal local tienen autoridad directa. Todo representante electo, municipal, estatal o federal, cuyo distrito esté a menos de 400 m del ataque o incluya el domicilio de la víctima es responsable, al igual que la presidencia del Concejo Municipal, la de la Asamblea y el liderazgo de la mayoría del Senado estatal, sea cual sea su partido. Los demás, incluido el presidente, y las figuras públicas aparecen cuando responden y nunca se penalizan por guardar silencio.",
       "<b>Palabras</b> se valoran en dos ejes. <b>Fuerza de la condena</b>: minimizarlo sin nombrar la violencia 2, reconocer la violencia 5, condenarlo claramente como delito 9, condenarlo con firmeza señalando la responsabilidad de los agresores 12. Más una <b>exigencia concreta</b>: un llamado general a la justicia 4, una exigencia concreta y viable, como una investigación por delito de odio o una medida de seguridad específica, 8.",
-      "<b>Presencia</b>: visitar a la familia, una vigilia o el lugar, 8 cada vez, hasta 15. Para los cargos responsables del caso o de la zona es parte de su deber y cuenta la mitad; otros cargos que acuden por iniciativa propia reciben ×1,5.",
+      "<b>Presencia</b>: visitar a la familia, una vigilia o el lugar, 8 cada vez, hasta 15. Para los cargos responsables del caso o de la zona es parte de su deber: ×0,25. Otros cargos de la ciudad y el estado de Nueva York ×0,5, cargos de otros lugares ×1, el presidente, el vicepresidente y el gabinete ×2.",
       "<b>Acción</b>: un paso formal, organizar o aportar recursos, 15 cada uno; un resultado verificable 20; hasta 50. Las promesas por sí solas no suman.",
       "<b>Más poder, menos mérito por hablar</b>: los cargos con autoridad directa sobre el caso reciben la mitad por palabras y presencia, y pierden 20 si guardan silencio.",
       "<b>Solo bajo presión</b>: si alguien respondió solo después de ser presionado públicamente por su nombre (una marcha que lo señala, medios que critican su silencio, una carta abierta), ese registro recibe la mitad por palabras y presencia, y el 75 % por acción.",
@@ -132,7 +132,7 @@ const UI = {
     method: [
       "<b>Qui figure</b> : le maire, le chef de la police, la gouverneure et le procureur local ont une autorité directe. Tout élu, municipal, d'État ou fédéral, dont la circonscription se trouve à moins de 400 m de l'agression ou comprend le domicile de la victime est responsable, de même que la présidence du conseil municipal, celle de l'Assemblée et la direction de la majorité au Sénat de l'État, quel que soit son parti. Les autres, y compris le président, et les personnalités publiques figurent dès qu'ils réagissent et ne sont jamais pénalisés pour leur silence.",
       "<b>Paroles</b> : deux critères. <b>Force de la condamnation</b> : édulcorer sans nommer la violence 2, reconnaître la violence 5, condamner clairement un crime 9, condamner fermement en désignant la responsabilité des agresseurs 12. Plus une <b>demande concrète</b> : un appel général à la justice 4, une demande précise et réalisable, comme une enquête pour crime de haine ou une mesure de sécurité nommée, 8.",
-      "<b>Présence</b> : rendre visite à la famille, assister à une veillée ou se rendre sur les lieux, 8 à chaque fois, jusqu'à 15. Pour les responsables de l'affaire ou du secteur, c'est leur devoir : cela compte pour moitié ; les autres élus qui viennent d'eux-mêmes obtiennent ×1,5.",
+      "<b>Présence</b> : rendre visite à la famille, assister à une veillée ou se rendre sur les lieux, 8 à chaque fois, jusqu'à 15. Pour les responsables de l'affaire ou du secteur, c'est leur devoir : ×0,25. Autres élus de la ville et de l'État de New York ×0,5, élus d'ailleurs ×1, le président, le vice-président et les membres du cabinet ×2.",
       "<b>Action</b> : une démarche officielle, une mobilisation ou un engagement de moyens, 15 chacun ; un résultat vérifiable 20 ; jusqu'à 50. Les promesses seules ne rapportent rien.",
       "<b>Plus de pouvoir, moins de crédit pour les paroles</b> : les responsables ayant une autorité directe sur l'affaire ne reçoivent que la moitié des points pour les paroles et la présence, et perdent 20 points en cas de silence.",
       "<b>Seulement sous la pression</b> : si quelqu'un n'a réagi qu'après avoir été interpellé publiquement par son nom (une marche qui le met en cause, des médias qui critiquent son silence, une lettre ouverte), ce fait ne rapporte que la moitié des points pour les paroles et la présence, et 75 % pour l'action.",
@@ -168,7 +168,7 @@ const UI = {
     method: [
       "<b>명단</b>: 시장, 경찰청장, 주지사, 관할 지방검사는 직접 책임이 있습니다. 공격 장소에서 400m 이내이거나 피해자 거주지를 포함하는 선거구의 시·주·연방 선출직과 시의회 의장, 주 하원의장, 주 상원 다수당 대표는 정당과 관계없이 모두 책임이 있습니다. 대통령을 포함한 그 밖의 인물과 공인은 공개적으로 반응한 경우에만 포함되며, 침묵으로 감점되지 않습니다.",
       "<b>발언</b>은 두 축으로 평가합니다. <b>규탄 강도</b>: 폭력을 언급하지 않고 얼버무림 2, 폭력임을 인정 5, 범죄로 분명히 규탄 9, 강력히 규탄하고 가해자의 책임을 명시 12. 여기에 <b>구체적 요구</b>: 일반적인 정의 촉구 4, 증오범죄 수사나 특정 안전 조치처럼 구체적이고 실행 가능한 요구 8.",
-      "<b>현장</b>: 유족 방문, 추모 행사 참석, 현장 방문 각 8점, 최대 15점. 사건이나 지역에 책임이 있는 공직자에게는 당연한 의무이므로 절반만, 그 밖의 공직자가 자발적으로 오면 1.5배입니다.",
+      "<b>현장</b>: 유족 방문, 추모 행사 참석, 현장 방문 각 8점, 최대 15점. 사건이나 지역에 책임이 있는 공직자에게는 당연한 의무이므로 0.25배, 그 밖의 뉴욕시·주 공직자는 0.5배, 다른 지역 공직자는 1배, 대통령·부통령·각료는 2배입니다.",
       "<b>행동</b>: 공식 조치, 조직·동원, 자원 투입 각 15점; 검증 가능한 결과 20점; 최대 50점. 약속만으로는 점수가 없습니다.",
       "<b>권한이 클수록 말의 가치는 작다</b>: 사건에 직접 권한이 있는 공직자는 발언과 현장 점수의 절반만 받고, 침묵하면 20점이 감점됩니다.",
       "<b>압력을 받고서야 반응</b>: 이름이 거론되며 공개적으로 압박을 받은 뒤에야 반응한 경우(이름을 외친 행진, 침묵을 비판한 주요 언론 보도, 공개서한) 그 기록은 발언과 현장 점수의 절반, 행동 점수의 75%만 받습니다.",
@@ -204,7 +204,7 @@ const UI = {
     method: [
       "<b>掲載対象</b>：市長、警察本部長、州知事、管轄の地方検事は直接の責任を負います。現場から400m以内、または被害者の住所を含む選挙区の市・州・連邦の議員と、市議会議長・州下院議長・州上院多数党院内総務は、政党を問わず全員が責任を負います。大統領を含むその他の人物と著名人は、公に反応した場合のみ掲載し、沈黙による減点はありません。",
       "<b>発言</b>は二つの軸で評価します。<b>非難の強さ</b>：暴力に触れず曖昧にする 2、暴力と認める 5、犯罪として明確に非難 9、強く非難し加害者の責任を明示 12。これに<b>具体的な要求</b>：一般的な正義の要求 4、ヘイトクライム捜査や特定の安全対策など具体的で実行可能な要求 8。",
-      "<b>現場</b>：遺族訪問、追悼集会への参加、現場訪問 各8点、最大15点。事件や地域に責任を持つ公職者にとっては当然の務めなので半分、それ以外の公職者が自ら訪れた場合は1.5倍です。",
+      "<b>現場</b>：遺族訪問、追悼集会への参加、現場訪問 各8点、最大15点。事件や地域に責任を持つ公職者にとっては当然の務めなので0.25倍、その他のニューヨーク市・州の公職者は0.5倍、他地域の公職者は1倍、大統領・副大統領・閣僚は2倍です。",
       "<b>行動</b>：公式な措置、組織・動員、資源の投入 各15点；検証可能な成果 20点；最大50点。約束だけでは点数になりません。",
       "<b>権限が大きいほど言葉の価値は小さい</b>：事件に直接の権限を持つ公職者は発言と現場の点数が半分になり、沈黙すると20点減点です。",
       "<b>圧力を受けてからの対応</b>：名指しで公に圧力を受けた後にようやく反応した場合（名前を挙げたデモ、沈黙を批判する主要メディアの報道、公開書簡）、その記録は発言と現場が半分、行動が75%になります。",
@@ -240,7 +240,7 @@ const UI = {
     method: [
       "<b>Ai được liệt kê</b>: thị trưởng, ủy viên cảnh sát, thống đốc và công tố viên địa phương có thẩm quyền trực tiếp. Mọi đại biểu dân cử cấp thành phố, tiểu bang hay liên bang có khu vực bầu cử nằm trong phạm vi 400 m quanh nơi xảy ra vụ tấn công hoặc bao gồm nơi ở của nạn nhân, cùng Chủ tịch Hội đồng Thành phố, Chủ tịch Hạ viện và Lãnh đạo phe đa số Thượng viện tiểu bang, đều có trách nhiệm, bất kể đảng phái. Những người khác, kể cả Tổng thống, và người nổi tiếng chỉ được liệt kê khi họ lên tiếng công khai, và không bao giờ bị trừ điểm vì im lặng.",
       "<b>Lời nói</b> được chấm theo hai trục. <b>Mức độ lên án</b>: nói giảm nói tránh, không nhắc đến bạo lực 2; thừa nhận đó là bạo lực 5; lên án rõ ràng là tội ác 9; lên án mạnh mẽ và nêu rõ trách nhiệm của kẻ tấn công 12. Cộng thêm <b>yêu cầu cụ thể</b>: kêu gọi công lý chung chung 4; yêu cầu cụ thể, khả thi như điều tra tội ác thù hận hoặc một biện pháp an ninh cụ thể 8.",
-      "<b>Có mặt</b>: thăm gia đình, dự lễ tưởng niệm hoặc đến hiện trường, mỗi lần 8 điểm, tối đa 15. Với quan chức chịu trách nhiệm về vụ việc hoặc khu vực, đó là bổn phận nên chỉ tính một nửa; quan chức khác tự nguyện đến được nhân 1,5.",
+      "<b>Có mặt</b>: thăm gia đình, dự lễ tưởng niệm hoặc đến hiện trường, mỗi lần 8 điểm, tối đa 15. Với quan chức chịu trách nhiệm về vụ việc hoặc khu vực, đó là bổn phận: nhân 0,25. Quan chức khác của thành phố và bang New York nhân 0,5, quan chức nơi khác nhân 1, Tổng thống, Phó Tổng thống và nội các nhân 2.",
       "<b>Hành động</b>: một bước chính thức, tổ chức vận động, hoặc cam kết nguồn lực, mỗi loại 15; kết quả kiểm chứng được 20; tối đa 50. Chỉ hứa thì không có điểm.",
       "<b>Quyền lực càng lớn, lời nói càng ít giá trị</b>: quan chức có thẩm quyền trực tiếp với vụ việc chỉ nhận một nửa điểm lời nói và có mặt, và bị trừ 20 điểm nếu im lặng.",
       "<b>Chỉ phản ứng khi bị áp lực</b>: nếu ai đó chỉ lên tiếng sau khi bị gây áp lực công khai và bị nêu tên (cuộc tuần hành gọi tên họ, báo chí chính thống chỉ trích sự im lặng của họ, một bức thư ngỏ), hồ sơ đó chỉ được một nửa điểm lời nói và có mặt, và 75% điểm hành động.",

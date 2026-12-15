@@ -5,6 +5,9 @@
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     condemnPts: [0, 2, 5, 9, 12],
     demandPts: [0, 4, 8],
+    // Tier C showing up, by where the person holds office: coming is expected of New York officials,
+    // less so of officials from elsewhere, and a visit by the President or a cabinet member weighs most.
+    reach: { local: 0.5, elsewhere: 1.0, national: 2.0 },
     presencePts: 8, presenceLight: 4, presenceCap: 15,
     // Each action kind counts once; total capped.
     actionPts: { formal: 15, organize: 15, resource: 15, outcome: 20 }, actionCap: 50,
@@ -13,9 +16,9 @@
     // r = multiplier on words; p = multiplier on showing up (expected of A and B, extra effort for C);
     // silence = penalty when expected and silent; cap = action cap when it differs from actionCap.
     tier: {
-      A: { r: 0.5, p: 0.5, silence: 20 }, // politician with direct authority over the case
-      B: { r: 1.0, p: 0.5, silence: 8 },  // politician representing the location / victim's home
-      C: { r: 1.0, p: 1.5, silence: 0 },  // politician outside A/B who chose to respond
+      A: { r: 0.5, p: 0.25, silence: 20 }, // politician with direct authority over the case
+      B: { r: 1.0, p: 0.25, silence: 8 },  // politician representing the location / victim's home
+      C: { r: 1.0, p: 1.0, silence: 0 }, // p depends on reach, below  // politician outside A/B who chose to respond
       P: { r: 2.0, p: 1.0, silence: 0, cap: 35, sustained: true }, // public figure: no office, so words weigh more
     },
     deduct: { blame: 30, false_claim: 15 },
@@ -83,7 +86,8 @@
 
     // Weighted words and showing up, as they enter the total.
     out.Wx = tier.r * out.W;
-    out.Px = tier.p * out.P;
+    const pMult = o.tier === "C" ? RULES.reach[o.reach] ?? RULES.reach.elsewhere : tier.p;
+    out.Px = pMult * out.P;
     const raw = out.Wx + out.Px + out.S + out.A - out.D - out.silence;
     out.total = Math.round(Math.max(RULES.min, Math.min(RULES.max, raw)));
     out.checked = checked || recs.length > 0;

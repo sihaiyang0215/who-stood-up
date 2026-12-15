@@ -345,7 +345,8 @@
     "ko": "이번 지역 살인 사건에 대한 관할권 없음. 자발적 대응으로 평가.",
     "ja": "この地域の殺人事件に管轄権はなく、自発的な対応として評価。",
     "vi": "Không có thẩm quyền đối với vụ án mạng địa phương này; được chấm điểm là phản hồi tự nguyện."
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "tisch",
@@ -379,7 +380,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
     "author": "Daniel Torok",
     "license": "Public domain"
-   }
+   },
+   "reach": "national"
   },
   {
    "id": "blanche",
@@ -409,7 +411,8 @@
     "ko": "이번 지역 살인 사건에 대한 관할권 없음. 자발적 대응으로 평가.",
     "ja": "この地域の殺人事件に管轄権はなく、自発的な対応として評価。",
     "vi": "Không có thẩm quyền đối với vụ án mạng địa phương này; được chấm điểm là phản hồi tự nguyện."
-   }
+   },
+   "reach": "national"
   },
   {
    "id": "aviles",
@@ -583,7 +586,13 @@
     "ja": "州上院第17区、駅から400 m以内。",
     "vi": "Khu vực Thượng viện tiểu bang số 17, cách nhà ga trong vòng 400 m."
    },
-   "district_source": "https://www.nysenate.gov/district/17"
+   "district_source": "https://www.nysenate.gov/district/17",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%2801-08-25%29_NYS_Senator_Steve_Chan_-_54256916600_%28cropped%29.jpg/250px-%2801-08-25%29_NYS_Senator_Steve_Chan_-_54256916600_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(01-08-25)_NYS_Senator_Steve_Chan_-_54256916600_(cropped).jpg",
+    "author": "NY Senate Photo",
+    "license": "CC BY 2.0"
+   }
   },
   {
    "id": "chang",
@@ -652,7 +661,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Brad_Lander.jpg",
     "author": "Tessa Bury",
     "license": "CC BY 4.0"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "andykim",
@@ -666,7 +676,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Sen_Andy_Kim_118th_Congress.jpg",
     "author": "U.S. Senate Photographic Studio",
     "license": "Public domain"
-   }
+   },
+   "reach": "elsewhere"
   },
   {
    "id": "wu",
@@ -687,7 +698,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Michelle_Wu_at_Roxbury_Community_College_in_January_2024_(5435592).jpg",
     "author": "Joshua Qualls (Governor's Press Office)",
     "license": "Public domain"
-   }
+   },
+   "reach": "elsewhere"
   },
   {
    "id": "gu",
@@ -1221,7 +1233,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Grace_Meng_Official_Congressional_Photo.jpg",
     "author": "U.S. House of Representatives",
     "license": "Public domain"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "marte",
@@ -1235,7 +1248,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Accessibility_and_Housing_Announcement_at_Delancey_St-Essex_St_Station_Christopher_Marte_(cropped).jpg",
     "author": "Metropolitan Transportation Authority",
     "license": "CC BY 2.0"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "jeffries",
@@ -1249,7 +1263,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
     "author": "Office of Representative Hakeem Jeffries",
     "license": "Public domain"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "velazquez",
@@ -1263,7 +1278,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Nydia_Vel%C3%A1zquez_official_portrait.jpg",
     "author": "US House Office of Photography",
     "license": "Public domain"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "sairitupac",
@@ -1278,7 +1294,8 @@
     "vi": "Dân biểu bang New York đắc cử, khu 65"
    },
    "tier": "C",
-   "party": "D"
+   "party": "D",
+   "reach": "local"
   },
   {
    "id": "aoc",
@@ -1292,7 +1309,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
     "author": "Franmarie Metzler; U.S. House Office of Photography",
     "license": "Public domain"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "linda-lee",
@@ -1306,7 +1324,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Students_from_Nathaniel_Hawthorne_Middle_School_celebrate_Civics_Week_2025_with_Council_Member_Linda_Lee_(cropped).jpg",
     "author": "New York City Public Schools Press Office",
     "license": "CC BY 2.0"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "ung",
@@ -1320,7 +1339,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Sandra_Ung_MTA_(cropped).jpg",
     "author": "Metropolitan Transportation Authority from United States of America",
     "license": "CC BY 2.0"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "wong",
@@ -1328,7 +1348,8 @@
    "role": "council_member",
    "district": "NYC-30",
    "tier": "C",
-   "party": "D"
+   "party": "D",
+   "reach": "local"
   },
   {
    "id": "clarke",
@@ -1351,7 +1372,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:2026_Official_Portrait_of_Rep._Clarke_(D-NY).jpg",
     "author": "Brian Thorpe",
     "license": "Public domain"
-   }
+   },
+   "reach": "local"
   },
   {
    "id": "ejae",

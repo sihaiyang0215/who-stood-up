@@ -76,9 +76,10 @@ test("claims are ignored; unverified records count", () => {
 
 test("showing up is weighted by responsibility", () => {
   const i = inc([], [rec({ official: "x", type: "P", date: "2026-01-02" })]);
-  assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 4);
-  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 4);
-  assert.strictEqual(score({ id: "x", tier: "C" }, i).total, 12);
+  assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 2);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 2);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "local" }, i).total, 4);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).total, 16);
   assert.strictEqual(score({ id: "x", tier: "P" }, i).total, 8);
 });
 
@@ -118,4 +119,17 @@ test("all data files are valid", () => {
       S.scoreOfficial(o, d); // throws on bad tier or kind
     }
   }
+});
+
+test("showing up: x0.25 for A/B, by reach for C", () => {
+  const i = inc([], [rec({ official: "x", type: "P", date: "2026-01-02" })]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).Px, 2);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "local" }, i).Px, 4);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "elsewhere" }, i).Px, 8);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).Px, 16);
+});
+
+test("every tier C official in the data has a reach", () => {
+  const d = require("../data/incidents/jacky-liang-2026.json");
+  for (const o of d.officials.filter((o) => o.tier === "C")) assert.ok(["local", "elsewhere", "national"].includes(o.reach), o.id);
 });

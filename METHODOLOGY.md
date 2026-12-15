@@ -1,4 +1,4 @@
-# Methodology (v0.13)
+# Methodology (v0.14)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -77,7 +77,15 @@ Rules:
 Visiting the family, attending a vigil or rally, going to the site: 8 each.
 A photo-op without contact with the family or community counts as `light`: 4.
 
-Showing up is weighted by responsibility. For officials responsible for the case or the area (tiers A and B) it is part of the job, so it counts ×0.5. Other officials (tier C) are not expected to come, so choosing to come counts ×1.5. Public figures (tier P): ×1.0. Not showing up is never penalized by itself.
+Showing up is weighted by responsibility. Not showing up is never penalized by itself.
+
+| Who | Multiplier |
+|---|---|
+| Officials responsible for the case or the area (tiers A and B): coming is part of the job | ×0.25 |
+| Other officials holding office in the same city or state (tier C, `reach: local`) | ×0.5 |
+| Officials from elsewhere (tier C, `reach: elsewhere`) | ×1.0 |
+| The President, Vice President and cabinet members (tier C, `reach: national`) | ×2.0 |
+| Public figures (tier P) | ×1.0 |
 
 ### 2.3 Action, A (max 50)
 

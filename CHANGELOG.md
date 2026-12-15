@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.14 (2026-12-15)
+
+- Showing up weighs less for people whose job it is: tiers A and B ×0.25 (was ×0.5). Tier C now depends on where the person holds office: same city or state ×0.5, elsewhere ×1.0, President, Vice President or cabinet ×2.0 (all were ×1.5). New `reach` field on tier C officials.
+
 ## v0.13 (2026-12-15)
 
 - "Not yet heard from" is now about one comparison only: what people said after George Floyd was killed and during the Black Lives Matter protests. The earlier-attacks-on-Asian-Americans test is dropped (Young Kim and Olivia Munn leave the list). Adds LeBron James, Colin Kaepernick and Beyoncé.
