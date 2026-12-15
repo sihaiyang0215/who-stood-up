@@ -176,3 +176,5 @@ html { scroll-behavior: smooth; }
   #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
   #incident, #timeline, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 56px; }
 }
+
+.method mark, #method mark { background: #fde68a; color: #1a1a1a; padding: 0 .2em; border-radius: 3px; font-weight: 600; }
