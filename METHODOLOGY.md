@@ -1,4 +1,4 @@
-# Methodology (v0.17)
+# Methodology (v0.18)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -165,6 +165,8 @@ Harsh condemnation of the attacker is **not** penalized (§2.1).
 ```
 total = clamp( R × W + Rp × P + A − D − silence , −50, 100 )
 ```
+
+The total is rounded to one decimal and always shown with one decimal (36.0, 26.6).
 
 R is the words multiplier (§2.5) and Rp the showing-up multiplier (§2.2). W, P, and A already include their timeliness factor (§2.4) and any pressure factor (§2.5a), applied per record.
 

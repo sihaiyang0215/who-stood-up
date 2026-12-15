@@ -86,6 +86,19 @@ test("claims are ignored; unverified records count", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, excluded).total, 0);
 });
 
+test("totals keep one decimal", () => {
+  // Tier A: 13 words points x 0.5 = 6.5; a light visit on day 1 = 4 x 0.25 = 1.
+  const i = inc([], [
+    rec({ official: "x", type: "W", condemn: 3, demand: 1, date: "2026-01-02" }),
+    rec({ official: "x", type: "P", light: true, date: "2026-01-02" }),
+  ]);
+  assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 7.5);
+  // 20.25 rounds to 20.3, not 20.2.
+  const j = inc([], [rec({ official: "x", type: "A", kind: "resource", under_pressure: true, date: "2026-01-02" }),
+    rec({ official: "x", type: "W", condemn: 3, demand: 0, date: "2026-01-02" })]);
+  assert.strictEqual(score({ id: "x", tier: "C" }, j).total, 20.3);
+});
+
 test("showing up is weighted by responsibility", () => {
   const i = inc([], [rec({ official: "x", type: "P", date: "2026-01-02" })]);
   assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 2);

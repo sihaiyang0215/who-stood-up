@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.17",
+    version: "0.18",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -98,7 +98,8 @@
     const pMult = o.tier === "C" ? RULES.reach[o.reach] ?? RULES.reach.elsewhere : tier.p;
     out.Px = pMult * out.P;
     const raw = out.Wx + out.Px + out.S + out.A - out.D - out.silence;
-    out.total = Math.round(Math.max(RULES.min, Math.min(RULES.max, raw)));
+    // One decimal; the small epsilon keeps x.x5 from rounding down through float error.
+    out.total = Math.round(Math.max(RULES.min, Math.min(RULES.max, raw)) * 10 + 1e-9) / 10;
     out.checked = checked || recs.length > 0;
     return out;
   }

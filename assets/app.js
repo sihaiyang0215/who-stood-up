@@ -187,7 +187,7 @@ function render() {
         <td>${esc(I18n.role(o.role, o.district))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
         <td class="num">${fmt(s.Wx + s.S)}</td><td class="num">${fmt(s.Px)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
-        <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
+        <td class="num total">${s.checked ? s.total.toFixed(1).replace("-", "−") : "—"}${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
       </tr>`;
   }).join("");
 
@@ -303,7 +303,7 @@ function renderPanel() {
       </div>
     </div>
     <div class="p-score">
-      <div class="big"><b>${s.checked ? String(s.total).replace("-", "−") : "—"}</b></div>
+      <div class="big"><b>${s.checked ? s.total.toFixed(1).replace("-", "−") : "—"}</b></div>
       ${stat(t("colW"), s.Wx + s.S)}${stat(t("colP"), s.Px)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
     </div>
     ${o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : ""}

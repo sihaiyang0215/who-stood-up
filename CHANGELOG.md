@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.18 (2026-12-15)
+
+- Totals are rounded to one decimal (were whole numbers) and always shown with one decimal. People who were tied on a whole number can now be ranked apart.
+
 ## v0.17 (2026-12-15)
 
 - Condemnation grade C1 is split. Mourning the victim, or making a demand, without naming the violence still earns 2. Platitudes (general appeals to unity, peace or love that neither mourn the victim, name the violence nor make a demand) now earn 0, marked `platitude` on the record.
