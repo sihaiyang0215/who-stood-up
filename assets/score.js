@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.20",
+    version: "0.21",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -13,6 +13,10 @@
     // less so of officials from elsewhere, and a visit by the President or a cabinet member weighs most.
     reach: { local: 0.5, elsewhere: 1.0, national: 2.0 },
     presencePts: 8, presenceLight: 4, presenceCap: 15,
+    // A vigil (kind "vigil") is mostly being seen: worth little for a politician. Marches and rallies
+    // demand justice and keep full points.
+    // Public figures have no office, so for them it keeps full points.
+    presenceVigil: 2,
     // Each action kind counts once; total capped.
     // aid = comfort for the victim's family (visas, donations, aid funds). It shares the resource slot,
     // so only the better of the two counts. For politicians it is worth less than fighting the crime;
@@ -67,7 +71,9 @@
     out.W = c + d;
     // Showed up: each appearance adds, capped.
     for (const r of recs.filter((r) => r.type === "P")) {
-      out.P += (r.light ? RULES.presenceLight : RULES.presencePts) * tw(r.date) * pw(r);
+      const vigil = r.kind === "vigil" && o.tier !== "P";
+      const pts = vigil ? RULES.presenceVigil : r.light ? RULES.presenceLight : RULES.presencePts;
+      out.P += pts * tw(r.date) * pw(r);
     }
     out.P = Math.min(out.P, RULES.presenceCap);
     // Action: best record per kind, summed, capped.

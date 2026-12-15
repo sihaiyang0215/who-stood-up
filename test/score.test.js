@@ -180,3 +180,12 @@ test("strong condemnation of the attackers (C4) outranks clear condemnation (C3)
   assert.strictEqual(score(o, c4).W, 12);
   assert.strictEqual(score(o, c3).W, 9);
 });
+
+test("a vigil scores little for a politician but full for a public figure", () => {
+  const recs = (k) => inc([], [rec({ official: "x", type: "P", kind: k, date: "2026-01-02" })]);
+  const pol = { id: "x", tier: "C", reach: "elsewhere" };
+  const pub = { id: "x", tier: "P" };
+  assert.strictEqual(score(pol, recs("vigil")).P, 2);
+  assert.strictEqual(score(pol, recs("family")).P, 8);
+  assert.strictEqual(score(pub, recs("vigil")).P, 8);
+});

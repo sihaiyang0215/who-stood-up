@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.21 (2026-12-15)
+
+- Showing up now has a kind. Visiting the family or the site, community meetings, marches and rallies keep 8. For politicians a vigil counts 2 (was 8); public figures keep 8 for it.
+- Effect: Wu 8.5 to 5.5, Chan 33 to 32.3, Malliotakis 26.4 to 25.7, Chang 16 to 15.3, Avilés 1 to 0.3.
+
 ## v0.20 (2026-12-15)
 
 - C4 is now strong moral condemnation of the attackers themselves ("animal", "monster", "thug"). Before, C4 needed responsibility named and the harm to the community recognized; that now stays C3.

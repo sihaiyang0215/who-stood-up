@@ -1747,7 +1747,8 @@
    "source": "https://x.com/NYCMayor/status/2129078068656456059",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "family"
   },
   {
    "official": "mamdani",
@@ -1982,7 +1983,8 @@
     "ko": "어제 나는 뉴욕 시민들과 함께 재키 제차이 량을 위한 정의를 요구하며 행진했다.",
     "ja": "昨日、私はニューヨーク市民と共に、ジャッキー・ジェ・カイ・リャンさんへの正義を求めて行進した。",
     "vi": "Hôm qua, tôi đã tuần hành cùng người dân New York để đòi công lý cho Jacky Jie Cai Liang."
-   }
+   },
+   "kind": "march"
   },
   {
    "official": "tisch",
@@ -2139,7 +2141,8 @@
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "vigil"
   },
   {
    "official": "sutton",
@@ -2254,7 +2257,8 @@
    "source": "https://www.qiaobaous.com/article/219513.html",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "family"
   },
   {
    "official": "zhuang",
@@ -2291,7 +2295,8 @@
    "source": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "march"
   },
   {
    "official": "zhuang",
@@ -2339,7 +2344,8 @@
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "vigil"
   },
   {
    "official": "chan",
@@ -2407,7 +2413,8 @@
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "vigil"
   },
   {
    "official": "chang",
@@ -2444,7 +2451,8 @@
    "source": "https://www.worldjournal.com/wj/story/121470/9936942",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "vigil"
   },
   {
    "official": "malliotakis",
@@ -2471,7 +2479,8 @@
     "ko": "살인을 저지른 12세 아이가 18개월 구금으로 끝나서는 안 된다.",
     "ja": "殺人を犯した12歳がたった18か月の拘禁で済むべきではない。",
     "vi": "Một đứa trẻ 12 tuổi phạm tội giết người không nên chỉ bị giam 18 tháng."
-   }
+   },
+   "kind": "vigil"
   },
   {
    "official": "malliotakis",
@@ -2557,7 +2566,8 @@
    "source": "https://www.nbcnews.com/news/us-news/thousands-march-liang-jie-cai-chef-brooklyn-subway-beating-rcna614198",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "vigil"
   },
   {
    "official": "wu",
@@ -3042,7 +3052,8 @@
    "review_note": "Originally reported by HK01; link the HK01 article.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "march"
   },
   {
    "official": "mcjin",
@@ -3366,7 +3377,8 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "review_note": "Rechecked 2026-12-14: a closed-door meeting is not organizing a rally, campaign or fundraiser (METHODOLOGY 2.3); counted as showing up with the community (2.2)."
+   "review_note": "Rechecked 2026-12-14: a closed-door meeting is not organizing a rally, campaign or fundraiser (METHODOLOGY 2.3); counted as showing up with the community (2.2).",
+   "kind": "meeting"
   },
   {
    "official": "mamdani",
@@ -3704,7 +3716,8 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "review_note": "Rechecked 2026-12-14: a town hall meeting is not organizing a rally, campaign or fundraiser (METHODOLOGY 2.3); counted as showing up with the community (2.2)."
+   "review_note": "Rechecked 2026-12-14: a town hall meeting is not organizing a rally, campaign or fundraiser (METHODOLOGY 2.3); counted as showing up with the community (2.2).",
+   "kind": "meeting"
   },
   {
    "official": "zhuang",
@@ -3750,7 +3763,8 @@
    "source": "https://x.com/CMSusanZhuang/status/2131781940567294171",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "rally"
   },
   {
    "official": "james",
@@ -3796,7 +3810,8 @@
    "source": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "rally"
   },
   {
    "official": "sutton",
@@ -3951,7 +3966,8 @@
    "source": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "rally"
   },
   {
    "official": "menin",
@@ -3969,7 +3985,8 @@
    "source": "https://council.nyc.gov/press/2026/12/09/3419/",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "meeting"
   },
   {
    "official": "menin",
@@ -4067,7 +4084,8 @@
    "source": "https://x.com/RepGraceMeng/status/2129326704438980941",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "rally"
   },
   {
    "official": "meng",
@@ -4115,7 +4133,8 @@
    "source": "https://x.com/RepGraceMeng/status/2131888486990901258",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "kind": "rally"
   },
   {
    "official": "marte",
@@ -4142,7 +4161,8 @@
     "ko": "우리 모두의 삶에는 재키 같은 사람이 있다.",
     "ja": "誰の人生にもジャッキーのような人がいる。",
     "vi": "Ai trong chúng ta cũng biết một Jacky trong đời mình."
-   }
+   },
+   "kind": "rally"
   },
   {
    "official": "jeffries",
@@ -4875,7 +4895,8 @@
     "ko": "오늘 전국의 모든 사람이 그의 이름, 재키 량을 불러야 한다",
     "ja": "今日、全国の誰もが彼の名前、ジャッキー・リャンを口にしなければならない",
     "vi": "Hôm nay, mọi người trên khắp đất nước phải gọi tên anh, Jacky Liang"
-   }
+   },
+   "kind": "rally"
   },
   {
    "official": "lieu",

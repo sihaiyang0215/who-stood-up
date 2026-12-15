@@ -1,4 +1,4 @@
-# Methodology (v0.20)
+# Methodology (v0.21)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -77,7 +77,8 @@ Rules:
 
 ### 2.2 Showed up, P (max 15)
 
-Visiting the family, attending a vigil or rally, going to the site: 8 each.
+Visiting the family or the victim (`kind: family`), going to the site (`site`), convening or attending a community meeting with officials (`meeting`), or joining a march (`march`) or rally (`rally`) that demands justice: 8 each.
+A vigil (`vigil`) is mostly being seen. For politicians it counts 2. Public figures, who have no office, still get 8 for it.
 A photo-op without contact with the family or community counts as `light`: 4.
 
 Showing up is weighted by responsibility. Not showing up is never penalized by itself.
