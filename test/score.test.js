@@ -60,6 +60,8 @@ test("claims are ignored; unverified records count", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, claim).total, 0);
   const unverified = inc([], [{ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02", status: "unverified" }]);
   assert.strictEqual(score({ id: "x", tier: "B" }, unverified).total, 20);
+  const excluded = inc([], [{ official: "x", type: "A", kind: "organize", date: "2026-01-02", status: "excluded" }]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, excluded).total, 0);
 });
 
 test("action cap and timeliness", () => {

@@ -31,8 +31,8 @@
   function scoreOfficial(o, incident, opts = {}) {
     const tier = RULES.tier[o.tier];
     if (!tier) throw new Error(`Unknown tier "${o.tier}" for ${o.id}`);
-    // Every record counts except claims (promises with nothing to check yet).
-    const counted = (r) => r.status !== "claim";
+    // Every record counts except claims (promises with nothing to check yet) and excluded records.
+    const counted = (r) => r.status !== "claim" && r.status !== "excluded";
     const recs = incident.records.filter((r) => r.official === o.id && counted(r));
     const out = { W: 0, P: 0, A: 0, D: 0, silence: 0, first: null, total: 0 };
 

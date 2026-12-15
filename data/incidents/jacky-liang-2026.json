@@ -1194,13 +1194,13 @@
     "vi": "Đề nghị cấp thị thực nhân đạo cho gia đình, được Tổng thống chấp thuận"
    },
    "source": "https://x.com/NYCMayor/status/2129774219688812555",
-   "kind": "formal",
+   "kind": "resource",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
-   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\".",
+   "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\". Rechecked 2026-12-14: a phone request to the President is not a formal act under METHODOLOGY 2.3 (charges, a formal letter, a hearing, a bill) and visas are not within the mayor's powers; counted as victim aid (resource).",
    "quote": "I requested that he grant visas to the families of the New Yorkers who..."
   },
   {
@@ -2272,8 +2272,8 @@
    },
    "source": "https://udn.com/news/story/7331/9929062",
    "kind": "organize",
-   "review_note": "Sharing a link is light; reviewer decides whether it meets 'organize'.",
-   "status": "unverified",
+   "review_note": "Sharing a link is light; reviewer decides whether it meets 'organize'. Rechecked 2026-12-14: sharing a fundraiser link is not organizing a fundraiser (METHODOLOGY 2.3) and matches no other kind, so it is not scored.",
+   "status": "excluded",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
   },
@@ -2616,7 +2616,7 @@
   },
   {
    "official": "mamdani",
-   "type": "A",
+   "type": "P",
    "date": "2026-12-09",
    "summary": {
     "zh": "在市政厅召集亚裔社区领袖圆桌会议",
@@ -2628,12 +2628,12 @@
     "vi": "Triệu tập hội nghị bàn tròn tại Tòa Thị chính với các lãnh đạo cộng đồng người Mỹ gốc Á"
    },
    "source": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
-   "kind": "organize",
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "review_note": "Rechecked 2026-12-14: a closed-door meeting is not organizing a rally, campaign or fundraiser (METHODOLOGY 2.3); counted as showing up with the community (2.2)."
   },
   {
    "official": "mamdani",
@@ -2884,7 +2884,7 @@
   },
   {
    "official": "zhuang",
-   "type": "A",
+   "type": "P",
    "date": "2026-12-09",
    "summary": {
     "zh": "召集警察局、消防局、MTA 等部门举行公共安全市民大会",
@@ -2896,10 +2896,10 @@
     "vi": "Triệu tập buổi đối thoại cộng đồng về an toàn công cộng với NYPD, FDNY, MTA và các cơ quan khác"
    },
    "source": "https://x.com/CMSusanZhuang/status/2130711170206314831",
-   "kind": "organize",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "review_note": "Rechecked 2026-12-14: a town hall meeting is not organizing a rally, campaign or fundraiser (METHODOLOGY 2.3); counted as showing up with the community (2.2)."
   },
   {
    "official": "zhuang",

@@ -4,7 +4,8 @@ Rule changes to METHODOLOGY.md and `assets/score.js`.
 
 ## v0.7 (2026-12-14)
 
-- Rating labels (Stood up, Some action, Token gesture, Failed / harmful) removed; only the score is shown. Scoring is unchanged.
+- Rating labels (Stood up, Some action, Token gesture, Failed / harmful) removed; only the score is shown.
+- §2.3 clarified: meetings and town halls count as showing up, not `organize`; help for the victim's family counts as `resource`; records matching no kind get `status: "excluded"`. All `formal` and `organize` records were rechecked: Mamdani's visa request became `resource` and his roundtable showing up; Zhuang's town hall became showing up; Jay Chou's shared fundraiser link is excluded.
 
 ## v0.6 (2026-12-14)
 

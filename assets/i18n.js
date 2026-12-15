@@ -15,7 +15,7 @@ const UI = {
     exampleBanner: "示例数据（虚构）—— 仅用于演示评分规则",
     balanceTitle: "对称性自检",
     balanceDesc: "按党派分组的政治人物平均分，供任何人检查评分是否系统性偏向一方。",
-    status: { unverified: "待复核", claim: "本人声称，不计分" },
+    status: { unverified: "待复核", claim: "本人声称，不计分", excluded: "不计分" },
     avg: "平均", records: "记录与来源", noRecords: "暂无已核实记录", source: "来源",
     methodTitle: "怎么评分",
     method: [
@@ -48,7 +48,7 @@ const UI = {
     exampleBanner: "Example data (fictional), only to demonstrate the scoring rules",
     balanceTitle: "Symmetry check",
     balanceDesc: "Average politician score by party, so anyone can check whether scoring leans toward one side.",
-    status: { unverified: "pending review", claim: "self-reported claim, not scored" },
+    status: { unverified: "pending review", claim: "self-reported claim, not scored", excluded: "not scored" },
     avg: "avg", records: "Records and sources", noRecords: "No verified records yet", source: "Source",
     methodTitle: "How scoring works",
     method: [
@@ -81,7 +81,7 @@ const UI = {
     exampleBanner: "Datos de ejemplo (ficticios), solo para mostrar las reglas de puntuación",
     balanceTitle: "Control de simetría",
     balanceDesc: "Puntuación media de los políticos por partido, para que cualquiera compruebe si la puntuación favorece a un lado.",
-    status: { unverified: "pendiente de revisión", claim: "declaración propia, no puntúa" },
+    status: { unverified: "pendiente de revisión", claim: "declaración propia, no puntúa", excluded: "no puntúa" },
     avg: "media", records: "Registros y fuentes", noRecords: "Aún no hay registros verificados", source: "Fuente",
     methodTitle: "Cómo se puntúa",
     method: [
@@ -114,7 +114,7 @@ const UI = {
     exampleBanner: "Données d'exemple (fictives), uniquement pour illustrer les règles de notation",
     balanceTitle: "Contrôle de symétrie",
     balanceDesc: "Score moyen des responsables politiques par parti, pour que chacun puisse vérifier si la notation penche d'un côté.",
-    status: { unverified: "en attente de vérification", claim: "déclaration de l'intéressé, non notée" },
+    status: { unverified: "en attente de vérification", claim: "déclaration de l'intéressé, non notée", excluded: "non comptabilisé" },
     avg: "moy.", records: "Faits et sources", noRecords: "Aucun fait vérifié pour l'instant", source: "Source",
     methodTitle: "Comment la note est calculée",
     method: [
@@ -147,7 +147,7 @@ const UI = {
     exampleBanner: "예시 데이터(가상) — 점수 규칙 설명용",
     balanceTitle: "대칭성 점검",
     balanceDesc: "정당별 정치인 평균 점수. 누구나 점수가 한쪽으로 치우쳤는지 확인할 수 있습니다.",
-    status: { unverified: "검토 대기", claim: "본인 주장, 점수 미반영" },
+    status: { unverified: "검토 대기", claim: "본인 주장, 점수 미반영", excluded: "점수 미반영" },
     avg: "평균", records: "기록과 출처", noRecords: "아직 검증된 기록이 없습니다", source: "출처",
     methodTitle: "점수 산정 방식",
     method: [
@@ -180,7 +180,7 @@ const UI = {
     exampleBanner: "サンプルデータ（架空）— 採点ルールの説明用",
     balanceTitle: "対称性チェック",
     balanceDesc: "政党別の政治家の平均スコア。採点が一方に偏っていないか誰でも確認できます。",
-    status: { unverified: "確認待ち", claim: "本人の主張・採点対象外" },
+    status: { unverified: "確認待ち", claim: "本人の主張・採点対象外", excluded: "採点対象外" },
     avg: "平均", records: "記録と出典", noRecords: "確認済みの記録はまだありません", source: "出典",
     methodTitle: "採点の仕組み",
     method: [
@@ -213,7 +213,7 @@ const UI = {
     exampleBanner: "Dữ liệu mẫu (hư cấu), chỉ để minh họa quy tắc chấm điểm",
     balanceTitle: "Kiểm tra cân bằng",
     balanceDesc: "Điểm trung bình của chính trị gia theo đảng, để bất kỳ ai cũng có thể kiểm tra việc chấm điểm có nghiêng về một phía hay không.",
-    status: { unverified: "chờ duyệt", claim: "tự nhận, không tính điểm" },
+    status: { unverified: "chờ duyệt", claim: "tự nhận, không tính điểm", excluded: "không tính điểm" },
     avg: "TB", records: "Hồ sơ và nguồn", noRecords: "Chưa có hồ sơ đã xác minh", source: "Nguồn",
     methodTitle: "Cách chấm điểm",
     method: [

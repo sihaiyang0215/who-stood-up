@@ -79,6 +79,7 @@ A photo-op without contact with the family or community counts as `light`: 4.
 | `outcome` | A verifiable result: hate-crime charges, a bill passed, a measure in place with data, funds delivered | 20 |
 
 Each kind counts once (the best record). For politicians the action must be within their own powers.
+A meeting or town hall with the community counts as showing up (§2.2), not `organize`. Helping the victim's family, such as requesting visas from another authority, counts as `resource` (victim aid). Something that matches no kind, such as sharing a fundraiser link, is kept with `status: "excluded"` and not scored.
 Promises without a document to check are recorded as claims and **not scored**. They are rechecked after 30 days.
 
 ### 2.4 Timeliness, T

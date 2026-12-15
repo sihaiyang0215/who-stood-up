@@ -86,6 +86,7 @@ function renderStatic() {
 }
 
 const claims = (o) => state.inc.records.filter((r) => r.official === o.id && r.status === "claim").length;
+const unscored = (x) => x.status === "claim" || x.status === "excluded";
 const scoreOf = (o) => Score.scoreOfficial(o, state.inc);
 
 function render() {
@@ -171,13 +172,13 @@ function renderPanel() {
   const stat = (label, v, neg) => `<div><span class="muted">${esc(label)}</span><b>${v ? (neg ? "−" : "") + fmt(v) : "–"}</b></div>`;
 
   const items = recs.map((x) => `
-    <li class="rec ${x.status === "claim" ? "pending" : ""} t${x.type}">
+    <li class="rec ${unscored(x) ? "pending" : ""} t${x.type}">
       <div class="rec-head">
         <span class="muted">${esc(x.date)}</span>
         <b>${esc(typeLabel[x.type] || x.type)}</b>
         ${x.type === "W" && x.condemn ? `<span class="grade c${x.condemn}">${esc(t("condemn")[x.condemn])}</span>` : ""}
         ${x.type === "W" && x.demand ? `<span class="grade">${esc(t("demand")[x.demand])}</span>` : ""}
-        ${x.status !== "claim" ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
+        ${!unscored(x) ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
         ${x.under_pressure ? link(x.pressure_source, esc(t("pressure")), "pressure") : ""}
       </div>
       ${x.quote ? `<blockquote>${esc(x.quote)}</blockquote>` : ""}
