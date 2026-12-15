@@ -5762,6 +5762,49 @@
     }
    },
    {
+    "id": "hillary",
+    "name": "Hillary Clinton",
+    "role": {
+     "zh": "前国务卿",
+     "en": "Former Secretary of State",
+     "es": "Exsecretaria de Estado",
+     "fr": "Ancienne secrétaire d’État",
+     "ko": "전 국무장관",
+     "ja": "元国務長官",
+     "vi": "Cựu Ngoại trưởng"
+    },
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-06-04",
+     "quote": "These are tumultuous times for America. But we cannot turn a blind eye to what’s happening right now.",
+     "source": "https://medium.com/@HillaryClinton/george-floyds-life-mattered-433d8f085d7f",
+     "text": {
+      "zh": "发表文章《乔治·弗洛伊德的生命很重要》",
+      "en": "Published the essay “George Floyd’s Life Mattered”",
+      "es": "Publicó el ensayo «La vida de George Floyd importaba»",
+      "fr": "A publié le texte « La vie de George Floyd comptait »",
+      "ko": "에세이 「조지 플로이드의 생명은 소중했다」 발표",
+      "ja": "エッセイ「ジョージ・フロイドの命は大切だった」を発表",
+      "vi": "Đăng bài viết “Mạng sống của George Floyd có ý nghĩa”"
+     },
+     "quote_tr": {
+      "zh": "这是美国的动荡时期。但我们不能对眼下正在发生的事视而不见。",
+      "es": "Son tiempos turbulentos para Estados Unidos. Pero no podemos hacer la vista gorda ante lo que está pasando ahora mismo.",
+      "fr": "Ce sont des temps tumultueux pour l’Amérique. Mais nous ne pouvons pas fermer les yeux sur ce qui se passe en ce moment.",
+      "ko": "지금은 미국에 격동의 시기다. 하지만 지금 일어나고 있는 일을 외면할 수는 없다.",
+      "ja": "今はアメリカにとって激動の時だ。だが、いま起きていることから目を背けることはできない。",
+      "vi": "Đây là thời kỳ hỗn loạn của nước Mỹ. Nhưng chúng ta không thể làm ngơ trước những gì đang diễn ra lúc này."
+     }
+    },
+    "photo": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hillary_Clinton_official_Secretary_of_State_portrait_crop.jpg/250px-Hillary_Clinton_official_Secretary_of_State_portrait_crop.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:Hillary_Clinton_official_Secretary_of_State_portrait_crop.jpg",
+     "author": "United States Department of State",
+     "license": "Public domain"
+    }
+   },
+   {
     "id": "grassley",
     "name": "Chuck Grassley",
     "role": "us_senator",
