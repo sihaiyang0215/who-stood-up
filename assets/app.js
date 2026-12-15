@@ -121,6 +121,8 @@ function statementLine(o) {
 }
 
 // Party label with a colored dot: red for Republicans, blue for Democrats.
+// A quote in its original words, then the translation for the chosen language when there is one.
+const quoteTr = (tr) => (tr && tr[I18n.lang] ? `<span class="qtr">${esc(tr[I18n.lang])}</span>` : "");
 const partyTag = (p) => `<span class="party p-${esc(p)}">${esc(I18n.t("party")[p] || p)}</span>`;
 
 function renderStatic() {
@@ -220,7 +222,7 @@ function renderNotYet() {
     <li>${avatar(p)}<div class="ny-text">
       <span class="name">${esc(I18n.pick(p.name))}</span>${p.party ? " " + partyTag(p.party) : ""}
       <span class="muted"> · ${esc(I18n.role(p.role, p.district))}</span><br>
-      ${p.floyd ? `<span class="said then">${esc(t("floydSaid"))}${esc(p.floyd.date)} · ${esc(I18n.pick(p.floyd.text))}${p.floyd.quote ? `: <q>${esc(p.floyd.quote)}</q>` : ""}
+      ${p.floyd ? `<span class="said then">${esc(t("floydSaid"))}${esc(p.floyd.date)} · ${esc(I18n.pick(p.floyd.text))}${p.floyd.quote ? `: <q>${esc(p.floyd.quote)}</q>${quoteTr(p.floyd.quote_tr) ? ` (${quoteTr(p.floyd.quote_tr)})` : ""}` : ""}
         ${link(p.floyd.source, esc(host(p.floyd.source)), "src")}${p.floyd.more ? " " + link(p.floyd.more, esc(host(p.floyd.more)), "src") : ""}</span><br>` : ""}
       ${p.prior ? `<span class="said then">${esc(t("priorSaid"))}${esc(p.prior.date)} · ${link(p.prior.source, esc(I18n.pick(p.prior.event)))}</span><br>` : ""}
       <span class="said now">${esc(t("nowSaid")).replace("{date}", esc(ny.checked))}</span>
@@ -254,7 +256,7 @@ function renderPanel() {
         ${!unscored(x) ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
         ${x.under_pressure ? link(x.pressure_source, esc(t("pressure")), "pressure") : ""}
       </div>
-      ${x.quote ? `<blockquote>${esc(x.quote)}</blockquote>` : ""}
+      ${x.quote ? `<blockquote>${esc(x.quote)}${quoteTr(x.quote_tr)}</blockquote>` : ""}
       <p>${esc(I18n.pick(x.summary))}</p>
       <p class="src">${link(x.source, `${esc(t("readSource"))} · ${esc(host(x.source))} ↗`)}</p>
     </li>`).join("");

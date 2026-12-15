@@ -143,3 +143,5 @@ body.panel-open { overflow: hidden; }
 #notyet .src { font-size: .75rem; color: var(--muted); margin-left: .3em; }
 #notyet li { display: flex; gap: 10px; align-items: flex-start; }
 #notyet .ny-text { flex: 1; min-width: 0; }
+blockquote .qtr { display: block; margin-top: .3em; font-style: normal; color: var(--muted); font-size: .92em; }
+#notyet .qtr { color: var(--muted); }

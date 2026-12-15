@@ -81,7 +81,7 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 ## Not yet heard from
 
-`not_yet` on the incident: `{ checked, people: [...] }`. `checked` is the date of the last search. Each person has `id`, `name`, `role`, `district` (optional), `category` (`politician` or `public`), `party` (politicians), `party`, optional `photo` (same shape as for listed people), `floyd: { date, text, quote, source, more }` (what they said after George Floyd was killed or during the Black Lives Matter protests; `more` is an optional second source), and optionally `silence_reported` (a mainstream report of their silence on this case). Not scored. See METHODOLOGY §1.
+`not_yet` on the incident: `{ checked, people: [...] }`. `checked` is the date of the last search. Each person has `id`, `name`, `role`, `district` (optional), `category` (`politician` or `public`), `party` (politicians), `party`, optional `photo` (same shape as for listed people), `floyd: { date, text, quote, quote_tr, source, more }` (what they said after George Floyd was killed or during the Black Lives Matter protests; `more` is an optional second source), and optionally `silence_reported` (a mainstream report of their silence on this case). Not scored. See METHODOLOGY §1.
 
 ## Videos
 
@@ -90,3 +90,7 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 ## Case timeline
 
 `timeline` on the incident: legal developments in date order, shown under the summary. Each entry: `date`, `text` (in every language), `sources` (urls), `upcoming: true` for a scheduled date still ahead, and `drafted: true` when the collector added it. Name judges and courts; never name suspects who are minors.
+
+## Quote translations
+
+`quote` stays in the speaker's own words. `quote_tr` (records and `floyd` entries) holds a translation for each other site language, keyed by language code; the page shows it under the original when that language is chosen.

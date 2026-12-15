@@ -1391,7 +1391,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 3
+   "condemn": 3,
+   "quote_tr": {
+    "zh": "梁杰财只是在漫长的一天工作后想回家，他遭受的残暴袭击令人震惊、令人发指。",
+    "es": "El brutal ataque contra Liang Jie Cai, que solo intentaba volver a casa tras un largo día de trabajo, fue horrible y despreciable.",
+    "fr": "L'agression brutale contre Liang Jie Cai, qui voulait simplement rentrer chez lui après une longue journée de travail, était horrible et ignoble.",
+    "ko": "긴 하루 일을 마치고 집에 가려던 량제차이에 대한 잔혹한 폭행은 끔찍하고 비열했다.",
+    "ja": "長い一日の仕事を終えて帰宅しようとしていただけの梁傑財さんへの残忍な暴行は、恐ろしく卑劣なものだった。",
+    "vi": "Vụ tấn công tàn bạo nhằm vào Lương Kiệt Tài, người chỉ đang cố về nhà sau một ngày làm việc dài, thật kinh hoàng và đáng khinh."
+   }
   },
   {
    "official": "mamdani",
@@ -1413,7 +1421,15 @@
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 1,
-   "demand": 1
+   "demand": 1,
+   "quote_tr": {
+    "zh": "确保所有责任人都被完全追究责任",
+    "es": "garantizar que todos los responsables rindan cuentas plenamente",
+    "fr": "veiller à ce que tous les responsables rendent pleinement des comptes",
+    "ko": "책임 있는 모든 이들이 온전히 책임지도록 하겠다",
+    "ja": "責任ある者全員に完全に責任を取らせる",
+    "vi": "bảo đảm những kẻ chịu trách nhiệm phải chịu trách nhiệm đầy đủ"
+   }
   },
   {
    "official": "mamdani",
@@ -1454,7 +1470,15 @@
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
    "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\". Rechecked 2026-12-14: a phone request to the President is not a formal act under METHODOLOGY 2.3 (charges, a formal letter, a hearing, a bill) and visas are not within the mayor's powers; counted as victim aid (resource).",
-   "quote": "I requested that he grant visas to the families of the New Yorkers who..."
+   "quote": "I requested that he grant visas to the families of the New Yorkers who...",
+   "quote_tr": {
+    "zh": "我请求他为这些纽约人的家属发放签证……",
+    "es": "Le pedí que concediera visados a las familias de los neoyorquinos que...",
+    "fr": "Je lui ai demandé d'accorder des visas aux familles des New-Yorkais qui...",
+    "ko": "그에게 뉴욕 시민들의 가족에게 비자를 발급해 달라고 요청했다…",
+    "ja": "私は彼に、ニューヨーク市民の家族にビザを出すよう要請した……",
+    "vi": "Tôi đã đề nghị ông ấy cấp thị thực cho gia đình của những người New York đã..."
+   }
   },
   {
    "official": "mamdani",
@@ -1477,7 +1501,15 @@
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
    "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\".",
-   "quote": "since the horrific killing of Jacky Liang, the NYPD has deployed 100 additional officers to our subway system."
+   "quote": "since the horrific killing of Jacky Liang, the NYPD has deployed 100 additional officers to our subway system.",
+   "quote_tr": {
+    "zh": "自梁杰财惨遭杀害以来，纽约市警局已在地铁系统增派 100 名警员。",
+    "es": "desde el horrible asesinato de Jacky Liang, la policía de Nueva York ha desplegado 100 agentes más en el metro.",
+    "fr": "depuis le meurtre horrible de Jacky Liang, la police de New York a déployé 100 agents supplémentaires dans le métro.",
+    "ko": "재키 량의 끔찍한 살해 이후 뉴욕 경찰은 지하철에 경찰관 100명을 추가 배치했다.",
+    "ja": "ジャッキー・リャンさんの凄惨な殺害以降、ニューヨーク市警は地下鉄に警官100人を追加配置した。",
+    "vi": "kể từ vụ sát hại kinh hoàng Jacky Liang, cảnh sát New York đã triển khai thêm 100 sĩ quan vào hệ thống tàu điện ngầm."
+   }
   },
   {
    "official": "mamdani",
@@ -1500,7 +1532,15 @@
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death.amp",
    "review_note": "Marked under pressure: came after the Dec. 5 march where marchers chanted \"Where is Mamdani?\".",
-   "condemn": 1
+   "condemn": 1,
+   "quote_tr": {
+    "zh": "梁杰财今天本应还活着。他的家人本不该为他哀悼。",
+    "es": "Jacky Liang debería estar vivo hoy. Su familia no debería tener que llorarlo.",
+    "fr": "Jacky Liang devrait être en vie aujourd'hui. Sa famille ne devrait pas avoir à le pleurer.",
+    "ko": "재키 량은 오늘 살아 있어야 했다. 그의 가족이 그를 애도할 일은 없어야 했다.",
+    "ja": "ジャッキー・リャンさんは今も生きているべきだった。家族が彼を悼まねばならないことなどあってはならない。",
+    "vi": "Jacky Liang lẽ ra hôm nay vẫn còn sống. Gia đình anh không đáng phải để tang anh."
+   }
   },
   {
    "official": "hochul",
@@ -1521,7 +1561,15 @@
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 3,
-   "review_note": "Strong words about the act but does not address the attackers or ask for anything."
+   "review_note": "Strong words about the act but does not address the attackers or ask for anything.",
+   "quote_tr": {
+    "zh": "对梁杰财残暴、冷酷、无情的谋杀",
+    "es": "el asesinato brutal, despiadado y cruel de Jacky Liang",
+    "fr": "le meurtre brutal, impitoyable et froid de Jacky Liang",
+    "ko": "재키 량에 대한 잔혹하고 냉담하며 비정한 살인",
+    "ja": "ジャッキー・リャンさんへの残忍で冷酷非情な殺害",
+    "vi": "vụ sát hại tàn bạo, nhẫn tâm, lạnh lùng Jacky Liang"
+   }
   },
   {
    "official": "hochul",
@@ -1599,7 +1647,15 @@
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 1,
-   "demand": 1
+   "demand": 1,
+   "quote_tr": {
+    "zh": "我们将为此案带来正义和问责。",
+    "es": "Haremos justicia y exigiremos responsabilidades en este caso.",
+    "fr": "Nous apporterons justice et responsabilité dans cette affaire.",
+    "ko": "이 사건에 정의와 책임을 실현하겠다.",
+    "ja": "この事件で正義と責任の追及を実現する。",
+    "vi": "Chúng tôi sẽ mang lại công lý và trách nhiệm giải trình cho vụ này."
+   }
   },
   {
    "official": "james",
@@ -1618,7 +1674,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "quote": "Yesterday, I marched with New Yorkers to call for justice for Jacky Jie Cai Liang."
+   "quote": "Yesterday, I marched with New Yorkers to call for justice for Jacky Jie Cai Liang.",
+   "quote_tr": {
+    "zh": "昨天，我和纽约人一起游行，为梁杰财讨公道。",
+    "es": "Ayer marché con neoyorquinos para pedir justicia para Jacky Jie Cai Liang.",
+    "fr": "Hier, j'ai marché avec des New-Yorkais pour réclamer justice pour Jacky Jie Cai Liang.",
+    "ko": "어제 나는 뉴욕 시민들과 함께 재키 제차이 량을 위한 정의를 요구하며 행진했다.",
+    "ja": "昨日、私はニューヨーク市民と共に、ジャッキー・ジェ・カイ・リャンさんへの正義を求めて行進した。",
+    "vi": "Hôm qua, tôi đã tuần hành cùng người dân New York để đòi công lý cho Jacky Jie Cai Liang."
+   }
   },
   {
    "official": "tisch",
@@ -1640,7 +1704,15 @@
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 3,
-   "demand": 1
+   "demand": 1,
+   "quote_tr": {
+    "zh": "我希望所有涉案者和责任人都被完全追究责任。",
+    "es": "Espero que todos los implicados y responsables rindan cuentas plenamente.",
+    "fr": "J'espère que toutes les personnes impliquées et responsables répondront pleinement de leurs actes.",
+    "ko": "관련자와 책임자 모두가 온전히 책임지기를 바란다.",
+    "ja": "関与した者、責任ある者全員が完全に責任を問われることを望む。",
+    "vi": "Tôi hy vọng mọi người liên quan và chịu trách nhiệm đều bị truy cứu đầy đủ."
+   }
   },
   {
    "official": "trump",
@@ -1721,7 +1793,15 @@
    "retrieved": "2026-12-14",
    "condemn": 3,
    "demand": 2,
-   "review_note": "Regraded C4 to C3 (2026-12-14): calls the attackers \"juvenile thugs and horrible people\" (moral judgment, responsibility on the attackers) but does not recognize harm to the victim's family or community, which C4 requires (METHODOLOGY 2.1)."
+   "review_note": "Regraded C4 to C3 (2026-12-14): calls the attackers \"juvenile thugs and horrible people\" (moral judgment, responsibility on the attackers) but does not recognize harm to the victim's family or community, which C4 requires (METHODOLOGY 2.1).",
+   "quote_tr": {
+    "zh": "对少年暴徒和恶人判处终身监禁",
+    "es": "cadena perpetua para matones juveniles y gente horrible",
+    "fr": "la perpétuité pour les voyous mineurs et les gens horribles",
+    "ko": "청소년 폭력배와 끔찍한 자들에게 종신형을",
+    "ja": "少年の暴漢やひどい連中には終身刑を",
+    "vi": "tù chung thân cho côn đồ vị thành niên và những kẻ tồi tệ"
+   }
   },
   {
    "official": "blanche",
@@ -1821,7 +1901,15 @@
    "retrieved": "2026-12-14",
    "condemn": 1,
    "review_note": "Mourns him without naming the violence.",
-   "demand": 1
+   "demand": 1,
+   "quote_tr": {
+    "zh": "布鲁克林哀悼梁杰财……市府必须以此案所要求的紧迫感追求正义。",
+    "es": "Brooklyn llora a Jacky (Jie Cai) Liang… La ciudad debe buscar justicia con la urgencia que exige este caso.",
+    "fr": "Brooklyn pleure Jacky (Jie Cai) Liang… La ville doit rechercher la justice avec l'urgence qu'exige cette affaire.",
+    "ko": "브루클린이 재키(제차이) 량을 애도한다… 시는 이 사건이 요구하는 긴박함으로 정의를 추구해야 한다.",
+    "ja": "ブルックリンはジャッキー（ジェ・カイ）・リャンさんを悼む……市はこの事件が求める緊急性をもって正義を追求しなければならない。",
+    "vi": "Brooklyn thương tiếc Jacky (Jie Cai) Liang… Thành phố phải theo đuổi công lý với sự khẩn trương mà vụ này đòi hỏi."
+   }
   },
   {
    "official": "schumer",
@@ -1841,7 +1929,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2
+   "condemn": 2,
+   "quote_tr": {
+    "zh": "梁杰财遭受的悲惨暴力袭击令我震惊和悲痛。",
+    "es": "Me conmociona y entristece el trágico y violento ataque contra Liang Jie Cai.",
+    "fr": "Je suis choqué et attristé par l'attaque tragique et violente contre Liang Jie Cai.",
+    "ko": "량제차이에 대한 비극적이고 폭력적인 공격에 충격과 슬픔을 느낀다.",
+    "ja": "梁傑財さんへの悲劇的で暴力的な襲撃に衝撃を受け、悲しんでいる。",
+    "vi": "Tôi bàng hoàng và đau buồn trước vụ tấn công bạo lực bi thảm nhằm vào Lương Kiệt Tài."
+   }
   },
   {
    "official": "schumer",
@@ -1937,7 +2033,15 @@
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
    "condemn": 2,
-   "demand": 2
+   "demand": 2,
+   "quote_tr": {
+    "zh": "我们不希望任何人成为下一个 Jackie，Jackie 是我们中的一员。",
+    "es": "No queremos que nadie sea el próximo Jackie, y Jackie es uno de nosotros.",
+    "fr": "Nous ne voulons pas que quiconque devienne le prochain Jackie, et Jackie est l'un des nôtres.",
+    "ko": "누구도 다음 재키가 되지 않기를 바란다. 재키는 우리 중 한 사람이다.",
+    "ja": "誰にも次のジャッキーになってほしくない。ジャッキーは私たちの仲間だ。",
+    "vi": "Chúng tôi không muốn ai trở thành Jackie tiếp theo, và Jackie là một người trong chúng ta."
+   }
   },
   {
    "official": "zhuang",
@@ -1978,7 +2082,15 @@
    "condemn": 4,
    "demand": 2,
    "review_note": "C4 confirmed (2026-12-14) against the archived release (web.archive.org snapshot 20261207014015): condemns the attack, puts responsibility on every attacker, and names the harm to the community (\"violence like this comes to our community\", Southwest Brooklyn's working families). The page is dated Nov. 26 but was later updated with the Dec. 1-2 arrests.",
-   "archive": "https://web.archive.org/web/20261207014015/https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort"
+   "archive": "https://web.archive.org/web/20261207014015/https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+   "quote_tr": {
+    "zh": "每一个人都必须被找到，每一个人都必须为自己的所作所为负责。",
+    "es": "Cada uno de ellos debe ser encontrado y cada uno debe responder por lo que hizo.",
+    "fr": "Chacun d'eux doit être retrouvé, et chacun doit répondre de ses actes.",
+    "ko": "그들 모두를 찾아내야 하고, 모두가 자신이 한 일에 대해 책임져야 한다.",
+    "ja": "一人残らず見つけ出し、一人残らず自らの行為の責任を負わせなければならない。",
+    "vi": "Từng kẻ một phải bị tìm ra, và từng kẻ một phải trả giá cho việc đã làm."
+   }
   },
   {
    "official": "chan",
@@ -2071,7 +2183,15 @@
    "quote": "A 12-year-old who commits murder should not just go to 18 months in detention.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "一个犯下谋杀的 12 岁孩子，不应该只被关 18 个月。",
+    "es": "Un niño de 12 años que comete un asesinato no debería cumplir solo 18 meses de detención.",
+    "fr": "Un enfant de 12 ans qui commet un meurtre ne devrait pas s'en tirer avec seulement 18 mois de détention.",
+    "ko": "살인을 저지른 12세 아이가 18개월 구금으로 끝나서는 안 된다.",
+    "ja": "殺人を犯した12歳がたった18か月の拘禁で済むべきではない。",
+    "vi": "Một đứa trẻ 12 tuổi phạm tội giết người không nên chỉ bị giam 18 tháng."
+   }
   },
   {
    "official": "malliotakis",
@@ -2131,7 +2251,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 3
+   "condemn": 3,
+   "quote_tr": {
+    "zh": "这起杀戮令人震惊、令人作呕，必须受到广泛谴责",
+    "es": "Este asesinato es horrible y repugnante y debe ser condenado ampliamente",
+    "fr": "Ce meurtre est horrible et écœurant et doit être largement condamné",
+    "ko": "이 살해는 끔찍하고 역겨우며 널리 규탄받아야 한다",
+    "ja": "この殺害は恐ろしく、吐き気を催すもので、広く非難されなければならない",
+    "vi": "Vụ giết người này thật kinh hoàng và ghê tởm, phải bị lên án rộng rãi"
+   }
   },
   {
    "official": "wu",
@@ -2169,7 +2297,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 3
+   "condemn": 3,
+   "quote_tr": {
+    "zh": "毫无意义、泯灭人性的暴力行为",
+    "es": "un acto de violencia absurdo y deshumanizante",
+    "fr": "un acte de violence insensé et déshumanisant",
+    "ko": "무의미하고 비인간적인 폭력 행위",
+    "ja": "無意味で非人間的な暴力行為",
+    "vi": "một hành vi bạo lực vô nghĩa và phi nhân tính"
+   }
   },
   {
    "official": "gu",
@@ -2189,7 +2325,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 3
+   "condemn": 3,
+   "quote_tr": {
+    "zh": "令人憎恶的暴力行为",
+    "es": "un acto de violencia aborrecible",
+    "fr": "un acte de violence odieux",
+    "ko": "혐오스러운 폭력 행위",
+    "ja": "忌まわしい暴力行為",
+    "vi": "một hành vi bạo lực ghê tởm"
+   }
   },
   {
    "official": "gu",
@@ -2389,7 +2533,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 1
+   "condemn": 1,
+   "quote_tr": {
+    "zh": "那些遭遇相同命运者的痛苦回响，再次从历史深处升起。",
+    "es": "Los ecos dolorosos de quienes sufrieron un destino similar vuelven a surgir de las profundidades de la historia.",
+    "fr": "Les échos douloureux de ceux qui ont connu un sort semblable remontent des profondeurs de l'histoire.",
+    "ko": "비슷한 운명을 맞았던 이들의 고통스러운 메아리가 역사의 깊은 곳에서 다시 떠오른다.",
+    "ja": "同じ運命をたどった人々の痛ましい残響が、歴史の深みから再び立ち上がる。",
+    "vi": "Những tiếng vọng đau đớn của những người chịu số phận tương tự lại trỗi dậy từ sâu thẳm lịch sử."
+   }
   },
   {
    "official": "dwu",
@@ -2410,7 +2562,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 1
+   "condemn": 1,
+   "quote_tr": {
+    "zh": "埋头忍耐对我们已经不管用了。",
+    "es": "Agachar la cabeza ya no nos sirve.",
+    "fr": "Garder la tête baissée ne fonctionne plus pour nous.",
+    "ko": "고개를 숙이고 참는 것은 더 이상 통하지 않는다.",
+    "ja": "うつむいて耐えるやり方は、もう私たちには通用しない。",
+    "vi": "Cúi đầu chịu đựng không còn hiệu quả với chúng ta nữa."
+   }
   },
   {
    "official": "simu",
@@ -2431,7 +2591,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 1
+   "condemn": 1,
+   "quote_tr": {
+    "zh": "他本应平安到家",
+    "es": "debería haber llegado a casa",
+    "fr": "aurait dû rentrer chez lui",
+    "ko": "집에 돌아갔어야 했다",
+    "ja": "家に帰り着くはずだった",
+    "vi": "lẽ ra đã phải về đến nhà"
+   }
   },
   {
    "official": "quan",
@@ -2508,7 +2676,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2
+   "condemn": 2,
+   "quote_tr": {
+    "en": "Please stop hurting these people who work hard to make a life far from home.",
+    "es": "Por favor, dejen de hacer daño a estas personas que se esfuerzan por vivir lejos de su tierra.",
+    "fr": "Arrêtez de faire du mal à ces gens qui travaillent dur pour vivre loin de chez eux.",
+    "ko": "타향에서 열심히 살아가는 이 사람들을 더 이상 해치지 말아 주세요.",
+    "ja": "異郷で懸命に生きる人たちを、もう傷つけないでください。",
+    "vi": "Xin đừng làm hại những người đang nỗ lực sống nơi đất khách nữa."
+   }
   },
   {
    "official": "jaychou",
@@ -2625,7 +2801,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 1
+   "condemn": 1,
+   "quote_tr": {
+    "zh": "Jackie，安息吧。我们会在这里继续为你抗争。",
+    "es": "Jackie, descansa en paz. Seguiremos luchando por ti aquí.",
+    "fr": "Jackie, repose en paix. Nous continuerons à nous battre pour toi ici.",
+    "ko": "재키, 편히 쉬어요. 우리가 여기서 계속 당신을 위해 싸울게요.",
+    "ja": "ジャッキー、安らかに。私たちはここであなたのために闘い続ける。",
+    "vi": "Jackie, hãy yên nghỉ. Chúng tôi sẽ tiếp tục đấu tranh vì anh ở đây."
+   }
   },
   {
    "official": "sun",
@@ -2745,7 +2929,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 1
+   "condemn": 1,
+   "quote_tr": {
+    "zh": "他本应平安回家",
+    "es": "debería haber llegado a casa sano y salvo",
+    "fr": "aurait dû rentrer chez lui sain et sauf",
+    "ko": "무사히 집에 돌아갔어야 했다",
+    "ja": "無事に家に帰り着くはずだった",
+    "vi": "lẽ ra đã phải về nhà an toàn"
+   }
   },
   {
    "official": "cz",
@@ -2845,7 +3037,15 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "condemn": 2
+   "condemn": 2,
+   "quote_tr": {
+    "zh": "梁杰财被杀毫无意义、令人震惊，我们哀悼他的离世。",
+    "es": "El asesinato de Jacky Liang fue absurdo y horrible, y lloramos su muerte.",
+    "fr": "Le meurtre de Jacky Liang était insensé et horrible, et nous pleurons sa mort.",
+    "ko": "재키 량의 살해는 무의미하고 끔찍했으며, 우리는 그의 죽음을 애도한다.",
+    "ja": "ジャッキー・リャンさんの殺害は無意味で恐ろしいものであり、私たちはその死を悼む。",
+    "vi": "Vụ sát hại Jacky Liang thật vô nghĩa và kinh hoàng, chúng tôi thương tiếc anh."
+   }
   },
   {
    "official": "coalition",
@@ -2926,7 +3126,15 @@
    "condemn": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "这是一起令人震惊、毫无意义的暴力行为。",
+    "es": "Fue un acto de violencia horrible y absurdo.",
+    "fr": "C'était un acte de violence horrible et insensé.",
+    "ko": "끔찍하고 무의미한 폭력 행위였다.",
+    "ja": "恐ろしく無意味な暴力行為だった。",
+    "vi": "Đây là một hành vi bạo lực kinh hoàng và vô nghĩa."
+   }
   },
   {
    "official": "gonzalez",
@@ -2947,7 +3155,15 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "重申本办公室将全力为他追求正义的承诺。",
+    "es": "reafirmar el compromiso de mi oficina de buscar justicia con firmeza en su nombre.",
+    "fr": "réaffirmer l'engagement de mon bureau à poursuivre vigoureusement la justice en son nom.",
+    "ko": "그를 위해 강력히 정의를 추구하겠다는 우리 사무실의 약속을 재확인한다.",
+    "ja": "彼のために全力で正義を追求するという当事務所の決意を改めて表明する。",
+    "vi": "tái khẳng định cam kết của văn phòng tôi theo đuổi công lý quyết liệt cho anh."
+   }
   },
   {
    "official": "hochul",
@@ -2967,7 +3183,15 @@
    "condemn": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "一位华人移民、一位父亲在布鲁克林下班回家路上遭残暴殴打，令人震惊",
+    "es": "Horrorizada de que un inmigrante chino y padre fuera brutalmente golpeado camino a casa desde el trabajo en Brooklyn",
+    "fr": "Horrifiée qu'un immigré chinois, père de famille, ait été sauvagement battu en rentrant du travail à Brooklyn",
+    "ko": "중국계 이민자이자 아버지가 브루클린에서 퇴근길에 잔혹하게 폭행당한 데 경악한다",
+    "ja": "中国系移民で父親でもある男性がブルックリンで仕事帰りに残忍に殴打されたことに戦慄している",
+    "vi": "Bàng hoàng khi một người nhập cư Trung Quốc, một người cha, bị đánh đập dã man trên đường đi làm về ở Brooklyn"
+   }
   },
   {
    "official": "hochul",
@@ -2987,7 +3211,15 @@
    "condemn": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "他本应还和家人在一起。",
+    "es": "Debería seguir aquí con su familia.",
+    "fr": "Il devrait encore être là avec sa famille.",
+    "ko": "그는 아직 가족과 함께 있어야 했다.",
+    "ja": "彼は今も家族と共にいるべきだった。",
+    "vi": "Anh ấy lẽ ra vẫn còn ở đây với gia đình."
+   }
   },
   {
    "official": "malliotakis",
@@ -3028,7 +3260,15 @@
    "kind": "formal",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "我强烈敦促联邦检察官独立审查此案情节……是否足以提起联邦指控。",
+    "es": "Insto firmemente a los fiscales federales a examinar de forma independiente si las circunstancias... justifican cargos federales.",
+    "fr": "J'exhorte vivement les procureurs fédéraux à examiner de manière indépendante si les circonstances... justifient des poursuites fédérales.",
+    "ko": "연방 검찰이 정황이… 연방 기소에 해당하는지 독립적으로 검토할 것을 강력히 촉구한다.",
+    "ja": "連邦検察官に対し、状況が……連邦訴追に値するかを独自に検討するよう強く求める。",
+    "vi": "Tôi kiên quyết thúc giục các công tố viên liên bang độc lập xem xét liệu tình tiết... có đủ để truy tố liên bang hay không."
+   }
   },
   {
    "official": "malliotakis",
@@ -3049,7 +3289,15 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "敦促改革纽约宽松的法律",
+    "es": "pidió reformar las leyes laxas de Nueva York",
+    "fr": "a demandé une réforme des lois laxistes de New York",
+    "ko": "뉴욕의 느슨한 법 개혁을 촉구",
+    "ja": "ニューヨークの緩い法律の改革を求めた",
+    "vi": "kêu gọi cải cách luật lỏng lẻo của New York"
+   }
   },
   {
    "official": "trump",
@@ -3064,14 +3312,22 @@
     "ja": "少年を「動物」と呼び、はるかに大きな代償を払うべきだと述べた",
     "vi": "Gọi cậu thiếu niên là “một con thú” và nói cậu ta phải trả giá đắt hơn nhiều"
    },
-   "source": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
-   "quote": "This kid is an animal, okay? ... He should pay a much bigger price.",
+   "source": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700",
+   "quote": "This kid is an animal. OK, I don't care if he's 12 years old or if he's 100 years old. He's an animal. ... he should pay a much bigger price.",
    "condemn": 3,
    "demand": 1,
-   "review_note": "Said at the Kennedy Center Honors. Also called it \"violent\", \"vicious\" and \"really terrible\", and demanded \"retribution\". Regraded C4 to C3 (2026-12-14): judges the attacker morally and puts responsibility on him, but does not recognize harm to the victim's family or community, which C4 requires (METHODOLOGY 2.1).",
+   "review_note": "Said at the Kennedy Center Honors. Also called it \"violent\", \"vicious\" and \"really terrible\", and demanded \"retribution\". Regraded C4 to C3 (2026-12-14): judges the attacker morally and puts responsibility on him, but does not recognize harm to the victim's family or community, which C4 requires (METHODOLOGY 2.1). Fuller quote from ABC News; also reported by Fox News (foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal).",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "这孩子就是个畜生。好吧，我不管他是 12 岁还是 100 岁。他就是个畜生。……他应该付出大得多的代价。",
+    "es": "Este chico es un animal. Vale, me da igual si tiene 12 años o 100. Es un animal. ... debería pagar un precio mucho mayor.",
+    "fr": "Ce gamin est un animal. OK, je me fiche qu'il ait 12 ans ou 100 ans. C'est un animal. ... il devrait payer un prix bien plus lourd.",
+    "ko": "이 녀석은 짐승이다. 그래, 12살이든 100살이든 상관없다. 짐승이다. … 훨씬 더 큰 대가를 치러야 한다.",
+    "ja": "この子は獣だ。いいか、12歳だろうが100歳だろうが関係ない。獣だ。……もっとずっと大きな代償を払うべきだ。",
+    "vi": "Thằng nhóc này là một con thú. Được rồi, tôi không quan tâm nó 12 tuổi hay 100 tuổi. Nó là một con thú. ... nó phải trả giá đắt hơn nhiều."
+   }
   },
   {
    "official": "zhuang",
@@ -3092,7 +3348,15 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "对移民来说最重要的是公共安全。",
+    "es": "Lo más importante para los inmigrantes es la seguridad pública.",
+    "fr": "Le plus important pour les immigrés, c'est la sécurité publique.",
+    "ko": "이민자에게 가장 중요한 것은 공공 안전이다.",
+    "ja": "移民にとって最も大切なのは治安だ。",
+    "vi": "Điều quan trọng nhất với người nhập cư là an toàn công cộng."
+   }
   },
   {
    "official": "zhuang",
@@ -3112,7 +3376,15 @@
    "condemn": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "鉴于南布鲁克林居民如梁杰财遭受的可怕袭击……",
+    "es": "A la luz de los terribles ataques contra vecinos del sur de Brooklyn como Liang Jie Cai...",
+    "fr": "Au vu des terribles agressions contre des habitants du sud de Brooklyn comme Liang Jie Cai...",
+    "ko": "량제차이 같은 남부 브루클린 주민들을 향한 끔찍한 공격을 고려해…",
+    "ja": "梁傑財さんのような南ブルックリン住民への恐ろしい襲撃を受けて……",
+    "vi": "Trước những vụ tấn công khủng khiếp nhằm vào cư dân Nam Brooklyn như Lương Kiệt Tài..."
+   }
   },
   {
    "official": "zhuang",
@@ -3172,7 +3444,15 @@
    "kind": "outcome",
    "status": "claim",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "我们要求被倾听。我们要求加强巡逻。到周二，我们迫使他们做出了回应。",
+    "es": "Exigimos ser escuchados. Exigimos más patrullas. Para el martes forzamos esta respuesta.",
+    "fr": "Nous avons exigé d'être entendus. Nous avons exigé plus de patrouilles. Mardi, nous avons obtenu cette réponse.",
+    "ko": "우리는 들어 달라고 요구했다. 순찰 강화를 요구했다. 화요일까지 우리는 이 대응을 이끌어 냈다.",
+    "ja": "私たちは声を聞くよう求めた。巡回強化を求めた。火曜日までにこの対応を勝ち取った。",
+    "vi": "Chúng tôi đòi được lắng nghe. Chúng tôi đòi tăng tuần tra. Đến thứ Ba, chúng tôi đã buộc họ phải phản hồi."
+   }
   },
   {
    "official": "zhuang",
@@ -3210,7 +3490,15 @@
    "condemn": 3,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "这位纽约人的遭遇令人作呕、毫无人性。",
+    "es": "Lo que le pasó a este neoyorquino es repugnante e inhumano.",
+    "fr": "Ce qui est arrivé à ce New-Yorkais est révoltant et inhumain.",
+    "ko": "이 뉴욕 시민에게 일어난 일은 역겹고 비인간적이다.",
+    "ja": "このニューヨーク市民に起きたことは、おぞましく非人道的だ。",
+    "vi": "Những gì xảy ra với người New York này thật ghê tởm và vô nhân đạo."
+   }
   },
   {
    "official": "james",
@@ -3249,7 +3537,15 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "我们整个选区与梁杰财站在一起，为他的康复、为这一令人发指的罪行讨回全部公道而奋斗",
+    "es": "Todo nuestro distrito está con Liang Jie Chai en la lucha por su recuperación y por plena justicia ante este acto atroz",
+    "fr": "Toute notre circonscription est aux côtés de Liang Jie Chai dans le combat pour sa guérison et pour une pleine justice face à cet acte odieux",
+    "ko": "우리 지역구 전체가 량제차이의 회복과 이 극악한 행위에 대한 완전한 정의를 위해 그와 함께한다",
+    "ja": "私たちの選挙区全体が、梁傑財さんの回復とこの凶悪な行為への完全な正義を求める闘いで彼と共にある",
+    "vi": "Cả khu vực của chúng tôi sát cánh cùng Lương Kiệt Tài trong cuộc chiến vì sự hồi phục của anh và vì công lý trọn vẹn cho hành vi tàn ác này"
+   }
   },
   {
    "official": "eichenstein",
@@ -3270,7 +3566,15 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "梁杰财惨遭谋杀后，我们与亚裔社区团结在一起",
+    "es": "Nos solidarizamos con la comunidad asiático-estadounidense tras el horrible asesinato de Jacky Liang",
+    "fr": "Nous sommes solidaires de la communauté américaine d'origine asiatique après le meurtre horrible de Jacky Liang",
+    "ko": "재키 량의 끔찍한 살해 이후 아시아계 미국인 커뮤니티와 연대한다",
+    "ja": "ジャッキー・リャンさんの凄惨な殺害を受け、アジア系米国人コミュニティと連帯する",
+    "vi": "Chúng tôi đoàn kết với cộng đồng người Mỹ gốc Á sau vụ sát hại kinh hoàng Jacky Liang"
+   }
   },
   {
    "official": "williams",
@@ -3291,7 +3595,15 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "一个家庭失去了挚爱的丈夫、儿子和父亲。",
+    "es": "Una familia ha perdido a un querido esposo, hijo y padre.",
+    "fr": "Une famille a perdu un mari, un fils et un père chéris.",
+    "ko": "한 가족이 사랑하는 남편이자 아들이자 아버지를 잃었다.",
+    "ja": "一つの家族が、愛する夫であり息子であり父親である人を失った。",
+    "vi": "Một gia đình đã mất đi người chồng, người con và người cha yêu quý."
+   }
   },
   {
    "official": "levine",
@@ -3499,7 +3811,15 @@
    "quote": "We all know a Jacky in our lives.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "我们每个人生活中都有一个 Jacky。",
+    "es": "Todos conocemos a un Jacky en nuestras vidas.",
+    "fr": "Nous connaissons tous un Jacky dans nos vies.",
+    "ko": "우리 모두의 삶에는 재키 같은 사람이 있다.",
+    "ja": "誰の人生にもジャッキーのような人がいる。",
+    "vi": "Ai trong chúng ta cũng biết một Jacky trong đời mình."
+   }
   },
   {
    "official": "jeffries",
@@ -3579,7 +3899,15 @@
    "retrieved": "2026-12-15",
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
-   "review_note": "Post checked 2026-12-15: @RepAOC, Dec. 7 21:23 UTC, wording as quoted. Marked under pressure (2.5a): on Dec. 6 Daniel Penny asked on X where she was (x.com/12Palehorse/status/2129638014225645579), and Fox News reported his criticism of her silence at 01:48 UTC on Dec. 7 (x.com/FoxNews/status/2129754872329261351), about 20 hours before her post."
+   "review_note": "Post checked 2026-12-15: @RepAOC, Dec. 7 21:23 UTC, wording as quoted. Marked under pressure (2.5a): on Dec. 6 Daniel Penny asked on X where she was (x.com/12Palehorse/status/2129638014225645579), and Fox News reported his criticism of her silence at 01:48 UTC on Dec. 7 (x.com/FoxNews/status/2129754872329261351), about 20 hours before her post.",
+   "quote_tr": {
+    "zh": "梁杰财遭残忍杀害，令我震惊。",
+    "es": "Me horroriza el brutal asesinato de Jacky Jie Cai Liang.",
+    "fr": "Je suis horrifiée par le meurtre brutal de Jacky Jie Cai Liang.",
+    "ko": "재키 제차이 량의 잔혹한 살해에 경악한다.",
+    "ja": "ジャッキー・ジェ・カイ・リャンさんの残忍な殺害に戦慄している。",
+    "vi": "Tôi bàng hoàng trước vụ sát hại tàn bạo Jacky Jie Cai Liang."
+   }
   },
   {
    "official": "linda-lee",
@@ -3600,7 +3928,15 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "梁杰财被杀后很明显，我们的城市必须拥有预防危机的手段和存在",
+    "es": "Tras el asesinato de Jacky Liang, está claro que nuestra ciudad debe tener las herramientas y la presencia para prevenir crisis",
+    "fr": "Après le meurtre de Jacky Liang, il est clair que notre ville doit disposer des moyens et de la présence nécessaires pour prévenir les crises",
+    "ko": "재키 량 살해 이후, 우리 도시가 위기를 예방할 수단과 인력을 갖춰야 한다는 것이 분명해졌다",
+    "ja": "ジャッキー・リャンさんの殺害を受け、市には危機を防ぐ手段と人員が必要なことは明らかだ",
+    "vi": "Sau vụ sát hại Jacky Liang, rõ ràng thành phố phải có công cụ và lực lượng để ngăn chặn khủng hoảng"
+   }
   },
   {
    "official": "ung",
@@ -3620,7 +3956,15 @@
    "condemn": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "防止此类悲剧重演，不只是为了保护某一个社区",
+    "es": "Evitar otra tragedia como esta no se trata de proteger a una sola comunidad",
+    "fr": "Empêcher une autre tragédie comme celle-ci ne consiste pas à protéger une seule communauté",
+    "ko": "이런 비극의 재발을 막는 것은 한 공동체만 지키는 일이 아니다",
+    "ja": "このような悲劇を繰り返さないことは、一つのコミュニティだけを守る話ではない",
+    "vi": "Ngăn chặn một thảm kịch như thế này không chỉ là bảo vệ một cộng đồng"
+   }
   },
   {
    "official": "wong",
@@ -3641,7 +3985,15 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "梁杰财的惨死令人痛心地提醒我们，街头和地铁需要更多警察",
+    "es": "La trágica muerte de Jacky Liang es un doloroso recordatorio de que necesitamos más policías en nuestras calles y en el metro",
+    "fr": "La mort tragique de Jacky Liang rappelle douloureusement qu'il nous faut plus de policiers dans nos rues et dans le métro",
+    "ko": "재키 량의 비극적 죽음은 거리와 지하철에 더 많은 경찰이 필요하다는 아픈 경고다",
+    "ja": "ジャッキー・リャンさんの悲劇的な死は、街と地下鉄にもっと警官が必要だという痛ましい教訓だ",
+    "vi": "Cái chết bi thảm của Jacky Liang là lời nhắc đau đớn rằng chúng ta cần thêm cảnh sát trên đường phố và tàu điện ngầm"
+   }
   },
   {
    "official": "hanif",
@@ -3663,7 +4015,15 @@
    "review_note": "NY Post story reprinted on AOL; the original statement was not found on council.nyc.gov. Find the other 7 signers.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "对这起毫无意义的袭击感到震惊",
+    "es": "horrorizada por el ataque sin sentido",
+    "fr": "horrifiée par cette attaque insensée",
+    "ko": "무의미한 공격에 경악했다",
+    "ja": "無意味な襲撃に戦慄した",
+    "vi": "bàng hoàng trước vụ tấn công vô nghĩa"
+   }
   },
   {
    "official": "clarke",
@@ -3684,7 +4044,15 @@
    "review_note": "Quote from a search-result reprint; X blocked direct fetch.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "令人痛心地提醒我们：暴力是沉默的后果",
+    "es": "un recordatorio devastador de que la violencia es consecuencia del silencio",
+    "fr": "un rappel dévastateur que la violence est la conséquence du silence",
+    "ko": "폭력은 침묵의 결과라는 참담한 경고",
+    "ja": "暴力は沈黙の結果であるという痛烈な教訓",
+    "vi": "một lời nhắc đau xót rằng bạo lực là hậu quả của im lặng"
+   }
   },
   {
    "official": "clarke",
@@ -3704,7 +4072,15 @@
    "condemn": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "没有人应该在地铁上担心自己的安全。",
+    "es": "Nadie debería temer por su seguridad en el metro.",
+    "fr": "Personne ne devrait craindre pour sa sécurité dans le métro.",
+    "ko": "누구도 지하철에서 안전을 걱정해서는 안 된다.",
+    "ja": "誰も地下鉄で身の安全を心配する必要があってはならない。",
+    "vi": "Không ai phải lo sợ cho sự an toàn của mình trên tàu điện ngầm."
+   }
   },
   {
    "official": "meng",
@@ -3724,7 +4100,15 @@
    "condemn": 1,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "没有人应该在地铁上担心自己的安全。",
+    "es": "Nadie debería temer por su seguridad en el metro.",
+    "fr": "Personne ne devrait craindre pour sa sécurité dans le métro.",
+    "ko": "누구도 지하철에서 안전을 걱정해서는 안 된다.",
+    "ja": "誰も地下鉄で身の安全を心配する必要があってはならない。",
+    "vi": "Không ai phải lo sợ cho sự an toàn của mình trên tàu điện ngầm."
+   }
   },
   {
    "official": "williams",
@@ -3745,7 +4129,15 @@
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-15",
-   "review_note": "Drafted by gemini-3.6-flash. No date provided in article for video clip; used article date 2026-12-13. Condemn=1 for glossing over the attack without naming or condemning the violence, demand=0."
+   "review_note": "Drafted by gemini-3.6-flash. No date provided in article for video clip; used article date 2026-12-13. Condemn=1 for glossing over the attack without naming or condemning the violence, demand=0.",
+   "quote_tr": {
+    "zh": "我们必须记住，在讨论中受冲击最大的总是黑人。",
+    "es": "Hay que recordar que los negros siempre se llevan la peor parte de la discusión.",
+    "fr": "Il faut se rappeler que les Noirs sont toujours ceux qui encaissent le plus dans le débat.",
+    "ko": "논의에서 가장 큰 타격을 받는 것은 늘 흑인이라는 점을 기억해야 한다.",
+    "ja": "議論で一番矢面に立たされるのはいつも黒人だということを忘れてはならない。",
+    "vi": "Chúng ta phải nhớ rằng người da đen luôn hứng chịu nặng nề nhất trong các cuộc tranh luận."
+   }
   },
   {
    "official": "trump",
@@ -3766,7 +4158,15 @@
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-15",
-   "review_note": "Drafted by gemini-3.5-flash-lite. Trump posted a sympathetic statement on social media on Saturday."
+   "review_note": "Drafted by gemini-3.5-flash-lite. Trump posted a sympathetic statement on social media on Saturday.",
+   "quote_tr": {
+    "zh": "愿上帝保佑 Jacky 和他的全家，他们经历了太多悲痛和恐惧",
+    "es": "Dios bendiga a Jacky y a toda su familia, que ha pasado por tanto dolor y horror",
+    "fr": "Que Dieu bénisse Jacky et toute sa famille, qui a traversé tant de chagrin et d'horreur",
+    "ko": "재키와 많은 슬픔과 공포를 겪은 그의 가족 모두에게 신의 축복이 있기를",
+    "ja": "ジャッキーと、多くの悲しみと恐怖を経験したご家族全員に神のご加護を",
+    "vi": "Chúa phù hộ Jacky và cả gia đình anh, những người đã trải qua quá nhiều đau buồn và kinh hoàng"
+   }
   },
   {
    "official": "mamdani",
@@ -3787,7 +4187,15 @@
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-15",
-   "review_note": "Drafted by gemini-3.5-flash-lite. Discussed lack of hate-crime evidence without condemning the attack directly in the quoted text"
+   "review_note": "Drafted by gemini-3.5-flash-lite. Discussed lack of hate-crime evidence without condemning the attack directly in the quoted text",
+   "quote_tr": {
+    "zh": "目前没有证据表明袭击本身存在具体的仇恨动机，这一点也反映在指控中",
+    "es": "Por ahora no hay pruebas de un móvil de odio específico en el ataque en sí, y eso se refleja en los cargos",
+    "fr": "Pour l'instant, rien ne prouve un mobile haineux précis dans l'agression elle-même, et cela se reflète dans les chefs d'accusation",
+    "ko": "현재로서는 공격 자체에 구체적인 증오 동기가 있었다는 증거가 없으며, 이는 혐의에도 반영돼 있다",
+    "ja": "現時点で襲撃そのものに特定の憎悪の動機があった証拠はなく、それは起訴内容にも表れている",
+    "vi": "Hiện chưa có bằng chứng về động cơ thù hận cụ thể trong chính vụ tấn công, và điều đó thể hiện ở các tội danh"
+   }
   },
   {
    "official": "trump",
@@ -3809,7 +4217,15 @@
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-15",
-   "review_note": "Drafted by gemini-3.5-flash-lite. Trump condemned the juvenile justice rules and demanded they be changed."
+   "review_note": "Drafted by gemini-3.5-flash-lite. Trump condemned the juvenile justice rules and demanded they be changed.",
+   "quote_tr": {
+    "zh": "未成年人的规则必须改，而且要快！作为惩罚，娇生惯养地关一年半，全世界都在笑话",
+    "es": "¡Las reglas para menores deben cambiar, y RÁPIDO! Un año y medio mimado como castigo es motivo de burla en todo el mundo",
+    "fr": "Les règles pour les mineurs doivent changer, et VITE ! Un an et demi choyé en guise de sanction fait rire le monde entier",
+    "ko": "미성년자 규정은 바뀌어야 한다, 그것도 빨리! 응징이라며 1년 반 동안 떠받들어 주는 것은 전 세계의 웃음거리다",
+    "ja": "少年に関するルールは変えなければならない、それも早急に！報いとして甘やかされた1年半など、世界中の笑い物だ",
+    "vi": "Quy định với trẻ vị thành niên phải thay đổi, và thay đổi NHANH! Một năm rưỡi được nuông chiều để trừng phạt đang bị cả thế giới cười nhạo"
+   }
   },
   {
    "official": "mamdani",
@@ -3831,7 +4247,15 @@
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-15",
-   "review_note": "Drafted by gemini-3.5-flash-lite. Mamdani discussed pursuing justice within the limits of the law."
+   "review_note": "Drafted by gemini-3.5-flash-lite. Mamdani discussed pursuing justice within the limits of the law.",
+   "quote_tr": {
+    "zh": "我的职责是确保我们在法律允许的最大范围内追求正义",
+    "es": "Mi trabajo es asegurar que busquemos justicia en toda la medida que permite la ley",
+    "fr": "Mon rôle est de veiller à ce que nous recherchions la justice dans toute la mesure permise par la loi",
+    "ko": "내 일은 법이 허용하는 최대한도로 정의를 추구하도록 하는 것이다",
+    "ja": "私の仕事は、法の許す限り最大限に正義を追求することだ",
+    "vi": "Nhiệm vụ của tôi là bảo đảm chúng ta theo đuổi công lý ở mức tối đa mà luật pháp cho phép"
+   }
   },
   {
    "official": "musk",
@@ -3853,7 +4277,15 @@
    "review_note": "Graded with the quoted post (methodology 2.1a): it calls the case a \"brutal murder\" (C3) and asks to stop letting violent people roam the streets, a general demand (Dm1).",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15"
+   "retrieved": "2026-12-15",
+   "quote_tr": {
+    "zh": "说得好",
+    "es": "Bien dicho",
+    "fr": "Bien dit",
+    "ko": "잘 말했다",
+    "ja": "よく言った",
+    "vi": "Nói hay lắm"
+   }
   },
   {
    "official": "lucyliu",
@@ -3877,7 +4309,15 @@
    "review_note": "Date is the report's publication date (Dec. 10); her post is undated in the report. \"Horrific\" describes the act without calling it a crime (C2); \"I pray for justice\" is a general demand (Dm1). Under pressure: SCMP reported by Dec. 9 that she faced calls by name to speak out.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15"
+   "retrieved": "2026-12-15",
+   "quote_tr": {
+    "zh": "在这个可怕的标题背后，是一条无法替代的生命。他的生命很重要。……我的心与他的家人同在，我为正义祈祷。",
+    "es": "Detrás de este horrible titular hay una vida irreemplazable. Su vida importaba. ... Mi corazón está con su familia y rezo por justicia.",
+    "fr": "Derrière ce titre horrible, il y a une vie irremplaçable. Sa vie comptait. ... Mes pensées vont à sa famille, et je prie pour que justice soit faite.",
+    "ko": "이 끔찍한 헤드라인 뒤에는 대체할 수 없는 한 생명이 있다. 그의 생명은 소중했다. … 그의 가족에게 마음을 전하며 정의를 위해 기도한다.",
+    "ja": "この恐ろしい見出しの裏には、かけがえのない命がある。彼の命は大切だった。……ご家族に心を寄せ、正義を祈る。",
+    "vi": "Đằng sau dòng tít kinh hoàng này là một sinh mạng không thể thay thế. Mạng sống của anh ấy quan trọng. ... Tôi hướng lòng về gia đình anh và cầu nguyện cho công lý."
+   }
   },
   {
    "official": "ejae",
@@ -3899,7 +4339,15 @@
    "type": "W",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15"
+   "retrieved": "2026-12-15",
+   "quote_tr": {
+    "zh": "Jacky Liang 的遭遇让我心碎、愤怒、深感不安。……我希望我们永远不要对这样的悲剧麻木，希望我们共同的悲痛能化为真正持久的改变。",
+    "es": "Estoy desconsolada, enojada y profundamente perturbada por lo que le pasó a Jacky Liang. ... Espero que nunca nos insensibilicemos ante estas tragedias y que nuestro dolor colectivo se traduzca en un cambio real y duradero.",
+    "fr": "Je suis bouleversée, en colère et profondément troublée par ce qui est arrivé à Jacky Liang. ... J'espère que nous ne deviendrons jamais insensibles à ces tragédies, et que notre chagrin collectif se traduira par un changement réel et durable.",
+    "ko": "재키 량에게 일어난 일에 가슴이 찢어지고 분노하며 깊이 괴롭다. … 우리가 이런 비극에 결코 무뎌지지 않고, 함께 느끼는 슬픔이 실질적이고 지속적인 변화로 이어지기를 바란다.",
+    "ja": "ジャッキー・リャンさんに起きたことに心が張り裂け、怒り、深く動揺している。……私たちがこうした悲劇に決して鈍感にならず、共有する悲しみが本当の、持続する変化につながることを願う。",
+    "vi": "Tôi đau lòng, tức giận và vô cùng bất an trước những gì xảy ra với Jacky Liang. ... Tôi mong chúng ta không bao giờ trở nên chai sạn trước những thảm kịch này, và nỗi đau chung sẽ biến thành thay đổi thực sự, lâu dài."
+   }
   },
   {
    "official": "laufey",
@@ -3921,7 +4369,15 @@
    "type": "W",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15"
+   "retrieved": "2026-12-15",
+   "quote_tr": {
+    "zh": "没有人应该担心自己的生命安全，尤其是在公共场所或日常通勤时。这场悲剧反映出针对亚裔社区的偏见依然极为普遍。",
+    "es": "Nadie debería temer por su vida, sobre todo en espacios públicos o en su trayecto diario. Esta tragedia refleja el prejuicio, todavía muy extendido, hacia la comunidad asiática.",
+    "fr": "Personne ne devrait craindre pour sa vie, surtout dans les lieux publics ou lors de ses trajets quotidiens. Cette tragédie reflète les préjugés encore très répandus envers la communauté asiatique.",
+    "ko": "누구도 생명을 위협받는다고 느껴서는 안 된다. 특히 공공장소나 일상적인 출퇴근길에서는 더욱 그렇다. 이 비극은 아시아계 공동체를 향한 편견이 여전히 매우 만연하다는 것을 보여 준다.",
+    "ja": "誰も命の危険を感じるべきではない。公共の場や日々の通勤ではなおさらだ。この悲劇は、アジア系コミュニティへの偏見が今なお極めて根強いことを映し出している。",
+    "vi": "Không ai phải lo sợ cho tính mạng của mình, nhất là ở nơi công cộng hay trên đường đi làm hằng ngày. Thảm kịch này phản ánh định kiến vẫn còn rất phổ biến đối với cộng đồng người gốc Á."
+   }
   },
   {
    "official": "ningning",
@@ -3941,6 +4397,44 @@
    },
    "review_note": "A slogan with no violence named: C1.",
    "type": "W",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "quote_tr": {
+    "zh": "停止仇恨亚裔",
+    "es": "Alto al odio contra los asiáticos",
+    "fr": "Stop à la haine anti-asiatique",
+    "ko": "아시아인 혐오를 멈춰라",
+    "ja": "アジア系へのヘイトをやめよ",
+    "vi": "Hãy chấm dứt thù ghét người gốc Á"
+   }
+  },
+  {
+   "official": "trump",
+   "type": "W",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "在匡蒂科 FBI 学院毕业典礼上再次谈到此案，称涉案男孩“是个病态的孩子”",
+    "en": "Spoke about the case again at the FBI Academy graduation in Quantico, calling the boy \"a sick kid\"",
+    "es": "Volvió a hablar del caso en la graduación de la Academia del FBI en Quantico y llamó al chico «un niño enfermo»",
+    "fr": "A de nouveau évoqué l'affaire lors de la remise des diplômes de l'Académie du FBI à Quantico, qualifiant le garçon d'« enfant malade »",
+    "ko": "콴티코 FBI 아카데미 졸업식에서 다시 사건을 언급하며 소년을 “병든 아이”라고 함",
+    "ja": "クアンティコのFBIアカデミー卒業式で再び事件に触れ、少年を「病んだ子」と呼んだ",
+    "vi": "Lại nói về vụ án tại lễ tốt nghiệp Học viện FBI ở Quantico, gọi cậu bé là “một đứa trẻ bệnh hoạn”"
+   },
+   "quote": "I don't care if he is 12-years-old or 100-years-old, he is a sick kid.",
+   "quote_tr": {
+    "zh": "我不管他是 12 岁还是 100 岁，他就是个病态的孩子。",
+    "es": "Me da igual si tiene 12 o 100 años, es un niño enfermo.",
+    "fr": "Je me fiche qu'il ait 12 ou 100 ans, c'est un enfant malade.",
+    "ko": "12살이든 100살이든 상관없다, 그는 병든 아이다.",
+    "ja": "12歳だろうが100歳だろうが関係ない、病んだ子だ。",
+    "vi": "Tôi không quan tâm nó 12 tuổi hay 100 tuổi, nó là một đứa trẻ bệnh hoạn."
+   },
+   "source": "https://www.yahoo.com/news/us/articles/president-trump-calls-13-old-194558302.html",
+   "condemn": 3,
+   "demand": 0,
+   "review_note": "Reported secondhand (Globe via Yahoo, citing the Daily Mail). Same grade as his Dec. 7 remark: judges the attacker, no recognition of harm to the family or community.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-15"
@@ -3988,6 +4482,14 @@
       "ko": "성명을 낸 뒤 3주 동안 관련 게시물 10건 이상",
       "ja": "声明を出し、その後3週間で関連投稿10件以上",
       "vi": "Ra tuyên bố, sau đó hơn 10 bài đăng trong ba tuần"
+     },
+     "quote_tr": {
+      "zh": "这在 2020 年的美国不应该是“正常”的。",
+      "es": "Esto no debería ser «normal» en los Estados Unidos de 2020.",
+      "fr": "Cela ne devrait pas être « normal » dans l'Amérique de 2020.",
+      "ko": "이것이 2020년 미국에서 '정상'이어서는 안 된다.",
+      "ja": "これが2020年のアメリカで「普通」であってはならない。",
+      "vi": "Điều này không nên là “bình thường” ở nước Mỹ năm 2020."
      }
     },
     "photo": {
@@ -4023,6 +4525,14 @@
       "ko": "플로이드 등 숨진 흑인들에 대해 게시",
       "ja": "フロイド氏ら殺害された黒人について投稿",
       "vi": "Đăng bài về Floyd và những người da đen khác bị giết"
+     },
+     "quote_tr": {
+      "zh": "一场似乎永不停止的心碎，让我精疲力竭。",
+      "es": "Estoy agotada por un dolor que nunca parece terminar.",
+      "fr": "Je suis épuisée par un chagrin qui ne semble jamais s'arrêter.",
+      "ko": "끝날 것 같지 않은 비통함에 지쳤다.",
+      "ja": "終わりそうにない悲嘆に、私は疲れ果てている。",
+      "vi": "Tôi kiệt sức vì một nỗi đau dường như không bao giờ dứt."
      }
     },
     "photo": {
@@ -4059,6 +4569,14 @@
       "ko": "플로이드 장례식에서 영상 연설",
       "ja": "フロイド氏の葬儀でビデオ演説",
       "vi": "Bài phát biểu video tại tang lễ Floyd"
+     },
+     "quote_tr": {
+      "zh": "现在是实现种族正义的时候了。",
+      "es": "Ahora es el momento de la justicia racial.",
+      "fr": "C'est maintenant le moment de la justice raciale.",
+      "ko": "지금이 인종 정의를 이룰 때다.",
+      "ja": "今こそ人種的正義の時だ。",
+      "vi": "Bây giờ là lúc cho công lý chủng tộc."
      }
     },
     "photo": {
@@ -4094,6 +4612,14 @@
       "ko": "경찰 정의법 공동 발의",
       "ja": "警察司法法案を共同提出",
       "vi": "Đồng đề xuất Đạo luật Công lý trong Cảnh sát"
+     },
+     "quote_tr": {
+      "zh": "在乔治·弗洛伊德和布伦娜·泰勒被谋杀之后",
+      "es": "Tras los asesinatos de George Floyd y Breonna Taylor",
+      "fr": "Après les meurtres de George Floyd et de Breonna Taylor",
+      "ko": "조지 플로이드와 브레오나 테일러가 살해된 뒤",
+      "ja": "ジョージ・フロイド氏とブリオナ・テイラー氏が殺害された後",
+      "vi": "Sau các vụ sát hại George Floyd và Breonna Taylor"
      }
     },
     "photo": {
@@ -4129,6 +4655,14 @@
       "ko": "성명 발표",
       "ja": "声明を発表",
       "vi": "Ra tuyên bố"
+     },
+     "quote_tr": {
+      "zh": "乔治·弗洛伊德被残忍地窒息致死，劳拉和我深感痛苦",
+      "es": "Laura y yo estamos angustiados por la brutal asfixia de George Floyd",
+      "fr": "Laura et moi sommes angoissés par l'étouffement brutal de George Floyd",
+      "ko": "로라와 나는 조지 플로이드가 잔혹하게 질식사한 데 고뇌하고 있다",
+      "ja": "ローラと私は、ジョージ・フロイド氏が残忍に窒息死させられたことに苦悩している",
+      "vi": "Laura và tôi đau đớn trước việc George Floyd bị làm ngạt thở tàn bạo"
      }
     },
     "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death",
@@ -4165,6 +4699,14 @@
       "ko": "성명 발표",
       "ja": "声明を発表",
       "vi": "Ra tuyên bố"
+     },
+     "quote_tr": {
+      "zh": "没有人应该像乔治·弗洛伊德那样死去。",
+      "es": "Nadie merece morir como murió George Floyd.",
+      "fr": "Personne ne mérite de mourir comme George Floyd.",
+      "ko": "누구도 조지 플로이드처럼 죽어서는 안 된다.",
+      "ja": "誰もジョージ・フロイド氏のような死に方をしてよいはずがない。",
+      "vi": "Không ai đáng phải chết như George Floyd."
      }
     },
     "silence_reported": "https://www.foxnews.com/us/obama-called-out-chinese-social-media-users-silence-jacky-liang-death",
@@ -4194,6 +4736,14 @@
       "ko": "상원 본회의 발언",
       "ja": "上院本会議での発言",
       "vi": "Phát biểu tại Thượng viện"
+     },
+     "quote_tr": {
+      "zh": "乔治·弗洛伊德之死令人震惊，必须伸张正义。",
+      "es": "La muerte de George Floyd fue horrible y se debe hacer justicia.",
+      "fr": "La mort de George Floyd était horrible, et justice doit être rendue.",
+      "ko": "조지 플로이드의 죽음은 끔찍했으며 정의가 실현돼야 한다.",
+      "ja": "ジョージ・フロイド氏の死は恐ろしいものであり、正義がなされなければならない。",
+      "vi": "Cái chết của George Floyd thật kinh hoàng, và công lý phải được thực thi."
      }
     },
     "photo": {
@@ -4223,6 +4773,14 @@
       "ko": "해당 경찰관을 살인죄로 기소하라고 요구",
       "ja": "警察官を殺人罪で起訴するよう要求",
       "vi": "Yêu cầu truy tố viên cảnh sát tội giết người"
+     },
+     "quote_tr": {
+      "zh": "看那段视频是我这辈子见过最令人作呕的事情之一",
+      "es": "Ver ese video fue una de las cosas más repugnantes que he visto en toda mi vida",
+      "fr": "Regarder cette vidéo a été l'une des choses les plus écœurantes que j'aie vues de toute ma vie",
+      "ko": "그 영상을 본 것은 내 인생에서 가장 역겨운 경험 중 하나였다",
+      "ja": "あの映像を見たことは、人生で最も吐き気を催す経験の一つだった",
+      "vi": "Xem đoạn video đó là một trong những điều ghê tởm nhất tôi từng thấy trong đời"
      }
     },
     "photo": {
@@ -4251,6 +4809,14 @@
       "ko": "모든 책임자에게 책임을 물으라는 성명 발표",
       "ja": "責任者全員の責任を問うよう求める声明を発表",
       "vi": "Ra tuyên bố yêu cầu mọi người có trách nhiệm phải chịu trách nhiệm"
+     },
+     "quote_tr": {
+      "zh": "乔治·弗洛伊德今天本应还活着。",
+      "es": "George Floyd debería seguir vivo hoy.",
+      "fr": "George Floyd devrait encore être en vie aujourd'hui.",
+      "ko": "조지 플로이드는 오늘 살아 있어야 했다.",
+      "ja": "ジョージ・フロイド氏は今も生きているべきだった。",
+      "vi": "George Floyd lẽ ra hôm nay vẫn còn sống."
      }
     },
     "photo": {
@@ -4277,6 +4843,14 @@
       "ko": "제압당한 플로이드 사진과 무릎 꿇은 캐퍼닉 사진을 나란히 올리고 “This... Is Why”라고 씀",
       "ja": "押さえつけられたフロイド氏と片膝をつくキャパニック氏の写真を並べ「This... Is Why」と投稿",
       "vi": "Đăng ảnh Floyd bị ghì xuống cạnh ảnh Kaepernick quỳ gối, kèm chữ “This... Is Why”"
+     },
+     "quote_tr": {
+      "zh": "现在你们明白了吗！！？？！！？？",
+      "es": "¿¡¿¡Lo entienden AHORA!?!?!?",
+      "fr": "Vous comprenez MAINTENANT !!??!!??",
+      "ko": "이제 이해하겠나!!??!!??",
+      "ja": "これで分かったか!!??!!??",
+      "vi": "Giờ thì các người HIỂU chưa!!??!!??"
      }
     },
     "photo": {
@@ -4303,6 +4877,14 @@
       "ko": "X(트위터)에 게시",
       "ja": "X（ツイッター）に投稿",
       "vi": "Đăng trên X (Twitter)"
+     },
+     "quote_tr": {
+      "zh": "当文明导致死亡时，反抗是唯一合乎逻辑的反应。",
+      "es": "Cuando la civilidad conduce a la muerte, rebelarse es la única reacción lógica.",
+      "fr": "Quand la civilité mène à la mort, la révolte est la seule réaction logique.",
+      "ko": "예의가 죽음으로 이어질 때, 봉기만이 유일한 논리적 반응이다.",
+      "ja": "礼儀正しさが死につながるなら、反乱こそ唯一の論理的な反応だ。",
+      "vi": "Khi sự ôn hòa dẫn đến cái chết, nổi dậy là phản ứng hợp lý duy nhất."
      }
     },
     "photo": {
@@ -4329,6 +4911,14 @@
       "ko": "인스타그램에 영상 게시",
       "ja": "インスタグラムに動画を投稿",
       "vi": "Đăng video trên Instagram"
+     },
+     "quote_tr": {
+      "zh": "我们需要为乔治·弗洛伊德讨回公道。",
+      "es": "Necesitamos justicia para George Floyd.",
+      "fr": "Nous avons besoin de justice pour George Floyd.",
+      "ko": "조지 플로이드를 위한 정의가 필요하다.",
+      "ja": "ジョージ・フロイド氏のための正義が必要だ。",
+      "vi": "Chúng ta cần công lý cho George Floyd."
      }
     },
     "photo": {
@@ -4355,6 +4945,14 @@
       "ko": "미니애폴리스 시위에 대해 X(트위터)에 게시, 그녀의 최다 ‘좋아요’ 게시물이 됨",
       "ja": "ミネアポリスの抗議についてXに投稿、彼女の最も「いいね」された投稿に",
       "vi": "Đăng trên X (Twitter) về các cuộc biểu tình ở Minneapolis; trở thành bài được thích nhiều nhất của cô"
+     },
+     "quote_tr": {
+      "zh": "你在整个任期内煽动白人至上主义和种族主义之火，现在竟然还有脸假装道德高尚，然后威胁动用暴力？",
+      "es": "Después de avivar el fuego de la supremacía blanca y el racismo durante toda tu presidencia, ¿tienes el descaro de fingir superioridad moral antes de amenazar con violencia?",
+      "fr": "Après avoir attisé les feux de la suprématie blanche et du racisme pendant toute ta présidence, tu as le culot de feindre une supériorité morale avant de menacer de violence ?",
+      "ko": "임기 내내 백인 우월주의와 인종차별의 불길을 부채질해 놓고, 폭력을 위협하기 전에 도덕적 우월함을 가장하다니 뻔뻔하다.",
+      "ja": "任期中ずっと白人至上主義と人種差別の火をあおっておきながら、暴力で脅す前に道徳的優位を装うとは厚かましい。",
+      "vi": "Sau khi thổi bùng ngọn lửa thượng đẳng da trắng và phân biệt chủng tộc suốt nhiệm kỳ, ông còn mặt dày giả vờ đạo đức trước khi đe dọa bạo lực?"
      }
     },
     "photo": {
@@ -4381,6 +4979,14 @@
       "ko": "성명 발표",
       "ja": "声明を発表",
       "vi": "Ra tuyên bố"
+     },
+     "quote_tr": {
+      "zh": "我深感悲伤，真切痛心，而且非常愤怒。",
+      "es": "Estoy profundamente triste, verdaderamente dolido y simplemente furioso.",
+      "fr": "Je suis profondément attristé, vraiment peiné et tout simplement en colère.",
+      "ko": "깊이 슬프고, 진심으로 괴로우며, 그저 분노한다.",
+      "ja": "深く悲しみ、本当に心を痛め、ただただ怒っている。",
+      "vi": "Tôi vô cùng buồn, thật sự đau lòng và giận dữ."
      }
     },
     "photo": {
@@ -4407,6 +5013,14 @@
       "ko": "미니애폴리스 시위와 소요에 대한 영상 게시",
       "ja": "ミネアポリスの抗議と暴動について動画を投稿",
       "vi": "Đăng video về biểu tình và bạo loạn ở Minneapolis"
+     },
+     "quote_tr": {
+      "zh": "到了这个地步，我觉得我并不反对。",
+      "es": "A estas alturas, siento que no estoy en contra.",
+      "fr": "À ce stade, j'ai l'impression de ne pas être contre.",
+      "ko": "이쯤 되니 나는 반대하지 않는다는 생각이 든다.",
+      "ja": "ここまで来ると、私は反対ではないと感じる。",
+      "vi": "Đến lúc này, tôi thấy mình không phản đối điều đó."
      }
     },
     "photo": {
@@ -4433,6 +5047,14 @@
       "ko": "로스앤젤레스 시위 행진에 참가",
       "ja": "ロサンゼルスの抗議デモに参加",
       "vi": "Tham gia tuần hành biểu tình ở Los Angeles"
+     },
+     "quote_tr": {
+      "zh": "我们很大声，我们充满爱",
+      "es": "fuimos ruidosos, fuimos amorosos",
+      "fr": "nous étions bruyants, nous étions bienveillants",
+      "ko": "우리는 크게 외쳤고, 사랑으로 가득했다",
+      "ja": "私たちは声を上げ、愛に満ちていた",
+      "vi": "chúng tôi đã lên tiếng mạnh mẽ, chúng tôi đầy yêu thương"
      }
     },
     "photo": {
