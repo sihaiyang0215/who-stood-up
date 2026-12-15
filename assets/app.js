@@ -15,7 +15,7 @@ async function load() {
 
   document.getElementById("tabs").onclick = (e) => {
     const cat = e.target.dataset?.cat;
-    if (cat) { state.cat = cat; render(); }
+    if (cat) { state.cat = cat; render(); resetBoxes(); }
   };
   document.getElementById("showParty").onchange = (e) => { state.party = e.target.checked; render(); };
   document.querySelector("#board tbody").onclick = (e) => {
@@ -37,7 +37,10 @@ async function load() {
     b.replaceWith(f);
   };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && state.sel) select(null); });
+  let resizing;
+  window.addEventListener("resize", () => { clearTimeout(resizing); resizing = setTimeout(fitBoxes, 150); });
   render();
+  document.fonts?.ready.then(fitBoxes);
 }
 
 // Selecting a person opens the side panel; the id goes in the URL hash so the view can be shared.
@@ -193,6 +196,7 @@ function render() {
 
   renderPanel();
   renderNotYet();
+  fitBoxes();
 
   // Symmetry check: politicians only (public figures have no party affiliation to compare).
   const bal = document.getElementById("balance");
@@ -238,6 +242,28 @@ function renderToc() {
     if (top) mark(top.target.id);
   }, { rootMargin: "0px 0px -70% 0px" });
   items.forEach(([id]) => tocObserver.observe(document.getElementById(id)));
+}
+
+// Long lists show their first VISIBLE entries and scroll inside their box; the table header stays in view.
+const VISIBLE = 15;
+function fitBox(box, items, more) {
+  box.style.maxHeight = "";
+  const over = items.length > VISIBLE;
+  more.hidden = !over;
+  if (!over) return;
+  const top = items[VISIBLE].getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
+  // Never taller than most of the screen, so the box's own bottom edge stays reachable.
+  box.style.maxHeight = `${Math.ceil(Math.min(top, window.innerHeight * 0.85))}px`;
+  more.textContent = I18n.t("scrollMore").replace("{n}", items.length);
+}
+function fitBoxes() {
+  fitBox(document.getElementById("boardBox"), document.querySelectorAll("#board tbody tr"), document.getElementById("boardMore"));
+  if (!document.getElementById("notyet").hidden) {
+    fitBox(document.getElementById("notYetBox"), document.querySelectorAll("#notYetBox li"), document.getElementById("notYetMore"));
+  }
+}
+function resetBoxes() {
+  for (const id of ["boardBox", "notYetBox"]) document.getElementById(id).scrollTop = 0;
 }
 
 // People who spoke out after other serious violence and have not responded to this one. Not scored.

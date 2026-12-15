@@ -81,6 +81,8 @@ footer { color: var(--muted); font-size: .85rem; padding: 48px 20px; border-top:
 
 @media (max-width: 720px) {
   th:nth-child(4), td:nth-child(4), th:nth-child(5), td:nth-child(5), th:nth-child(6), td:nth-child(6), th:nth-child(7), td:nth-child(7) { display: none; }
+  /* Let the name column's small lines wrap so the table fits the phone and the total stays in view. */
+  .who-text .said, td.total .status { white-space: normal; }
   .avatar.lg { width: 64px; height: 64px; }
   .memorial, .memorial .portrait { width: 72px; height: 72px; }
   .memorial { height: auto; }
@@ -114,6 +116,11 @@ footer { color: var(--muted); font-size: .85rem; padding: 48px 20px; border-top:
 body.panel-open { overflow: hidden; }
 
 /* Not yet heard from: plain list under the ranking, not scored. */
+/* Scrolling list boxes (ranking, not yet heard from): height set in app.js to fit 15 entries. */
+.scrollbox { position: relative; overflow-y: auto; }
+.scrollbox[style*="max-height"] { border-bottom: 1px solid var(--line); }
+.scrollbox thead th { position: sticky; top: 0; z-index: 1; background: var(--bg); box-shadow: inset 0 -1px var(--line); }
+.more { font-size: .8rem; margin: .4rem 0 0; }
 #notyet { margin-top: 2rem; }
 #notyet ul { list-style: none; padding: 0; }
 #notyet li { padding: .6rem 0; border-bottom: 1px solid var(--line, #333); }
