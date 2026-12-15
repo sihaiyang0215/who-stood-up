@@ -114,7 +114,10 @@ main { padding-bottom: 48px; }
 .rec p { margin: 4px 0; font-size: .9rem; }
 .rec .src a { font-size: .82rem; color: var(--muted); }
 .rec p.calc { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.rec .calc .used { color: var(--good); }
+/* Counted and not counted are both marked, in different colors: green for counted, amber for done but not counted. */
+.rec .calc .used, .rec .calc .unused { padding: 0 5px; border-radius: 3px; }
+.rec .calc .used { color: #0c0c0d; background: var(--good); }
+.rec .calc .unused { color: #0c0c0d; background: var(--some); }
 .calc-sum p { font-size: .85rem; color: var(--muted); line-height: 1.7; font-variant-numeric: tabular-nums; }
 .rec .src a:hover { color: var(--fg); }
 .small { font-size: .8rem; }

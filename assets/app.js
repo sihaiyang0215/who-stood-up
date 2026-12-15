@@ -15,10 +15,15 @@ async function load() {
 
   document.getElementById("tabs").onclick = (e) => {
     const cat = e.target.dataset?.cat;
-    if (cat) { state.cat = cat; state.asian = e.target.dataset.asian === "1"; render(); resetBoxes(); }
+    if (!cat) return;
+    state.cat = cat; state.asian = e.target.dataset.asian === "1";
+    // The Asian American tab always shows reactions to other incidents; the other tabs follow the checkbox.
+    const box = document.getElementById("showOther");
+    state.other = box.dataset.user === "1" || asianOnly(); box.disabled = asianOnly(); box.checked = state.other;
+    render(); resetBoxes();
   };
   document.getElementById("showParty").onchange = (e) => { state.party = e.target.checked; render(); };
-  document.getElementById("showOther").onchange = (e) => { state.other = e.target.checked; render(); };
+  document.getElementById("showOther").onchange = (e) => { e.target.dataset.user = e.target.checked ? "1" : ""; state.other = e.target.checked; render(); };
   document.querySelector("#board tbody").onclick = (e) => {
     const tr = e.target.closest("tr[data-id]");
     if (tr) select(tr.dataset.id === state.sel ? null : tr.dataset.id);
@@ -134,10 +139,20 @@ function floydLine(o) {
   const f = o.floyd;
   const said = !state.other ? "" : f
     ? `${esc(t("floyd2020"))}${esc(f.date)} · ${esc(I18n.pick(f.text))}${f.quote ? `: <q>${esc(f.quote)}</q>${quoteTr(f.quote_tr) ? ` (${quoteTr(f.quote_tr)})` : ""}` : ""} ${link(f.source, esc(host(f.source)), "src")}`
-    : `${esc(t("floyd2020"))}${esc(t("floydNone"))}`;
+    : "";
+  const more = asianOnly() ? otherLines(o) : "";
   const her = asianOnly() && o.heritage?.source ? link(o.heritage.source, esc(t("heritageSrc")), "src") : "";
-  if (!said && !her) return "";
-  return `<br><span class="said then">${said}${said && her ? " · " : ""}${her}</span>`;
+  if (!said && !her && !more) return "";
+  return `<br><span class="said then">${said}${said && her ? " · " : ""}${her}</span>${more}`;
+}
+
+// On the Asian American tab: what each person said after other violent incidents listed in other_incidents.
+// Only statements found are shown.
+function otherLines(o) {
+  return (state.inc.other_incidents || []).filter((x) => o.reactions?.[x.id]).map((x) => {
+    const r = o.reactions[x.id];
+    return `<br><span class="said then">${esc(I18n.pick(x.name))}${I18n.lang === "zh" || I18n.lang === "ja" ? "：" : ": "}${esc(r.date)} · ${esc(I18n.pick(r.text))}${r.quote ? `: <q>${esc(r.quote)}</q>${quoteTr(r.quote_tr) ? ` (${quoteTr(r.quote_tr)})` : ""}` : ""} ${link(r.source, esc(host(r.source)), "src")}</span>`;
+  }).join("");
 }
 
 // Condemnation label on a statement. A condemn-1 statement that makes a demand shows only its demand.

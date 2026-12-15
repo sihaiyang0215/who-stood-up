@@ -305,6 +305,30 @@
      "ja": "ニューヨークは警察のものではなく、人々のものだ。",
      "vi": "New York thuộc về người dân, không phải cảnh sát."
     }
+   },
+   "reactions": {
+    "atlanta": {
+     "date": "2021-03-17",
+     "source": "https://x.com/ZohranKMamdani/status/1372339027458863108",
+     "quote": "The horrific violence in Atlanta stems from an Anti-Asian racism that is as American as apple pie.",
+     "text": {
+      "zh": "时任州众议员，称枪击源于根深蒂固的反亚裔种族主义",
+      "en": "As a State Assemblymember, said the shooting came from deep-rooted anti-Asian racism",
+      "es": "Como asambleísta estatal, dijo que el tiroteo nacía de un racismo antiasiático arraigado",
+      "fr": "Député de l'État, a dit que la fusillade venait d'un racisme anti-asiatique profondément enraciné",
+      "ko": "주 하원의원으로서 총격이 뿌리 깊은 반아시아 인종차별에서 비롯됐다고 말함",
+      "ja": "州下院議員として、銃撃は根深い反アジア人種差別から生じたと述べた",
+      "vi": "Khi là dân biểu bang, nói vụ xả súng bắt nguồn từ nạn kỳ thị chống người gốc Á ăn sâu"
+     },
+     "quote_tr": {
+      "zh": "亚特兰大的骇人暴力，源于一种和苹果派一样\"美国\"的反亚裔种族主义。",
+      "es": "La horrible violencia de Atlanta nace de un racismo antiasiático tan estadounidense como el pastel de manzana.",
+      "fr": "L'horrible violence d'Atlanta vient d'un racisme anti-asiatique aussi américain que la tarte aux pommes.",
+      "ko": "애틀랜타의 끔찍한 폭력은 애플파이만큼이나 미국적인 반아시아 인종차별에서 비롯된다.",
+      "ja": "アトランタの恐ろしい暴力は、アップルパイのようにアメリカ的な反アジア人種差別から生じている。",
+      "vi": "Bạo lực khủng khiếp ở Atlanta bắt nguồn từ nạn kỳ thị chống người gốc Á, thứ \"Mỹ\" như bánh táo."
+     }
+    }
    }
   },
   {
@@ -1027,6 +1051,74 @@
      "ja": "アメリカで黒人であることの日々の不正義に直面しない私たちは、隣人と共に立ち、より良い未来を求めなければならない。",
      "vi": "Những ai trong chúng ta không phải chịu bất công hằng ngày khi là người da đen ở Mỹ phải sát cánh với hàng xóm và đòi một tương lai tốt hơn."
     }
+   },
+   "reactions": {
+    "atlanta": {
+     "date": "2021-03-16",
+     "source": "https://x.com/AndyKimNJ/status/1371995092987351042",
+     "quote": "The AAPI community across the country is frightened by these acts of violence.",
+     "text": {
+      "zh": "时任联邦众议员，案发当晚发帖声援遇难者家属",
+      "en": "As a U.S. Representative, posted support for the victims’ families that night",
+      "es": "Como representante federal, mostró apoyo a las familias esa noche",
+      "fr": "Représentant fédéral, a exprimé son soutien aux familles le soir même",
+      "ko": "당시 연방 하원의원으로서 그날 밤 유가족과 연대를 표함",
+      "ja": "当時の連邦下院議員として、当夜遺族への連帯を表明",
+      "vi": "Khi là Hạ nghị sĩ, đăng bài ủng hộ gia đình nạn nhân ngay đêm đó"
+     },
+     "quote_tr": {
+      "zh": "全国的亚太裔社区都被这些暴力行为吓坏了。",
+      "es": "La comunidad asiática de todo el país está asustada por estos actos de violencia.",
+      "fr": "La communauté asiatique de tout le pays est effrayée par ces violences.",
+      "ko": "전국의 아시아계 사회가 이런 폭력에 두려워하고 있다.",
+      "ja": "全米のアジア系社会がこうした暴力に怯えている。",
+      "vi": "Cộng đồng gốc Á khắp cả nước đang sợ hãi trước những hành vi bạo lực này."
+     }
+    },
+    "michelle-go": {
+     "date": "2022-01-16",
+     "source": "https://x.com/AndyKimNJ/status/1482877285464166414",
+     "quote": "Her name was Michelle Go.",
+     "text": {
+      "zh": "案发次日发帖悼念",
+      "en": "Posted in her memory the next day",
+      "es": "La recordó al día siguiente",
+      "fr": "Lui a rendu hommage le lendemain",
+      "ko": "다음 날 추모 게시",
+      "ja": "翌日に追悼を投稿",
+      "vi": "Đăng bài tưởng nhớ hôm sau"
+     },
+     "quote_tr": {
+      "zh": "她的名字是 Michelle Go。",
+      "es": "Se llamaba Michelle Go.",
+      "fr": "Elle s'appelait Michelle Go.",
+      "ko": "그녀의 이름은 미셸 고였다.",
+      "ja": "彼女の名前はミシェル・ゴー。",
+      "vi": "Tên cô ấy là Michelle Go."
+     }
+    },
+    "christina-lee": {
+     "date": "2022-02-14",
+     "source": "https://x.com/AndyKimNJ/status/1493380494054113280",
+     "quote": "I feel sick to my stomach after hearing about murder of another AsianAmerican.",
+     "text": {
+      "zh": "案发次日发帖，称亚裔社区的伤痛从未如此强烈",
+      "en": "The next day, said the pain in the AAPI community was as raw as he had ever seen",
+      "es": "Al día siguiente, dijo que el dolor de la comunidad asiática era el más intenso que había visto",
+      "fr": "Le lendemain, a dit n’avoir jamais vu la douleur de la communauté asiatique aussi vive",
+      "ko": "다음 날 아시아계 사회의 고통이 이렇게 생생한 적은 없었다고 말함",
+      "ja": "翌日、アジア系社会の痛みがこれほど生々しいのは見たことがないと述べた",
+      "vi": "Hôm sau, nói nỗi đau của cộng đồng gốc Á chưa bao giờ nhức nhối như vậy"
+     },
+     "quote_tr": {
+      "zh": "听说又一名亚裔美国人被杀害，我感到恶心。",
+      "es": "Siento náuseas tras saber del asesinato de otra persona asiático-estadounidense.",
+      "fr": "J'ai la nausée en apprenant le meurtre d'une autre Asio-Américaine.",
+      "ko": "또 한 명의 아시아계 미국인이 살해됐다는 소식에 속이 메스껍다.",
+      "ja": "またアジア系アメリカ人が殺されたと聞き、胸が悪くなる。",
+      "vi": "Tôi thấy buồn nôn khi nghe tin thêm một người Mỹ gốc Á bị sát hại."
+     }
+    }
    }
   },
   {
@@ -1068,6 +1160,30 @@
      "ja": "こうした無用な死に憤りを覚える。正義と変化がなければならない。",
      "vi": "Tôi phẫn nộ trước những cái chết vô nghĩa này. Phải có công lý và thay đổi."
     }
+   },
+   "reactions": {
+    "atlanta": {
+     "date": "2021-03-17",
+     "source": "https://x.com/RepJudyChu/status/1372042628020252672",
+     "quote": "I am utterly devastated to learn about the 8 people senselessly shot to death in Georgia tonight.",
+     "text": {
+      "zh": "案发当晚发帖，指出 6 名死者是亚裔女性",
+      "en": "Posted the same night, noting that 6 of the dead were Asian American women",
+      "es": "Publicó esa misma noche y señaló que 6 de las víctimas eran mujeres asiático-estadounidenses",
+      "fr": "A publié le soir même, notant que 6 des morts étaient des femmes asio-américaines",
+      "ko": "당일 밤 사망자 중 6명이 아시아계 여성이라고 지적",
+      "ja": "当夜投稿し、死者のうち6人がアジア系女性だと指摘",
+      "vi": "Đăng ngay đêm đó, nêu rõ 6 nạn nhân là phụ nữ gốc Á"
+     },
+     "quote_tr": {
+      "zh": "得知今晚佐治亚州 8 人被无端枪杀，我悲痛欲绝。",
+      "es": "Estoy completamente devastada al saber de las 8 personas asesinadas a tiros sin sentido esta noche en Georgia.",
+      "fr": "Je suis anéantie d'apprendre que 8 personnes ont été abattues sans raison ce soir en Géorgie.",
+      "ko": "오늘 밤 조지아에서 8명이 무의미하게 총에 맞아 숨졌다는 소식에 참담하다.",
+      "ja": "今夜ジョージア州で8人が無残に射殺されたと知り、打ちのめされている。",
+      "vi": "Tôi vô cùng đau đớn khi biết 8 người bị bắn chết vô nghĩa ở Georgia tối nay."
+     }
+    }
    }
   },
   {
@@ -1108,6 +1224,30 @@
      "ko": "경찰 폭력이 조지 플로이드의 죽음을 불러왔기 때문에 사람들이 분노하고 있다.",
      "ja": "警察の暴力がジョージ・フロイド氏の死を招いたから、人々は怒っている。",
      "vi": "Người dân phẫn nộ vì bạo lực cảnh sát đã dẫn đến cái chết của George Floyd."
+    }
+   },
+   "reactions": {
+    "atlanta": {
+     "date": "2021-03-17",
+     "source": "https://x.com/RepTedLieu/status/1372193504479256578",
+     "quote": "Enough is enough. We must join together in the fight to #StopAAPIHate.",
+     "text": {
+      "zh": "案发次日发帖，向遇难者家属和亚裔社区致哀",
+      "en": "The day after, offered sympathy to the victims’ families and the AAPI community",
+      "es": "Al día siguiente, dio el pésame a las familias y a la comunidad asiática",
+      "fr": "Le lendemain, a présenté ses condoléances aux familles et à la communauté asiatique",
+      "ko": "다음 날 유가족과 아시아계 사회에 애도를 표함",
+      "ja": "翌日、遺族とアジア系社会に哀悼の意を表した",
+      "vi": "Hôm sau, chia buồn với gia đình nạn nhân và cộng đồng gốc Á"
+     },
+     "quote_tr": {
+      "zh": "够了。我们必须团结起来，制止针对亚太裔的仇恨。",
+      "es": "Ya basta. Debemos unirnos en la lucha para detener el odio contra los asiáticos.",
+      "fr": "Trop, c’est trop. Unissons-nous pour mettre fin à la haine anti-asiatique.",
+      "ko": "이제 그만. 아시아계 혐오를 멈추기 위해 함께 싸워야 한다.",
+      "ja": "もうたくさんだ。アジア系への憎悪を止めるため団結しなければならない。",
+      "vi": "Đủ rồi. Chúng ta phải đoàn kết để chấm dứt thù ghét người gốc Á."
+     }
     }
    }
   },
@@ -1938,6 +2078,96 @@
      "ja": "私はニューヨーク市議会の職員として、市警の運営予算を10億ドル削減することについて黙っていない。",
      "vi": "Tôi là nhân viên Hội đồng thành phố New York và không chịu im lặng về việc cắt 1 tỷ đô la ngân sách hoạt động của NYPD."
     }
+   },
+   "reactions": {
+    "atlanta": {
+     "date": "2021-03-17",
+     "source": "https://x.com/ShahanaFromBK/status/1372253377522962432",
+     "quote": "Calls to #StopAsianHate must include keeping women safe from misogyny.",
+     "text": {
+      "zh": "时任市议员候选人，称这是针对女性的暴行",
+      "en": "As a Council candidate, called it a misogynistic rampage",
+      "es": "Como candidata al Concejo, lo llamó un ataque misógino",
+      "fr": "Candidate au conseil municipal, a parlé d’un déchaînement misogyne",
+      "ko": "시의원 후보로서 여성혐오 난동이라고 말함",
+      "ja": "市議候補として、女性嫌悪による凶行だと述べた",
+      "vi": "Khi là ứng viên Hội đồng, gọi đó là cuộc tấn công thù ghét phụ nữ"
+     },
+     "quote_tr": {
+      "zh": "制止仇恨亚裔的呼声，必须包括保护女性免受厌女暴力。",
+      "es": "Los llamados a detener el odio antiasiático deben incluir proteger a las mujeres de la misoginia.",
+      "fr": "Les appels à stopper la haine anti-asiatique doivent inclure la protection des femmes contre la misogynie.",
+      "ko": "아시아계 혐오를 멈추자는 외침에는 여성을 여성혐오로부터 지키는 일이 포함돼야 한다.",
+      "ja": "アジア系への憎悪を止める呼びかけには、女性を女性嫌悪から守ることが含まれなければならない。",
+      "vi": "Lời kêu gọi chấm dứt thù ghét người gốc Á phải bao gồm bảo vệ phụ nữ khỏi nạn thù ghét phụ nữ."
+     }
+    },
+    "michelle-go": {
+     "date": "2022-01-16",
+     "source": "https://x.com/ShahanaFromBK/status/1482729217607544833",
+     "quote": "Whether racism or anti-Semitism, we will be safe only when we have solidarity.",
+     "text": {
+      "zh": "时任市议员，把此案与同日德州犹太会堂劫持人质事件并提",
+      "en": "As a Council Member, linked it to the hostage-taking at a Texas synagogue the same day",
+      "es": "Como concejala, lo relacionó con la toma de rehenes en una sinagoga de Texas ese mismo día",
+      "fr": "Conseillère municipale, l’a rapproché de la prise d’otages dans une synagogue du Texas le même jour",
+      "ko": "시의원으로서 같은 날 텍사스 유대교 회당 인질 사건과 함께 언급",
+      "ja": "市議として、同日のテキサスのシナゴーグ人質事件と併せて言及",
+      "vi": "Khi là ủy viên Hội đồng, liên hệ với vụ bắt con tin tại giáo đường Do Thái ở Texas cùng ngày"
+     },
+     "quote_tr": {
+      "zh": "无论是种族主义还是反犹主义，只有团结起来我们才会安全。",
+      "es": "Sea racismo o antisemitismo, solo estaremos seguros si somos solidarios.",
+      "fr": "Racisme ou antisémitisme, nous ne serons en sécurité que dans la solidarité.",
+      "ko": "인종차별이든 반유대주의든, 연대할 때만 우리는 안전하다.",
+      "ja": "人種差別であれ反ユダヤ主義であれ、連帯して初めて私たちは安全になる。",
+      "vi": "Dù là phân biệt chủng tộc hay bài Do Thái, chỉ khi đoàn kết chúng ta mới an toàn."
+     }
+    },
+    "christina-lee": {
+     "date": "2022-02-14",
+     "source": "https://x.com/ShahanaFromBK/status/1493361786623602688",
+     "quote": "I am heartbroken by the news of another violent crime against an AAPI woman, Christina Yuna Lee.",
+     "text": {
+      "zh": "时任市议员，呼吁终结针对亚裔女性的暴力",
+      "en": "As a Council Member, called for ending violence against women, especially Asian women",
+      "es": "Como concejala, pidió acabar con la violencia contra las mujeres, en especial las asiáticas",
+      "fr": "Conseillère municipale, a appelé à mettre fin aux violences contre les femmes, surtout asiatiques",
+      "ko": "시의원으로서 여성, 특히 아시아계 여성에 대한 폭력 종식을 촉구",
+      "ja": "市議として、女性、特にアジア系女性への暴力の根絶を訴えた",
+      "vi": "Khi là ủy viên Hội đồng, kêu gọi chấm dứt bạo lực với phụ nữ, nhất là phụ nữ gốc Á"
+     },
+     "quote_tr": {
+      "zh": "又一名亚裔女性 Christina Yuna Lee 遭暴力犯罪，我心碎。",
+      "es": "Me rompe el corazón la noticia de otro crimen violento contra una mujer asiática, Christina Yuna Lee.",
+      "fr": "J'ai le cœur brisé par un nouveau crime violent contre une femme asiatique, Christina Yuna Lee.",
+      "ko": "또 한 명의 아시아계 여성 크리스티나 유나 리를 향한 폭력 범죄 소식에 가슴이 찢어진다.",
+      "ja": "またアジア系女性クリスティーナ・ユナ・リーさんへの暴力犯罪の知らせに胸が張り裂ける。",
+      "vi": "Tôi đau lòng trước tin thêm một phụ nữ gốc Á, Christina Yuna Lee, bị tội phạm bạo lực."
+     }
+    },
+    "jordan-neely": {
+     "date": "2023-05-03",
+     "source": "https://x.com/ShahanaFromBK/status/1653751900041355270",
+     "quote": "His name is Jordan Neely. He was murdered on the subway asking for help.",
+     "text": {
+      "zh": "时任市议员，称 Neely 是被谋杀",
+      "en": "As a Council Member, called his death a murder",
+      "es": "Como concejala, calificó su muerte de asesinato",
+      "fr": "Conseillère municipale, a qualifié sa mort de meurtre",
+      "ko": "시의원으로서 그의 죽음을 살인이라고 말함",
+      "ja": "市議として、彼の死を殺人だと述べた",
+      "vi": "Khi là ủy viên Hội đồng, gọi cái chết của anh là giết người"
+     },
+     "quote_tr": {
+      "zh": "他叫 Jordan Neely。他在地铁上求助时被谋杀。",
+      "es": "Se llama Jordan Neely. Fue asesinado en el metro mientras pedía ayuda.",
+      "fr": "Il s'appelle Jordan Neely. Il a été tué dans le métro en demandant de l'aide.",
+      "ko": "그의 이름은 조던 닐리. 그는 지하철에서 도움을 청하다 살해됐다.",
+      "ja": "彼の名はジョーダン・ニーリー。地下鉄で助けを求めていて殺された。",
+      "vi": "Tên anh ấy là Jordan Neely. Anh bị giết trên tàu điện ngầm khi đang xin giúp đỡ."
+     }
+    }
    }
   },
   {
@@ -2110,6 +2340,52 @@
      "ko": "우리나라는 경찰 폭력과 인종적 불의로 목숨을 잃은 이들을 애도한다.",
      "ja": "我が国は、警察の暴力と人種的不正義によって命を奪われた人々を悼んでいる。",
      "vi": "Đất nước chúng ta thương tiếc những người bị giết vì bạo lực cảnh sát và bất công chủng tộc."
+    }
+   },
+   "reactions": {
+    "atlanta": {
+     "date": "2021-03-17",
+     "source": "https://x.com/RepGraceMeng/status/1372222076250128384",
+     "quote": "The anti-Asian rhetoric, hate, and discrimination MUST STOP.",
+     "text": {
+      "zh": "案发次日发帖，称亚裔社区正在痛苦中呼救",
+      "en": "The day after, said the AAPI community was in pain and crying out for help",
+      "es": "Al día siguiente, dijo que la comunidad asiática sufría y pedía ayuda",
+      "fr": "Le lendemain, a dit que la communauté asiatique souffrait et appelait à l’aide",
+      "ko": "다음 날 아시아계 사회가 고통 속에 도움을 호소하고 있다고 게시",
+      "ja": "翌日、アジア系社会は苦しみ、助けを求めていると投稿",
+      "vi": "Hôm sau, nói cộng đồng gốc Á đang đau đớn và kêu cứu"
+     },
+     "quote_tr": {
+      "zh": "反亚裔的言论、仇恨和歧视必须停止。",
+      "es": "La retórica, el odio y la discriminación antiasiáticos TIENEN QUE PARAR.",
+      "fr": "La rhétorique, la haine et la discrimination anti-asiatiques DOIVENT CESSER.",
+      "ko": "반아시아 발언, 증오, 차별은 반드시 멈춰야 한다.",
+      "ja": "反アジアの言説、憎悪、差別は必ず止めなければならない。",
+      "vi": "Lời lẽ, thù ghét và phân biệt đối xử chống người gốc Á PHẢI CHẤM DỨT."
+     }
+    },
+    "michelle-go": {
+     "date": "2022-01-15",
+     "source": "https://x.com/RepGraceMeng/status/1482485069134577664",
+     "quote": "Condemning this senseless act of violence at the scene with @NYCMayor, @NYPDPC & others.",
+     "text": {
+      "zh": "案发当天到现场，与市长、警察局长一起谴责",
+      "en": "Went to the scene the same day and condemned it with the mayor and police commissioner",
+      "es": "Fue al lugar ese mismo día y lo condenó junto al alcalde y la jefa de policía",
+      "fr": "S'est rendue sur place le jour même et a condamné l'acte avec le maire et la cheffe de la police",
+      "ko": "당일 현장에 가서 시장, 경찰청장과 함께 규탄",
+      "ja": "当日現場を訪れ、市長や警察本部長と共に非難",
+      "vi": "Đến hiện trường ngay trong ngày và lên án cùng thị trưởng và ủy viên cảnh sát"
+     },
+     "quote_tr": {
+      "zh": "与市长、警察局长等人在现场谴责这一毫无意义的暴力行为。",
+      "es": "Condenando en el lugar este acto de violencia sin sentido con el alcalde, la jefa de policía y otros.",
+      "fr": "Je condamne sur place cet acte de violence insensé avec le maire, la cheffe de la police et d'autres.",
+      "ko": "시장, 경찰청장 등과 함께 현장에서 이 무의미한 폭력을 규탄한다.",
+      "ja": "市長、警察本部長らと共に、現場でこの無意味な暴力を非難する。",
+      "vi": "Cùng thị trưởng, ủy viên cảnh sát và những người khác lên án hành vi bạo lực vô nghĩa này tại hiện trường."
+     }
     }
    }
   },
@@ -2294,6 +2570,52 @@
    "heritage": {
     "group": "asian",
     "source": "https://en.wikipedia.org/wiki/Linda_Lee_(politician)"
+   },
+   "reactions": {
+    "michelle-go": {
+     "date": "2022-01-18",
+     "source": "https://x.com/CMLindaLee/status/1483606703983714304",
+     "quote": "In her memory, let’s not give in to hate and division and instead spread goodness.",
+     "text": {
+      "zh": "时任市议员，参加时报广场悼念会",
+      "en": "As a Council Member, joined the vigil in Times Square",
+      "es": "Como concejala, asistió a la vigilia en Times Square",
+      "fr": "Conseillère municipale, a participé à la veillée à Times Square",
+      "ko": "시의원으로서 타임스스퀘어 추모식에 참석",
+      "ja": "市議として、タイムズスクエアの追悼集会に参加",
+      "vi": "Khi là ủy viên Hội đồng, dự lễ tưởng niệm ở Times Square"
+     },
+     "quote_tr": {
+      "zh": "为了纪念她，让我们不向仇恨和分裂低头，而是传播善意。",
+      "es": "En su memoria, no cedamos al odio ni a la división y sembremos el bien.",
+      "fr": "En sa mémoire, ne cédons pas à la haine et à la division, répandons plutôt le bien.",
+      "ko": "그녀를 기리며 증오와 분열에 굴하지 말고 선함을 퍼뜨리자.",
+      "ja": "彼女をしのび、憎しみと分断に屈せず、善意を広げよう。",
+      "vi": "Để tưởng nhớ cô, đừng khuất phục thù hận và chia rẽ mà hãy lan tỏa điều tốt."
+     }
+    },
+    "christina-lee": {
+     "date": "2022-02-15",
+     "source": "https://x.com/CMLindaLee/status/1493672693383716867",
+     "quote": "Despite our anger and fear, we cannot give in to divisiveness but must work to implement real solutions that keep all of us safe.",
+     "text": {
+      "zh": "时任市议员，称近几周针对亚裔纽约人的多起袭击令人创伤",
+      "en": "As a Council Member, said weeks of attacks on Asian New Yorkers had been traumatizing",
+      "es": "Como concejala, dijo que semanas de ataques contra neoyorquinos asiáticos habían sido traumáticas",
+      "fr": "Conseillère municipale, a dit que des semaines d’attaques contre des New-Yorkais asiatiques avaient été traumatisantes",
+      "ko": "시의원으로서 몇 주간 이어진 아시아계 뉴요커 공격이 트라우마였다고 말함",
+      "ja": "市議として、数週間続いたアジア系ニューヨーカーへの襲撃はトラウマだと述べた",
+      "vi": "Khi là ủy viên Hội đồng, nói nhiều tuần tấn công người New York gốc Á gây sang chấn"
+     },
+     "quote_tr": {
+      "zh": "尽管愤怒和恐惧，我们不能陷入分裂，而必须落实真正能保障所有人安全的办法。",
+      "es": "Pese a la ira y el miedo, no podemos ceder a la división; debemos aplicar soluciones reales que nos protejan a todos.",
+      "fr": "Malgré la colère et la peur, ne cédons pas à la division : appliquons de vraies solutions qui nous protègent tous.",
+      "ko": "분노와 두려움에도 분열에 굴하지 말고 모두를 지킬 실질적 해법을 실행해야 한다.",
+      "ja": "怒りと恐れがあっても分断に屈せず、全員の安全を守る実際の解決策を実行しなければならない。",
+      "vi": "Dù giận dữ và sợ hãi, ta không thể chia rẽ mà phải thực hiện giải pháp thật sự giữ an toàn cho mọi người."
+     }
+    }
    }
   },
   {
@@ -2334,6 +2656,52 @@
      "ko": "오늘 판결은 쇼빈에게 그 행위의 책임을 물었지만, 경찰 폭력과 인종 불의의 희생자들을 되살리지는 못한다.",
      "ja": "今日の評決はショービン被告に行為の責任を負わせたが、警察の暴力と人種的不正義の犠牲者を生き返らせはしない。",
      "vi": "Phán quyết hôm nay buộc Chauvin chịu trách nhiệm về hành động của mình, nhưng không mang lại sự sống cho các nạn nhân của bạo lực cảnh sát và bất công chủng tộc."
+    }
+   },
+   "reactions": {
+    "michelle-go": {
+     "date": "2022-01-18",
+     "source": "https://x.com/CMSandraUng/status/1483604219580014594",
+     "quote": "It's on all levels of government to work together to end tragedies like this.",
+     "text": {
+      "zh": "时任市议员，参加悼念会，提到修复精神卫生体系和改善基础设施",
+      "en": "As a Council Member, joined the vigil and pointed to fixing mental health care and infrastructure",
+      "es": "Como concejala, asistió a la vigilia y habló de arreglar la salud mental y la infraestructura",
+      "fr": "Conseillère municipale, a participé à la veillée et évoqué la santé mentale et les infrastructures",
+      "ko": "시의원으로서 추모식에 참석해 정신건강 체계와 기반시설 개선을 언급",
+      "ja": "市議として追悼集会に参加し、精神医療とインフラの改善に言及",
+      "vi": "Khi là ủy viên Hội đồng, dự lễ tưởng niệm và nêu việc sửa hệ thống sức khỏe tâm thần, hạ tầng"
+     },
+     "quote_tr": {
+      "zh": "各级政府都有责任合作，终结这样的悲剧。",
+      "es": "Todos los niveles de gobierno deben trabajar juntos para acabar con tragedias como esta.",
+      "fr": "Il revient à tous les niveaux de gouvernement de s'unir pour mettre fin à de telles tragédies.",
+      "ko": "이런 비극을 끝내기 위해 모든 단계의 정부가 협력해야 한다.",
+      "ja": "こうした悲劇を終わらせるため、あらゆるレベルの政府が協力すべきだ。",
+      "vi": "Mọi cấp chính quyền phải cùng nhau chấm dứt những bi kịch như thế này."
+     }
+    },
+    "christina-lee": {
+     "date": "2022-02-16",
+     "source": "https://x.com/CMSandraUng/status/1494022668760358915",
+     "quote": "We as a city and a community must not grow numb in the face of these senseless attacks.",
+     "text": {
+      "zh": "时任市议员，参加悼念活动",
+      "en": "As a Council Member, joined the mourning gathering",
+      "es": "Como concejala, asistió al acto de duelo",
+      "fr": "Conseillère municipale, a participé au rassemblement de deuil",
+      "ko": "시의원으로서 추모 모임에 참석",
+      "ja": "市議として追悼の集まりに参加",
+      "vi": "Khi là ủy viên Hội đồng, dự buổi tưởng niệm"
+     },
+     "quote_tr": {
+      "zh": "我们这座城市和社区，绝不能对这些毫无意义的袭击变得麻木。",
+      "es": "Como ciudad y comunidad, no debemos insensibilizarnos ante estos ataques sin sentido.",
+      "fr": "En tant que ville et communauté, nous ne devons pas devenir insensibles face à ces attaques insensées.",
+      "ko": "우리 도시와 공동체는 이런 무의미한 공격에 무뎌져서는 안 된다.",
+      "ja": "私たちは街として、地域として、こうした無意味な襲撃に慣れてはならない。",
+      "vi": "Là một thành phố và cộng đồng, chúng ta không được trở nên chai sạn trước những vụ tấn công vô nghĩa này."
+     }
     }
    }
   },
@@ -8858,5 +9226,60 @@
   ],
   "followers_checked": "2026-12-15"
  },
- "floyd_checked": "2026-12-15"
+ "floyd_checked": "2026-12-15",
+ "other_incidents": [
+  {
+   "id": "atlanta",
+   "date": "2021-03-16",
+   "name": {
+    "zh": "2021 年亚特兰大按摩店枪击案",
+    "en": "2021 Atlanta spa shootings",
+    "es": "Tiroteos en spas de Atlanta (2021)",
+    "fr": "Fusillades dans des spas d'Atlanta (2021)",
+    "ko": "2021년 애틀랜타 스파 총격 사건",
+    "ja": "2021年アトランタのスパ銃撃事件",
+    "vi": "Vụ xả súng ở các spa Atlanta (2021)"
+   }
+  },
+  {
+   "id": "michelle-go",
+   "date": "2022-01-15",
+   "name": {
+    "zh": "2022 年 Michelle Go 在时报广场地铁站被推下轨道",
+    "en": "2022: Michelle Go pushed onto the tracks at Times Square",
+    "es": "2022: Michelle Go, empujada a las vías en Times Square",
+    "fr": "2022 : Michelle Go poussée sur les voies à Times Square",
+    "ko": "2022년 미셸 고, 타임스스퀘어역 선로로 떠밀려 사망",
+    "ja": "2022年 ミシェル・ゴーさん、タイムズスクエア駅で線路に突き落とされ死亡",
+    "vi": "2022: Michelle Go bị đẩy xuống đường ray ở ga Times Square"
+   }
+  },
+  {
+   "id": "christina-lee",
+   "date": "2022-02-13",
+   "name": {
+    "zh": "2022 年 Christina Yuna Lee 在唐人街家中遇害",
+    "en": "2022: Christina Yuna Lee killed in her Chinatown home",
+    "es": "2022: Christina Yuna Lee, asesinada en su casa de Chinatown",
+    "fr": "2022 : Christina Yuna Lee tuée chez elle à Chinatown",
+    "ko": "2022년 크리스티나 유나 리, 차이나타운 자택에서 피살",
+    "ja": "2022年 クリスティーナ・ユナ・リーさん、チャイナタウンの自宅で殺害",
+    "vi": "2022: Christina Yuna Lee bị giết tại nhà ở Chinatown"
+   }
+  },
+  {
+   "id": "jordan-neely",
+   "date": "2023-05-01",
+   "name": {
+    "zh": "2023 年 Jordan Neely 在地铁被锁喉致死",
+    "en": "2023: Jordan Neely choked to death on the subway",
+    "es": "2023: Jordan Neely, muerto por estrangulamiento en el metro",
+    "fr": "2023 : Jordan Neely mort étranglé dans le métro",
+    "ko": "2023년 조던 닐리, 지하철에서 목 졸려 사망",
+    "ja": "2023年 ジョーダン・ニーリーさん、地下鉄で首を絞められ死亡",
+    "vi": "2023: Jordan Neely bị siết cổ chết trên tàu điện ngầm"
+   }
+  }
+ ],
+ "other_checked": "2026-12-15"
 }

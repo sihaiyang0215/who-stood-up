@@ -91,6 +91,8 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 `heritage` on a politician: `{ group: "asian", source }`. Set for Asian American politicians, by the U.S. Census definition (East, Southeast and South Asian), from how the person publicly identifies; `source` is a page that says so. Used only for the "Asian American politicians only" filter; never read by scoring.
 
+`other_incidents` on the incident: `[{ id, date, name{7} }]`, other violent incidents shown for comparison on the Asian American politicians tab. `reactions` on a politician: `{ <incident id>: { date, text{7}, quote, quote_tr{6}, source } }`, what they said after that incident; only statements found are stored. `other_checked` is the date of that search. Never read by scoring.
+
 `not_yet` on the incident: `{ checked, followers_checked, people: [...] }`. `checked` is the date of the last search; `followers_checked` is the date the X follower counts were read. The list is shown most X followers first; people with no X account come last. Each person has `id`, `name`, `role`, `district` (optional), `category` (`politician` or `public`), `party` (politicians), `party`, optional `photo` (same shape as for listed people), `floyd: { date, text, quote, quote_tr, source, more }` (what they said after George Floyd was killed or during the Black Lives Matter protests; `more` is an optional second source), optional `x: { handle, followers }` (the most-followed X account they run now, skipping archived accounts of past offices; exact count; left out when they have none), and optionally `silence_reported` (a mainstream report of their silence on this case). Not scored. See METHODOLOGY §1.
 
 ## Videos
