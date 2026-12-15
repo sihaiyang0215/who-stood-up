@@ -85,4 +85,4 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 ## Videos
 
-`videos` on the incident, shown folded under the summary behind a content warning. Each item: `title` (text), `by` (publisher), `date`, and either `youtube` (a video ID from the publisher's own channel, embedded from youtube-nocookie.com and loaded only on click) with an optional `source` report, or `url` (link only). Never store a video file in the repo: the footage belongs to its publisher.
+`videos` on the incident, shown folded under the summary behind a content warning. Each item: `title` (text), `by` (publisher), `date`, and either `youtube` (a video ID from the publisher's own channel, embedded from youtube-nocookie.com and loaded only on click) with an optional `source` report, or `url` (link only, preferably straight to the video) with an optional `source` report. Never store a video file in the repo: the footage belongs to its publisher.

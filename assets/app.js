@@ -90,7 +90,7 @@ function videos(list) {
       return `<div class="video">${cap}<button class="vload" data-yt="${esc(id)}">▶ ${esc(t("videoPlay"))}</button>
         ${v.source ? `<p class="muted">${link(v.source, esc(t("videoReport")))}</p>` : ""}</div>`;
     }
-    return `<div class="video">${cap}<p>${link(v.url, esc(t("videoOpen")))}</p></div>`;
+    return `<div class="video">${cap}<p>${link(v.url, esc(t("videoOpen")))}${v.source ? ` · ${link(v.source, esc(t("videoReport")))}` : ""}</p></div>`;
   };
   return `<details class="videos"><summary>${esc(t("videosTitle"))}</summary>
     <p class="warn">${esc(t("videoWarn"))}</p>${list.map(item).join("")}</details>`;
