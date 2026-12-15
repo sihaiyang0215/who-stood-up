@@ -305,7 +305,7 @@ function renderNotYet() {
   sec.querySelector("ul").innerHTML = people.map((p) => `
     <li>${avatar(p)}<div class="ny-text">
       <span class="name">${esc(I18n.pick(p.name))}</span>${p.party ? " " + partyTag(p.party) : ""}
-      <span class="muted"> · ${esc(I18n.role(p.role, p.district))}</span><br>
+      <span class="muted"> · ${esc(I18n.role(p.role, p.district))}</span>${asianOnly() && p.heritage?.source ? " " + link(p.heritage.source, esc(t("heritageSrc")), "src") : ""}<br>
       ${p.floyd ? `<span class="said then">${esc(t("floydSaid"))}${esc(p.floyd.date)} · ${esc(I18n.pick(p.floyd.text))}${p.floyd.quote ? `: <q>${esc(p.floyd.quote)}</q>${quoteTr(p.floyd.quote_tr) ? ` (${quoteTr(p.floyd.quote_tr)})` : ""}` : ""}
         ${link(p.floyd.source, esc(host(p.floyd.source)), "src")}${p.floyd.more ? " " + link(p.floyd.more, esc(host(p.floyd.more)), "src") : ""}</span><br>` : ""}
       ${p.prior ? `<span class="said then">${esc(t("priorSaid"))}${esc(p.prior.date)} · ${link(p.prior.source, esc(I18n.pick(p.prior.event)))}</span><br>` : ""}

@@ -3424,6 +3424,229 @@
      "vi": "Cùng vợ Clara Wu Tsai cam kết 50 triệu USD trong 10 năm cho cơ hội kinh tế của cộng đồng người da đen"
     }
    }
+  },
+  {
+   "id": "duckworth",
+   "name": "Tammy Duckworth",
+   "role": "us_senator",
+   "district": "IL",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Tammy_Duckworth"
+   },
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://x.com/SenDuckworth/status/1266569568618774529",
+    "quote": "#GeorgeFloyd should still be alive today.",
+    "text": {
+     "zh": "时任联邦参议员，称 Floyd 本应还活着，民众有权愤怒",
+     "en": "As a U.S. Senator, said Floyd should still be alive and people had every right to be outraged",
+     "es": "Como senadora federal, dijo que Floyd debería seguir vivo y que la gente tenía derecho a indignarse",
+     "fr": "Sénatrice fédérale, a dit que Floyd devrait être en vie et que la colère était légitime",
+     "ko": "연방 상원의원으로서 플로이드는 살아 있어야 했고 분노할 권리가 있다고 말함",
+     "ja": "連邦上院議員として、フロイド氏は生きているべきで、人々には怒る権利があると述べた",
+     "vi": "Khi là Thượng nghị sĩ, nói Floyd lẽ ra vẫn còn sống và người dân có quyền phẫn nộ"
+    },
+    "quote_tr": {
+     "zh": "乔治·弗洛伊德今天本应还活着。",
+     "es": "George Floyd debería seguir vivo hoy.",
+     "fr": "George Floyd devrait encore être en vie aujourd’hui.",
+     "ko": "조지 플로이드는 오늘 살아 있어야 했다.",
+     "ja": "ジョージ・フロイド氏は今日も生きているはずだった。",
+     "vi": "George Floyd lẽ ra hôm nay vẫn còn sống."
+    }
+   }
+  },
+  {
+   "id": "hirono",
+   "name": "Mazie Hirono",
+   "role": "us_senator",
+   "district": "HI",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Mazie_Hirono"
+   },
+   "floyd": {
+    "date": "2020-05-29",
+    "source": "https://x.com/maziehirono/status/1266483203742851072",
+    "quote": "The brutal murder of George Floyd forces all of us to confront the devaluation and dehumanization of black lives.",
+    "text": {
+     "zh": "时任联邦参议员，称美国种族主义从未远离",
+     "en": "As a U.S. Senator, said racism is never far beneath the surface in America",
+     "es": "Como senadora federal, dijo que el racismo nunca está lejos de la superficie en EE. UU.",
+     "fr": "Sénatrice fédérale, a dit que le racisme n’est jamais loin sous la surface en Amérique",
+     "ko": "연방 상원의원으로서 미국의 인종차별은 늘 수면 바로 아래에 있다고 말함",
+     "ja": "連邦上院議員として、米国の人種差別は常に表面のすぐ下にあると述べた",
+     "vi": "Khi là Thượng nghị sĩ, nói phân biệt chủng tộc ở Mỹ chưa bao giờ ở xa"
+    },
+    "quote_tr": {
+     "zh": "乔治·弗洛伊德遭残忍谋杀，迫使我们所有人正视黑人生命被贬低、被非人化的现实。",
+     "es": "El brutal asesinato de George Floyd nos obliga a enfrentar la desvalorización y deshumanización de las vidas negras.",
+     "fr": "Le meurtre brutal de George Floyd nous oblige à affronter la dévalorisation et la déshumanisation des vies noires.",
+     "ko": "조지 플로이드의 잔혹한 살해는 흑인 생명의 경시와 비인간화를 직시하게 한다.",
+     "ja": "ジョージ・フロイド氏の残忍な殺害は、黒人の命の軽視と非人間化に向き合うことを迫る。",
+     "vi": "Vụ sát hại tàn bạo George Floyd buộc chúng ta đối diện việc mạng sống người da đen bị coi rẻ và phi nhân hóa."
+    }
+   }
+  },
+  {
+   "id": "jayapal",
+   "name": "Pramila Jayapal",
+   "role": "us_rep",
+   "district": "WA-7",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Pramila_Jayapal"
+   },
+   "floyd": {
+    "date": "2020-05-26",
+    "source": "https://x.com/RepJayapal/status/1265360827261091845",
+    "quote": "There must be justice for George Floyd's murder and for the too many like it.",
+    "text": {
+     "zh": "Floyd 遇害次日，时任联邦众议员，呼吁改革种族主义的警务体系，追究警察责任",
+     "en": "The day after Floyd was killed, as a U.S. Representative, called for reforming a racist policing system and holding officers accountable",
+     "es": "Al día siguiente, como representante federal, pidió reformar un sistema policial racista y responsabilizar a los agentes",
+     "fr": "Le lendemain, représentante fédérale, a appelé à réformer un système policier raciste et à faire rendre des comptes aux agents",
+     "ko": "플로이드 사망 다음 날 연방 하원의원으로서 인종차별적 경찰 제도 개혁과 경찰관 책임을 촉구",
+     "ja": "フロイド氏の死の翌日、連邦下院議員として人種差別的な警察制度の改革と警官の責任追及を求めた",
+     "vi": "Hôm sau, khi là Hạ nghị sĩ, kêu gọi cải tổ hệ thống cảnh sát phân biệt chủng tộc và buộc cảnh sát chịu trách nhiệm"
+    },
+    "quote_tr": {
+     "zh": "乔治·弗洛伊德被谋杀一案，以及太多类似案件，都必须得到公道。",
+     "es": "Tiene que haber justicia por el asesinato de George Floyd y por tantos otros como él.",
+     "fr": "Il doit y avoir justice pour le meurtre de George Floyd et pour tant d’autres semblables.",
+     "ko": "조지 플로이드 살해와 그와 같은 너무 많은 사건에 정의가 있어야 한다.",
+     "ja": "ジョージ・フロイド氏の殺害と、あまりに多い同様の事件に正義がなければならない。",
+     "vi": "Phải có công lý cho vụ sát hại George Floyd và quá nhiều vụ tương tự."
+    }
+   }
+  },
+  {
+   "id": "thanedar",
+   "name": "Shri Thanedar",
+   "role": "us_rep",
+   "district": "MI-13",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Shri_Thanedar"
+   },
+   "floyd": {
+    "date": "2022-04-13",
+    "source": "https://x.com/ShriThanedar/status/1514347080734629892",
+    "quote": "Police killing unarmed Black people is an epidemic that has to end.",
+    "text": {
+     "zh": "任联邦众议员前，就密歇根黑人男子 Patrick Lyoya 被警察枪杀发帖，要求起诉开枪警察",
+     "en": "Before entering Congress, after police shot Patrick Lyoya, a Black man in Michigan, called for the officer to be prosecuted",
+     "es": "Antes de llegar al Congreso, tras la muerte de Patrick Lyoya, un hombre negro de Míchigan, a manos de la policía, pidió procesar al agente",
+     "fr": "Avant d’entrer au Congrès, après la mort de Patrick Lyoya, un homme noir tué par la police au Michigan, a demandé des poursuites contre l’agent",
+     "ko": "연방 하원 입성 전, 미시간의 흑인 남성 패트릭 리오야가 경찰 총에 숨지자 경찰관 기소를 요구",
+     "ja": "連邦議員になる前、ミシガン州の黒人男性パトリック・リョヤ氏が警察に射殺された件で警官の起訴を求めた",
+     "vi": "Trước khi vào Quốc hội, sau khi cảnh sát bắn chết Patrick Lyoya, một người da đen ở Michigan, đòi truy tố viên cảnh sát"
+    },
+    "quote_tr": {
+     "zh": "警察杀害手无寸铁的黑人，是一种必须终结的流行病。",
+     "es": "Que la policía mate a personas negras desarmadas es una epidemia que debe terminar.",
+     "fr": "Que la police tue des Noirs désarmés est une épidémie qui doit cesser.",
+     "ko": "경찰이 비무장 흑인을 죽이는 것은 끝나야 할 전염병이다.",
+     "ja": "警察が丸腰の黒人を殺すことは、終わらせなければならない蔓延だ。",
+     "vi": "Cảnh sát giết người da đen không vũ trang là một đại dịch phải chấm dứt."
+    }
+   }
+  },
+  {
+   "id": "tokuda",
+   "name": "Jill Tokuda",
+   "role": "us_rep",
+   "district": "HI-2",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Jill_Tokuda"
+   },
+   "floyd": {
+    "date": "2023-01-28",
+    "source": "https://x.com/RepJillTokuda/status/1619352812294643712",
+    "quote": "The murder of Tyre Nichols at the hands of the Memphis police is unconscionable.",
+    "text": {
+     "zh": "时任联邦众议员，就 Tyre Nichols 被孟菲斯警察殴打致死发帖",
+     "en": "As a U.S. Representative, posted after Tyre Nichols was beaten to death by Memphis police",
+     "es": "Como representante federal, publicó tras la muerte de Tyre Nichols a golpes de la policía de Memphis",
+     "fr": "Représentante fédérale, a réagi à la mort de Tyre Nichols, battu par la police de Memphis",
+     "ko": "연방 하원의원으로서 타이어 니컬스가 멤피스 경찰에게 맞아 숨진 사건에 대해 게시",
+     "ja": "連邦下院議員として、タイア・ニコルズ氏がメンフィス警察に殴られ死亡した事件について投稿",
+     "vi": "Khi là Hạ nghị sĩ, đăng bài sau khi Tyre Nichols bị cảnh sát Memphis đánh chết"
+    },
+    "quote_tr": {
+     "zh": "Tyre Nichols 被孟菲斯警察杀害，令人无法容忍。",
+     "es": "El asesinato de Tyre Nichols a manos de la policía de Memphis es inadmisible.",
+     "fr": "Le meurtre de Tyre Nichols par la police de Memphis est inadmissible.",
+     "ko": "멤피스 경찰에 의한 타이어 니컬스 살해는 용납할 수 없다.",
+     "ja": "メンフィス警察によるタイア・ニコルズ氏の殺害は許しがたい。",
+     "vi": "Việc Tyre Nichols bị cảnh sát Memphis sát hại là không thể chấp nhận."
+    }
+   }
+  },
+  {
+   "id": "matsui",
+   "name": "Doris Matsui",
+   "role": "us_rep",
+   "district": "CA-7",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Doris_Matsui"
+   },
+   "floyd": {
+    "date": "2020-05-31",
+    "source": "https://x.com/DorisMatsui/status/1267237546674851844",
+    "quote": "We are a nation in pain.",
+    "text": {
+     "zh": "时任联邦众议员，就 Floyd 之死发表声明，称美国直面持续存在的系统性不公和种族主义",
+     "en": "As a U.S. Representative, issued a statement on Floyd’s death, saying America was confronting persistent systemic injustice and racism",
+     "es": "Como representante federal, emitió un comunicado sobre la muerte de Floyd y habló de la injusticia sistémica y el racismo persistentes",
+     "fr": "Représentante fédérale, a publié une déclaration sur la mort de Floyd, évoquant l’injustice systémique et le racisme persistants",
+     "ko": "연방 하원의원으로서 플로이드의 죽음에 관해 성명을 내고 지속되는 구조적 불의와 인종차별을 언급",
+     "ja": "連邦下院議員としてフロイド氏の死について声明を出し、根強い構造的不正義と人種差別に言及",
+     "vi": "Khi là Hạ nghị sĩ, ra tuyên bố về cái chết của Floyd, nói nước Mỹ đang đối diện bất công hệ thống và phân biệt chủng tộc"
+    },
+    "quote_tr": {
+     "zh": "我们是一个处于痛苦中的国家。",
+     "es": "Somos una nación que sufre.",
+     "fr": "Nous sommes une nation qui souffre.",
+     "ko": "우리는 고통 속에 있는 나라다.",
+     "ja": "私たちは痛みの中にある国だ。",
+     "vi": "Chúng ta là một quốc gia đang đau đớn."
+    }
+   }
+  },
+  {
+   "id": "dtran",
+   "name": "Derek Tran",
+   "role": "us_rep",
+   "district": "CA-45",
+   "tier": "C",
+   "party": "D",
+   "reach": "elsewhere",
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Derek_Tran"
+   }
   }
  ],
  "records": [
@@ -7432,6 +7655,216 @@
     "vi": "Vài tuần sau vụ Jacky Liang bị đánh chết dã man, Hochul lại ký một dự luật khiến tội phạm lấn lướt nạn nhân."
    },
    "review_note": "Checked on X 2026-12-15: @RepTenney, Dec. 15, 09:19 ET, quote-posting the New York Post on Hochul signing a sentencing bill. Names the violence (C2); criticizes a bill but makes no demand. Her 2026-12-04 post (C2 Dm1) stays her best."
+  },
+  {
+   "official": "duckworth",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "称梁杰财在布鲁克林地铁站台遭青少年凶残袭击后离世，向家属和亚裔社区致哀",
+    "en": "Said Liang died after being viciously attacked by teenagers on a Brooklyn subway platform; sympathy to his family and the Asian American community",
+    "es": "Dijo que Liang murió tras ser atacado con saña por adolescentes en un andén de Brooklyn; condolencias a su familia y a la comunidad asiática",
+    "fr": "A dit que Liang est mort après une violente agression par des adolescents sur un quai de Brooklyn ; condoléances à sa famille et à la communauté asiatique",
+    "ko": "량이 브루클린 지하철 승강장에서 십대들에게 잔혹하게 공격당해 숨졌다며 가족과 아시아계 사회에 애도를 표함",
+    "ja": "梁さんがブルックリンの地下鉄ホームで少年らに残忍に襲われ亡くなったとし、家族とアジア系社会に哀悼を示した",
+    "vi": "Nói anh Liang qua đời sau khi bị thiếu niên tấn công dã man trên sân ga Brooklyn; chia buồn với gia đình và cộng đồng gốc Á"
+   },
+   "source": "https://x.com/SenDuckworth/status/2129218660300730525",
+   "quote": "Heartbroken to hear of the passing of Jacky Jie Cai Liang after being viciously attacked by teenagers on a subway platform in Brooklyn.",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"Viciously attacked by teenagers\" names the violence in a sympathetic tone without a moral judgment of it: C2. No demand.",
+   "quote_tr": {
+    "zh": "得知梁杰财在布鲁克林地铁站台遭青少年凶残袭击后离世，我心碎不已。",
+    "es": "Me rompe el corazón saber que Jacky Jie Cai Liang murió tras ser atacado con saña por adolescentes en un andén del metro de Brooklyn.",
+    "fr": "J’ai le cœur brisé d’apprendre la mort de Jacky Jie Cai Liang, violemment agressé par des adolescents sur un quai du métro de Brooklyn.",
+    "ko": "브루클린 지하철 승강장에서 십대들에게 잔혹하게 공격당한 뒤 숨진 재키 제이 차이 량의 소식에 가슴이 아프다.",
+    "ja": "ブルックリンの地下鉄ホームで少年らに残忍に襲われ亡くなったジャッキー・ジエ・ツァイ・リャンさんの訃報に心が痛む。",
+    "vi": "Tôi đau lòng khi nghe tin Jacky Jie Cai Liang qua đời sau khi bị thiếu niên tấn công dã man trên sân ga tàu điện ngầm Brooklyn."
+   }
+  },
+  {
+   "official": "hirono",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称梁杰财被残忍杀害，要求彻查此案及是否涉及种族偏见；称这类悲剧迫使亚太裔社区改变行为、更加警惕",
+    "en": "Said Liang was brutally killed; demanded a thorough investigation, including whether racial bias played a part; said such tragedies force the AANHPI community to change its behavior",
+    "es": "Dijo que Liang fue asesinado brutalmente; exigió una investigación a fondo, incluido si hubo sesgo racial; dijo que estas tragedias obligan a la comunidad asiática a cambiar su conducta",
+    "fr": "A dit que Liang a été brutalement tué ; a exigé une enquête approfondie, y compris sur un éventuel biais racial ; a dit que ces drames forcent la communauté asiatique à changer de comportement",
+    "ko": "량이 잔혹하게 살해됐다며 인종 편견 여부를 포함한 철저한 수사를 요구하고, 이런 비극이 아시아계 사회의 행동을 바꾸게 만든다고 말함",
+    "ja": "梁さんが残忍に殺害されたとし、人種的偏見の有無を含む徹底捜査を要求。こうした悲劇がアジア系社会に行動を変えさせていると述べた",
+    "vi": "Nói anh Liang bị giết tàn bạo; đòi điều tra kỹ lưỡng, kể cả có thiên kiến chủng tộc hay không; nói những bi kịch như vậy buộc cộng đồng gốc Á phải thay đổi cách sống"
+   },
+   "source": "https://x.com/maziehirono/status/2130025529470259651",
+   "quote": "There must be a thorough investigation into the circumstances of this crime and whether or not there was a racial bias component.",
+   "condemn": 2,
+   "demand": 2,
+   "race_candor": true,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"Brutally killed\" names the violence (C2). Asks for an investigation into a racial bias component: a hate-crime investigation, Dm2. Faces the race issue: says tragedies like this force the AANHPI community to change its behavior and become more vigilant.",
+   "quote_tr": {
+    "zh": "必须彻底调查这起犯罪的经过，以及是否存在种族偏见因素。",
+    "es": "Debe haber una investigación a fondo de las circunstancias de este crimen y de si hubo un componente de sesgo racial.",
+    "fr": "Il faut une enquête approfondie sur les circonstances de ce crime et sur l’existence éventuelle d’un biais racial.",
+    "ko": "이 범죄의 경위와 인종 편견 요소가 있었는지 철저히 조사해야 한다.",
+    "ja": "この犯罪の経緯と、人種的偏見の要素があったかどうかを徹底的に捜査しなければならない。",
+    "vi": "Phải điều tra kỹ lưỡng hoàn cảnh của tội ác này và liệu có yếu tố thiên kiến chủng tộc hay không."
+   }
+  },
+  {
+   "official": "jayapal",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称梁杰财在下班回家途中死于无端暴力，此案在反亚裔仇恨上升之际震动亚裔社区，要求公道和问责",
+    "en": "Said Liang was killed in a senseless act of violence on his way home; the attack shook Asian American communities as anti-Asian hate rises; demanded justice and accountability",
+    "es": "Dijo que Liang murió en un acto de violencia sin sentido; el ataque sacudió a las comunidades asiáticas en pleno aumento del odio antiasiático; exigió justicia y rendición de cuentas",
+    "fr": "A dit que Liang a été tué dans un acte de violence insensé ; l’attaque a ébranlé les communautés asiatiques alors que la haine anti-asiatique augmente ; a exigé justice et responsabilité",
+    "ko": "량이 귀갓길에 무의미한 폭력으로 숨졌고 반아시아 혐오가 늘어나는 가운데 아시아계 사회를 뒤흔들었다며 정의와 책임을 요구",
+    "ja": "梁さんは帰宅途中に理不尽な暴力で命を奪われ、反アジア憎悪が高まる中でアジア系社会に衝撃を与えたとし、正義と責任追及を求めた",
+    "vi": "Nói anh Liang bị giết bởi bạo lực vô nghĩa trên đường về nhà; vụ việc làm chấn động cộng đồng gốc Á khi thù ghét người gốc Á gia tăng; đòi công lý và trách nhiệm giải trình"
+   },
+   "source": "https://x.com/RepJayapal/status/2129995278765703308",
+   "quote": "We must all stand together to demand justice and accountability for his family and loved ones.",
+   "condemn": 2,
+   "demand": 1,
+   "race_candor": true,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"A senseless act of violence\" names the violence without calling it a crime: C2. \"Justice and accountability\" is a general demand: Dm1. Faces the race issue: names rising anti-Asian hate as the context.",
+   "quote_tr": {
+    "zh": "我们必须团结起来，为他的家人和亲友讨回公道、追究责任。",
+    "es": "Debemos unirnos para exigir justicia y rendición de cuentas para su familia y seres queridos.",
+    "fr": "Nous devons nous unir pour exiger justice et responsabilité pour sa famille et ses proches.",
+    "ko": "그의 가족과 사랑하는 이들을 위해 함께 정의와 책임을 요구해야 한다.",
+    "ja": "彼の家族と愛する人々のために、共に正義と責任追及を求めなければならない。",
+    "vi": "Chúng ta phải cùng nhau đòi công lý và trách nhiệm giải trình cho gia đình và người thân của anh."
+   }
+  },
+  {
+   "official": "thanedar",
+   "type": "W",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "称梁杰财遭无端谋杀，他是父亲、丈夫、儿子和移民，只是想下班回家",
+    "en": "Called it the senseless murder of a father, husband, son and immigrant who was just trying to get home after work",
+    "es": "Lo llamó el asesinato sin sentido de un padre, esposo, hijo e inmigrante que solo quería volver a casa",
+    "fr": "A parlé du meurtre insensé d’un père, mari, fils et immigré qui voulait simplement rentrer chez lui",
+    "ko": "퇴근길 집에 가려던 아버지이자 남편, 아들, 이민자의 무의미한 살해라고 말함",
+    "ja": "仕事帰りに家に帰ろうとしていた父親であり夫、息子、移民の理不尽な殺害だと述べた",
+    "vi": "Gọi đây là vụ sát hại vô nghĩa một người cha, người chồng, người con và người nhập cư chỉ muốn về nhà sau giờ làm"
+   },
+   "source": "https://x.com/RepShriThanedar/status/2131134825549414613",
+   "quote": "I am heartbroken by the senseless murder of Jacky Liang.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Calls it a murder and judges it (\"senseless murder\"): C3. No demand.",
+   "quote_tr": {
+    "zh": "梁杰财遭无端谋杀，令我心碎。",
+    "es": "Me rompe el corazón el asesinato sin sentido de Jacky Liang.",
+    "fr": "Le meurtre insensé de Jacky Liang me brise le cœur.",
+    "ko": "재키 량의 무의미한 살해에 가슴이 아프다.",
+    "ja": "ジャッキー・リャンさんの理不尽な殺害に心を痛めている。",
+    "vi": "Tôi đau lòng trước vụ sát hại vô nghĩa Jacky Liang."
+   }
+  },
+  {
+   "official": "tokuda",
+   "type": "W",
+   "date": "2026-12-11",
+   "summary": {
+    "zh": "悼念梁杰财：一位父亲、厨师、追逐美国梦的移民；称应化悲痛为行动、追求公道",
+    "en": "Remembered Liang as a father, chef and immigrant chasing the American dream; said grief must turn into action and justice",
+    "es": "Recordó a Liang como padre, cocinero e inmigrante que perseguía el sueño americano; dijo que el dolor debe convertirse en acción y justicia",
+    "fr": "A rendu hommage à Liang, père, chef et immigré poursuivant le rêve américain ; a appelé à transformer le deuil en action et en justice",
+    "ko": "량을 아메리칸드림을 좇던 아버지이자 요리사, 이민자로 추모하며 슬픔을 행동과 정의로 바꿔야 한다고 말함",
+    "ja": "梁さんを、アメリカンドリームを追う父親、料理人、移民としてしのび、悲しみを行動と正義に変えるべきだと述べた",
+    "vi": "Tưởng nhớ anh Liang, một người cha, đầu bếp và người nhập cư theo đuổi giấc mơ Mỹ; nói phải biến đau thương thành hành động và công lý"
+   },
+   "source": "https://x.com/RepJillTokuda/status/2131481404420632964",
+   "quote": "We owe it to him and his family to turn our grief into action, pursue justice, and work to prevent another senseless tragedy.",
+   "condemn": 1,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Mourns the victim and refers to \"how he died\" and a \"senseless tragedy\" without naming the violence: C1. \"Pursue justice\" is a general demand: Dm1.",
+   "quote_tr": {
+    "zh": "为了他和他的家人，我们有责任化悲痛为行动，追求公道，努力防止又一场无谓的悲剧。",
+    "es": "Se lo debemos a él y a su familia: convertir el dolor en acción, buscar justicia y evitar otra tragedia sin sentido.",
+    "fr": "Nous lui devons, à lui et à sa famille, de transformer notre deuil en action, de chercher justice et d’empêcher une autre tragédie insensée.",
+    "ko": "그와 가족을 위해 슬픔을 행동으로 바꾸고 정의를 추구하며 또 다른 무의미한 비극을 막아야 한다.",
+    "ja": "彼と家族のために、悲しみを行動に変え、正義を求め、さらなる理不尽な悲劇を防がなければならない。",
+    "vi": "Vì anh và gia đình, chúng ta phải biến đau thương thành hành động, đòi công lý và ngăn chặn một bi kịch vô nghĩa khác."
+   }
+  },
+  {
+   "official": "matsui",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "称梁杰财被残忍杀害必须成为行动的号召；与国会亚太裔党团同事在众议院默哀，要求为亚裔美国人争取公道和安全",
+    "en": "Called the brutal killing a call to action; joined CAPAC colleagues in a moment of silence on the House floor; demanded justice and safety for Asian Americans",
+    "es": "Dijo que el brutal asesinato debe ser un llamado a la acción; guardó un minuto de silencio con colegas del CAPAC en la Cámara; exigió justicia y seguridad para los asiático-estadounidenses",
+    "fr": "A dit que ce meurtre brutal doit être un appel à l’action ; a observé une minute de silence avec ses collègues du CAPAC à la Chambre ; a exigé justice et sécurité pour les Asio-Américains",
+    "ko": "잔혹한 살해가 행동의 계기가 돼야 한다며 하원에서 CAPAC 동료들과 묵념하고 아시아계 미국인을 위한 정의와 안전을 요구",
+    "ja": "残忍な殺害は行動への呼びかけでなければならないとし、下院でCAPACの同僚と黙祷、アジア系米国人の正義と安全を求めた",
+    "vi": "Gọi vụ sát hại tàn bạo là lời kêu gọi hành động; cùng đồng nghiệp CAPAC mặc niệm tại Hạ viện; đòi công lý và an toàn cho người Mỹ gốc Á"
+   },
+   "source": "https://x.com/DorisMatsui/status/2130832422870855923",
+   "quote": "The heartbreaking and brutal killing of Jie Cai “Jacky” Liang must be a call to action.",
+   "condemn": 2,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"Brutal killing\" names the violence without calling it a crime: C2. \"Justice and safety for Asian Americans\" is a general demand: Dm1. The moment of silence is part of the House tribute led by Rep. Meng, not a separate showing up.",
+   "quote_tr": {
+    "zh": "梁杰财令人心碎的残忍遇害，必须成为行动的号召。",
+    "es": "El desgarrador y brutal asesinato de Jie Cai “Jacky” Liang debe ser un llamado a la acción.",
+    "fr": "Le meurtre brutal et déchirant de Jie Cai « Jacky » Liang doit être un appel à l’action.",
+    "ko": "제 차이 \"재키\" 량의 가슴 아프고 잔혹한 살해는 행동의 계기가 돼야 한다.",
+    "ja": "ジエ・ツァイ「ジャッキー」・リャンさんの痛ましく残忍な殺害は、行動への呼びかけでなければならない。",
+    "vi": "Vụ sát hại tàn bạo, đau lòng Jie Cai “Jacky” Liang phải là lời kêu gọi hành động."
+   }
+  },
+  {
+   "official": "dtran",
+   "type": "W",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "称对梁杰财遭残忍谋杀感到恶心，针对移民和亚太裔社区的暴力完全不可接受，家属应得到公道",
+    "en": "Said he was sickened by the brutal murder; violence against immigrants and AANHPI communities is completely unacceptable; the family deserves justice",
+    "es": "Dijo sentirse asqueado por el brutal asesinato; la violencia contra inmigrantes y comunidades asiáticas es inaceptable; la familia merece justicia",
+    "fr": "S’est dit écœuré par ce meurtre brutal ; la violence contre les immigrés et les communautés asiatiques est inacceptable ; la famille mérite justice",
+    "ko": "잔혹한 살해에 역겨움을 느낀다며 이민자와 아시아계 사회를 향한 폭력은 용납할 수 없고 가족은 정의를 누려야 한다고 말함",
+    "ja": "残忍な殺害に嫌悪を覚えるとし、移民やアジア系社会への暴力は断じて許されず、家族は正義を受けるべきだと述べた",
+    "vi": "Nói ghê tởm trước vụ sát hại tàn bạo; bạo lực nhắm vào người nhập cư và cộng đồng gốc Á là không thể chấp nhận; gia đình xứng đáng có công lý"
+   },
+   "source": "https://x.com/RepDerekTranCA/status/2129743726092452063",
+   "quote": "I am sickened by the brutal murder of beloved son, father, husband, and chef Jacky Jie Cai Liang.",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Calls it a brutal murder and \"completely unacceptable\": C3. \"Deserve justice\" is a general demand: Dm1.",
+   "quote_tr": {
+    "zh": "深受爱戴的儿子、父亲、丈夫和厨师梁杰财遭残忍谋杀，令我感到恶心。",
+    "es": "Me asquea el brutal asesinato de Jacky Jie Cai Liang, querido hijo, padre, esposo y cocinero.",
+    "fr": "Je suis écœuré par le meurtre brutal de Jacky Jie Cai Liang, fils, père, mari et chef aimé.",
+    "ko": "사랑받는 아들이자 아버지, 남편, 요리사였던 재키 제이 차이 량의 잔혹한 살해에 속이 메스껍다.",
+    "ja": "愛された息子であり父、夫、料理人だったジャッキー・ジエ・ツァイ・リャンさんの残忍な殺害に吐き気を覚える。",
+    "vi": "Tôi ghê tởm trước vụ sát hại tàn bạo Jacky Jie Cai Liang, người con, người cha, người chồng và đầu bếp được yêu quý."
+   }
   }
  ],
  "silence_checked": [],
@@ -7637,6 +8070,10 @@
     "x": {
      "handle": "KamalaHarris",
      "followers": 20903586
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Kamala_Harris"
     }
    },
    {
@@ -9414,6 +9851,304 @@
     "x": {
      "handle": "billieeilish",
      "followers": 11418883
+    }
+   },
+   {
+    "id": "bera",
+    "name": "Ami Bera",
+    "role": "us_rep",
+    "district": "CA-6",
+    "category": "politician",
+    "party": "D",
+    "x": {
+     "handle": "RepBera",
+     "followers": 47876
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Ami_Bera"
+    },
+    "floyd": {
+     "date": "2020-05-29",
+     "source": "https://x.com/RepBera/status/1266445247787216896",
+     "quote": "The death of George Floyd is unconscionable.",
+     "text": {
+      "zh": "时任联邦众议员，呼吁追究责任和系统性改变",
+      "en": "As a U.S. Representative, called for justice, accountability and systemic change",
+      "es": "Como representante federal, pidió justicia, rendición de cuentas y cambio sistémico",
+      "fr": "Représentant fédéral, a demandé justice, responsabilité et changement systémique",
+      "ko": "연방 하원의원으로서 정의와 책임, 구조적 변화를 촉구",
+      "ja": "連邦下院議員として、正義と責任追及、制度的変化を求めた",
+      "vi": "Khi là Hạ nghị sĩ, kêu gọi công lý, trách nhiệm giải trình và thay đổi hệ thống"
+     },
+     "quote_tr": {
+      "zh": "乔治·弗洛伊德之死令人无法容忍。",
+      "es": "La muerte de George Floyd es inadmisible.",
+      "fr": "La mort de George Floyd est inadmissible.",
+      "ko": "조지 플로이드의 죽음은 용납할 수 없다.",
+      "ja": "ジョージ・フロイド氏の死は許しがたい。",
+      "vi": "Cái chết của George Floyd là không thể chấp nhận."
+     }
+    }
+   },
+   {
+    "id": "khanna",
+    "name": "Ro Khanna",
+    "role": "us_rep",
+    "district": "CA-17",
+    "category": "politician",
+    "party": "D",
+    "x": {
+     "handle": "RoKhanna",
+     "followers": 492403
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Ro_Khanna"
+    },
+    "floyd": {
+     "date": "2020-05-26",
+     "source": "https://x.com/RoKhanna/status/1265374396207620096",
+     "quote": "Being Black in America shouldn’t mean your pain or life matters less.",
+     "text": {
+      "zh": "Floyd 遇害次日，时任联邦众议员，称他被警察勒死，家人应得到公道",
+      "en": "The day after, as a U.S. Representative, said Floyd was choked to death by police and his family deserved justice",
+      "es": "Al día siguiente, como representante federal, dijo que la policía asfixió a Floyd y que su familia merecía justicia",
+      "fr": "Le lendemain, représentant fédéral, a dit que Floyd avait été étouffé par la police et que sa famille méritait justice",
+      "ko": "다음 날 연방 하원의원으로서 플로이드가 경찰에 목 졸려 숨졌고 가족은 정의를 누려야 한다고 말함",
+      "ja": "翌日、連邦下院議員として、フロイド氏は警察に窒息死させられ、家族は正義を受けるべきだと述べた",
+      "vi": "Hôm sau, khi là Hạ nghị sĩ, nói Floyd bị cảnh sát siết cổ chết và gia đình xứng đáng có công lý"
+     },
+     "quote_tr": {
+      "zh": "在美国身为黑人，不应意味着你的痛苦或生命更不重要。",
+      "es": "Ser negro en Estados Unidos no debería significar que tu dolor o tu vida importen menos.",
+      "fr": "Être noir en Amérique ne devrait pas signifier que ta douleur ou ta vie compte moins.",
+      "ko": "미국에서 흑인이라는 것이 고통이나 생명이 덜 중요하다는 뜻이어선 안 된다.",
+      "ja": "アメリカで黒人であることが、痛みや命の重さが劣ることを意味してはならない。",
+      "vi": "Là người da đen ở Mỹ không nên có nghĩa là nỗi đau hay mạng sống của bạn kém quan trọng hơn."
+     }
+    }
+   },
+   {
+    "id": "krishnamoorthi",
+    "name": "Raja Krishnamoorthi",
+    "role": "us_rep",
+    "district": "IL-8",
+    "category": "politician",
+    "party": "D",
+    "x": {
+     "handle": "CongressmanRaja",
+     "followers": 160951
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Raja_Krishnamoorthi"
+    },
+    "floyd": {
+     "date": "2020-06-03",
+     "source": "https://x.com/CongressmanRaja/status/1268238531882868736",
+     "quote": "I’m proud to cosponsor the Police Training and Independent Review Act to support mandatory training for  fair and impartial policing as well as insuring independent investigations into the use of deadly force by police officers.",
+     "text": {
+      "zh": "Floyd 案后，时任联邦众议员，联署警察培训和独立调查法案",
+      "en": "After Floyd’s killing, as a U.S. Representative, cosponsored a bill on police training and independent investigations of deadly force",
+      "es": "Tras la muerte de Floyd, como representante federal, copatrocinó un proyecto sobre formación policial e investigaciones independientes del uso de fuerza letal",
+      "fr": "Après la mort de Floyd, représentant fédéral, a coparrainé un projet de loi sur la formation policière et les enquêtes indépendantes",
+      "ko": "플로이드 사건 후 연방 하원의원으로서 경찰 훈련과 치명적 무력 사용의 독립 조사 법안을 공동 발의",
+      "ja": "フロイド氏の事件後、連邦下院議員として警察研修と致死的武力行使の独立調査に関する法案を共同提出",
+      "vi": "Sau vụ Floyd, khi là Hạ nghị sĩ, đồng bảo trợ dự luật về đào tạo cảnh sát và điều tra độc lập việc dùng vũ lực chết người"
+     },
+     "quote_tr": {
+      "zh": "我很自豪联署《警察培训与独立审查法案》，支持强制培训以实现公平公正的执法，并确保对警察使用致命武力进行独立调查。",
+      "es": "Me enorgullece copatrocinar la Ley de Formación Policial y Revisión Independiente, que apoya la formación obligatoria para una policía justa e imparcial y garantiza investigaciones independientes del uso de fuerza letal.",
+      "fr": "Je suis fier de coparrainer la loi sur la formation policière et l’examen indépendant, pour une formation obligatoire à un maintien de l’ordre juste et impartial et des enquêtes indépendantes sur l’usage de la force létale.",
+      "ko": "공정한 치안을 위한 의무 훈련과 경찰의 치명적 무력 사용에 대한 독립 조사를 보장하는 경찰훈련·독립검토법을 공동 발의해 자랑스럽다.",
+      "ja": "公正で偏りのない警察活動のための義務研修と、警官による致死的武力行使の独立調査を保障する法案を共同提出したことを誇りに思う。",
+      "vi": "Tôi tự hào đồng bảo trợ Đạo luật Đào tạo Cảnh sát và Xem xét Độc lập, hỗ trợ đào tạo bắt buộc và bảo đảm điều tra độc lập việc cảnh sát dùng vũ lực chết người."
+     }
+    }
+   },
+   {
+    "id": "takano",
+    "name": "Mark Takano",
+    "role": "us_rep",
+    "district": "CA-39",
+    "category": "politician",
+    "party": "D",
+    "x": {
+     "handle": "RepMarkTakano",
+     "followers": 52840
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Mark_Takano"
+    },
+    "floyd": {
+     "date": "2020-05-27",
+     "source": "https://x.com/RepMarkTakano/status/1265786331613007872",
+     "quote": "America has a structural racism problem.",
+     "text": {
+      "zh": "时任联邦众议员，称 Floyd 本应还活着",
+      "en": "As a U.S. Representative, said Floyd should be alive today",
+      "es": "Como representante federal, dijo que Floyd debería estar vivo",
+      "fr": "Représentant fédéral, a dit que Floyd devrait être en vie",
+      "ko": "연방 하원의원으로서 플로이드는 살아 있어야 했다고 말함",
+      "ja": "連邦下院議員として、フロイド氏は生きているべきだったと述べた",
+      "vi": "Khi là Hạ nghị sĩ, nói Floyd lẽ ra vẫn còn sống"
+     },
+     "quote_tr": {
+      "zh": "美国存在结构性种族主义问题。",
+      "es": "Estados Unidos tiene un problema de racismo estructural.",
+      "fr": "L’Amérique a un problème de racisme structurel.",
+      "ko": "미국에는 구조적 인종차별 문제가 있다.",
+      "ja": "アメリカには構造的な人種差別の問題がある。",
+      "vi": "Nước Mỹ có vấn đề phân biệt chủng tộc mang tính cấu trúc."
+     }
+    }
+   },
+   {
+    "id": "youngkim",
+    "name": "Young Kim",
+    "role": "us_rep",
+    "district": "CA-40",
+    "category": "politician",
+    "party": "R",
+    "x": {
+     "handle": "RepYoungKim",
+     "followers": 60010
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Young_Kim"
+    }
+   },
+   {
+    "id": "davemin",
+    "name": "Dave Min",
+    "role": "us_rep",
+    "district": "CA-47",
+    "category": "politician",
+    "party": "D",
+    "x": {
+     "handle": "DaveMinCA",
+     "followers": 12024
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Dave_Min"
+    },
+    "floyd": {
+     "date": "2021-04-21",
+     "source": "https://x.com/DaveMinCA/status/1384879795670904834",
+     "quote": "I'm glad our system of justice was vindicated with yesterday's guilty verdict against Derek Chauvin.",
+     "text": {
+      "zh": "时任加州州参议员，对 Chauvin 被判有罪表示欣慰",
+      "en": "As a California state senator, welcomed Derek Chauvin’s guilty verdict",
+      "es": "Como senador estatal de California, celebró el veredicto de culpabilidad de Derek Chauvin",
+      "fr": "Sénateur de l’État de Californie, a salué le verdict de culpabilité de Derek Chauvin",
+      "ko": "캘리포니아 주 상원의원으로서 데릭 쇼빈 유죄 평결을 환영",
+      "ja": "カリフォルニア州上院議員として、デレク・ショービン被告の有罪評決を歓迎",
+      "vi": "Khi là thượng nghị sĩ bang California, hoan nghênh bản án có tội đối với Derek Chauvin"
+     },
+     "quote_tr": {
+      "zh": "昨天 Derek Chauvin 被判有罪，证明了我们的司法体系，我很欣慰。",
+      "es": "Me alegra que el veredicto de culpabilidad de ayer contra Derek Chauvin reivindicara nuestro sistema de justicia.",
+      "fr": "Je me réjouis que le verdict de culpabilité d’hier contre Derek Chauvin ait conforté notre système judiciaire.",
+      "ko": "어제 데릭 쇼빈 유죄 평결로 우리 사법 체계가 입증돼 기쁘다.",
+      "ja": "昨日のデレク・ショービン被告への有罪評決で、司法制度の正しさが示されたことをうれしく思う。",
+      "vi": "Tôi mừng vì hệ thống tư pháp được minh chứng qua bản án có tội hôm qua đối với Derek Chauvin."
+     }
+    }
+   },
+   {
+    "id": "suhas",
+    "name": "Suhas Subramanyam",
+    "role": "us_rep",
+    "district": "VA-11",
+    "category": "politician",
+    "party": "D",
+    "x": {
+     "handle": "RepSuhas",
+     "followers": 21027
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Suhas_Subramanyam"
+    },
+    "floyd": {
+     "date": "2020-06-04",
+     "source": "https://x.com/SuhasforVA/status/1268654577475346432",
+     "quote": "George Floyd and many other victims, including Breonna Taylor, and Ahmaud Arbery, should be here with us today.",
+     "text": {
+      "zh": "任联邦众议员前，就 Floyd、Breonna Taylor、Ahmaud Arbery 之死发帖",
+      "en": "Before entering Congress, posted on the deaths of Floyd, Breonna Taylor and Ahmaud Arbery",
+      "es": "Antes de llegar al Congreso, publicó sobre las muertes de Floyd, Breonna Taylor y Ahmaud Arbery",
+      "fr": "Avant d’entrer au Congrès, a réagi aux morts de Floyd, Breonna Taylor et Ahmaud Arbery",
+      "ko": "연방 하원 입성 전, 플로이드·브리오나 테일러·아머드 아버리의 죽음에 대해 게시",
+      "ja": "連邦議員になる前、フロイド氏、ブリオナ・テイラー氏、アマード・アーベリー氏の死について投稿",
+      "vi": "Trước khi vào Quốc hội, đăng bài về cái chết của Floyd, Breonna Taylor và Ahmaud Arbery"
+     },
+     "quote_tr": {
+      "zh": "乔治·弗洛伊德和许多其他受害者，包括 Breonna Taylor 和 Ahmaud Arbery，今天本应还和我们在一起。",
+      "es": "George Floyd y muchas otras víctimas, como Breonna Taylor y Ahmaud Arbery, deberían estar hoy con nosotros.",
+      "fr": "George Floyd et tant d’autres victimes, dont Breonna Taylor et Ahmaud Arbery, devraient être parmi nous aujourd’hui.",
+      "ko": "조지 플로이드와 브리오나 테일러, 아머드 아버리를 비롯한 많은 희생자가 오늘 우리와 함께 있어야 했다.",
+      "ja": "ジョージ・フロイド氏、ブリオナ・テイラー氏、アマード・アーベリー氏ら多くの犠牲者は、今日私たちと共にいるはずだった。",
+      "vi": "George Floyd và nhiều nạn nhân khác, gồm Breonna Taylor và Ahmaud Arbery, lẽ ra hôm nay vẫn ở bên chúng ta."
+     }
+    }
+   },
+   {
+    "id": "bobbyscott",
+    "name": "Bobby Scott",
+    "role": "us_rep",
+    "district": "VA-3",
+    "category": "politician",
+    "party": "D",
+    "x": {
+     "handle": "BobbyScott",
+     "followers": 42328
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Bobby_Scott_(politician)"
+    },
+    "floyd": {
+     "date": "2020-05-29",
+     "source": "https://x.com/BobbyScott/status/1266540360714596352",
+     "quote": "We must seek justice for George Floyd, but we must also examine the very nature of policing in America as an institution.",
+     "text": {
+      "zh": "时任联邦众议员，称必须为 Floyd 讨回公道，并审视美国警务制度本身",
+      "en": "As a U.S. Representative, said there must be justice for Floyd and a hard look at policing as an institution",
+      "es": "Como representante federal, dijo que debe haber justicia para Floyd y una revisión de la policía como institución",
+      "fr": "Représentant fédéral, a dit qu’il fallait justice pour Floyd et un examen de la police en tant qu’institution",
+      "ko": "연방 하원의원으로서 플로이드를 위한 정의와 경찰 제도 자체에 대한 점검을 촉구",
+      "ja": "連邦下院議員として、フロイド氏への正義と、制度としての警察の見直しを求めた",
+      "vi": "Khi là Hạ nghị sĩ, nói phải có công lý cho Floyd và phải xem xét lại chính thể chế cảnh sát"
+     },
+     "quote_tr": {
+      "zh": "我们必须为乔治·弗洛伊德讨回公道，但也必须审视美国警务作为一种制度的本质。",
+      "es": "Debemos buscar justicia para George Floyd, pero también examinar la naturaleza misma de la policía en EE. UU. como institución.",
+      "fr": "Nous devons obtenir justice pour George Floyd, mais aussi examiner la nature même de la police américaine en tant qu’institution.",
+      "ko": "조지 플로이드를 위한 정의를 구해야 하지만, 제도로서 미국 경찰의 본질도 살펴야 한다.",
+      "ja": "ジョージ・フロイド氏への正義を求めると同時に、制度としての米国の警察の本質も検証しなければならない。",
+      "vi": "Chúng ta phải đòi công lý cho George Floyd, nhưng cũng phải xem xét bản chất của ngành cảnh sát Mỹ như một thể chế."
+     }
+    }
+   },
+   {
+    "id": "fong",
+    "name": "Vince Fong",
+    "role": "us_rep",
+    "district": "CA-20",
+    "category": "politician",
+    "party": "R",
+    "x": {
+     "handle": "RepVinceFong",
+     "followers": 3576
+    },
+    "heritage": {
+     "group": "asian",
+     "source": "https://en.wikipedia.org/wiki/Vince_Fong"
     }
    }
   ],
