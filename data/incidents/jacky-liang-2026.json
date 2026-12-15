@@ -3574,9 +3574,12 @@
    "source": "https://x.com/RepAOC/status/2130050665267556750",
    "quote": "I am horrified by the brutal killing of Jacky Jie Cai Liang.",
    "condemn": 2,
-   "status": "unverified",
+   "status": "verified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-15",
+   "under_pressure": true,
+   "pressure_source": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
+   "review_note": "Post checked 2026-12-15: @RepAOC, Dec. 7 21:23 UTC, wording as quoted. Marked under pressure (2.5a): on Dec. 6 Daniel Penny asked on X where she was (x.com/12Palehorse/status/2129638014225645579), and Fox News reported his criticism of her silence at 01:48 UTC on Dec. 7 (x.com/FoxNews/status/2129754872329261351), about 20 hours before her post."
   },
   {
    "official": "linda-lee",
