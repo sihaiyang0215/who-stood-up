@@ -761,7 +761,13 @@
    "id": "lucyliu",
    "name": "Lucy Liu",
    "role": "actor",
-   "tier": "P"
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lucy_Liu_Rosemead-13_%28cropped%29.jpg/250px-Lucy_Liu_Rosemead-13_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lucy_Liu_Rosemead-13_(cropped).jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0"
+   }
   },
   {
    "id": "yin",
@@ -1141,7 +1147,13 @@
    "name": "Mark Levine",
    "role": "comptroller",
    "tier": "B",
-   "party": "D"
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mark_Levine%2C_2023.jpg/250px-Mark_Levine%2C_2023.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Levine,_2023.jpg",
+    "author": "Metropolitan Transportation Authority",
+    "license": "CC BY 2.0"
+   }
   },
   {
    "id": "hanif",
@@ -1159,6 +1171,12 @@
     "ko": "시의회 제39선거구, 역에서 400 m 이내.",
     "ja": "市議会第39区、駅から400 m以内。",
     "vi": "Khu vực Hội đồng Thành phố số 39, cách nhà ga trong vòng 400 m."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Shahana_Hanif_at_7_Av_Elevators_%2853347354345%29.jpg/250px-Shahana_Hanif_at_7_Av_Elevators_%2853347354345%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shahana_Hanif_at_7_Av_Elevators_(53347354345).jpg",
+    "author": "Metropolitan Transportation Authority from United States of America",
+    "license": "CC BY 2.0"
    }
   },
   {
@@ -1219,7 +1237,13 @@
    },
    "tier": "B",
    "party": "D",
-   "district_source": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader"
+   "district_source": "https://gothamist.com/news/shelley-mayer-yonkers-democrat-next-majority-leader",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/New_York_State_Senator_Shelley_B._Mayer.jpg/250px-New_York_State_Senator_Shelley_B._Mayer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_State_Senator_Shelley_B._Mayer.jpg",
+    "author": "Office of NY State Senator Shelley Mayer",
+    "license": "CC BY-SA 4.0"
+   }
   },
   {
    "id": "meng",
@@ -1349,7 +1373,13 @@
    "district": "NYC-30",
    "tier": "C",
    "party": "D",
-   "reach": "local"
+   "reach": "local",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/New_York_City_officials_sign_proclamation_supporting_Sail4th_America%E2%80%99s_250th_celebration_Phil_Wong_%28cropped%29.jpg/250px-New_York_City_officials_sign_proclamation_supporting_Sail4th_America%E2%80%99s_250th_celebration_Phil_Wong_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_City_officials_sign_proclamation_supporting_Sail4th_America%E2%80%99s_250th_celebration_Phil_Wong_(cropped).jpg",
+    "author": "Petty Officer 2nd Class Sydney Phoenix",
+    "license": "Public domain"
+   }
   },
   {
    "id": "clarke",
@@ -1379,19 +1409,37 @@
    "id": "ejae",
    "name": "EJAE",
    "role": "musician",
-   "tier": "P"
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/EJAE_Apr_2026_w_Oscar.jpg/250px-EJAE_Apr_2026_w_Oscar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:EJAE_Apr_2026_w_Oscar.jpg",
+    "author": "Republic of Korea",
+    "license": "CC BY-SA 4.0"
+   }
   },
   {
    "id": "laufey",
    "name": "Laufey",
    "role": "musician",
-   "tier": "P"
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg/250px-Laufey_performing_at_Wiener_Stadthalle_in_Vienna%2C_Austria_on_February_26th_2026_-_29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Laufey_performing_at_Wiener_Stadthalle_in_Vienna,_Austria_on_February_26th_2026_-_29.jpg",
+    "author": "Tomzorz",
+    "license": "CC BY-SA 4.0"
+   }
   },
   {
    "id": "ningning",
    "name": "Ningning",
    "role": "musician",
-   "tier": "P"
+   "tier": "P",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/03112026_Aespa_NingNing_Airport_Departure_4.png/250px-03112026_Aespa_NingNing_Airport_Departure_4.png",
+    "source": "https://commons.wikimedia.org/wiki/File:03112026_Aespa_NingNing_Airport_Departure_4.png",
+    "author": "K-POPIT 케이팝잇",
+    "license": "CC BY 4.0"
+   }
   }
  ],
  "records": [
