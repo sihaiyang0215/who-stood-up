@@ -123,9 +123,10 @@ function videos(list) {
 function statementLine(o) {
   const w = state.inc.records.filter((r) => r.official === o.id && r.type === "W" && r.status !== "claim" && r.status !== "excluded")
     .map((r) => r.date).sort();
-  const text = w.length
+  const acts = state.inc.records.filter((r) => r.official === o.id && r.type === "A" && r.status !== "claim" && r.status !== "excluded").length;
+  const text = (w.length
     ? `${I18n.t("firstSaid")} ${w[0].slice(5)} (${I18n.t("daysAfter").replace("{n}", Math.round((new Date(w[0]) - new Date(state.inc.date)) / 86400000))}) · ${I18n.t("statements").replace("{n}", w.length)}`
-    : I18n.t("noStatement");
+    : I18n.t("noStatement")) + (acts ? ` · ${I18n.t("actionsN").replace("{n}", acts)}` : "");
   return `<span class="said">${esc(text)}</span>`;
 }
 
