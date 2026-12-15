@@ -83,7 +83,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-14",
+ "last_collected": "2026-12-15",
  "officials": [
   {
    "id": "mamdani",
@@ -3469,6 +3469,113 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
+  },
+  {
+   "official": "williams",
+   "type": "W",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "表示在有关该案的讨论中黑人社群总是承受主要的舆论焦点。",
+    "en": "Stated that Black people always get the brunt end of the discussion regarding the case.",
+    "es": "Declaró que las personas negras siempre se llevan la peor parte de la discusión sobre el caso.",
+    "fr": "A déclaré que les personnes noires écopent toujours du pire de la discussion sur l'affaire.",
+    "ko": "이번 사건에 대한 논의에서 흑인들이 항상 가장 큰 비판을 받는다고 말했습니다.",
+    "ja": "この事件に関する議論において黒人が常に最も批判を受けると述べました。",
+    "vi": "Tuyên bố rằng người da đen luôn phải chịu gánh nặng chính trong cuộc thảo luận về vụ án."
+   },
+   "source": "https://twitchy.com/samj/2026/12/13/jumaane-williams-black-folks-always-get-brunt-of-discussion-n2435343",
+   "quote": "We have to remember that black folks always get the brunt end of discussion.",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-15",
+   "review_note": "Drafted by gemini-3.6-flash. No date provided in article for video clip; used article date 2026-12-13. Condemn=1 for glossing over the attack without naming or condemning the violence, demand=0."
+  },
+  {
+   "official": "trump",
+   "type": "W",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "特朗普在社交媒体上发表声明，祝福梁杰才及其家人。",
+    "en": "Trump posted a statement on social media wishing blessings for Jacky and his family.",
+    "es": "Trump publicó una declaración en las redes sociales deseando bendiciones para Jacky y su familia.",
+    "fr": "Trump a publié une déclaration sur les réseaux sociaux souhaitant des bénédictions à Jacky et à sa famille.",
+    "ko": "트럼프는 소셜 미디어를 통해 재키와 그의 가족에게 축복을 기원하는 성명을 게시했습니다.",
+    "ja": "トランプはソーシャルメディアに投稿し、ジャッキーとその家族に祝福を祈りました。",
+    "vi": "Trump đăng một tuyên bố trên mạng xã hội cầu chúc phước lành cho Jacky và gia đình ông."
+   },
+   "source": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+   "quote": "God bless Jacky and his entire family, who has gone through so much grief and horror",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-15",
+   "review_note": "Drafted by gemini-3.5-flash-lite. Trump posted a sympathetic statement on social media on Saturday."
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "市长曼达尼表示，目前没有证据表明地铁袭击案是一起仇恨犯罪。",
+    "en": "Mayor Mamdani stated that there was no evidence to suggest the subway attack was a hate crime.",
+    "es": "El alcalde Mamdani declaró que no había pruebas de que el ataque en el metro fuera un crimen de odio.",
+    "fr": "Le maire Mamdani a déclaré qu'il n'y avait aucune preuve suggérant que l'attaque du métro était un crime haineux.",
+    "ko": "맘다니 시장은 지하철 습격이 증오 범죄라는 증거가 없다고 밝혔다.",
+    "ja": "マムダニ市長は、地下鉄での襲撃事件がヘイトクライムであることを示唆する証拠はないと述べた。",
+    "vi": "Thị trưởng Mamdani tuyên bố không có bằng chứng cho thấy vụ tấn công tàu điện ngầm là một tội ác thù hận."
+   },
+   "source": "https://www.nbcnewyork.com/news/national-international/nyc-mayor-no-evidence-suggest-subway-attack-chef-hate-crime/6584393/",
+   "quote": "At this time there hasn’t been evidence of specific hate animus in the attack itself, and that you can see that reflected in the charges",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-15",
+   "review_note": "Drafted by gemini-3.5-flash-lite. Discussed lack of hate-crime evidence without condemning the attack directly in the quoted text"
+  },
+  {
+   "official": "trump",
+   "type": "W",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "特朗普批评少年司法规则，并要求迅速修改。",
+    "en": "Trump criticized juvenile justice rules and demanded they be changed quickly.",
+    "es": "Trump criticizó las reglas de justicia juvenil y exigió que se cambien rápidamente.",
+    "fr": "Trump a critiqué les règles de la justice des mineurs et a exigé qu'elles soient modifiées rapidement.",
+    "ko": "트럼프는 소년 사법 규칙을 비판하고 신속한 변경을 요구했다.",
+    "ja": "トランプ氏は少年司法規則を批判し、迅速な変更を要求した。",
+    "vi": "Trump chỉ trích các quy định tư pháp vị thành niên và yêu cầu thay đổi nhanh chóng."
+   },
+   "source": "https://www.bbc.com/news/articles/c9n70n1j32m6o",
+   "quote": "Children's rules must be changed, and changed FAST! A pampered one and a half years, as retribution, is being laughed at all over the World",
+   "condemn": 3,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-15",
+   "review_note": "Drafted by gemini-3.5-flash-lite. Trump condemned the juvenile justice rules and demanded they be changed."
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-13",
+   "summary": {
+    "zh": "市长马姆达尼表示，他的工作是确保在法律允许的范围内最大程度地追求正义。",
+    "en": "Mayor Mamdani stated that his job is to ensure the pursuit of justice to the fullest extent provided by the law.",
+    "es": "El alcalde Mamdani afirmó que su trabajo es garantizar la búsqueda de justicia en toda la medida que permite la ley.",
+    "fr": "Le maire Mamdani a déclaré que son travail était de veiller à ce que la justice soit rendue dans toute la mesure permise par la loi.",
+    "ko": "맘다니 시장은 자신의 임무는 법이 허용하는 최대한의 범위에서 정의를 추구하는 것이라고 밝혔다.",
+    "ja": "マンダニ市長は、自身の仕事は法律が認める最大限の範囲で正義を追求することであると述べた。",
+    "vi": "Thị trưởng Mamdani tuyên bố công việc của ông là đảm bảo theo đuổi côngليt ở mức độ đầy đủ nhất mà pháp luật cho phép."
+   },
+   "source": "https://www.bbc.com/news/articles/c9n70n1j32m6o",
+   "quote": "My job is to ensure that we are pursuing justice to the fullest availability that the law provides us",
+   "condemn": 0,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-15",
+   "review_note": "Drafted by gemini-3.5-flash-lite. Mamdani discussed pursuing justice within the limits of the law."
   }
  ],
  "silence_checked": [],
