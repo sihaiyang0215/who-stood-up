@@ -6457,43 +6457,6 @@
     }
    },
    {
-    "id": "rubio",
-    "name": "Marco Rubio",
-    "role": {
-     "zh": "美国国务卿",
-     "en": "U.S. Secretary of State",
-     "es": "Secretario de Estado de EE. UU.",
-     "fr": "Secrétaire d’État des États-Unis",
-     "ko": "미국 국무장관",
-     "ja": "米国務長官",
-     "vi": "Ngoại trưởng Hoa Kỳ"
-    },
-    "category": "politician",
-    "party": "R",
-    "floyd": {
-     "date": "2020-06-23",
-     "quote": "Mr. Floyd's horrific murder at the hands of a man sworn to uphold the law, our Nation has seen justified anger.",
-     "source": "https://www.govinfo.gov/content/pkg/CREC-2020-06-23/html/CREC-2020-06-23-pt1-PgS3153.htm",
-     "text": {
-      "zh": "时任联邦参议员，在参议院就抗议发言",
-      "en": "As a U.S. Senator, spoke on the Senate floor about the protests",
-      "es": "Como senador, habló en el Senado sobre las protestas",
-      "fr": "Sénateur, s’est exprimé au Sénat sur les manifestations",
-      "ko": "연방 상원의원으로서 상원에서 시위에 대해 연설",
-      "ja": "上院議員として上院で抗議について演説",
-      "vi": "Khi là Thượng nghị sĩ, phát biểu tại Thượng viện về các cuộc biểu tình"
-     },
-     "quote_tr": {
-      "zh": "弗洛伊德先生死于一个宣誓执法之人的手下，这是可怕的谋杀，我们的国家出现了正当的愤怒。",
-      "es": "El horrible asesinato del Sr. Floyd a manos de un hombre que juró hacer cumplir la ley; nuestra nación ha visto una ira justificada.",
-      "fr": "Le meurtre horrible de M. Floyd par un homme qui avait juré de faire respecter la loi ; notre nation a connu une colère justifiée.",
-      "ko": "법을 지키겠다고 맹세한 자의 손에 플로이드 씨가 끔찍하게 살해되었고, 우리나라는 정당한 분노를 보았다.",
-      "ja": "法を守ると誓った男の手によるフロイド氏の恐ろしい殺害に、わが国は正当な怒りを見た。",
-      "vi": "Vụ sát hại khủng khiếp ông Floyd dưới tay một người đã tuyên thệ thực thi pháp luật; đất nước ta đã chứng kiến cơn giận chính đáng."
-     }
-    }
-   },
-   {
     "id": "lebron",
     "name": "LeBron James",
     "role": "athlete",
