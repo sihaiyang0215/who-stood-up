@@ -70,6 +70,7 @@ th { font-size: .8rem; color: var(--muted); font-weight: 500; white-space: nowra
 td.total .status { white-space: normal; }
 .party.p-R::before { background: #d93a3a; }
 .party.p-D::before { background: #3a6fd9; }
+.party.p-I::before { background: #8a8a8a; }
 .total .status { font-weight: 400; }
 .status { background: #2a2414; color: #e0c27a; }
 .pressure { background: #4a1c1c; color: #f2d0d0; text-decoration: none; }

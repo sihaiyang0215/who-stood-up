@@ -5311,7 +5311,7 @@
   "梁杰财 发文"
  ],
  "not_yet": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "people": [
    {
     "id": "obama",
@@ -5683,6 +5683,223 @@
      "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_(49375200863)_(cropped).jpg",
      "author": "Gage Skidmore",
      "license": "CC BY-SA 2.0"
+    }
+   },
+   {
+    "id": "pelosi",
+    "name": "Nancy Pelosi",
+    "role": "us_rep",
+    "district": "CA-11",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-29",
+     "quote": "It is outrageous that it took a week and national outcry to finally begin the process of seeking justice for George Floyd.",
+     "source": "https://pelosi.house.gov/news/press-releases/pelosi-statement-on-charges-filed-against-ex-officer-in-george-floyd-murder",
+     "text": {
+      "zh": "时任众议院议长，在涉案警察被起诉后发表声明",
+      "en": "As Speaker, issued a statement after the officer was charged",
+      "es": "Como presidenta de la Cámara, emitió un comunicado tras la acusación del agente",
+      "fr": "Présidente de la Chambre, a publié une déclaration après l’inculpation du policier",
+      "ko": "하원의장으로서 경찰관 기소 후 성명 발표",
+      "ja": "下院議長として、警官の起訴後に声明を発表",
+      "vi": "Với tư cách Chủ tịch Hạ viện, ra tuyên bố sau khi viên cảnh sát bị truy tố"
+     },
+     "quote_tr": {
+      "zh": "花了一周时间、经过全国的强烈抗议，才终于开始为乔治·弗洛伊德讨回公道，这令人愤慨。",
+      "es": "Es indignante que haya hecho falta una semana y un clamor nacional para empezar por fin a buscar justicia para George Floyd.",
+      "fr": "Il est scandaleux qu’il ait fallu une semaine et un tollé national pour enfin commencer à rendre justice à George Floyd.",
+      "ko": "조지 플로이드를 위한 정의를 구하는 절차가 시작되기까지 일주일과 전국적 분노가 필요했다는 것은 터무니없다.",
+      "ja": "ジョージ・フロイド氏の正義を求める手続きがようやく始まるまでに、1週間と全国的な抗議が必要だったことは言語道断だ。",
+      "vi": "Thật phẫn nộ khi phải mất một tuần và làn sóng phản đối toàn quốc mới bắt đầu đòi công lý cho George Floyd."
+     }
+    }
+   },
+   {
+    "id": "sanders",
+    "name": "Bernie Sanders",
+    "role": "us_senator",
+    "district": "VT",
+    "category": "politician",
+    "party": "I",
+    "floyd": {
+     "date": "2020-05-31",
+     "quote": "That starts with justice for George Floyd. But it cannot and must not end there.",
+     "source": "https://wlos.com/news/nation-world/sen-bernie-sanders-decries-police-murder-demands-justice",
+     "text": {
+      "zh": "在集会上要求司法部独立调查所有警察致死案件",
+      "en": "At a rally, called for an independent Justice Department investigation of every police killing",
+      "es": "En un mitin pidió que el Departamento de Justicia investigue de forma independiente todas las muertes a manos de la policía",
+      "fr": "Lors d’un meeting, a demandé une enquête indépendante du ministère de la Justice sur chaque mort causée par la police",
+      "ko": "집회에서 모든 경찰 살해 사건에 대한 법무부의 독립 조사를 요구",
+      "ja": "集会で、警察による全ての死亡事件について司法省の独立調査を求めた",
+      "vi": "Tại một cuộc mít tinh, kêu gọi Bộ Tư pháp điều tra độc lập mọi vụ cảnh sát gây chết người"
+     },
+     "quote_tr": {
+      "zh": "这要从为乔治·弗洛伊德讨回公道开始，但不能、也绝不能到此为止。",
+      "es": "Eso empieza con justicia para George Floyd. Pero no puede ni debe terminar ahí.",
+      "fr": "Cela commence par la justice pour George Floyd. Mais cela ne peut pas et ne doit pas s’arrêter là.",
+      "ko": "그것은 조지 플로이드를 위한 정의에서 시작된다. 하지만 거기서 끝날 수도, 끝나서도 안 된다.",
+      "ja": "それはジョージ・フロイド氏への正義から始まる。だが、そこで終わってはならないし、終わることはできない。",
+      "vi": "Điều đó bắt đầu bằng công lý cho George Floyd. Nhưng không thể và không được dừng lại ở đó."
+     }
+    }
+   },
+   {
+    "id": "booker",
+    "name": "Cory Booker",
+    "role": "us_senator",
+    "district": "NJ",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-06-01",
+     "quote": "Cities are literally on fire with the pain and anguish wrought by the violence visited upon black and brown bodies.",
+     "source": "https://www.booker.senate.gov/news/press/booker-announces-framework-for-comprehensive-police-reform-legislation",
+     "text": {
+      "zh": "宣布全面警察改革立法的框架",
+      "en": "Announced a framework for comprehensive police reform legislation",
+      "es": "Anunció un marco para una ley integral de reforma policial",
+      "fr": "A annoncé le cadre d’une réforme globale de la police",
+      "ko": "포괄적 경찰 개혁 법안의 틀을 발표",
+      "ja": "包括的な警察改革法案の枠組みを発表",
+      "vi": "Công bố khuôn khổ dự luật cải cách cảnh sát toàn diện"
+     },
+     "quote_tr": {
+      "zh": "黑人和棕色人种身上遭受的暴力带来的痛苦与煎熬，正让城市真的燃烧起来。",
+      "es": "Las ciudades están literalmente en llamas por el dolor y la angustia que causa la violencia infligida a cuerpos negros y morenos.",
+      "fr": "Des villes sont littéralement en feu, sous la douleur et l’angoisse causées par la violence infligée aux corps noirs et métis.",
+      "ko": "흑인과 유색인의 몸에 가해진 폭력이 낳은 고통과 괴로움으로 도시들이 말 그대로 불타고 있다.",
+      "ja": "黒人や褐色の人々の体に加えられた暴力がもたらす痛みと苦悩で、都市は文字通り燃えている。",
+      "vi": "Các thành phố đang thực sự bốc cháy vì nỗi đau và thống khổ do bạo lực giáng lên những người da đen và da màu."
+     }
+    }
+   },
+   {
+    "id": "tlaib",
+    "name": "Rashida Tlaib",
+    "role": "us_rep",
+    "district": "MI-12",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-06-03",
+     "quote": "We must respond with meaningful action. Not tear gas. Not handcuffs. And for damn sure not military action.",
+     "source": "https://tlaib.house.gov/posts/rep-tlaib-statement-on-nationwide-george-floyd-protests",
+     "text": {
+      "zh": "就全国抗议发表声明，提出取消警察“有限豁免权”等政策要求",
+      "en": "Issued a statement on the nationwide protests with policy demands, including ending qualified immunity",
+      "es": "Emitió un comunicado sobre las protestas con demandas, como acabar con la inmunidad cualificada",
+      "fr": "A publié une déclaration sur les manifestations, avec des revendications dont la fin de l’immunité qualifiée",
+      "ko": "전국 시위에 대해 성명을 내고 경찰 면책특권 폐지 등 정책을 요구",
+      "ja": "全米の抗議について声明を出し、警察の限定的免責の廃止などを求めた",
+      "vi": "Ra tuyên bố về các cuộc biểu tình toàn quốc, kèm yêu cầu như bãi bỏ quyền miễn trừ hạn chế"
+     },
+     "quote_tr": {
+      "zh": "我们必须用有意义的行动回应。不是催泪瓦斯，不是手铐，更绝不是军事行动。",
+      "es": "Debemos responder con acciones significativas. No con gas lacrimógeno. No con esposas. Y desde luego no con acción militar.",
+      "fr": "Nous devons répondre par des actes concrets. Pas par du gaz lacrymogène. Pas par des menottes. Et surtout pas par une action militaire.",
+      "ko": "의미 있는 행동으로 응답해야 한다. 최루탄도, 수갑도 아니다. 군사 행동은 더더욱 아니다.",
+      "ja": "意味のある行動で応えなければならない。催涙ガスでも手錠でもない。軍事行動など論外だ。",
+      "vi": "Chúng ta phải đáp lại bằng hành động thực chất. Không phải hơi cay. Không phải còng tay. Và chắc chắn không phải hành động quân sự."
+     }
+    }
+   },
+   {
+    "id": "waters",
+    "name": "Maxine Waters",
+    "role": "us_rep",
+    "district": "CA-43",
+    "category": "politician",
+    "party": "D",
+    "floyd": {
+     "date": "2020-05-27",
+     "quote": "George Floyd is yet another unarmed African American man who has been killed at the hands of the police.",
+     "source": "https://waters.house.gov/media-center/press-releases/rep-waters-statement-murder-george-floyd",
+     "text": {
+      "zh": "就弗洛伊德遇害发表声明",
+      "en": "Issued a statement on the murder of George Floyd",
+      "es": "Emitió un comunicado sobre el asesinato de George Floyd",
+      "fr": "A publié une déclaration sur le meurtre de George Floyd",
+      "ko": "조지 플로이드 살해에 대해 성명 발표",
+      "ja": "ジョージ・フロイド氏殺害について声明を発表",
+      "vi": "Ra tuyên bố về vụ sát hại George Floyd"
+     },
+     "quote_tr": {
+      "zh": "乔治·弗洛伊德又是一名死于警察之手的手无寸铁的非裔美国人。",
+      "es": "George Floyd es otro afroamericano desarmado muerto a manos de la policía.",
+      "fr": "George Floyd est un homme afro-américain non armé de plus tué par la police.",
+      "ko": "조지 플로이드는 경찰 손에 목숨을 잃은 또 한 명의 비무장 흑인 남성이다.",
+      "ja": "ジョージ・フロイド氏は、警察の手で殺された丸腰のアフリカ系アメリカ人男性の、また一人だ。",
+      "vi": "George Floyd là thêm một người đàn ông Mỹ gốc Phi không vũ trang bị giết dưới tay cảnh sát."
+     }
+    }
+   },
+   {
+    "id": "romney",
+    "name": "Mitt Romney",
+    "role": {
+     "zh": "前联邦参议员（犹他州）",
+     "en": "Former U.S. Senator from Utah",
+     "es": "Exsenador federal por Utah",
+     "fr": "Ancien sénateur fédéral de l’Utah",
+     "ko": "전 유타주 연방 상원의원",
+     "ja": "元連邦上院議員（ユタ州）",
+     "vi": "Cựu Thượng nghị sĩ liên bang bang Utah"
+    },
+    "category": "politician",
+    "party": "R",
+    "floyd": {
+     "date": "2020-06-07",
+     "quote": "We need a voice against racism, we need many voices against racism and against brutality",
+     "source": "https://www.boston.com/news/politics/2020/06/08/sen-mitt-romney-joins-black-lives-matter-protest-in-d-c/",
+     "text": {
+      "zh": "参加华盛顿的抗议游行，并发帖说“黑人的命也是命”",
+      "en": "Marched in a protest in Washington and posted \"Black Lives Matter\"",
+      "es": "Marchó en una protesta en Washington y publicó «Black Lives Matter»",
+      "fr": "A défilé lors d’une manifestation à Washington et publié « Black Lives Matter »",
+      "ko": "워싱턴 시위 행진에 참여하고 \"흑인의 생명도 소중하다\"고 게시",
+      "ja": "ワシントンの抗議デモに参加し、「ブラック・ライブズ・マター」と投稿",
+      "vi": "Tuần hành trong cuộc biểu tình ở Washington và đăng “Black Lives Matter”"
+     },
+     "quote_tr": {
+      "zh": "我们需要反对种族主义的声音，需要许多反对种族主义、反对暴行的声音",
+      "es": "Necesitamos una voz contra el racismo, necesitamos muchas voces contra el racismo y contra la brutalidad",
+      "fr": "Il nous faut une voix contre le racisme, il nous faut de nombreuses voix contre le racisme et contre la brutalité",
+      "ko": "인종차별에 맞서는 목소리가 필요하다. 인종차별과 폭력에 맞서는 많은 목소리가 필요하다",
+      "ja": "人種差別に反対する声が必要だ。人種差別と暴力に反対する多くの声が必要だ",
+      "vi": "Chúng ta cần một tiếng nói chống phân biệt chủng tộc, cần nhiều tiếng nói chống phân biệt chủng tộc và chống bạo lực"
+     }
+    }
+   },
+   {
+    "id": "timscott",
+    "name": "Tim Scott",
+    "role": "us_senator",
+    "district": "SC",
+    "category": "politician",
+    "party": "R",
+    "floyd": {
+     "date": "2020-06-17",
+     "quote": "in George Floyd’s case, had it not been caught on video, we might be in a different place.",
+     "source": "https://www.scott.senate.gov/?p=14217",
+     "text": {
+      "zh": "在参议院发言，推动他提出的警察改革法案（JUSTICE Act）",
+      "en": "Spoke on the Senate floor for his police reform bill, the JUSTICE Act",
+      "es": "Habló en el Senado a favor de su proyecto de reforma policial, la Ley JUSTICE",
+      "fr": "A défendu au Sénat sa proposition de réforme de la police, le JUSTICE Act",
+      "ko": "상원에서 자신의 경찰 개혁 법안(JUSTICE Act)을 위해 연설",
+      "ja": "上院で自身の警察改革法案（JUSTICE法）を推進する演説",
+      "vi": "Phát biểu tại Thượng viện ủng hộ dự luật cải cách cảnh sát JUSTICE Act của ông"
+     },
+     "quote_tr": {
+      "zh": "就乔治·弗洛伊德一案而言，如果没有被录下视频，我们可能会处在完全不同的境地。",
+      "es": "en el caso de George Floyd, si no se hubiera grabado en video, quizá estaríamos en otro lugar.",
+      "fr": "dans le cas de George Floyd, si cela n’avait pas été filmé, nous en serions peut-être ailleurs.",
+      "ko": "조지 플로이드 사건의 경우, 영상으로 찍히지 않았다면 우리는 다른 상황에 있었을지도 모른다.",
+      "ja": "ジョージ・フロイド氏の件では、映像に撮られていなければ、私たちは違う状況にいたかもしれない。",
+      "vi": "trong vụ George Floyd, nếu không được quay video, có lẽ chúng ta đã ở một tình thế khác."
+     }
     }
    },
    {
