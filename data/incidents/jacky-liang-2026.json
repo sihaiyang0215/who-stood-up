@@ -2623,7 +2623,10 @@
     "ko": "혐오스러운 폭력 행위",
     "ja": "忌まわしい暴力行為",
     "vi": "một hành vi bạo lực ghê tởm"
-   }
+   },
+   "under_pressure": true,
+   "pressure_source": "https://www.aol.com/articles/olympics-star-eileen-gu-accuses-152300000.html",
+   "review_note": "Under pressure (v0.26): before her 2026-12-08 statement she was criticized by name for her silence, in many comments on her accounts and by content creator Cruz Sun; reported afterwards by AOL (2026-12-13) and Storm Media (2026-12-10, https://world.storm.mg/articles/1189180)."
   },
   {
    "official": "gu",
@@ -2640,10 +2643,12 @@
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
    "kind": "aid",
-   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
+   "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. Under pressure (v0.26): before her 2026-12-08 statement she was criticized by name for her silence, in many comments on her accounts and by content creator Cruz Sun; reported afterwards by AOL (2026-12-13) and Storm Media (2026-12-10, https://world.storm.mg/articles/1189180).",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "under_pressure": true,
+   "pressure_source": "https://www.aol.com/articles/olympics-star-eileen-gu-accuses-152300000.html"
   },
   {
    "official": "jwang",

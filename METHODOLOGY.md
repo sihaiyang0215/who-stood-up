@@ -1,4 +1,4 @@
-# Methodology (v0.25)
+# Methodology (v0.26)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -140,7 +140,8 @@ A record is marked `under_pressure` when, before its date, there was at least on
 
 - a protest, march, or rally where participants publicly demanded that person's response (e.g. chants or signs naming them);
 - mainstream media reporting criticism of that person's silence or slow response;
-- an open letter or petition addressed to that person asking them to respond.
+- an open letter or petition addressed to that person asking them to respond;
+- widespread criticism of that person's silence by name online (many comments on their accounts, or accounts with a large following calling them out), when a mainstream report confirms it came before the response. The report may be published after the response.
 
 The pressure event needs its own source (`pressure_source`). General outrage about the case, or criticism aimed at "officials" in general, does not count.
 

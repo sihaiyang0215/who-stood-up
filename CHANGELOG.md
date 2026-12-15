@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.26 (2026-12-15)
+
+- Under pressure (§2.5a) also covers widespread criticism of a person's silence by name online, when a mainstream report confirms it came before their response; the report may be published later.
+- Effect: Eileen Gu 29.4 to 18.5 (criticized by name for her silence before her 2026-12-08 statement and donation).
+
 ## v0.25 (2026-12-15)
 
 - New words bonus, facing the race issue: +5 once per person, with timeliness and position weight. It counts for naming anti-Asian prejudice or hate as a problem, confronting tension between communities, or pointing out a double standard in how victims are treated. Calls for unity, slogans, solidarity alone, or turning the subject to another group do not count.
