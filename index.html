@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who Stood Up</title>
-<link rel="stylesheet" href="assets/style.css?v=1.48">
+<link rel="stylesheet" href="assets/style.css?v=1.49">
 </head>
 <body>
 <header>
@@ -22,10 +22,11 @@
     <div class="tabs" role="tablist" id="tabs">
       <button role="tab" data-cat="politician" data-i18n="tabPolitician"></button>
       <button role="tab" data-cat="public" data-i18n="tabPublic"></button>
+      <button role="tab" data-cat="politician" data-asian="1" data-i18n="tabAsian"></button>
     </div>
     <div class="toggles">
       <label><input type="checkbox" id="showParty"> <span data-i18n="showParty"></span></label>
-      <label id="asianToggle"><input type="checkbox" id="onlyAsian"> <span data-i18n="onlyAsian"></span></label>
+      <label><input type="checkbox" id="showOther"> <span data-i18n="showOther"></span></label>
     </div>
   </div>
   <p class="muted small" id="asianNote" hidden></p>
@@ -71,8 +72,8 @@
 <aside id="panel" hidden aria-live="polite"></aside>
 
 
-<script src="assets/i18n.js?v=1.48"></script>
-<script src="assets/score.js?v=1.48"></script>
-<script src="assets/app.js?v=1.48"></script>
+<script src="assets/i18n.js?v=1.49"></script>
+<script src="assets/score.js?v=1.49"></script>
+<script src="assets/app.js?v=1.49"></script>
 </body>
 </html>

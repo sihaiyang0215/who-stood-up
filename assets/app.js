@@ -4,7 +4,7 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const link = (u, text, cls = "") => `<a class="${cls}" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${text}</a>`;
 
-const state = { inc: null, cat: "politician", party: false, asian: false, sel: null };
+const state = { inc: null, cat: "politician", party: false, asian: false, other: false, sel: null };
 
 async function load() {
   I18n.init();
@@ -15,10 +15,10 @@ async function load() {
 
   document.getElementById("tabs").onclick = (e) => {
     const cat = e.target.dataset?.cat;
-    if (cat) { state.cat = cat; render(); resetBoxes(); }
+    if (cat) { state.cat = cat; state.asian = e.target.dataset.asian === "1"; render(); resetBoxes(); }
   };
   document.getElementById("showParty").onchange = (e) => { state.party = e.target.checked; render(); };
-  document.getElementById("onlyAsian").onchange = (e) => { state.asian = e.target.checked; render(); resetBoxes(); };
+  document.getElementById("showOther").onchange = (e) => { state.other = e.target.checked; render(); };
   document.querySelector("#board tbody").onclick = (e) => {
     const tr = e.target.closest("tr[data-id]");
     if (tr) select(tr.dataset.id === state.sel ? null : tr.dataset.id);
@@ -124,19 +124,20 @@ function statementLine(o) {
   return `<span class="said">${esc(text)}</span>`;
 }
 
-// The Asian American filter applies to politicians only.
+// The Asian American politicians tab: politicians whose heritage is set.
 const asianOnly = () => state.asian && state.cat === "politician";
 
-// Under every person: what they said on Black Lives Matter (George Floyd, Breonna Taylor, Tyre Nichols and other cases).
-// With the Asian American filter on, also the source for their heritage.
+// Under each person, when "other violent incidents" is ticked: what they said on Black Lives Matter cases
+// (George Floyd, Breonna Taylor, Tyre Nichols and others). On the Asian American tab, also the source for their heritage.
 function floydLine(o) {
   const t = (k) => I18n.t(k);
   const f = o.floyd;
-  const said = f
+  const said = !state.other ? "" : f
     ? `${esc(t("floyd2020"))}${esc(f.date)} · ${esc(I18n.pick(f.text))}${f.quote ? `: <q>${esc(f.quote)}</q>${quoteTr(f.quote_tr) ? ` (${quoteTr(f.quote_tr)})` : ""}` : ""} ${link(f.source, esc(host(f.source)), "src")}`
     : `${esc(t("floyd2020"))}${esc(t("floydNone"))}`;
-  const her = asianOnly() && o.heritage?.source ? ` · ${link(o.heritage.source, esc(t("heritageSrc")), "src")}` : "";
-  return `<br><span class="said then">${said}${her}</span>`;
+  const her = asianOnly() && o.heritage?.source ? link(o.heritage.source, esc(t("heritageSrc")), "src") : "";
+  if (!said && !her) return "";
+  return `<br><span class="said then">${said}${said && her ? " · " : ""}${her}</span>`;
 }
 
 // Condemnation label on a statement. A condemn-1 statement that makes a demand shows only its demand.
@@ -162,7 +163,7 @@ function renderStatic() {
   document.getElementById("langs").onclick = (e) => {
     if (e.target.dataset.lang) { I18n.set(e.target.dataset.lang); render(); }
   };
-  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.cat === state.cat));
+  document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", b.dataset.cat === state.cat && (b.dataset.asian === "1") === state.asian));
 }
 
 const claims = (o) => state.inc.records.filter((r) => r.official === o.id && r.status === "claim").length;
@@ -196,10 +197,9 @@ function render() {
     .filter((r) => r.cat === state.cat)
     .filter((r) => !asianOnly() || r.o.heritage?.group === "asian")
     .sort((a, b) => (b.s.checked - a.s.checked) || (b.s.total - a.s.total));
-  document.getElementById("asianToggle").hidden = state.cat !== "politician";
   const an = document.getElementById("asianNote");
-  an.hidden = false;
-  an.textContent = (asianOnly() ? t("asianNote") + " " : "") + t("blmNote").replace("{date}", inc.floyd_checked || "");
+  an.textContent = [asianOnly() ? t("asianNote") : "", state.other ? t("blmNote").replace("{date}", inc.floyd_checked || "") : ""].filter(Boolean).join(" ");
+  an.hidden = !an.textContent;
 
   document.querySelector("#board tbody").innerHTML = rows.map(({ o, s, cat }, i) => {
     const party = state.party && o.party ? partyTag(o.party) : "";
@@ -278,7 +278,7 @@ function renderNotYet() {
   const ny = state.inc.not_yet;
   const t = (k) => I18n.t(k);
   // Most X followers first; people with no X account last, by name.
-  const people = (ny?.people || []).filter((p) => p.category === state.cat)
+  const people = (ny?.people || []).filter((p) => p.category === state.cat && (!asianOnly() || p.heritage?.group === "asian"))
     .sort((a, b) => (b.x?.followers ?? -1) - (a.x?.followers ?? -1) || I18n.pick(a.name).localeCompare(I18n.pick(b.name)));
   const sec = document.getElementById("notyet");
   sec.hidden = people.length === 0;
