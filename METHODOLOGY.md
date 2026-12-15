@@ -35,7 +35,7 @@ They hold no office and have no duty to respond, so:
 
 ### Not yet heard from (not scored)
 
-A separate list, shown under each ranking, of people who have **no duty to respond** but **spoke out publicly after major violence against non-Asian victims**, such as the killing of George Floyd in 2020 and the Black Lives Matter protests that followed, and have not responded to this case. It puts how they reacted then next to how they reacted to this one.
+A separate list, shown under each ranking, of people who have **no duty to respond** but **spoke out publicly after George Floyd was killed or during the Black Lives Matter protests**, and have not responded to this case. It puts how they reacted when a Black American was killed next to how they reacted to this one.
 
 - The same test for everyone, from every party and field. Each entry quotes what they said then, with the date and a link, and gives the date of our last search for a response to this case.
 - Not scored, and no silence penalty. It records a fact: they spoke then, and we found nothing now.
