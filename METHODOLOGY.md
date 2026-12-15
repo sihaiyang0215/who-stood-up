@@ -1,4 +1,4 @@
-# Methodology (v0.21)
+# Methodology (v0.22)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -45,7 +45,7 @@ A separate list, shown under each ranking, of people who have **no duty to respo
 
 ### 2.1 Words, W (max 20) = condemnation strength (max 12) + concrete demand (max 8)
 
-Words are graded on two separate axes. For each axis, the best statement counts. They do not have to be the same statement.
+Words are graded on two separate axes. For each axis, the best two statements count, added. They do not have to be the same statements. A third statement adds nothing.
 
 **Condemnation strength, C** (`condemn`): how plainly the person names what happened and condemns it.
 
@@ -101,8 +101,8 @@ Showing up is weighted by responsibility. Not showing up is never penalized by i
 | `aid` | Comfort for the victim's family: visas, a donation, aid funds in the victim's name | **5** (public figures 15) |
 | `outcome` | A verifiable result: hate-crime charges, a bill passed, a measure in place with data, funds delivered | 20 |
 
-Each kind counts once (the best record). For politicians the action must be within their own powers.
-A meeting or town hall with the community counts as showing up (§2.2), not `organize`. Helping the victim's family, such as requesting or granting visas, counts as `aid`. It is worth less than acting against the crime: it comforts the family but does nothing for the law or public safety. `aid` and `resource` share one slot, so only the better of the two counts. A public figure has no powers, so a donation is the main thing they can do, and their `aid` counts 15. Something that matches no kind, such as sharing a fundraiser link, is kept with `status: "excluded"` and not scored.
+Each kind counts its best two records, added. For politicians the action must be within their own powers.
+A meeting or town hall with the community counts as showing up (§2.2), not `organize`. Helping the victim's family, such as requesting or granting visas, counts as `aid`. It is worth less than acting against the crime: it comforts the family but does nothing for the law or public safety. `aid` and `resource` share one slot, so together they count at most two records. A public figure has no powers, so a donation is the main thing they can do, and their `aid` counts 15. Something that matches no kind, such as sharing a fundraiser link, is kept with `status: "excluded"` and not scored.
 Promises without a document to check are recorded as claims and **not scored**. They are rechecked after 30 days.
 
 ### 2.4 Timeliness, T
@@ -126,7 +126,7 @@ Action takes time, so it gets a longer window: 1.0 up to day 30, 0.7 after.
 | C | 1.0 | 0 |
 | P | 1.0 | 0 |
 
-Action is **never discounted**. An official with direct authority who only talks and shows up can reach at most 13.75 points (words 10, showing up 3.75).
+Action is **never discounted**. An official with direct authority who only talks and shows up can reach at most 23.75 points (words 20, showing up 3.75).
 To pass, they have to use their power. A legislator with no executive power can still score high with words, showing up, and formal steps.
 
 The silence penalty is applied only after a reviewer confirms that the search came up empty (`silence_checked`).
@@ -184,7 +184,7 @@ Public figures hold no office. Their influence is their voice, so their words we
 
 | Part | Politicians | Public figures |
 |---|---|---|
-| Words, R × W | R by tier (§2.5) | **R = 2**, so words are worth up to 40 |
+| Words, R × W | R by tier (§2.5) | **R = 2**, so words are worth up to 80 |
 | Sustained voice, S | none | **+2 for each further day with a statement**, max +10 |
 | Showed up | §2.2 | unchanged, ×1.0 |
 | Action cap | 50 | **35** |

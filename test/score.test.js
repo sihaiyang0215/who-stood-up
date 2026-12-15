@@ -15,13 +15,14 @@ test("party never changes the score", () => {
   assert.deepStrictEqual(d, r);
 });
 
-test("condemnation and demand each take their best statement", () => {
+test("condemnation and demand each take their best two statements", () => {
   const i = inc([], [
     rec({ official: "x", type: "W", condemn: 1, date: "2026-01-02" }),
     rec({ official: "x", type: "W", condemn: 3, date: "2026-01-02" }),
     rec({ official: "x", type: "W", condemn: 1, demand: 2, date: "2026-01-02" }),
   ]);
-  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 9 + 8);
+  // Condemnation: 9 and 2 count (the third, also 2, does not); demand: 8.
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 9 + 2 + 8);
 });
 
 test("platitudes score nothing; mourning still scores 2", () => {
@@ -121,8 +122,10 @@ test("aid to the family: 5 for politicians, shares the resource slot; full for p
   const aid = rec({ official: "x", type: "A", kind: "aid", date: "2026-01-02" });
   assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid])).A, 5);
   assert.strictEqual(score({ id: "x", tier: "P" }, inc([], [aid])).A, 15);
-  const both = inc([], [aid, rec({ official: "x", type: "A", kind: "resource", date: "2026-01-02" })]);
-  assert.strictEqual(score({ id: "x", tier: "C" }, both).A, 15);
+  // aid and resource share one slot, which counts its best two records.
+  const res = rec({ official: "x", type: "A", kind: "resource", date: "2026-01-02" });
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid, res])).A, 15 + 5);
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid, res, { ...res }])).A, 15 + 15);
 });
 
 test("under pressure discounts words and action", () => {
@@ -188,4 +191,11 @@ test("a vigil scores little for a politician but full for a public figure", () =
   assert.strictEqual(score(pol, recs("vigil")).P, 2);
   assert.strictEqual(score(pol, recs("family")).P, 8);
   assert.strictEqual(score(pub, recs("vigil")).P, 8);
+});
+
+test("a third record of the same kind adds nothing", () => {
+  const w = (c) => rec({ official: "x", type: "W", condemn: c, date: "2026-01-02" });
+  const o = { id: "x", tier: "B" };
+  assert.strictEqual(score(o, inc([], [w(3), w(3)])).W, 18);
+  assert.strictEqual(score(o, inc([], [w(3), w(3), w(3)])).W, 18);
 });

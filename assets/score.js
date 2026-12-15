@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.21",
+    version: "0.22",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -17,7 +17,9 @@
     // demand justice and keep full points.
     // Public figures have no office, so for them it keeps full points.
     presenceVigil: 2,
-    // Each action kind counts once; total capped.
+    // How many records count per words axis and per action kind (the best ones).
+    countBest: 2,
+    // Action kinds; total capped.
     // aid = comfort for the victim's family (visas, donations, aid funds). It shares the resource slot,
     // so only the better of the two counts. For politicians it is worth less than fighting the crime;
     // a public figure has no powers, so their aid counts as a full resource (tier P aid).
@@ -46,6 +48,12 @@
   const tWords = (d) => (d <= 3 ? 1 : d <= 7 ? 0.8 : d <= 14 ? 0.5 : 0.3);
   const tAction = (d) => (d <= 30 ? 1 : 0.7);
   const pw = (r) => (r.under_pressure ? RULES.pressure.words : 1);
+  // Sum of the best RULES.countBest parts; marks the ones that count as used.
+  const topSum = (parts) => {
+    const top = [...parts].sort((a, b) => b.v - a.v).slice(0, RULES.countBest);
+    top.forEach((x) => (x.used = true));
+    return top.reduce((s, x) => s + x.v, 0);
+  };
   const category = (o) => (o.tier === "P" ? "public" : "politician");
 
   function scoreOfficial(o, incident, opts = {}) {
@@ -62,7 +70,7 @@
     const tw = (date) => tWords(days(date, incident.day0) / stretch);
 
     // Words: best condemnation and best demand, each after timeliness and pressure factors.
-    let c = 0, d = 0, cBest = null, dBest = null;
+    const cs = [], ds = [];
     for (const r of recs.filter((r) => r.type === "W")) {
       const t = tw(r.date), p = pw(r), f = t * p;
       if (r.platitude && (r.condemn !== 1 || r.demand)) throw new Error(`A platitude is condemn 1 with no demand (${o.id})`);
@@ -70,11 +78,10 @@
       if (cp === undefined || dp === undefined) throw new Error(`Bad condemn/demand on a ${o.id} record`);
       const it = { t, p, c: { base: cp, v: cp * f }, d: r.demand ? { base: dp, v: dp * f } : null };
       items.set(r, it);
-      if (cp * f > c || !cBest) { c = cp * f; cBest = it; }
-      if (r.demand && (dp * f > d || !dBest)) { d = dp * f; dBest = it; }
+      cs.push(it.c);
+      if (it.d) ds.push(it.d);
     }
-    if (cBest) cBest.c.used = true;
-    if (dBest) dBest.d.used = true;
+    const c = topSum(cs), d = topSum(ds);
     out.W = c + d;
     out.Wbest = { c, d };
     // Showed up: each appearance adds, capped.
@@ -96,10 +103,9 @@
       const t = tAction(days(r.date, incident.day0)), p = r.under_pressure ? RULES.pressure.action : 1;
       const it = { base: pts, t, p, v: pts * t * p };
       items.set(r, it);
-      if (!best[slot] || it.v > best[slot].v) best[slot] = it;
+      (best[slot] = best[slot] || []).push(it);
     }
-    for (const it of Object.values(best)) it.used = true;
-    out.Araw = Object.values(best).reduce((s, it) => s + it.v, 0);
+    out.Araw = Object.values(best).reduce((s, list) => s + topSum(list), 0);
     out.Acap = tier.cap ?? RULES.actionCap;
     out.A = Math.min(out.Araw, out.Acap);
     // Deductions.

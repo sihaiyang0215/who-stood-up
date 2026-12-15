@@ -2,6 +2,12 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.22 (2026-12-15)
+
+- Each words axis (condemnation, demand) and each action kind now counts its best two records, added, instead of only the best one. A third record of the same kind adds nothing.
+- Maximum words: 40 before position weight (20 for officials with direct authority, 80 for public figures).
+- Effect: Trump 38.4 to 54.4, Zhuang 31.8 to 42.2, Gonzalez 19.1 to 36.4, Malliotakis 25.7 to 32.2, Meng 18.2 to 28.6, Mamdani 20.3 to 26.3, Hochul 18.6 to 21.1, Menin 16.6 to 21.1, Mace 13.6 to 20.1, Ra 10.9 to 16.5, Clarke 10.4 to 14.4, Williams 11.2 to 13.2.
+
 ## v0.21 (2026-12-15)
 
 - Showing up now has a kind. Visiting the family or the site, community meetings, marches and rallies keep 8. For politicians a vigil counts 2 (was 8); public figures keep 8 for it.
