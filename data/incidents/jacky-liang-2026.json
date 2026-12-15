@@ -1763,7 +1763,7 @@
     "vi": "Đề nghị cấp thị thực nhân đạo cho gia đình, được Tổng thống chấp thuận"
    },
    "source": "https://x.com/NYCMayor/status/2129774219688812555",
-   "kind": "resource",
+   "kind": "aid",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
@@ -2028,7 +2028,7 @@
     "vi": "Chấp thuận thị thực cho gia đình"
    },
    "source": "https://www.wfsb.com/2026/12/07/trump-grants-visas-families-subway-attack-brooklyn-building-collapse-victims-mamdani-says/",
-   "kind": "outcome",
+   "kind": "aid",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -2233,7 +2233,7 @@
     "vi": "Văn phòng ông đã lo thủ tục thị thực cho gia đình"
    },
    "source": "https://www.brooklynpaper.com/jacky-jie-cai-liang-killed-subway-beating/",
-   "kind": "formal",
+   "kind": "aid",
    "status": "claim",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
@@ -2487,7 +2487,7 @@
     "vi": "Được cho là đã giúp gia đình làm thị thực"
    },
    "source": "https://worldjournal.com/wj/story/121470/9936799",
-   "kind": "formal",
+   "kind": "aid",
    "review_note": "Credited by Assembly Member Chang, not independently confirmed.",
    "status": "claim",
    "collected_by": "claude-research",
@@ -2629,7 +2629,7 @@
     "vi": "Quyên góp $111,111 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -2649,7 +2649,7 @@
     "vi": "Quyên góp $100,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. World Journal says the donor is only \"said to be\" him.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -2689,7 +2689,7 @@
     "vi": "Quyên góp $60,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.latintimes.com/celebrities-support-jacky-liang-family-after-subway-attack-602664",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -2728,7 +2728,7 @@
     "vi": "Quyên góp $25,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -2748,7 +2748,7 @@
     "vi": "Quyên góp $50,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -2788,7 +2788,7 @@
     "vi": "Quyên góp $15,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. His representative did not confirm.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -3019,7 +3019,7 @@
     "vi": "Cam kết dành tiền thu từ buổi hòa nhạc ngày 12/12 cho gia đình và một chương trình phòng chống bạo lực thanh thiếu niên"
    },
    "source": "https://udn.com/news/story/6813/9934208",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "Pledge only; no amount reported yet. Recheck after the concert.",
    "status": "claim",
    "collected_by": "claude-research",
@@ -3105,7 +3105,7 @@
     "vi": "Quyên góp $150,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/08/michelle-yeoh-donates-jacky-liang-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -3125,7 +3125,7 @@
     "vi": "Quyên góp $20,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -3145,7 +3145,7 @@
     "vi": "Quyên góp $10,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -3165,7 +3165,7 @@
     "vi": "Quyên góp $10,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.ibtimes.co.uk/elon-musk-jacky-liang-scholarship-claim-false-1837480",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. Not independently confirmed.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -3185,7 +3185,7 @@
     "vi": "Quyên góp $10,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.ibtimes.co.uk/elon-musk-jacky-liang-scholarship-claim-false-1837480",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person. Attributed on X; identity unconfirmed.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -3233,7 +3233,7 @@
     "vi": "Quyên góp $20,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "Donated through his lawyer, per his own post.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -3253,7 +3253,7 @@
     "vi": "Trả lời “Tôi cũng sẽ làm.” dưới một bài đăng quyên góp; không tiết lộ số tiền"
    },
    "source": "https://flvoicenews.com/elon-musk-says-he-will-donate-to-family-of-brooklyn-chef-killed-in-subway-attack/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "A viral claim that he promised the son college and a SpaceX job is false (IBTimes UK). Not his statement.",
    "status": "claim",
    "collected_by": "claude-research",
@@ -3273,7 +3273,7 @@
     "vi": "Quyên góp $12,000 cho chiến dịch gây quỹ của gia đình"
    },
    "source": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "GoFundMe donor names are self-entered; attribution is from media reports of the page, not from the person.",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -4015,7 +4015,7 @@
     "vi": "Công bố khoản tài trợ bổ sung cho dịch vụ cộng đồng AAPI mang tên Liang (không nêu số tiền)"
    },
    "source": "https://council.nyc.gov/press/2026/12/09/3419/",
-   "kind": "resource",
+   "kind": "aid",
    "review_note": "No new dollar amount; the $7M FY2027 AAPI figure is existing funding. Reviewer decides whether this counts.",
    "status": "unverified",
    "collected_by": "claude-research",

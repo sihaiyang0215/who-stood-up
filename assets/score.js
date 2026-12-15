@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.18",
+    version: "0.19",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -14,16 +14,20 @@
     reach: { local: 0.5, elsewhere: 1.0, national: 2.0 },
     presencePts: 8, presenceLight: 4, presenceCap: 15,
     // Each action kind counts once; total capped.
-    actionPts: { formal: 15, organize: 15, resource: 15, outcome: 20 }, actionCap: 50,
+    // aid = comfort for the victim's family (visas, donations, aid funds). It shares the resource slot,
+    // so only the better of the two counts. For politicians it is worth less than fighting the crime;
+    // a public figure has no powers, so their aid counts as a full resource (tier P aid).
+    actionPts: { formal: 15, organize: 15, resource: 15, outcome: 20, aid: 5 }, actionCap: 50,
     // Public figures speak instead of legislating: each extra day with a statement adds, capped.
     sustainedPts: 2, sustainedCap: 10,
     // r = multiplier on words; p = multiplier on showing up (expected of A and B, extra effort for C);
-    // silence = penalty when expected and silent; cap = action cap when it differs from actionCap.
+    // silence = penalty when expected and silent; cap = action cap when it differs from actionCap;
+    // aid = points for aid to the family when they differ from actionPts.aid.
     tier: {
       A: { r: 0.5, p: 0.25, silence: 20 }, // politician with direct authority over the case
       B: { r: 1.0, p: 0.25, silence: 8 },  // politician representing the location / victim's home
       C: { r: 1.0, p: 1.0, silence: 0 }, // p depends on reach, below  // politician outside A/B who chose to respond
-      P: { r: 2.0, p: 1.0, silence: 0, cap: 35, sustained: true }, // public figure: no office, so words weigh more
+      P: { r: 2.0, p: 1.0, silence: 0, cap: 35, aid: 15, sustained: true }, // public figure: no office, so words weigh more
     },
     deduct: { blame: 30, excuse: 20, false_claim: 15 },
     // A record made only after documented public pressure on that person is discounted.
@@ -69,9 +73,10 @@
     // Action: best record per kind, summed, capped.
     const best = {};
     for (const r of recs.filter((r) => r.type === "A")) {
-      const pts = RULES.actionPts[r.kind];
+      const pts = r.kind === "aid" ? tier.aid ?? RULES.actionPts.aid : RULES.actionPts[r.kind];
       if (pts === undefined) throw new Error(`Unknown action kind "${r.kind}"`);
-      best[r.kind] = Math.max(best[r.kind] || 0, pts * tAction(days(r.date, incident.day0)) * (r.under_pressure ? RULES.pressure.action : 1));
+      const slot = r.kind === "aid" ? "resource" : r.kind;
+      best[slot] = Math.max(best[slot] || 0, pts * tAction(days(r.date, incident.day0)) * (r.under_pressure ? RULES.pressure.action : 1));
     }
     out.A = Math.min(Object.values(best).reduce((s, v) => s + v, 0), tier.cap ?? RULES.actionCap);
     // Deductions.

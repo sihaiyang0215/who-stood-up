@@ -148,14 +148,14 @@ Find every response to this incident that the article attributes to a specific p
 - "quote": copy one unbroken passage of the person's words EXACTLY as printed in the article (max 60 words), in the article's language. Never join separate passages and never use "..." or "…" to skip words: choose the single passage that matters most. Empty string if the article has no direct quote of them. If the article gives the person's words only in translation (for example an English post quoted in a Chinese article), copy the translation and set "translated": true; a person will find the original wording.
 - Statements (type W) need a quote; grade condemn 0–4 and demand 0–2 strictly by the rules above, using only that quote and what the article says they asked for.
 - type P: set "light" true for a photo-op without contact with the family or community.
-- type A: kind is formal | organize | resource | outcome. Promises are not actions.
+- type A: kind is formal | organize | resource | aid | outcome. Promises are not actions.
 - type D: kind is blame | excuse | false_claim. "excuse" = the person never condemns the attack and instead pleads for the attackers, asks sympathy or leniency for them, or explains the attack away; not mourning, not stating the law, not a defense lawyer.
 - A reply or quote-post counts as a statement; grade it together with the post it answers.
 - If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person". For an elected official, "role" is the office and "district" is the state and district, e.g. "NY-11" for a U.S. Representative or state legislator, "NYC-43" for a city council member, "NY" for a U.S. Senator; leave "district" empty for anyone else.
 - "pressure": true if the article says this person was publicly criticized or pressured by name before responding.
 - "summary": one neutral sentence describing what they said or did, no adjectives about the person, in all of: ${LANGS.join(", ")}.
 - "date": the day the person said or did it (YYYY-MM-DD, US Eastern time: a post at 00:30 Eastern on Dec. 9 is Dec. 9 even though it is still Dec. 8 elsewhere), NOT the article's publication date. Work it out from the article ("on Sunday", "last week"); if you cannot, use ${lead.published} and say so in "reason".
-- type A kind: "formal" = an official act within their own powers (charges, an order, a formal request or letter, a bill); "resource" = money, staff, patrols or a donation; "organize" = convening a rally, meeting or campaign; "outcome" = a verifiable result that came from their action. One event gets one item with one kind.
+- type A kind: "formal" = an official act within their own powers (charges, an order, a formal request or letter, a bill); "resource" = money, staff or patrols for public safety; "aid" = comfort for the victim's family (visas, a donation, aid funds in the victim's name); "organize" = convening a rally, meeting or campaign; "outcome" = a verifiable result that came from their action. One event gets one item with one kind.
 - Return each event once per person, even if the article mentions it several times.
 - If the article has no such responses, return {"items": []}.
 
@@ -190,7 +190,7 @@ function validate(item, ids, inc, lead, text) {
     if (![0, 1, 2, 3, 4].includes(item.condemn) || ![0, 1, 2].includes(item.demand)) return "bad grade";
     if (item.condemn === 0 && item.demand === 0) return "statement with no grade";
   }
-  if (t === "A" && !["formal", "organize", "resource", "outcome"].includes(item.kind)) return "bad action kind";
+  if (t === "A" && !["formal", "organize", "resource", "aid", "outcome"].includes(item.kind)) return "bad action kind";
   if (t === "D" && !["blame", "excuse", "false_claim"].includes(item.kind)) return "bad deduction kind";
   if (!item.summary || !item.summary.en) return "no summary";
   if (item.person_id && !ids.has(item.person_id)) return `unknown person ${item.person_id}`;

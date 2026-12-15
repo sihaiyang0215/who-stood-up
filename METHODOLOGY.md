@@ -1,4 +1,4 @@
-# Methodology (v0.18)
+# Methodology (v0.19)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -95,11 +95,12 @@ Showing up is weighted by responsibility. Not showing up is never penalized by i
 |---|---|---|
 | `formal` | Filing charges, a formal letter requesting an investigation, a hearing, introducing a bill | 15 |
 | `organize` | Organizing a rally, campaign, or fundraiser | 15 |
-| `resource` | Deploying patrols, allocating funds, a personal donation, setting up a victim-aid channel | 15 |
+| `resource` | Deploying patrols or staff, funding public safety | 15 |
+| `aid` | Comfort for the victim's family: visas, a donation, aid funds in the victim's name | **5** (public figures 15) |
 | `outcome` | A verifiable result: hate-crime charges, a bill passed, a measure in place with data, funds delivered | 20 |
 
 Each kind counts once (the best record). For politicians the action must be within their own powers.
-A meeting or town hall with the community counts as showing up (§2.2), not `organize`. Helping the victim's family, such as requesting visas from another authority, counts as `resource` (victim aid). Something that matches no kind, such as sharing a fundraiser link, is kept with `status: "excluded"` and not scored.
+A meeting or town hall with the community counts as showing up (§2.2), not `organize`. Helping the victim's family, such as requesting or granting visas, counts as `aid`. It is worth less than acting against the crime: it comforts the family but does nothing for the law or public safety. `aid` and `resource` share one slot, so only the better of the two counts. A public figure has no powers, so a donation is the main thing they can do, and their `aid` counts 15. Something that matches no kind, such as sharing a fundraiser link, is kept with `status: "excluded"` and not scored.
 Promises without a document to check are recorded as claims and **not scored**. They are rechecked after 30 days.
 
 ### 2.4 Timeliness, T
@@ -185,6 +186,7 @@ Public figures hold no office. Their influence is their voice, so their words we
 | Sustained voice, S | none | **+2 for each further day with a statement**, max +10 |
 | Showed up | §2.2 | unchanged, ×1.0 |
 | Action cap | 50 | **35** |
+| Aid to the family (`aid`) | 5 | **15** |
 | Silence | §1 | never penalized |
 
 Under pressure (§2.5a), timeliness (§2.4) and deductions (§2.6) apply as for everyone.

@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.19 (2026-12-15)
+
+- New action kind `aid`: comfort for the victim's family, such as visas, donations and aid funds in the victim's name. Politicians get 5 for it (was 15 as `resource`, or 20 when a visa was recorded as `outcome`); acting against the crime keeps 15 to 20. `aid` and `resource` share one slot. Public figures, who have no powers, keep 15 for donations.
+- Effect: Trump 50.4 to 35.4 (visa approval); Menin 26.6 to 16.6 (aid funds). Mamdani unchanged: his extra subway police (15) already counted over his visa request.
+
 ## v0.18 (2026-12-15)
 
 - Totals are rounded to one decimal (were whole numbers) and always shown with one decimal. People who were tied on a whole number can now be ranked apart.

@@ -117,6 +117,14 @@ test("action cap and timeliness", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, late).W, 6);
 });
 
+test("aid to the family: 5 for politicians, shares the resource slot; full for public figures", () => {
+  const aid = rec({ official: "x", type: "A", kind: "aid", date: "2026-01-02" });
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid])).A, 5);
+  assert.strictEqual(score({ id: "x", tier: "P" }, inc([], [aid])).A, 15);
+  const both = inc([], [aid, rec({ official: "x", type: "A", kind: "resource", date: "2026-01-02" })]);
+  assert.strictEqual(score({ id: "x", tier: "C" }, both).A, 15);
+});
+
 test("under pressure discounts words and action", () => {
   const i = inc([], [
     rec({ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-01-02", under_pressure: true, pressure_source: "https://example.com" }),

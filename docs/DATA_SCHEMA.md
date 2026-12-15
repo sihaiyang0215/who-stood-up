@@ -54,7 +54,7 @@ Missing languages fall back to `en`, then to the first value.
 | `platitude` | `true` | `W` only, with `condemn: 1` and no `demand`. Only general appeals, no mourning of the victim and no violence named: scores 0 (METHODOLOGY §2.1). |
 | `demand` | 0–2 | `W` only. Concrete demand, METHODOLOGY §2.1. |
 | `light` | bool | `P` only. Photo-op without contact with the family or community. |
-| `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `outcome`. `D`: `blame` \| `excuse` \| `false_claim`. |
+| `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `aid` \| `outcome`. `D`: `blame` \| `excuse` \| `false_claim`. |
 | `date` | `YYYY-MM-DD` | When it happened publicly, as a calendar day in US Eastern time (a post at 00:30 Eastern on Dec. 9 is Dec. 9, not Dec. 8). |
 | `summary` | text | One neutral sentence. |
 | `quote` | string | Exact words for statements, under 30 words, in the original language. |
