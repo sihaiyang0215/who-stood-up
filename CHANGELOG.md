@@ -11,42 +11,42 @@ Rule changes to METHODOLOGY.md and `assets/score.js`.
 - Condemnation grade C1 is split. Mourning the victim, or making a demand, without naming the violence still earns 2. Platitudes (general appeals to unity, peace or love that neither mourn the victim, name the violence nor make a demand) now earn 0, marked `platitude` on the record.
 - Labels: C1 shows as "Mourning"; a C1 statement with a demand shows only its demand; "Platitudes" is shown only for `platitude` records.
 
-## v0.16 (2026-12-15)
+## v0.16 (2026-12-14)
 
 - New deduction `excuse` (−20): making excuses or pleading for the attackers without ever condemning the attack. Mourning and sympathy still earn points.
 
-## v0.15 (2026-12-15)
+## v0.15 (2026-12-14)
 
 - Timeliness windows for words and showing up are twice as long for the President, Vice President and cabinet members (`reach: national`).
 
-## v0.14 (2026-12-15)
+## v0.14 (2026-12-14)
 
 - Showing up weighs less for people whose job it is: tiers A and B ×0.25 (was ×0.5). Tier C now depends on where the person holds office: same city or state ×0.5, elsewhere ×1.0, President, Vice President or cabinet ×2.0 (all were ×1.5). New `reach` field on tier C officials.
 
-## v0.13 (2026-12-15)
+## v0.13 (2026-12-14)
 
 - "Not yet heard from" is now about one comparison only: what people said after George Floyd was killed and during the Black Lives Matter protests. The earlier-attacks-on-Asian-Americans test is dropped (Young Kim and Olivia Munn leave the list). Adds LeBron James, Colin Kaepernick and Beyoncé.
 
-## v0.12 (2026-12-15)
+## v0.12 (2026-12-14)
 
 - "Not yet heard from" also lists people who spoke out after George Floyd was killed, with their words then quoted and linked. Adds Michelle Obama, George W. Bush and Bill Clinton.
 
-## v0.11 (2026-12-15)
+## v0.11 (2026-12-14)
 
 - New "Not yet heard from" list (§1): people who spoke out after earlier major attacks on Asian Americans and have not responded to this case. Not scored.
 - Roles tied to a district are written out with the state and district number.
 
-## v0.10 (2026-12-15)
+## v0.10 (2026-12-14)
 
 - Public figures get their own rules (§2.8): words ×2 (max 40), +2 per further day with a statement (max +10), action cap 35. Replies and quote-posts count, graded with the post they answer.
 - Public figures and politicians are ranked separately; the combined ranking is removed.
 - The `exploit` deduction (statement mainly attacking the other party) is removed. The two records that had it are kept as `excluded`.
 
-## v0.9 (2026-12-15)
+## v0.9 (2026-12-14)
 
 - Tier B now includes the leaders of the city and state legislatures (City Council Speaker, Assembly Speaker, Senate Majority Leader). Menin moves from C to B; Heastie and Mayer are added.
 
-## v0.8 (2026-12-15)
+## v0.8 (2026-12-14)
 
 - Showing up is weighted by responsibility: ×0.5 for tiers A and B (part of the job), ×1.5 for tier C (not expected), ×1.0 for public figures. Words keep the §2.5 multiplier. Not showing up is not penalized by itself.
 

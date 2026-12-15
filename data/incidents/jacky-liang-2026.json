@@ -4234,10 +4234,10 @@
    "condemn": 2,
    "status": "verified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "under_pressure": true,
    "pressure_source": "https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating",
-   "review_note": "Post checked 2026-12-15: @RepAOC, Dec. 7 21:23 UTC, wording as quoted. Marked under pressure (2.5a): on Dec. 6 Daniel Penny asked on X where she was (x.com/12Palehorse/status/2129638014225645579), and Fox News reported his criticism of her silence at 01:48 UTC on Dec. 7 (x.com/FoxNews/status/2129754872329261351), about 20 hours before her post.",
+   "review_note": "Post checked 2026-12-14: @RepAOC, Dec. 7, 16:23 ET, wording as quoted. Marked under pressure (2.5a): on Dec. 6 Daniel Penny asked on X where she was (x.com/12Palehorse/status/2129638014225645579), and Fox News reported his criticism of her silence at 20:48 ET on Dec. 6 (x.com/FoxNews/status/2129754872329261351), about 20 hours before her post.",
    "quote_tr": {
     "zh": "梁杰财遭残忍杀害，令我震惊。",
     "es": "Me horroriza el brutal asesinato de Jacky Jie Cai Liang.",
@@ -4471,7 +4471,7 @@
    "platitude": true,
    "status": "unverified",
    "collected_by": "auto",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "review_note": "Drafted by gemini-3.6-flash. No date provided in article for video clip; used article date 2026-12-13. Condemn=1 for glossing over the attack without naming or condemning the violence, demand=0.",
    "quote_tr": {
     "zh": "我们必须记住，在讨论中受冲击最大的总是黑人。",
@@ -4500,7 +4500,7 @@
    "condemn": 2,
    "status": "unverified",
    "collected_by": "auto",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "review_note": "Drafted by gemini-3.5-flash-lite. Trump posted a sympathetic statement on social media on Saturday.",
    "quote_tr": {
     "zh": "愿上帝保佑 Jacky 和他的全家，他们经历了太多悲痛和恐惧",
@@ -4530,7 +4530,7 @@
    "platitude": true,
    "status": "unverified",
    "collected_by": "auto",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "review_note": "Drafted by gemini-3.5-flash-lite. Discussed lack of hate-crime evidence without condemning the attack directly in the quoted text",
    "quote_tr": {
     "zh": "目前没有证据表明袭击本身存在具体的仇恨动机，这一点也反映在指控中",
@@ -4560,7 +4560,7 @@
    "demand": 2,
    "status": "unverified",
    "collected_by": "auto",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "review_note": "Drafted by gemini-3.5-flash-lite. Trump condemned the juvenile justice rules and demanded they be changed.",
    "quote_tr": {
     "zh": "未成年人的规则必须改，而且要快！作为惩罚，娇生惯养地关一年半，全世界都在笑话",
@@ -4590,7 +4590,7 @@
    "demand": 1,
    "status": "unverified",
    "collected_by": "auto",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "review_note": "Drafted by gemini-3.5-flash-lite. Mamdani discussed pursuing justice within the limits of the law.",
    "quote_tr": {
     "zh": "我的职责是确保我们在法律允许的最大范围内追求正义",
@@ -4621,7 +4621,7 @@
    "review_note": "Graded with the quoted post (methodology 2.1a): it calls the case a \"brutal murder\" (C3) and asks to stop letting violent people roam the streets, a general demand (Dm1).",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "quote_tr": {
     "zh": "说得好",
     "es": "Bien dicho",
@@ -4653,7 +4653,7 @@
    "review_note": "Date is the report's publication date (Dec. 10); her post is undated in the report. \"Horrific\" describes the act without calling it a crime (C2); \"I pray for justice\" is a general demand (Dm1). Under pressure: SCMP reported by Dec. 9 that she faced calls by name to speak out.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "quote_tr": {
     "zh": "在这个可怕的标题背后，是一条无法替代的生命。他的生命很重要。",
     "es": "Detrás de este horrible titular hay una vida irreemplazable. Su vida importaba.",
@@ -4683,7 +4683,7 @@
    "type": "W",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "quote_tr": {
     "zh": "Jacky Liang 的遭遇让我心碎、愤怒、深感不安。",
     "es": "Estoy desconsolada, enojada y profundamente perturbada por lo que le pasó a Jacky Liang.",
@@ -4713,7 +4713,7 @@
    "type": "W",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "quote_tr": {
     "zh": "没有人应该担心自己的生命安全，尤其是在公共场所或日常通勤时。这场悲剧反映出针对亚裔社区的偏见依然极为普遍。",
     "es": "Nadie debería temer por su vida, sobre todo en espacios públicos o en su trayecto diario. Esta tragedia refleja el prejuicio, todavía muy extendido, hacia la comunidad asiática.",
@@ -4743,7 +4743,7 @@
    "type": "W",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15",
+   "retrieved": "2026-12-14",
    "quote_tr": {
     "zh": "停止仇恨亚裔",
     "es": "Alto al odio contra los asiáticos",
@@ -4781,7 +4781,7 @@
    "review_note": "Reported secondhand (Globe via Yahoo, citing the Daily Mail). Same grade as his Dec. 7 remark: judges the attacker, no recognition of harm to the family or community.",
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-15"
+   "retrieved": "2026-12-14"
   },
   {
    "official": "gonzalez",
@@ -5332,7 +5332,7 @@
   "梁杰财 发文"
  ],
  "not_yet": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-14",
   "people": [
    {
     "id": "obama",
