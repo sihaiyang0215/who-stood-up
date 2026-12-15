@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.27 (2026-12-15)
+
+- New deduction `deflect`, −10: the statement's main point turns from the victim and the attackers to shielding another group from criticism. A plain call for unity, solidarity, facts about the investigation, or a brief caution inside a condemnation are not deflecting.
+- Effect: Williams 17.2 to 7.2 (2026-12-12 "brunt end of discussion").
+
 ## v0.26 (2026-12-15)
 
 - Under pressure (§2.5a) also covers widespread criticism of a person's silence by name online, when a mainstream report confirms it came before their response; the report may be published later.

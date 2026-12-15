@@ -4555,6 +4555,35 @@
    }
   },
   {
+   "official": "williams",
+   "type": "D",
+   "kind": "deflect",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "和稀泥：谈到此案时把话题转向“黑人在讨论中总是首当其冲”，焦点离开了受害者和施暴者",
+    "en": "Deflecting: speaking about the case, turned the subject to Black people “always getting the brunt” of the discussion, away from the victim and the attackers",
+    "es": "Desviar el tema: al hablar del caso, lo llevó a que los negros “siempre se llevan la peor parte” de la discusión, lejos de la víctima y los agresores",
+    "fr": "Détourner le sujet : en parlant de l’affaire, il a dit que les Noirs « encaissent toujours le plus » dans le débat, loin de la victime et des agresseurs",
+    "ko": "화제 돌리기: 사건을 언급하며 논의에서 “늘 흑인이 가장 큰 타격을 받는다”는 쪽으로 화제를 돌려 피해자와 가해자에게서 초점을 옮김",
+    "ja": "話のすり替え：事件について語る中で「議論で矢面に立たされるのはいつも黒人だ」と話題を移し、被害者と加害者から焦点をそらした",
+    "vi": "Lái sang chuyện khác: khi nói về vụ án, chuyển sang việc người da đen “luôn hứng chịu nặng nhất” trong cuộc thảo luận, rời khỏi nạn nhân và kẻ tấn công"
+   },
+   "source": "https://x.com/WesternLensman/status/2131783247701139484",
+   "quote": "We have to remember that black folks always get the brunt end of discussion.",
+   "quote_tr": {
+    "zh": "我们必须记住，在讨论中受冲击最大的总是黑人。",
+    "es": "Hay que recordar que los negros siempre se llevan la peor parte de la discusión.",
+    "fr": "Il faut se rappeler que les Noirs sont toujours ceux qui encaissent le plus dans le débat.",
+    "ko": "논의에서 가장 큰 타격을 받는 것은 늘 흑인이라는 점을 기억해야 한다.",
+    "ja": "議論で一番矢面に立たされるのはいつも黒人だということを忘れてはならない。",
+    "vi": "Chúng ta phải nhớ rằng người da đen luôn hứng chịu nặng nề nhất trong các cuộc tranh luận."
+   },
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Deflect deduction (v0.27), for the same clip as the 2026-12-12 words record. Context: said right after \"we have to make sure we have accountability without bias\"."
+  },
+  {
    "official": "trump",
    "type": "W",
    "date": "2026-12-12",

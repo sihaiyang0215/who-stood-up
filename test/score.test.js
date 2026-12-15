@@ -227,3 +227,12 @@ test("facing the race issue adds 5 once, with timeliness and position weight", (
   assert.strictEqual(score({ id: "x", tier: "B" }, two).W, 9 + 9 + 5);
   assert.strictEqual(score({ id: "x", tier: "P" }, one).Wx, 2 * (9 + 5));
 });
+
+test("deflecting costs 10, the same for politicians and public figures", () => {
+  const i = inc([], [
+    rec({ official: "x", type: "W", condemn: 3, date: "2026-01-02" }),
+    rec({ official: "x", type: "D", kind: "deflect", date: "2026-01-03" }),
+  ]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).D, 10);
+  assert.strictEqual(score({ id: "x", tier: "P" }, i).D, 10);
+});

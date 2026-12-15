@@ -56,7 +56,7 @@ Missing languages fall back to `en`, then to the first value.
 | `kind` | `family`, `site`, `meeting`, `march`, `rally`, `vigil` | `P`: what the appearance was. For politicians a `vigil` scores 2 instead of 8 (METHODOLOGY §2.2). |
 | `light` | bool | `P` only. Photo-op without contact with the family or community. |
 | `race_candor` | bool | `W` only. Faces the race issue (METHODOLOGY §2.1): +5 once per person. |
-| `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `aid` \| `outcome`. `D`: `blame` \| `excuse` \| `false_claim`. |
+| `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `aid` \| `outcome`. `D`: `blame` \| `excuse` \| `false_claim` \| `deflect`. |
 | `date` | `YYYY-MM-DD` | When it happened publicly, as a calendar day in US Eastern time (a post at 00:30 Eastern on Dec. 9 is Dec. 9, not Dec. 8). |
 | `summary` | text | One neutral sentence. |
 | `quote` | string | Exact words for statements, under 30 words, in the original language. |

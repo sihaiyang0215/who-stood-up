@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.26",
+    version: "0.27",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -40,7 +40,7 @@
       C: { r: 1.0, p: 1.0, silence: 0 }, // p depends on reach, below  // politician outside A/B who chose to respond
       P: { r: 2.0, p: 1.0, silence: 0, cap: 35, aid: 15, sustained: true, count: { condemn: Infinity, demand: 2, action: 2 } }, // public figure: no office, so words weigh more
     },
-    deduct: { blame: 30, excuse: 20, false_claim: 15 },
+    deduct: { blame: 30, excuse: 20, false_claim: 15, deflect: 10 },
     // A record made only after documented public pressure on that person is discounted.
     pressure: { words: 0.5, action: 0.75 },
     silenceDay: 14,
