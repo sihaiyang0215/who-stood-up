@@ -50,7 +50,8 @@ Missing languages fall back to `en`, then to the first value.
 |---|---|---|
 | `official` | string | Person id. |
 | `type` | `W` \| `P` \| `A` \| `D` | Words, showed up, action, deduction. |
-| `condemn` | 0–4 | `W` only. Condemnation strength, METHODOLOGY §2.1. 1 = glosses over it. |
+| `condemn` | 0–4 | `W` only. Condemnation strength, METHODOLOGY §2.1. 1 = mourns or only demands, without naming the violence. |
+| `platitude` | `true` | `W` only, with `condemn: 1` and no `demand`. Only general appeals, no mourning of the victim and no violence named: scores 0 (METHODOLOGY §2.1). |
 | `demand` | 0–2 | `W` only. Concrete demand, METHODOLOGY §2.1. |
 | `light` | bool | `P` only. Photo-op without contact with the family or community. |
 | `kind` | string | `A`: `formal` \| `organize` \| `resource` \| `outcome`. `D`: `blame` \| `excuse` \| `false_claim`. |

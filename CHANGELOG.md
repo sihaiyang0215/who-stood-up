@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.17 (2026-12-15)
+
+- Condemnation grade C1 is split. Mourning the victim, or making a demand, without naming the violence still earns 2. Platitudes (general appeals to unity, peace or love that neither mourn the victim, name the violence nor make a demand) now earn 0, marked `platitude` on the record.
+- Labels: C1 shows as "Mourning"; a C1 statement with a demand shows only its demand; "Platitudes" is shown only for `platitude` records.
+
 ## v0.16 (2026-12-15)
 
 - New deduction `excuse` (−20): making excuses or pleading for the attackers without ever condemning the attack. Mourning and sympathy still earn points.

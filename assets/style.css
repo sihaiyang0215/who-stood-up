@@ -72,7 +72,7 @@ th { font-size: .8rem; color: var(--muted); font-weight: 500; white-space: nowra
 .status { background: #2a2414; color: #e0c27a; }
 .pressure { background: #4a1c1c; color: #f2d0d0; text-decoration: none; }
 .grade { border: 1px solid var(--line); color: var(--muted); }
-.grade.c1 { border-color: var(--fail); color: var(--fail); }
+.grade.platitude { border-color: var(--fail); color: var(--fail); }
 
 details summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
 .method, .credits { margin-top: 48px; }

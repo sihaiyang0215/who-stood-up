@@ -24,7 +24,18 @@ test("condemnation and demand each take their best statement", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 9 + 8);
 });
 
-test("glossing over scores far below condemnation", () => {
+test("platitudes score nothing; mourning still scores 2", () => {
+  const plat = inc([], [rec({ official: "x", type: "W", condemn: 1, platitude: true, date: "2026-01-02" })]);
+  const mourn = inc([], [rec({ official: "x", type: "W", condemn: 1, date: "2026-01-02" })]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, plat).total, 0);
+  assert.strictEqual(score({ id: "x", tier: "B" }, mourn).total, 2);
+  assert.strictEqual(score({ id: "x", tier: "P" }, plat).total, 0);
+  // A statement with a demand is never a platitude.
+  const bad = inc([], [rec({ official: "x", type: "W", condemn: 1, demand: 1, platitude: true, date: "2026-01-02" })]);
+  assert.throws(() => score({ id: "x", tier: "B" }, bad));
+});
+
+test("mourning scores far below condemnation", () => {
   const gloss = inc([], [rec({ official: "x", type: "W", condemn: 1, date: "2026-01-02" })]);
   const strong = inc([], [rec({ official: "x", type: "W", condemn: 4, date: "2026-01-02" })]);
   assert.strictEqual(score({ id: "x", tier: "B" }, gloss).total, 2);

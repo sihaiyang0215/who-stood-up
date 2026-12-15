@@ -1,4 +1,4 @@
-# Methodology (v0.16)
+# Methodology (v0.17)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -52,7 +52,8 @@ Words are graded on two separate axes. For each axis, the best statement counts.
 | C | Standard | Examples | Points |
 |---|---|---|---|
 | 0 | No public statement | | 0 |
-| 1 | **Glosses over it.** No violence named: "tragedy", "incident", "loss", "passed away", passive voice, or only a call for unity. | "We must come together in solidarity." | 2 |
+| 1 | **Mourns, or only demands.** No violence named ("tragedy", "loss", "passed away", passive voice), but the statement grieves for the victim or the family, or makes a demand (Dm 1 or 2). | "He should still be here with his family." | 2 |
+| 1, `platitude` | **Platitudes.** No violence named, no mourning of this victim, no demand: only general appeals (unity, peace, love, healing) or another topic. | "We must come together in solidarity." | 0 |
 | 2 | **Acknowledges the violence**, in a neutral or sympathetic tone, without condemning it. | "shocked and saddened by the violent attack" | 5 |
 | 3 | **Clear condemnation.** Calls it a crime or murder and judges it morally. | "horrific and despicable", "a brutal, cold-hearted murder" | 9 |
 | 4 | **Strong condemnation that names responsibility.** C3, plus it puts responsibility squarely on the attackers and recognizes the harm to the community. | "Every one of them must answer for what they did." | 12 |
@@ -70,7 +71,8 @@ Rules:
 - Harsh language about the attackers is never penalized and never capped: it is graded like any other condemnation.
 - **C2 vs C3.** Words that only describe the act ("horrific", "brutal", "senseless") are C2. C3 needs the act called a crime or murder, or an explicit moral judgment ("despicable", "inhumane", "must be condemned").
 - Asserting a hate-crime motive as fact before the evidence supports it is not extra credit. Asking for an investigation is (Dm 2).
-- Glossing over (C1) is different from **downplaying** (§2.6): C1 avoids naming the violence, while downplaying actively minimizes it ("an isolated incident", "don't read too much into it") and costs −30.
+- **Platitudes.** A C1 statement is marked `platitude` only when it does none of these: name the violence, grieve for this victim or the family, or make a demand. A tribute post, a memorial image or a moment of silence counts as mourning. The test is the words alone, the same for everyone.
+- Platitudes (C1 `platitude`) are different from **downplaying** (§2.6): platitudes avoid the subject, while downplaying actively minimizes it ("an isolated incident", "don't read too much into it") and costs −30.
 
 ### 2.2 Showed up, P (max 15)
 

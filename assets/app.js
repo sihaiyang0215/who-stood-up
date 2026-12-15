@@ -120,6 +120,14 @@ function statementLine(o) {
   return `<span class="said">${esc(text)}</span>`;
 }
 
+// Condemnation label on a statement. A condemn-1 statement that makes a demand shows only its demand.
+function condemnTag(x, t) {
+  if (x.type !== "W" || !x.condemn) return "";
+  if (x.platitude) return `<span class="grade platitude">${esc(t("platitude"))}</span>`;
+  if (x.condemn === 1 && x.demand) return "";
+  return `<span class="grade c${x.condemn}">${esc(t("condemn")[x.condemn])}</span>`;
+}
+
 // Party label with a colored dot: red for Republicans, blue for Democrats.
 // A quote in its original words, then the translation for the chosen language when there is one.
 const quoteTr = (tr) => (tr && tr[I18n.lang] ? `<span class="qtr">${esc(tr[I18n.lang])}</span>` : "");
@@ -274,7 +282,7 @@ function renderPanel() {
       <div class="rec-head">
         <span class="muted">${esc(x.date)}</span>
         <b>${esc(typeLabel[x.type] || x.type)}</b>
-        ${x.type === "W" && x.condemn ? `<span class="grade c${x.condemn}">${esc(t("condemn")[x.condemn])}</span>` : ""}
+        ${condemnTag(x, t)}
         ${x.type === "W" && x.demand ? `<span class="grade">${esc(t("demand")[x.demand])}</span>` : ""}
         ${!unscored(x) ? "" : `<span class="status">${esc(t("status")[x.status] || x.status)}</span>`}
         ${x.under_pressure ? link(x.pressure_source, esc(t("pressure")), "pressure") : ""}

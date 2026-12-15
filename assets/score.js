@@ -1,9 +1,13 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.4",
+    version: "0.17",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
+    // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
+    // A condemn-1 statement marked `platitude` neither mourns the victim nor names the violence nor
+    // makes a demand: only general appeals (unity, peace, love) or another topic.
+    platitudePts: 0,
     demandPts: [0, 4, 8],
     // Tier C showing up, by where the person holds office: coming is expected of New York officials,
     // less so of officials from elsewhere, and a visit by the President or a cabinet member weighs most.
@@ -50,7 +54,8 @@
     let c = 0, d = 0;
     for (const r of recs.filter((r) => r.type === "W")) {
       const f = tw(r.date) * pw(r);
-      const cp = RULES.condemnPts[r.condemn ?? 0], dp = RULES.demandPts[r.demand ?? 0];
+      if (r.platitude && (r.condemn !== 1 || r.demand)) throw new Error(`A platitude is condemn 1 with no demand (${o.id})`);
+      const cp = r.platitude ? RULES.platitudePts : RULES.condemnPts[r.condemn ?? 0], dp = RULES.demandPts[r.demand ?? 0];
       if (cp === undefined || dp === undefined) throw new Error(`Bad condemn/demand on a ${o.id} record`);
       c = Math.max(c, cp * f);
       d = Math.max(d, dp * f);
