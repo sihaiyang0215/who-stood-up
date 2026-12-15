@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.22",
+    version: "0.23",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -17,8 +17,10 @@
     // demand justice and keep full points.
     // Public figures have no office, so for them it keeps full points.
     presenceVigil: 2,
-    // How many records count per words axis and per action kind (the best ones).
-    countBest: 2,
+    // How many records count (the best ones): per words axis, and per action kind.
+    // Politicians: two statements per axis, every action. Public figures: every statement,
+    // two actions per kind (overridden in their tier below).
+    count: { words: 2, action: Infinity },
     // Action kinds; total capped.
     // aid = comfort for the victim's family (visas, donations, aid funds). It shares the resource slot,
     // so only the better of the two counts. For politicians it is worth less than fighting the crime;
@@ -33,7 +35,7 @@
       A: { r: 0.5, p: 0.25, silence: 20 }, // politician with direct authority over the case
       B: { r: 1.0, p: 0.25, silence: 8 },  // politician representing the location / victim's home
       C: { r: 1.0, p: 1.0, silence: 0 }, // p depends on reach, below  // politician outside A/B who chose to respond
-      P: { r: 2.0, p: 1.0, silence: 0, cap: 35, aid: 15, sustained: true }, // public figure: no office, so words weigh more
+      P: { r: 2.0, p: 1.0, silence: 0, cap: 35, aid: 15, sustained: true, count: { words: Infinity, action: 2 } }, // public figure: no office, so words weigh more
     },
     deduct: { blame: 30, excuse: 20, false_claim: 15 },
     // A record made only after documented public pressure on that person is discounted.
@@ -48,9 +50,9 @@
   const tWords = (d) => (d <= 3 ? 1 : d <= 7 ? 0.8 : d <= 14 ? 0.5 : 0.3);
   const tAction = (d) => (d <= 30 ? 1 : 0.7);
   const pw = (r) => (r.under_pressure ? RULES.pressure.words : 1);
-  // Sum of the best RULES.countBest parts; marks the ones that count as used.
-  const topSum = (parts) => {
-    const top = [...parts].sort((a, b) => b.v - a.v).slice(0, RULES.countBest);
+  // Sum of the best n parts; marks the ones that count as used.
+  const topSum = (parts, n) => {
+    const top = [...parts].sort((a, b) => b.v - a.v).slice(0, n);
     top.forEach((x) => (x.used = true));
     return top.reduce((s, x) => s + x.v, 0);
   };
@@ -81,7 +83,8 @@
       cs.push(it.c);
       if (it.d) ds.push(it.d);
     }
-    const c = topSum(cs), d = topSum(ds);
+    const count = tier.count || RULES.count;
+    const c = topSum(cs, count.words), d = topSum(ds, count.words);
     out.W = c + d;
     out.Wbest = { c, d };
     // Showed up: each appearance adds, capped.
@@ -105,7 +108,7 @@
       items.set(r, it);
       (best[slot] = best[slot] || []).push(it);
     }
-    out.Araw = Object.values(best).reduce((s, list) => s + topSum(list), 0);
+    out.Araw = Object.values(best).reduce((s, list) => s + topSum(list, count.action), 0);
     out.Acap = tier.cap ?? RULES.actionCap;
     out.A = Math.min(out.Araw, out.Acap);
     // Deductions.

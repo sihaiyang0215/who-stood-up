@@ -118,14 +118,15 @@ test("action cap and timeliness", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, late).W, 6);
 });
 
-test("aid to the family: 5 for politicians, shares the resource slot; full for public figures", () => {
+test("aid to the family: 5 for politicians, full for public figures", () => {
   const aid = rec({ official: "x", type: "A", kind: "aid", date: "2026-01-02" });
   assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid])).A, 5);
   assert.strictEqual(score({ id: "x", tier: "P" }, inc([], [aid])).A, 15);
-  // aid and resource share one slot, which counts its best two records.
+  // Politicians: every action counts. Public figures: aid and resource share one slot, best two count.
   const res = rec({ official: "x", type: "A", kind: "resource", date: "2026-01-02" });
   assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid, res])).A, 15 + 5);
-  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid, res, { ...res }])).A, 15 + 15);
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [aid, res, { ...res }])).A, 15 + 15 + 5);
+  assert.strictEqual(score({ id: "x", tier: "P" }, inc([], [aid, res, { ...res }])).A, 30);
 });
 
 test("under pressure discounts words and action", () => {
@@ -193,9 +194,21 @@ test("a vigil scores little for a politician but full for a public figure", () =
   assert.strictEqual(score(pub, recs("vigil")).P, 8);
 });
 
-test("a third record of the same kind adds nothing", () => {
+test("politicians: a third statement on the same axis adds nothing", () => {
   const w = (c) => rec({ official: "x", type: "W", condemn: c, date: "2026-01-02" });
   const o = { id: "x", tier: "B" };
   assert.strictEqual(score(o, inc([], [w(3), w(3)])).W, 18);
   assert.strictEqual(score(o, inc([], [w(3), w(3), w(3)])).W, 18);
+});
+
+test("public figures: every statement counts", () => {
+  const w = (c, date) => rec({ official: "x", type: "W", condemn: c, date });
+  const s = score({ id: "x", tier: "P" }, inc([], [w(3, "2026-01-02"), w(3, "2026-01-02"), w(3, "2026-01-02")]));
+  assert.strictEqual(s.W, 27);
+});
+
+test("politicians: every action counts, up to the cap", () => {
+  const a = () => rec({ official: "x", type: "A", kind: "formal", date: "2026-01-02" });
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [a(), a(), a()])).A, 45);
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [a(), a(), a(), a()])).A, 50);
 });

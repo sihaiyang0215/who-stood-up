@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.23 (2026-12-15)
+
+- Counting rules now differ by group. Politicians: best two statements per words axis, and every action counts (cap 50). Public figures: every statement counts, and each action kind counts its best two (cap 35).
+- No score changes today: no politician has more than two actions of one kind, and no public figure has more than one statement.
+
 ## v0.22 (2026-12-15)
 
 - Each words axis (condemnation, demand) and each action kind now counts its best two records, added, instead of only the best one. A third record of the same kind adds nothing.
