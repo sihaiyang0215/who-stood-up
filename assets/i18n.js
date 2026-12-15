@@ -4,6 +4,7 @@ const LANGS = { en: "English", zh: "中文", es: "Español", fr: "Français", ko
 const UI = {
   zh: {
     readSource: "阅读原文", close: "关闭", districtSource: "选区依据",
+    calc: {"condemn": "谴责", "demand": "诉求", "time": "及时", "pressure": "被施压", "used": "计入", "unused": "不计（同类只计最高的一条）", "show": "到场", "action": "行动", "deduct": "扣分", "none": "不计分", "sumW": "言辞：最高谴责 {c} + 最高诉求 {d}", "sumP": "到场：合计 {p}", "cap": "上限 {n}", "sumA": "行动：每类取最高一条相加", "sustained": "持续发声", "silence": "沉默扣分", "title": "计算方式"},
     platitude: "轻描淡写", condemn: { 1: "表达哀悼", 2: "承认是暴力", 3: "明确谴责", 4: "强烈谴责行凶者" }, demand: { 1: "一般诉求", 2: "具体诉求" },
     pressure: "压力之下",
     firstSaid: "首次表态", daysAfter: "事发后 {n} 天", statements: "共 {n} 次", noStatement: "暂无表态", photoBy: "照片：", photoVia: "转自 ", inMemory: "沉痛悼念", notice: "记录整理自新闻报道和官方发布，部分借助 AI 完成，未经人工逐条复核，可能有误。每条记录都附有来源链接。", incidentSources: "事件来源",
@@ -39,6 +40,7 @@ const UI = {
   },
   en: {
     readSource: "Read the source", close: "Close", districtSource: "District evidence",
+    calc: {"condemn": "Condemnation", "demand": "Demand", "time": "timeliness", "pressure": "pressure", "used": "counted", "unused": "not counted (only the best one counts)", "show": "Showed up", "action": "Action", "deduct": "Deduction", "none": "not scored", "sumW": "Words: best condemnation {c} + best demand {d}", "sumP": "Showed up: total {p}", "cap": "cap {n}", "sumA": "Action: best record of each kind, added", "sustained": "sustained voice", "silence": "silence", "title": "How it adds up"},
     platitude: "Platitudes", condemn: { 1: "Mourning", 2: "Acknowledges violence", 3: "Clear condemnation", 4: "Strongly condemns the attackers" }, demand: { 1: "General demand", 2: "Specific demand" },
     pressure: "under pressure",
     firstSaid: "First statement", daysAfter: "{n} days after the attack", statements: "{n} in total", noStatement: "No statement yet", photoBy: "Photo: ", photoVia: "via ", inMemory: "In memory", notice: "Records are compiled from news reports and official posts, partly with AI, and are not individually reviewed by a person. They may contain errors; every record links its source.", incidentSources: "Sources for the incident",
@@ -74,6 +76,7 @@ const UI = {
   },
   es: {
     readSource: "Leer la fuente", close: "Cerrar", districtSource: "Prueba del distrito",
+    calc: {"condemn": "Condena", "demand": "Exigencia", "time": "puntualidad", "pressure": "presión", "used": "cuenta", "unused": "no cuenta (solo cuenta la mejor)", "show": "Presencia", "action": "Acción", "deduct": "Deducción", "none": "no puntúa", "sumW": "Palabras: mejor condena {c} + mejor exigencia {d}", "sumP": "Presencia: total {p}", "cap": "tope {n}", "sumA": "Acción: mejor registro de cada tipo, sumados", "sustained": "voz sostenida", "silence": "silencio", "title": "Cómo se suma"},
     platitude: "Frases hechas", condemn: { 1: "Expresa pesar", 2: "Reconoce la violencia", 3: "Condena clara", 4: "Condena con dureza a los agresores" }, demand: { 1: "Exigencia general", 2: "Exigencia concreta" },
     pressure: "bajo presión",
     firstSaid: "Primera declaración", daysAfter: "{n} días después del ataque", statements: "{n} en total", noStatement: "Sin declaraciones", photoBy: "Foto: ", photoVia: "vía ", inMemory: "En memoria", notice: "Los registros se recopilan de noticias y publicaciones oficiales, en parte con IA, y ninguna persona los revisa uno por uno. Pueden contener errores; cada registro enlaza su fuente.", incidentSources: "Fuentes del incidente",
@@ -109,6 +112,7 @@ const UI = {
   },
   fr: {
     readSource: "Lire la source", close: "Fermer", districtSource: "Justificatif de circonscription",
+    calc: {"condemn": "Condamnation", "demand": "Demande", "time": "délai", "pressure": "pression", "used": "compté", "unused": "non compté (seul le meilleur compte)", "show": "Présence", "action": "Action", "deduct": "Déduction", "none": "non noté", "sumW": "Propos : meilleure condamnation {c} + meilleure demande {d}", "sumP": "Présence : total {p}", "cap": "plafond {n}", "sumA": "Action : meilleur acte de chaque type, additionnés", "sustained": "parole soutenue", "silence": "silence", "title": "Le calcul"},
     platitude: "Propos convenus", condemn: { 1: "Exprime sa peine", 2: "Reconnaît la violence", 3: "Condamnation claire", 4: "Condamne durement les agresseurs" }, demand: { 1: "Demande générale", 2: "Demande concrète" },
     pressure: "sous la pression",
     firstSaid: "Première déclaration", daysAfter: "{n} jours après l'agression", statements: "{n} au total", noStatement: "Aucune déclaration", photoBy: "Photo : ", photoVia: "via ", inMemory: "En mémoire", notice: "Les faits sont tirés d'articles de presse et de publications officielles, en partie avec l'IA, et ne sont pas vérifiés un par un par une personne. Ils peuvent contenir des erreurs ; chaque fait renvoie à sa source.", incidentSources: "Sources sur l'incident",
@@ -144,6 +148,7 @@ const UI = {
   },
   ko: {
     readSource: "원문 보기", close: "닫기", districtSource: "선거구 근거",
+    calc: {"condemn": "규탄", "demand": "요구", "time": "신속성", "pressure": "압력", "used": "반영", "unused": "미반영(가장 높은 기록만 반영)", "show": "현장", "action": "행동", "deduct": "감점", "none": "점수 없음", "sumW": "발언: 최고 규탄 {c} + 최고 요구 {d}", "sumP": "현장: 합계 {p}", "cap": "상한 {n}", "sumA": "행동: 종류별 최고 기록 합산", "sustained": "지속적 발언", "silence": "침묵", "title": "계산 방식"},
     platitude: "원론적 발언", condemn: { 1: "애도 표명", 2: "폭력임을 인정", 3: "분명한 규탄", 4: "가해자를 강력히 규탄" }, demand: { 1: "일반적 요구", 2: "구체적 요구" },
     pressure: "압력 이후",
     firstSaid: "첫 발언", daysAfter: "사건 {n}일 후", statements: "총 {n}회", noStatement: "발언 없음", photoBy: "사진: ", photoVia: "출처 ", inMemory: "추모", notice: "기록은 뉴스 보도와 공식 게시물에서 일부 AI를 활용해 정리했으며, 사람이 하나하나 검토하지 않았습니다. 오류가 있을 수 있으며, 모든 기록에 출처 링크가 있습니다.", incidentSources: "사건 출처",
@@ -179,6 +184,7 @@ const UI = {
   },
   ja: {
     readSource: "元記事を読む", close: "閉じる", districtSource: "選挙区の根拠",
+    calc: {"condemn": "非難", "demand": "要求", "time": "迅速さ", "pressure": "圧力", "used": "算入", "unused": "不算入（最も高い記録のみ算入）", "show": "現場", "action": "行動", "deduct": "減点", "none": "採点対象外", "sumW": "発言：最高の非難 {c} ＋ 最高の要求 {d}", "sumP": "現場：合計 {p}", "cap": "上限 {n}", "sumA": "行動：種類ごとの最高記録を合計", "sustained": "継続的な発言", "silence": "沈黙", "title": "計算方法"},
     platitude: "当たり障りのない発言", condemn: { 1: "哀悼を表明", 2: "暴力と認める", 3: "明確な非難", 4: "加害者を強く非難" }, demand: { 1: "一般的な要求", 2: "具体的な要求" },
     pressure: "圧力を受けて",
     firstSaid: "初発言", daysAfter: "事件から{n}日後", statements: "計{n}回", noStatement: "発言なし", photoBy: "写真：", photoVia: "出典 ", inMemory: "追悼", notice: "記録は報道や公式発表から一部AIを用いてまとめたもので、人が一件ずつ確認したものではありません。誤りを含む可能性があります。各記録に出典へのリンクがあります。", incidentSources: "事件の出典",
@@ -214,6 +220,7 @@ const UI = {
   },
   vi: {
     readSource: "Đọc nguồn", close: "Đóng", districtSource: "Căn cứ khu vực bầu cử",
+    calc: {"condemn": "Lên án", "demand": "Yêu cầu", "time": "kịp thời", "pressure": "áp lực", "used": "được tính", "unused": "không tính (chỉ tính mục cao nhất)", "show": "Có mặt", "action": "Hành động", "deduct": "Trừ điểm", "none": "không tính điểm", "sumW": "Lời nói: lên án cao nhất {c} + yêu cầu cao nhất {d}", "sumP": "Có mặt: tổng {p}", "cap": "tối đa {n}", "sumA": "Hành động: mục cao nhất mỗi loại, cộng lại", "sustained": "lên tiếng liên tục", "silence": "im lặng", "title": "Cách tính"},
     platitude: "Nói chung chung", condemn: { 1: "Bày tỏ thương tiếc", 2: "Thừa nhận bạo lực", 3: "Lên án rõ ràng", 4: "Lên án mạnh kẻ tấn công" }, demand: { 1: "Yêu cầu chung", 2: "Yêu cầu cụ thể" },
     pressure: "sau áp lực",
     firstSaid: "Lần đầu lên tiếng", daysAfter: "{n} ngày sau vụ tấn công", statements: "tổng {n} lần", noStatement: "Chưa lên tiếng", photoBy: "Ảnh: ", photoVia: "qua ", inMemory: "Tưởng niệm", notice: "Các hồ sơ được tổng hợp từ tin tức và thông báo chính thức, một phần nhờ AI, và không được người kiểm duyệt từng mục. Có thể có sai sót; mỗi hồ sơ đều có liên kết nguồn.", incidentSources: "Nguồn về vụ việc",

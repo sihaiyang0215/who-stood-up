@@ -55,26 +55,37 @@
     const counted = (r) => r.status !== "claim" && r.status !== "excluded";
     const recs = incident.records.filter((r) => r.official === o.id && counted(r));
     const out = { W: 0, P: 0, A: 0, D: 0, silence: 0, first: null, total: 0 };
+    // How each record was counted, for display: record -> { parts, ... }.
+    const items = new Map();
+    out.items = items;
     const stretch = o.reach === "national" ? RULES.nationalWindow : 1;
     const tw = (date) => tWords(days(date, incident.day0) / stretch);
 
     // Words: best condemnation and best demand, each after timeliness and pressure factors.
-    let c = 0, d = 0;
+    let c = 0, d = 0, cBest = null, dBest = null;
     for (const r of recs.filter((r) => r.type === "W")) {
-      const f = tw(r.date) * pw(r);
+      const t = tw(r.date), p = pw(r), f = t * p;
       if (r.platitude && (r.condemn !== 1 || r.demand)) throw new Error(`A platitude is condemn 1 with no demand (${o.id})`);
       const cp = r.platitude ? RULES.platitudePts : RULES.condemnPts[r.condemn ?? 0], dp = RULES.demandPts[r.demand ?? 0];
       if (cp === undefined || dp === undefined) throw new Error(`Bad condemn/demand on a ${o.id} record`);
-      c = Math.max(c, cp * f);
-      d = Math.max(d, dp * f);
+      const it = { t, p, c: { base: cp, v: cp * f }, d: r.demand ? { base: dp, v: dp * f } : null };
+      items.set(r, it);
+      if (cp * f > c || !cBest) { c = cp * f; cBest = it; }
+      if (r.demand && (dp * f > d || !dBest)) { d = dp * f; dBest = it; }
     }
+    if (cBest) cBest.c.used = true;
+    if (dBest) dBest.d.used = true;
     out.W = c + d;
+    out.Wbest = { c, d };
     // Showed up: each appearance adds, capped.
     for (const r of recs.filter((r) => r.type === "P")) {
       const vigil = r.kind === "vigil" && o.tier !== "P";
       const pts = vigil ? RULES.presenceVigil : r.light ? RULES.presenceLight : RULES.presencePts;
-      out.P += pts * tw(r.date) * pw(r);
+      const t = tw(r.date), p = pw(r);
+      items.set(r, { base: pts, t, p, v: pts * t * p, vigil });
+      out.P += pts * t * p;
     }
+    out.Praw = out.P;
     out.P = Math.min(out.P, RULES.presenceCap);
     // Action: best record per kind, summed, capped.
     const best = {};
@@ -82,14 +93,21 @@
       const pts = r.kind === "aid" ? tier.aid ?? RULES.actionPts.aid : RULES.actionPts[r.kind];
       if (pts === undefined) throw new Error(`Unknown action kind "${r.kind}"`);
       const slot = r.kind === "aid" ? "resource" : r.kind;
-      best[slot] = Math.max(best[slot] || 0, pts * tAction(days(r.date, incident.day0)) * (r.under_pressure ? RULES.pressure.action : 1));
+      const t = tAction(days(r.date, incident.day0)), p = r.under_pressure ? RULES.pressure.action : 1;
+      const it = { base: pts, t, p, v: pts * t * p };
+      items.set(r, it);
+      if (!best[slot] || it.v > best[slot].v) best[slot] = it;
     }
-    out.A = Math.min(Object.values(best).reduce((s, v) => s + v, 0), tier.cap ?? RULES.actionCap);
+    for (const it of Object.values(best)) it.used = true;
+    out.Araw = Object.values(best).reduce((s, it) => s + it.v, 0);
+    out.Acap = tier.cap ?? RULES.actionCap;
+    out.A = Math.min(out.Araw, out.Acap);
     // Deductions.
     for (const r of recs.filter((r) => r.type === "D")) {
       const pts = RULES.deduct[r.kind];
       if (pts === undefined) throw new Error(`Unknown deduction kind "${r.kind}"`);
       out.D += pts;
+      items.set(r, { v: -pts });
     }
     // Sustained voice (public figures): days with a statement beyond the first.
     out.S = 0;
@@ -107,6 +125,8 @@
     // Weighted words and showing up, as they enter the total.
     out.Wx = tier.r * out.W;
     const pMult = o.tier === "C" ? RULES.reach[o.reach] ?? RULES.reach.elsewhere : tier.p;
+    out.r = tier.r;
+    out.pMult = pMult;
     out.Px = pMult * out.P;
     const raw = out.Wx + out.Px + out.S + out.A - out.D - out.silence;
     // One decimal; the small epsilon keeps x.x5 from rounding down through float error.

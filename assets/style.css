@@ -113,6 +113,9 @@ main { padding-bottom: 48px; }
 .rec blockquote { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--fg); background: #1b1b1f; font-size: 1.02rem; line-height: 1.5; }
 .rec p { margin: 4px 0; font-size: .9rem; }
 .rec .src a { font-size: .82rem; color: var(--muted); }
+.rec p.calc { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.rec .calc .used { color: var(--good); }
+.calc-sum p { font-size: .85rem; color: var(--muted); line-height: 1.7; font-variant-numeric: tabular-nums; }
 .rec .src a:hover { color: var(--fg); }
 .small { font-size: .8rem; }
 .row:focus-visible { outline: 1px solid var(--fg); outline-offset: -1px; }

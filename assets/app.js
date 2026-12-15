@@ -289,6 +289,35 @@ function renderPanel() {
   const party = state.party && o.party ? ` · ${partyTag(o.party)}` : "";
   const stat = (label, v, neg) => `<div><span class="muted">${esc(label)}</span><b>${v ? (neg ? "−" : "") + fmt(v) : "–"}</b></div>`;
 
+  // How each record was counted: "Condemnation 12 × timeliness 1 = 12 · counted".
+  const c = t("calc");
+  const num = (n) => String(Math.round(n * 100) / 100);
+  const factors = (it) => ` × ${esc(c.time)} ${num(it.t)}${it.p !== 1 ? ` × ${esc(c.pressure)} ${num(it.p)}` : ""}`;
+  const part = (label, base, it, v, used) =>
+    `${esc(label)} ${num(base)}${factors(it)} = ${num(v)} · <span class="${used ? "used" : "unused"}">${esc(used ? c.used : c.unused)}</span>`;
+  const calcLine = (x) => {
+    if (unscored(x)) return `<p class="calc">${esc(c.none)}</p>`;
+    const it = s.items.get(x);
+    if (!it) return "";
+    let parts = [];
+    if (x.type === "W") {
+      parts.push(part(c.condemn, it.c.base, it, it.c.v, it.c.used));
+      if (it.d) parts.push(part(c.demand, it.d.base, it, it.d.v, it.d.used));
+    } else if (x.type === "P") parts.push(`${esc(c.show)} ${num(it.base)}${factors(it)} = ${num(it.v)}`);
+    else if (x.type === "A") parts.push(part(c.action, it.base, it, it.v, it.used));
+    else if (x.type === "D") parts.push(`${esc(c.deduct)} ${num(it.v).replace("-", "−")}`);
+    return `<p class="calc">${parts.join("<br>")}</p>`;
+  };
+  // The column formulas, as they enter the total.
+  const fill = (str, o) => str.replace(/\{(\w+)\}/g, (_, k) => o[k]);
+  const mult = (m) => (m !== 1 ? ` × ${num(m)}` : "");
+  const sums = [];
+  if (s.W || s.S) sums.push(`${esc(fill(c.sumW, { c: num(s.Wbest.c), d: num(s.Wbest.d) }))} = ${num(s.W)}${s.r !== 1 || s.S ? `${mult(s.r)}${s.S ? ` + ${esc(c.sustained)} ${num(s.S)}` : ""} = ${num(s.Wx + s.S)}` : ""}`);
+  if (s.Praw) sums.push(`${esc(fill(c.sumP, { p: num(s.Praw) }))}${s.Praw > s.P ? ` → ${esc(fill(c.cap, { n: num(s.P) }))}` : ""}${s.pMult !== 1 ? `${mult(s.pMult)} = ${num(s.Px)}` : ""}`);
+  if (s.Araw) sums.push(`${esc(c.sumA)} = ${num(s.Araw)}${s.Araw > s.A ? ` → ${esc(fill(c.cap, { n: num(s.A) }))}` : ""}`);
+  if (s.D) sums.push(`${esc(c.deduct)} −${num(s.D)}`);
+  if (s.silence) sums.push(`${esc(c.silence)} −${num(s.silence)}`);
+
   const items = recs.map((x) => `
     <li class="rec ${unscored(x) ? "pending" : ""} t${x.type}">
       <div class="rec-head">
@@ -301,6 +330,7 @@ function renderPanel() {
       </div>
       ${x.quote ? `<blockquote>${esc(x.quote)}${quoteTr(x.quote_tr)}</blockquote>` : ""}
       <p>${esc(I18n.pick(x.summary))}</p>
+      ${calcLine(x)}
       <p class="src">${link(x.source, `${esc(t("readSource"))} · ${esc(host(x.source))} ↗`)}</p>
     </li>`).join("");
 
@@ -319,6 +349,7 @@ function renderPanel() {
       ${stat(t("colW"), s.Wx + s.S)}${stat(t("colP"), s.Px)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
     </div>
     ${o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : ""}
+    ${sums.length ? `<div class="calc-sum"><h3>${esc(c.title)}</h3><p>${sums.join("<br>")}</p></div>` : ""}
     <h3>${esc(t("records"))} <span class="muted">(${recs.length})</span></h3>
     <ol class="recs">${items || `<li class="muted">${esc(t("noRecords"))}</li>`}</ol>
     ${o.district_source ? `<p class="muted small">${link(o.district_source, esc(t("districtSource")))}</p>` : ""}`;
