@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.8 (2026-12-15)
+
+- Showing up is weighted by responsibility: ×0.5 for tiers A and B (part of the job), ×1.5 for tier C (not expected), ×1.0 for public figures. Words keep the §2.5 multiplier. Not showing up is not penalized by itself.
+
 ## v0.7 (2026-12-14)
 
 - Rating labels (Stood up, Some action, Token gesture, Failed / harmful) removed; only the score is shown.

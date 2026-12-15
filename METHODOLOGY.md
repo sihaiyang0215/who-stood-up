@@ -1,4 +1,4 @@
-# Methodology (v0.7)
+# Methodology (v0.8)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -69,6 +69,8 @@ Rules:
 Visiting the family, attending a vigil or rally, going to the site: 8 each.
 A photo-op without contact with the family or community counts as `light`: 4.
 
+Showing up is weighted by responsibility. For officials responsible for the case or the area (tiers A and B) it is part of the job, so it counts ×0.5. Other officials (tier C) are not expected to come, so choosing to come counts ×1.5. Public figures (tier P): ×1.0. Not showing up is never penalized by itself.
+
 ### 2.3 Action, A (max 50)
 
 | Kind | Examples | Points |
@@ -94,7 +96,7 @@ Action takes time, so it gets a longer window: 1.0 up to day 30, 0.7 after.
 
 ### 2.5 Position weight, R: more power, less credit for talk
 
-| Tier | Multiplier on W + P | Silence penalty (no response by day 14) |
+| Tier | Multiplier on W | Silence penalty (no response by day 14) |
 |---|---|---|
 | A | 0.5 | −20 (−10 if the first response came after day 14) |
 | B | 1.0 | −8 (−4 if late) |
@@ -139,10 +141,10 @@ Harsh condemnation of the attacker is **not** penalized (§2.1).
 ### 2.7 Total
 
 ```
-total = clamp( R × (W + P) + A − D − silence , −50, 100 )
+total = clamp( R × W + Rp × P + A − D − silence , −50, 100 )
 ```
 
-W, P, and A already include their timeliness factor (§2.4) and any pressure factor (§2.5a), applied per record.
+R is the words multiplier (§2.5) and Rp the showing-up multiplier (§2.2). W, P, and A already include their timeliness factor (§2.4) and any pressure factor (§2.5a), applied per record.
 
 There are no rating labels: the site shows the score itself. A person with no record and no confirmed silence shows "—" (not yet checked).
 

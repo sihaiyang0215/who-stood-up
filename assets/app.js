@@ -69,6 +69,16 @@ function memorial(v) {
   return `<figure class="memorial">${img}${credit}</figure>`;
 }
 
+// First public statement (date) and number of statements, shown under the name.
+function statementLine(o) {
+  const w = state.inc.records.filter((r) => r.official === o.id && r.type === "W" && r.status !== "claim" && r.status !== "excluded")
+    .map((r) => r.date).sort();
+  const text = w.length
+    ? `${I18n.t("firstSaid")} ${w[0].slice(5)} · ${I18n.t("statements").replace("{n}", w.length)}`
+    : I18n.t("noStatement");
+  return `<span class="said">${esc(text)}</span>`;
+}
+
 // Party label with a colored dot: red for Republicans, blue for Democrats.
 const partyTag = (p) => `<span class="party p-${esc(p)}">${esc(I18n.t("party")[p] || p)}</span>`;
 
@@ -116,14 +126,13 @@ function render() {
 
   document.querySelector("#board tbody").innerHTML = rows.map(({ o, s, cat }, i) => {
     const party = state.party && o.party ? partyTag(o.party) : "";
-    const r = Score.RULES.tier[o.tier].r;
     const ded = s.D + s.silence;
     return `
       <tr data-id="${esc(o.id)}" tabindex="0" class="row ${state.sel === o.id ? "open" : ""}">
         <td class="rank">${s.checked ? i + 1 : ""}</td>
-        <td class="who">${avatar(o)}<span class="who-text"><span class="name">${esc(I18n.pick(o.name))}</span>${party}</span></td>
+        <td class="who">${avatar(o)}<span class="who-text"><span class="name">${esc(I18n.pick(o.name))}</span>${party}${statementLine(o)}</span></td>
         <td>${esc(I18n.role(o.role))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
-        <td class="num">${fmt(s.W * r)}</td><td class="num">${fmt(s.P * r)}</td><td class="num">${fmt(s.A)}</td>
+        <td class="num">${fmt(s.Wx)}</td><td class="num">${fmt(s.Px)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
         <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
       </tr>`;
@@ -165,7 +174,6 @@ function renderPanel() {
 
   const t = (k) => I18n.t(k);
   const s = scoreOf(o);
-  const r = Score.RULES.tier[o.tier].r;
   const typeLabel = { W: t("colW"), P: t("colP"), A: t("colA"), D: t("colD") };
   const recs = state.inc.records.filter((x) => x.official === o.id).sort((a, b) => a.date.localeCompare(b.date));
   const party = state.party && o.party ? ` · ${partyTag(o.party)}` : "";
@@ -198,7 +206,7 @@ function renderPanel() {
     </div>
     <div class="p-score">
       <div class="big"><b>${s.checked ? String(s.total).replace("-", "−") : "—"}</b></div>
-      ${stat(t("colW"), s.W * r)}${stat(t("colP"), s.P * r)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
+      ${stat(t("colW"), s.Wx)}${stat(t("colP"), s.Px)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
     </div>
     ${o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : ""}
     <h3>${esc(t("records"))} <span class="muted">(${recs.length})</span></h3>

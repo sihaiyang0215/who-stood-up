@@ -64,6 +64,14 @@ test("claims are ignored; unverified records count", () => {
   assert.strictEqual(score({ id: "x", tier: "B" }, excluded).total, 0);
 });
 
+test("showing up is weighted by responsibility", () => {
+  const i = inc([], [rec({ official: "x", type: "P", date: "2026-01-02" })]);
+  assert.strictEqual(score({ id: "x", tier: "A" }, i).total, 4);
+  assert.strictEqual(score({ id: "x", tier: "B" }, i).total, 4);
+  assert.strictEqual(score({ id: "x", tier: "C" }, i).total, 12);
+  assert.strictEqual(score({ id: "x", tier: "P" }, i).total, 8);
+});
+
 test("action cap and timeliness", () => {
   const kinds = ["formal", "organize", "resource", "outcome"];
   const i = inc([], kinds.map((kind) => rec({ official: "x", type: "A", kind, date: "2026-01-02" })));

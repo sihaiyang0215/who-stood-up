@@ -8,12 +8,13 @@
     presencePts: 8, presenceLight: 4, presenceCap: 15,
     // Each action kind counts once; total capped.
     actionPts: { formal: 15, organize: 15, resource: 15, outcome: 20 }, actionCap: 50,
-    // r = multiplier on words + presence; silence = penalty when expected and silent.
+    // r = multiplier on words; p = multiplier on showing up (expected of A and B, extra effort for C);
+    // silence = penalty when expected and silent.
     tier: {
-      A: { r: 0.5, silence: 20 }, // politician with direct authority over the case
-      B: { r: 1.0, silence: 8 },  // politician representing the location / victim's home
-      C: { r: 1.0, silence: 0 },  // politician outside A/B who chose to respond
-      P: { r: 1.0, silence: 0 },  // public figure (no office, no duty to respond)
+      A: { r: 0.5, p: 0.5, silence: 20 }, // politician with direct authority over the case
+      B: { r: 1.0, p: 0.5, silence: 8 },  // politician representing the location / victim's home
+      C: { r: 1.0, p: 1.5, silence: 0 },  // politician outside A/B who chose to respond
+      P: { r: 1.0, p: 1.0, silence: 0 },  // public figure (no office, no duty to respond)
     },
     deduct: { blame: 30, false_claim: 15, exploit: 10 },
     // A record made only after documented public pressure on that person is discounted.
@@ -71,7 +72,10 @@
     const lateOrSilent = !out.first || days(out.first, incident.day0) > RULES.silenceDay;
     if (lateOrSilent && checked) out.silence = out.first ? tier.silence / 2 : tier.silence;
 
-    const raw = tier.r * (out.W + out.P) + out.A - out.D - out.silence;
+    // Weighted words and showing up, as they enter the total.
+    out.Wx = tier.r * out.W;
+    out.Px = tier.p * out.P;
+    const raw = out.Wx + out.Px + out.A - out.D - out.silence;
     out.total = Math.round(Math.max(RULES.min, Math.min(RULES.max, raw)));
     out.checked = checked || recs.length > 0;
     return out;
