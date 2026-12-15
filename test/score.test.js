@@ -48,11 +48,21 @@ test("silence penalty only for confirmed politicians, never public figures", () 
   assert.strictEqual(score({ id: "u", tier: "A" }, i).checked, false);
 });
 
-test("exploit deduction dropped when the person acted", () => {
-  const base = [rec({ official: "x", type: "D", kind: "exploit", date: "2026-01-02" })];
-  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], base)).total, -10);
-  const acted = [...base, rec({ official: "x", type: "A", kind: "formal", date: "2026-01-02" })];
-  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], acted)).total, 15);
+test("deductions: blame and false claims only", () => {
+  const i = inc([], [rec({ official: "x", type: "D", kind: "blame", date: "2026-01-02" }), rec({ official: "x", type: "D", kind: "false_claim", date: "2026-01-02" })]);
+  assert.strictEqual(score({ id: "x", tier: "C" }, i).total, -45);
+  assert.throws(() => score({ id: "x", tier: "C" }, inc([], [rec({ official: "x", type: "D", kind: "exploit", date: "2026-01-02" })])));
+});
+
+test("public figures: words x2, sustained voice, action cap 35", () => {
+  const w = (date) => rec({ official: "x", type: "W", condemn: 4, demand: 2, date });
+  assert.strictEqual(score({ id: "x", tier: "P" }, inc([], [w("2026-01-02")])).total, 40);
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], [w("2026-01-02")])).total, 20);
+  const many = ["2026-01-02", "2026-01-02", "2026-01-03", "2026-01-04"].map(w);
+  assert.strictEqual(score({ id: "x", tier: "P" }, inc([], many)).S, 4);
+  const lots = Array.from({ length: 9 }, (_, k) => w(`2026-01-0${k + 1}`));
+  assert.strictEqual(score({ id: "x", tier: "P" }, inc([], lots)).S, 10);
+  assert.strictEqual(score({ id: "x", tier: "C" }, inc([], lots)).S, 0);
 });
 
 test("claims are ignored; unverified records count", () => {
@@ -75,7 +85,8 @@ test("showing up is weighted by responsibility", () => {
 test("action cap and timeliness", () => {
   const kinds = ["formal", "organize", "resource", "outcome"];
   const i = inc([], kinds.map((kind) => rec({ official: "x", type: "A", kind, date: "2026-01-02" })));
-  assert.strictEqual(score({ id: "x", tier: "P" }, i).A, 50);
+  assert.strictEqual(score({ id: "x", tier: "C" }, i).A, 50);
+  assert.strictEqual(score({ id: "x", tier: "P" }, i).A, 35);
   const late = inc([], [rec({ official: "x", type: "W", condemn: 4, demand: 2, date: "2026-02-01" })]);
   assert.strictEqual(score({ id: "x", tier: "B" }, late).W, 6);
 });

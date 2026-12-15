@@ -8,15 +8,17 @@
     presencePts: 8, presenceLight: 4, presenceCap: 15,
     // Each action kind counts once; total capped.
     actionPts: { formal: 15, organize: 15, resource: 15, outcome: 20 }, actionCap: 50,
+    // Public figures speak instead of legislating: each extra day with a statement adds, capped.
+    sustainedPts: 2, sustainedCap: 10,
     // r = multiplier on words; p = multiplier on showing up (expected of A and B, extra effort for C);
-    // silence = penalty when expected and silent.
+    // silence = penalty when expected and silent; cap = action cap when it differs from actionCap.
     tier: {
       A: { r: 0.5, p: 0.5, silence: 20 }, // politician with direct authority over the case
       B: { r: 1.0, p: 0.5, silence: 8 },  // politician representing the location / victim's home
       C: { r: 1.0, p: 1.5, silence: 0 },  // politician outside A/B who chose to respond
-      P: { r: 1.0, p: 1.0, silence: 0 },  // public figure (no office, no duty to respond)
+      P: { r: 2.0, p: 1.0, silence: 0, cap: 35, sustained: true }, // public figure: no office, so words weigh more
     },
-    deduct: { blame: 30, false_claim: 15, exploit: 10 },
+    deduct: { blame: 30, false_claim: 15 },
     // A record made only after documented public pressure on that person is discounted.
     pressure: { words: 0.5, action: 0.75 },
     silenceDay: 14,
@@ -59,11 +61,18 @@
       if (pts === undefined) throw new Error(`Unknown action kind "${r.kind}"`);
       best[r.kind] = Math.max(best[r.kind] || 0, pts * tAction(days(r.date, incident.day0)) * (r.under_pressure ? RULES.pressure.action : 1));
     }
-    out.A = Math.min(Object.values(best).reduce((s, v) => s + v, 0), RULES.actionCap);
-    // Deductions. "exploit" (partisan point-scoring) applies only when the person took no action.
+    out.A = Math.min(Object.values(best).reduce((s, v) => s + v, 0), tier.cap ?? RULES.actionCap);
+    // Deductions.
     for (const r of recs.filter((r) => r.type === "D")) {
-      if (r.kind === "exploit" && out.A > 0) continue;
-      out.D += RULES.deduct[r.kind] || 0;
+      const pts = RULES.deduct[r.kind];
+      if (pts === undefined) throw new Error(`Unknown deduction kind "${r.kind}"`);
+      out.D += pts;
+    }
+    // Sustained voice (public figures): days with a statement beyond the first.
+    out.S = 0;
+    if (tier.sustained) {
+      const daysSaid = new Set(recs.filter((r) => r.type === "W").map((r) => r.date)).size;
+      out.S = Math.min(Math.max(daysSaid - 1, 0) * RULES.sustainedPts, RULES.sustainedCap);
     }
 
     const positive = recs.filter((r) => r.type !== "D");
@@ -75,7 +84,7 @@
     // Weighted words and showing up, as they enter the total.
     out.Wx = tier.r * out.W;
     out.Px = tier.p * out.P;
-    const raw = out.Wx + out.Px + out.A - out.D - out.silence;
+    const raw = out.Wx + out.Px + out.S + out.A - out.D - out.silence;
     out.total = Math.round(Math.max(RULES.min, Math.min(RULES.max, raw)));
     out.checked = checked || recs.length > 0;
     return out;

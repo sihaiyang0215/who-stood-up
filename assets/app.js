@@ -4,7 +4,7 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const link = (u, text, cls = "") => `<a class="${cls}" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${text}</a>`;
 
-const state = { inc: null, cat: "all", party: false, sel: null };
+const state = { inc: null, cat: "politician", party: false, sel: null };
 
 async function load() {
   I18n.init();
@@ -121,7 +121,7 @@ function render() {
 
   const rows = inc.officials
     .map((o) => ({ o, s: scoreOf(o), cat: Score.category(o) }))
-    .filter((r) => state.cat === "all" || r.cat === state.cat)
+    .filter((r) => r.cat === state.cat)
     .sort((a, b) => (b.s.checked - a.s.checked) || (b.s.total - a.s.total));
 
   document.querySelector("#board tbody").innerHTML = rows.map(({ o, s, cat }, i) => {
@@ -132,7 +132,7 @@ function render() {
         <td class="rank">${s.checked ? i + 1 : ""}</td>
         <td class="who">${avatar(o)}<span class="who-text"><span class="name">${esc(I18n.pick(o.name))}</span>${party}${statementLine(o)}</span></td>
         <td>${esc(I18n.role(o.role))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
-        <td class="num">${fmt(s.Wx)}</td><td class="num">${fmt(s.Px)}</td><td class="num">${fmt(s.A)}</td>
+        <td class="num">${fmt(s.Wx + s.S)}</td><td class="num">${fmt(s.Px)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
         <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
       </tr>`;
@@ -206,7 +206,7 @@ function renderPanel() {
     </div>
     <div class="p-score">
       <div class="big"><b>${s.checked ? String(s.total).replace("-", "−") : "—"}</b></div>
-      ${stat(t("colW"), s.Wx)}${stat(t("colP"), s.Px)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
+      ${stat(t("colW"), s.Wx + s.S)}${stat(t("colP"), s.Px)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
     </div>
     ${o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : ""}
     <h3>${esc(t("records"))} <span class="muted">(${recs.length})</span></h3>

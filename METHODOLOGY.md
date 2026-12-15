@@ -1,4 +1,4 @@
-# Methodology (v0.9)
+# Methodology (v0.10)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -31,7 +31,7 @@ They hold no office and have no duty to respond, so:
 
 - They are listed only once there is a sourced public response.
 - They are **never** penalized for silence.
-- They are scored on the same rules and the same 100-point scale as politicians, so a **combined ranking** is meaningful.
+- They are **ranked separately** from politicians, with their own rules (§2.8): they cannot pass a law or move a budget, so speaking out is their main way to make a difference.
 
 ## 2. Points (per incident, max 100)
 
@@ -58,7 +58,7 @@ Words are graded on two separate axes. For each axis, the best statement counts.
 | 2 | Specific and actionable: hate-crime investigation, specific charges, trying a suspect as an adult, a named safety measure, a bill | 8 |
 
 Rules:
-- Condemnation must target the attacker or the act. Attacking unrelated political opponents is not condemnation.
+- Condemnation must target the attacker or the act.
 - Harsh language about the attackers is never penalized and never capped: it is graded like any other condemnation.
 - **C2 vs C3.** Words that only describe the act ("horrific", "brutal", "senseless") are C2. C3 needs the act called a crime or murder, or an explicit moral judgment ("despicable", "inhumane", "must be condemned").
 - Asserting a hate-crime motive as fact before the evidence supports it is not extra credit. Asking for an investigation is (Dm 2).
@@ -134,7 +134,6 @@ The rule applies the same way to every person and every party. Public figures ca
 |---|---|---|
 | `blame` | Blaming the victim, or downplaying the attack ("an isolated incident", "don't read too much into it") | −30 |
 | `false_claim` | Spreading claims about the case that have been shown false | −15 |
-| `exploit` | The statement is mainly an attack on the other party, and the person took no action of their own | −10 (dropped if A > 0) |
 
 Harsh condemnation of the attacker is **not** penalized (§2.1).
 
@@ -146,7 +145,26 @@ total = clamp( R × W + Rp × P + A − D − silence , −50, 100 )
 
 R is the words multiplier (§2.5) and Rp the showing-up multiplier (§2.2). W, P, and A already include their timeliness factor (§2.4) and any pressure factor (§2.5a), applied per record.
 
+For public figures the formula adds S and uses their own R and action cap (§2.8).
+
 There are no rating labels: the site shows the score itself. A person with no record and no confirmed silence shows "—" (not yet checked).
+
+
+### 2.8 Public figures (tier P)
+
+Public figures hold no office. Their influence is their voice, so their words weigh more and repeated statements count.
+
+| Part | Politicians | Public figures |
+|---|---|---|
+| Words, R × W | R by tier (§2.5) | **R = 2**, so words are worth up to 40 |
+| Sustained voice, S | none | **+2 for each further day with a statement**, max +10 |
+| Showed up | §2.2 | unchanged, ×1.0 |
+| Action cap | 50 | **35** |
+| Silence | §1 | never penalized |
+
+Under pressure (§2.5a), timeliness (§2.4) and deductions (§2.6) apply as for everyone.
+
+**What counts as a statement.** A reply, a quote-post or a repost with a comment counts. It is graded together with the post it answers: "Well said" on a post is graded as that post. A like or a plain repost without comment does not count.
 
 ## 3. Process safeguards
 

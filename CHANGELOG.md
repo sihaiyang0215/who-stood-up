@@ -2,6 +2,12 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.10 (2026-12-15)
+
+- Public figures get their own rules (§2.8): words ×2 (max 40), +2 per further day with a statement (max +10), action cap 35. Replies and quote-posts count, graded with the post they answer.
+- Public figures and politicians are ranked separately; the combined ranking is removed.
+- The `exploit` deduction (statement mainly attacking the other party) is removed. The two records that had it are kept as `excluded`.
+
 ## v0.9 (2026-12-15)
 
 - Tier B now includes the leaders of the city and state legislatures (City Council Speaker, Assembly Speaker, Senate Majority Leader). Menin moves from C to B; Heastie and Mayer are added.

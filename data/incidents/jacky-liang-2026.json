@@ -1463,8 +1463,8 @@
    "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
    "quote": "If Mayor Mamdani would call, we will act, IMMEDIATELY.",
    "kind": "exploit",
-   "review_note": "Per METHODOLOGY 2.6 this is dropped automatically because he took action. Recorded for transparency.",
-   "status": "unverified",
+   "review_note": "Methodology v0.10 removed the partisan-attack deduction; kept for the record, not scored.",
+   "status": "excluded",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
   },
@@ -1544,8 +1544,8 @@
    },
    "source": "https://townhall.com/news/amy-curtis/2026/12/10/todd-blanche-nyc-subway-murders-n2687836",
    "kind": "exploit",
-   "review_note": "Dropped automatically if the action above is verified.",
-   "status": "unverified",
+   "review_note": "Methodology v0.10 removed the partisan-attack deduction; kept for the record, not scored.",
+   "status": "excluded",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
   },
@@ -3615,6 +3615,28 @@
    "collected_by": "auto",
    "retrieved": "2026-12-15",
    "review_note": "Drafted by gemini-3.5-flash-lite. Mamdani discussed pursuing justice within the limits of the law."
+  },
+  {
+   "official": "musk",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "在 X 上引用转发一则帖子并评论“说得好”。原帖称此案是“残忍的谋杀”，要求不再放任暴力者在街头游荡",
+    "en": "Quote-posted on X with \"Well said\"; the post called the case a \"brutal murder\" and demanded an end to letting violent people roam the streets",
+    "es": "Citó en X una publicación con «Bien dicho»; esta llamaba al caso «asesinato brutal» y pedía dejar de permitir que los violentos anden sueltos",
+    "fr": "A cité sur X une publication avec « Bien dit » ; elle qualifiait l'affaire de « meurtre brutal » et demandait de ne plus laisser les violents en liberté",
+    "ko": "X에서 한 게시물을 인용하며 “잘 말했다”고 남김. 원글은 이 사건을 “잔혹한 살인”이라 부르고 폭력범을 거리에 풀어 두지 말라고 요구",
+    "ja": "Xで投稿を引用し「よく言った」とコメント。元の投稿は事件を「残忍な殺人」と呼び、暴力的な者を野放しにするのをやめるよう求めた",
+    "vi": "Trích dẫn một bài đăng trên X kèm “Nói hay lắm”; bài gốc gọi vụ việc là “vụ giết người tàn bạo” và đòi chấm dứt việc để kẻ bạo lực tự do ngoài đường"
+   },
+   "quote": "Well said",
+   "source": "https://x.com/elonmusk/status/2130741417173721393",
+   "condemn": 3,
+   "demand": 1,
+   "review_note": "Graded with the quoted post (methodology 2.1a): it calls the case a \"brutal murder\" (C3) and asks to stop letting violent people roam the streets, a general demand (Dm1).",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15"
   }
  ],
  "silence_checked": [],
