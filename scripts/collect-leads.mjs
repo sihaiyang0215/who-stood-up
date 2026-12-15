@@ -21,19 +21,20 @@ const today = new Date().toISOString().slice(0, 10);
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function get(url) {
-  for (let i = 0; i < 3; i++) {
+// waits: pause before each retry (ms). Rate limits (429), server errors and dropped
+// connections are retried; other errors are not.
+async function get(url, { waits = [5000, 10000], ua = UA } = {}) {
+  for (let i = 0; ; i++) {
+    let why;
     try {
-      const res = await fetch(url, { headers: { "User-Agent": UA } });
-      if (res.status === 429 || res.status >= 500) { await sleep(5000 * (i + 1)); continue; }
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res.text();
-    } catch (e) {
-      if (i === 2) { console.warn(`  ! ${url.slice(0, 90)}… ${e.message}`); return null; }
-      await sleep(3000);
-    }
+      const res = await fetch(url, { headers: { "User-Agent": ua }, signal: AbortSignal.timeout(30000) });
+      if (res.ok) return await res.text();
+      if (res.status !== 429 && res.status < 500) why = `HTTP ${res.status}`, i = waits.length;
+      else why = `HTTP ${res.status}`;
+    } catch (e) { why = e.name === "TimeoutError" ? "timeout" : e.message; }
+    if (i >= waits.length) { console.warn(`  ! ${url.slice(0, 90)}… ${why}`); return null; }
+    await sleep(waits[i]);
   }
-  return null;
 }
 
 const decode = (s) => s
@@ -70,12 +71,39 @@ async function googleNews(term) {
   return out;
 }
 
-// GDELT DOC 2.0: worldwide news index, free, no key. Latin-script terms only.
-async function gdelt(term) {
-  if (!/^[\x00-\x7F"]+$/.test(term)) return [];
-  await sleep(6000); // GDELT allows one request every 5 seconds
+// Bing News RSS: links lead to the article itself (through a redirect whose url= parameter
+// holds the address), so the drafter can read them. Google News links cannot be followed.
+async function bingNews(term) {
   const q = encodeURIComponent(term);
-  const txt = await get(`https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&mode=artlist&format=json&maxrecords=75&timespan=${DAYS}d&sort=datedesc`);
+  // qft interval 8 = past week; the date filter below narrows it to --days.
+  const xml = await get(`https://www.bing.com/news/search?q=${q}&format=rss&qft=interval%3d%228%22`, { ua: "Mozilla/5.0" });
+  if (!xml) return [];
+  const since = new Date(Date.now() - DAYS * 86400000).toISOString().slice(0, 10);
+  const out = [];
+  for (const item of xml.split("<item>").slice(1)) {
+    const link = tag(item, "link");
+    let url = link;
+    try { url = new URL(link).searchParams.get("url") || link; } catch {}
+    const published = new Date(tag(item, "pubDate") || Date.now()).toISOString().slice(0, 10);
+    if (published < since) continue;
+    out.push({ title: tag(item, "title"), url, outlet: tag(item, "News:Source") || new URL(url).hostname.replace(/^www\./, ""),
+      published, snippet: tag(item, "description").slice(0, 300), via: "bing-news", query: term });
+  }
+  await sleep(1500);
+  return out;
+}
+
+// GDELT DOC 2.0: worldwide news index, free, no key. Its stated limit is one request every
+// 5 seconds per address, but GitHub's runners share addresses with other users, so 429s are
+// common. All Latin-script terms go in one OR query (one request a run), retried after
+// 1, 3 and 6 minutes (about 10 minutes in all) before giving up for the day.
+async function gdelt(terms) {
+  const latin = terms.filter((t) => /^[\x00-\x7F"]+$/.test(t));
+  if (!latin.length) return [];
+  const q = encodeURIComponent(latin.length > 1 ? `(${latin.join(" OR ")})` : latin[0]);
+  const term = latin.join(" | ");
+  const txt = await get(`https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&mode=artlist&format=json&maxrecords=250&timespan=${DAYS}d&sort=datedesc`,
+    { waits: [60000, 180000, 360000] });
   if (!txt) return [];
   let data; try { data = JSON.parse(txt); } catch { return []; }
   return (data.articles || []).map((a) => ({
@@ -118,8 +146,10 @@ async function collect(id) {
   const found = [];
   for (const term of terms) {
     console.log(`${id}: searching ${term}`);
-    found.push(...await googleNews(term), ...await gdelt(term));
+    found.push(...await googleNews(term), ...await bingNews(term));
   }
+  console.log(`${id}: searching GDELT`);
+  found.push(...await gdelt(terms));
 
   const fresh = [];
   for (const a of found) {

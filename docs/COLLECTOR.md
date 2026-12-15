@@ -5,10 +5,10 @@ Records it adds count toward scores as soon as they land on `main` (METHODOLOGY 
 
 ## What a run does
 
-1. **Leads** (`scripts/collect-leads.mjs`, no key). For each incident with `"tracking": true`, it searches Google News (English, Traditional and Simplified Chinese) and GDELT for the incident's `search_terms`, skips anything already recorded, and appends new items to `data/leads/<incident>.json` with `"status": "new"` and the listed people named in the headline (`mentions`).
+1. **Leads** (`scripts/collect-leads.mjs`, no key). For each incident with `"tracking": true`, it searches Google News (English, Traditional and Simplified Chinese), Bing News and GDELT for the incident's `search_terms` (GDELT: one combined query, retried for up to about 10 minutes when it is rate-limited), skips anything already recorded, and appends new items to `data/leads/<incident>.json` with `"status": "new"` and the listed people named in the headline (`mentions`).
 2. **Drafts** (`scripts/draft-records.mjs`, needs `ANTHROPIC_API_KEY`; model from `CLAUDE_MODEL`, default `claude-opus-5-5`).
    - Google News links are redirects a script cannot follow. Those leads become `"manual"`, and the ones that name a listed person go into the run report for a person to open.
-   - For leads with a direct link (GDELT), it reads the article and asks Claude what people said or did according to it, with METHODOLOGY §2.1–2.6 in the prompt. At most 40 articles a run; leads naming listed people first.
+   - For leads with a direct link (Bing News, GDELT), it reads the article and asks Claude what people said or did according to it, with METHODOLOGY §2.1–2.6 in the prompt. At most 40 articles a run; leads naming listed people first.
    - A draft is kept only if:
      - the person is on the list;
      - the type and grades are valid;
