@@ -1470,6 +1470,169 @@
     "author": "K-POPIT 케이팝잇",
     "license": "CC BY 4.0"
    }
+  },
+  {
+   "id": "tenney",
+   "name": "Claudia Tenney",
+   "role": "us_rep",
+   "district": "NY-24",
+   "tier": "C",
+   "party": "R",
+   "reach": "local",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Claudia_Tenney%2C_115th_official_photo.jpg/250px-Claudia_Tenney%2C_115th_official_photo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Claudia_Tenney,_115th_official_photo.jpg",
+    "author": "United States Congress",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "paladino",
+   "name": "Vickie Paladino",
+   "role": "council_member",
+   "district": "NYC-19",
+   "tier": "C",
+   "party": "R",
+   "reach": "local",
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Vickie_Paladino_%282-5-2024%29.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Vickie_Paladino_(2-5-2024).png",
+    "author": "Office of U.S. Representative Nicole Malliotakis",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "vernikov",
+   "name": "Inna Vernikov",
+   "role": "council_member",
+   "district": "NYC-48",
+   "tier": "C",
+   "party": "R",
+   "reach": "local",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Inna_Vernikov_House_Committee_on_Energy_and_Commerce.png/250px-Inna_Vernikov_House_Committee_on_Energy_and_Commerce.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Inna_Vernikov_House_Committee_on_Energy_and_Commerce.png",
+    "author": "U.S. House Committee on Energy and Commerce",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "ariola",
+   "name": "Joann Ariola",
+   "role": "council_member",
+   "district": "NYC-32",
+   "tier": "C",
+   "party": "R",
+   "reach": "local"
+  },
+  {
+   "id": "carr",
+   "name": "David Carr",
+   "role": "council_member",
+   "district": "NYC-50",
+   "tier": "C",
+   "party": "R",
+   "reach": "local"
+  },
+  {
+   "id": "ra",
+   "name": "Ed Ra",
+   "role": {
+    "zh": "纽约州众议会共和党领袖",
+    "en": "New York State Assembly Minority Leader",
+    "es": "Líder de la minoría de la Asamblea de Nueva York",
+    "fr": "Chef de la minorité à l’Assemblée de l’État de New York",
+    "ko": "뉴욕주 하원 소수당 원내대표",
+    "ja": "ニューヨーク州下院 少数党院内総務",
+    "vi": "Lãnh đạo thiểu số Hạ viện bang New York"
+   },
+   "tier": "C",
+   "party": "R",
+   "reach": "local"
+  },
+  {
+   "id": "lawler",
+   "name": "Mike Lawler",
+   "role": "us_rep",
+   "district": "NY-17",
+   "tier": "C",
+   "party": "R",
+   "reach": "local",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rep._Mike_Lawler_-_118th_Congress.jpg/250px-Rep._Mike_Lawler_-_118th_Congress.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rep._Mike_Lawler_-_118th_Congress.jpg",
+    "author": "U.S. House of Representatives",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "lalota",
+   "name": "Nick LaLota",
+   "role": "us_rep",
+   "district": "NY-1",
+   "tier": "C",
+   "party": "R",
+   "reach": "local",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nick_LaLota_%28NY-01%29.jpg/250px-Nick_LaLota_%28NY-01%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nick_LaLota_(NY-01).jpg",
+    "author": "U.S. House of Representatives - Office of the Clerk",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mace",
+   "name": "Nancy Mace",
+   "role": "us_rep",
+   "district": "SC-1",
+   "tier": "C",
+   "party": "R",
+   "reach": "elsewhere",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nancy_Mace.jpg/250px-Nancy_Mace.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nancy_Mace.jpg",
+    "author": "Office of Congresswoman Nancy Mace",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "fallon",
+   "name": "Pat Fallon",
+   "role": "us_rep",
+   "district": "TX-4",
+   "tier": "C",
+   "party": "R",
+   "reach": "elsewhere",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/PatFallon.jpg/250px-PatFallon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PatFallon.jpg",
+    "author": "Office of Representative Pat Fallon",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "luna",
+   "name": "Anna Paulina Luna",
+   "role": "us_rep",
+   "district": "FL-13",
+   "tier": "C",
+   "party": "R",
+   "reach": "elsewhere",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Anna_Paulina_Luna.jpg/250px-Anna_Paulina_Luna.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Anna_Paulina_Luna.jpg",
+    "author": "US House of Representatives",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "fine",
+   "name": "Randy Fine",
+   "role": "us_rep",
+   "district": "FL-6",
+   "tier": "C",
+   "party": "R",
+   "reach": "elsewhere"
   }
  ],
  "records": [
@@ -4713,12 +4876,12 @@
    },
    "source": "https://x.com/tedlieu/status/2129616194768707812",
    "quote": "My heart goes out to the family and friends of Jacky Jie Cai Liang. Investigations must proceed and the perpetrators must be held accountable.",
-   "condemn": 1,
-   "demand": 1,
+   "condemn": 2,
+   "demand": 2,
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14",
-   "review_note": "Quote-post of Rep. Jeffries's 2026-12-04 post. Graded on his own words: mourning without naming the violence (C1), a general demand (Dm1).",
+   "review_note": "Quote-post of Rep. Jeffries's 2026-12-04 post, graded together with it (METHODOLOGY §2.8): that post says Liang was brutally assaulted (C2) and asks for a hate-crime investigation (Dm2).",
    "quote_tr": {
     "zh": "我向梁杰财的家人和朋友致以慰问。调查必须继续，行凶者必须被追究责任。",
     "es": "Mi corazón está con la familia y los amigos de Jacky Jie Cai Liang. Las investigaciones deben seguir y los autores deben rendir cuentas.",
@@ -4726,6 +4889,434 @@
     "ko": "재키 제 차이 량의 가족과 친구들에게 마음을 전합니다. 수사는 계속되어야 하고 가해자들은 책임을 져야 합니다.",
     "ja": "ジャッキー・ジエ・ツァイ・リャンさんのご家族とご友人に心を寄せます。捜査は進められ、加害者は責任を問われなければなりません。",
     "vi": "Tôi xin chia buồn với gia đình và bạn bè của Jacky Jie Cai Liang. Cuộc điều tra phải tiếp tục và thủ phạm phải chịu trách nhiệm."
+   }
+  },
+  {
+   "official": "tenney",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "称袭击者把一位勤劳的父亲打得几乎丧命，要求将他们长期关押",
+    "en": "Said those who nearly beat a hardworking father to death must stay locked up for a long time",
+    "es": "Dijo que quienes casi mataron a golpes a un padre trabajador deben quedar encarcelados mucho tiempo",
+    "fr": "A dit que ceux qui ont presque battu à mort un père travailleur doivent rester longtemps en prison",
+    "ko": "성실한 아버지를 거의 때려 죽인 자들은 오랫동안 수감돼야 한다고 말함",
+    "ja": "勤勉な父親を殴り殺しかけた者たちは長く収監されるべきだと述べた",
+    "vi": "Nói những kẻ suýt đánh chết một người cha chăm chỉ phải bị giam lâu dài"
+   },
+   "source": "https://x.com/RepTenney/status/2128895280737050896",
+   "quote": "New Yorkers are only safe when the people who nearly beat a hardworking father to death on the subway actually stay locked up for a long time.",
+   "condemn": 2,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Quote-post of the Governor's 2026-12-02 post. Names the violence (C2); longer sentences are a general demand (Dm1).",
+   "quote_tr": {
+    "zh": "只有当那些在地铁上把一位勤劳的父亲打得几乎丧命的人真的被长期关押时，纽约人才安全。",
+    "es": "Los neoyorquinos solo estarán seguros cuando quienes casi mataron a golpes a un padre trabajador en el metro queden realmente encarcelados por mucho tiempo.",
+    "fr": "Les New-Yorkais ne seront en sécurité que lorsque ceux qui ont presque battu à mort un père travailleur dans le métro resteront vraiment longtemps en prison.",
+    "ko": "지하철에서 성실한 아버지를 거의 때려 죽인 자들이 실제로 오랫동안 갇혀 있어야만 뉴요커들이 안전하다.",
+    "ja": "地下鉄で勤勉な父親を殴り殺しかけた者たちが実際に長く収監されてこそ、ニューヨーカーは安全になる。",
+    "vi": "Người New York chỉ an toàn khi những kẻ suýt đánh chết một người cha chăm chỉ trên tàu điện ngầm thực sự bị giam lâu dài."
+   }
+  },
+  {
+   "official": "paladino",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "称袭击者是“把梁杰财踩踏致死的怪物”、犯下令人发指的罪行，要求最严厉的惩罚和加强地铁警力",
+    "en": "Called the attackers \"monsters who stomped Jie Cai Liang to death\" and the act heinous; demanded the most severe punishment and more police on the subway",
+    "es": "Llamó a los agresores \"monstruos que mataron a pisotones a Jie Cai Liang\" y el acto atroz; exigió el castigo más severo y más policía en el metro",
+    "fr": "A qualifié les agresseurs de « monstres qui ont piétiné à mort Jie Cai Liang » et l’acte d’odieux ; a exigé la peine la plus sévère et plus de police dans le métro",
+    "ko": "가해자들을 \"량제차이를 짓밟아 죽인 괴물들\"이라 부르며 극악한 행위라고 했고, 가장 엄중한 처벌과 지하철 경찰력 강화를 요구",
+    "ja": "加害者を「梁傑財さんを踏みつけて殺した怪物」、行為を凶悪と呼び、最も厳しい処罰と地下鉄の警察増強を求めた",
+    "vi": "Gọi những kẻ tấn công là \"quái vật đã giẫm chết Jie Cai Liang\" và hành vi là tày trời; yêu cầu hình phạt nghiêm khắc nhất và tăng cảnh sát trên tàu điện ngầm"
+   },
+   "source": "https://x.com/VickieforNYC/status/2129065937961709777",
+   "quote": "The young people who committed this heinous act KNOW they won't face any real punishment.",
+   "condemn": 3,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Calls it a heinous act and the attackers murderers (C3). Asks for the most severe punishment and a heavier police presence on the subway (Dm2).",
+   "quote_tr": {
+    "zh": "犯下这一令人发指罪行的年轻人知道，他们不会受到任何真正的惩罚。",
+    "es": "Los jóvenes que cometieron este acto atroz SABEN que no enfrentarán ningún castigo real.",
+    "fr": "Les jeunes qui ont commis cet acte odieux SAVENT qu’ils ne subiront aucune véritable punition.",
+    "ko": "이 극악한 짓을 저지른 젊은이들은 실질적인 처벌을 받지 않으리라는 것을 안다.",
+    "ja": "この凶悪な行為をした若者たちは、本当の罰を受けないことを分かっている。",
+    "vi": "Những kẻ trẻ tuổi gây ra hành vi tày trời này BIẾT rằng chúng sẽ không phải chịu hình phạt thực sự nào."
+   }
+  },
+  {
+   "official": "vernikov",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "称袭击者是“残忍殴打无辜者梁杰财的怪物”，批评法官同情被告",
+    "en": "Called the attacker a \"monster\" who brutally assaulted an innocent man; criticized the judge for sympathizing with the defendant",
+    "es": "Llamó al agresor \"monstruo\" que agredió brutalmente a un inocente; criticó al juez por compadecerse del acusado",
+    "fr": "A qualifié l’agresseur de « monstre » ayant brutalement agressé un innocent ; a reproché au juge sa compassion pour l’accusé",
+    "ko": "가해자를 무고한 사람을 잔혹하게 폭행한 \"괴물\"이라 부르고 피고인을 동정한 판사를 비판",
+    "ja": "加害者を罪のない人を残忍に暴行した「怪物」と呼び、被告に同情した判事を批判した",
+    "vi": "Gọi kẻ tấn công là \"quái vật\" đã hành hung tàn bạo một người vô tội; chỉ trích thẩm phán vì thông cảm với bị cáo"
+   },
+   "source": "https://x.com/InnaVernikov/status/2128908304638255415",
+   "quote": "This monster brutally assaulted an innocent man Jie Cai Liang, and I don’t care what his age is.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "\"Monster\" and \"brutally assaulted an innocent man\" morally condemn the attacker (C3). No demand.",
+   "quote_tr": {
+    "zh": "这个怪物残忍地殴打了无辜的梁杰财，我不在乎他多大。",
+    "es": "Este monstruo agredió brutalmente a un hombre inocente, Jie Cai Liang, y no me importa su edad.",
+    "fr": "Ce monstre a brutalement agressé un homme innocent, Jie Cai Liang, et peu m’importe son âge.",
+    "ko": "이 괴물은 무고한 사람 량제차이를 잔혹하게 폭행했고, 나는 그의 나이가 몇이든 상관없다.",
+    "ja": "この怪物は罪のない梁傑財さんを残忍に暴行した。彼が何歳かなど気にしない。",
+    "vi": "Con quái vật này đã hành hung tàn bạo một người vô tội, Jie Cai Liang, và tôi không quan tâm nó bao nhiêu tuổi."
+   }
+  },
+  {
+   "official": "ariola",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称这是“悲惨的谋杀”，批评州法律宽松和保释改革失败，要求州政府立即纠正",
+    "en": "Called it a tragic murder; blamed lax laws and failed bail reform and asked the state to correct its policies immediately",
+    "es": "Lo calificó de trágico asesinato; culpó a las leyes laxas y a la fallida reforma de la fianza y pidió al estado corregir sus políticas de inmediato",
+    "fr": "A parlé d’un meurtre tragique ; a mis en cause des lois laxistes et l’échec de la réforme de la caution, et demandé à l’État de corriger sa politique sans délai",
+    "ko": "비극적인 살인이라며 느슨한 법과 실패한 보석 제도 개혁을 비판하고 주 정부에 즉시 시정을 요구",
+    "ja": "悲惨な殺人だとし、緩い法律と保釈改革の失敗を批判、州に直ちに是正するよう求めた",
+    "vi": "Gọi đây là vụ sát hại bi thảm; chỉ trích luật lỏng lẻo và cải cách bảo lãnh thất bại, yêu cầu bang sửa chính sách ngay"
+   },
+   "source": "https://x.com/JoannAriola32/status/2129987366484050156",
+   "quote": "We need the state to correct its failed policies immediately before any more people need to lose their lives to criminals on our trains.",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Calls it \"the tragic murder of Jacky Jie Cai Liang\" (C3). Asks the state to fix its policies, no named measure (Dm1).",
+   "quote_tr": {
+    "zh": "我们需要州政府立即纠正失败的政策，别再让更多人在列车上死于罪犯之手。",
+    "es": "Necesitamos que el estado corrija de inmediato sus políticas fallidas antes de que más personas pierdan la vida a manos de criminales en nuestros trenes.",
+    "fr": "Il faut que l’État corrige immédiatement ses politiques ratées avant que d’autres ne perdent la vie face à des criminels dans nos trains.",
+    "ko": "더 많은 사람이 열차에서 범죄자에게 목숨을 잃기 전에 주 정부가 실패한 정책을 즉시 바로잡아야 한다.",
+    "ja": "これ以上、列車で犯罪者に命を奪われる人が出る前に、州は失敗した政策を直ちに正す必要がある。",
+    "vi": "Chúng ta cần bang sửa ngay các chính sách thất bại trước khi thêm người mất mạng vì tội phạm trên tàu."
+   }
+  },
+  {
+   "official": "carr",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "欢迎总统提供联邦资源加强地铁治安",
+    "en": "Welcomed the President's offer of federal resources for subway policing",
+    "es": "Acogió la oferta del presidente de recursos federales para la policía del metro",
+    "fr": "A salué l’offre du président de moyens fédéraux pour la police du métro",
+    "ko": "대통령의 지하철 치안용 연방 자원 제공 제안을 환영",
+    "ja": "大統領による地下鉄治安への連邦資源の提供を歓迎した",
+    "vi": "Hoan nghênh đề nghị của Tổng thống cung cấp nguồn lực liên bang cho an ninh tàu điện ngầm"
+   },
+   "source": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Reported by TIME as a paraphrase; no quote of his own words found. A named safety measure (federal resources for subway policing) is Dm2; no violence named (C1). Date is the report's."
+  },
+  {
+   "official": "ra",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称数千人为梁杰财游行讨公道，指出州众议会共和党已提出打击青少年犯罪和地铁安全的措施",
+    "en": "Said thousands marched for justice for Liang; pointed to the youth-crime and subway-safety measures Assembly Republicans had put forward",
+    "es": "Dijo que miles marcharon por justicia para Liang; señaló las medidas contra el delito juvenil y por la seguridad del metro propuestas por los republicanos de la Asamblea",
+    "fr": "A dit que des milliers de personnes ont marché pour Liang ; a cité les mesures contre la délinquance juvénile et pour la sécurité du métro proposées par les républicains de l’Assemblée",
+    "ko": "수천 명이 량을 위해 정의를 요구하며 행진했다며, 주 하원 공화당이 내놓은 청소년 범죄·지하철 안전 대책을 언급",
+    "ja": "数千人が梁さんのために正義を求めて行進したとし、州下院共和党が提出した少年犯罪・地下鉄安全対策を挙げた",
+    "vi": "Nói hàng nghìn người đã tuần hành đòi công lý cho anh Liang; nêu các biện pháp về tội phạm vị thành niên và an toàn tàu điện ngầm mà phe Cộng hòa ở Hạ viện bang đưa ra"
+   },
+   "source": "https://x.com/EdwardRa19/status/2130036373721956380",
+   "quote": "Thousands marched for justice for Liang Jie Cai this weekend. The pain & outrage demand our attention.",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Points to the Assembly Republicans' youth-crime and subway-safety measures (Dm2); no violence named in this post (C1).",
+   "quote_tr": {
+    "zh": "本周末，数千人为梁杰财游行讨公道。这份痛苦与愤怒值得我们重视。",
+    "es": "Miles marcharon este fin de semana por justicia para Liang Jie Cai. El dolor y la indignación exigen nuestra atención.",
+    "fr": "Des milliers de personnes ont marché ce week-end pour obtenir justice pour Liang Jie Cai. La douleur et la colère exigent notre attention.",
+    "ko": "이번 주말 수천 명이 량제차이를 위한 정의를 외치며 행진했다. 그 고통과 분노에 귀 기울여야 한다.",
+    "ja": "今週末、数千人が梁傑財さんのために正義を求めて行進した。その痛みと怒りに向き合わなければならない。",
+    "vi": "Hàng nghìn người đã tuần hành đòi công lý cho Liang Jie Cai cuối tuần này. Nỗi đau và sự phẫn nộ đòi hỏi chúng ta chú ý."
+   }
+  },
+  {
+   "official": "ra",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "称这是“残忍的谋杀”，指出州众议会共和党已提出改善交通安全的法案，要求追责",
+    "en": "Called it a brutal murder; said Assembly Republicans had introduced transit-safety legislation and that accountability is a must",
+    "es": "Lo calificó de asesinato brutal; dijo que los republicanos de la Asamblea presentaron leyes de seguridad en el transporte y que debe haber rendición de cuentas",
+    "fr": "A parlé d’un meurtre brutal ; a dit que les républicains de l’Assemblée avaient déposé des textes sur la sécurité des transports et que des comptes doivent être rendus",
+    "ko": "잔혹한 살인이라며 주 하원 공화당이 교통 안전 법안을 발의했고 책임 규명이 반드시 필요하다고 말함",
+    "ja": "残忍な殺人だとし、州下院共和党が交通安全法案を提出したこと、責任追及が不可欠だと述べた",
+    "vi": "Gọi đây là vụ sát hại tàn bạo; nói phe Cộng hòa ở Hạ viện bang đã đưa ra dự luật an toàn giao thông và phải truy cứu trách nhiệm"
+   },
+   "source": "https://x.com/EdwardRa19/status/2130738726548492304",
+   "quote": "This brutal murder cannot be in vain. Change is necessary, accountability is a must.",
+   "condemn": 3,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Calls it a brutal murder (C3); cites a transit-safety bill (Dm2).",
+   "quote_tr": {
+    "zh": "这起残忍的谋杀不能白白发生。必须改变，必须追责。",
+    "es": "Este brutal asesinato no puede ser en vano. El cambio es necesario, la rendición de cuentas es imprescindible.",
+    "fr": "Ce meurtre brutal ne peut pas être vain. Le changement est nécessaire, il faut rendre des comptes.",
+    "ko": "이 잔혹한 살인이 헛되어서는 안 된다. 변화가 필요하고, 책임 규명은 필수다.",
+    "ja": "この残忍な殺人を無駄にしてはならない。変化が必要であり、責任追及は欠かせない。",
+    "vi": "Vụ sát hại tàn bạo này không thể vô ích. Cần phải thay đổi, phải truy cứu trách nhiệm."
+   }
+  },
+  {
+   "official": "lawler",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "对梁杰财被残忍杀害表示愤怒，要求追究所有责任人，呼吁全面改革纽约刑事司法制度",
+    "en": "Outraged by the brutal killing; said everyone responsible must be held accountable and called for an overhaul of New York's criminal justice system",
+    "es": "Indignado por el brutal asesinato; dijo que todos los responsables deben rendir cuentas y pidió reformar a fondo la justicia penal de Nueva York",
+    "fr": "Indigné par ce meurtre brutal ; a dit que tous les responsables doivent rendre des comptes et réclamé une refonte de la justice pénale new-yorkaise",
+    "ko": "잔혹한 살해에 분노한다며 모든 책임자가 책임져야 한다고 말하고 뉴욕 형사사법 제도의 전면 개편을 촉구",
+    "ja": "残忍な殺害に憤りを示し、責任者全員の責任を問うべきだとして、ニューヨークの刑事司法制度の全面改革を求めた",
+    "vi": "Phẫn nộ trước vụ giết người tàn bạo; nói mọi kẻ chịu trách nhiệm phải bị truy cứu và kêu gọi cải tổ toàn diện hệ thống tư pháp hình sự New York"
+   },
+   "source": "https://x.com/lawler4ny/status/2130068544012374075",
+   "quote": "Jacky’s family deserves justice, and everyone found responsible for this attack must be held accountable.",
+   "condemn": 2,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "\"The brutal killing\" names the violence (C2). Justice, accountability and a general overhaul are a general demand (Dm1).",
+   "quote_tr": {
+    "zh": "梁杰财的家人应得到公正，所有被查明对这起袭击负有责任的人都必须被追究。",
+    "es": "La familia de Jacky merece justicia, y todos los responsables de este ataque deben rendir cuentas.",
+    "fr": "La famille de Jacky mérite justice, et tous les responsables de cette agression doivent rendre des comptes.",
+    "ko": "재키의 가족은 정의를 누려야 하며, 이 공격의 책임자로 밝혀진 모든 사람은 책임을 져야 한다.",
+    "ja": "ジャッキーさんの家族は正義を受けるべきであり、この襲撃の責任者とされた全員が責任を問われなければならない。",
+    "vi": "Gia đình Jacky xứng đáng được công lý, và mọi kẻ bị xác định chịu trách nhiệm cho vụ tấn công này phải bị truy cứu."
+   }
+  },
+  {
+   "official": "lalota",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "参加众议院默哀，称梁杰财“被残忍殴打致死”，要求纽约市官员放弃削减警察经费和关闭监狱",
+    "en": "Joined the House moment of silence; said Liang was brutally beaten to death; asked NYC officials to abandon efforts to defund the police and close jails",
+    "es": "Participó en el minuto de silencio de la Cámara; dijo que Liang murió a golpes brutales; pidió a las autoridades de Nueva York abandonar los recortes a la policía y el cierre de cárceles",
+    "fr": "A participé à la minute de silence à la Chambre ; a dit que Liang a été battu à mort ; a demandé aux élus new-yorkais de renoncer à réduire les budgets de la police et à fermer des prisons",
+    "ko": "하원 묵념에 참여하고 량이 잔혹하게 맞아 숨졌다며, 뉴욕시 당국에 경찰 예산 삭감과 교도소 폐쇄 추진을 철회하라고 요구",
+    "ja": "下院の黙祷に参加し、梁さんは残忍に殴り殺されたとして、市当局に警察予算削減と拘置所閉鎖をやめるよう求めた",
+    "vi": "Tham gia phút mặc niệm tại Hạ viện; nói anh Liang bị đánh đến chết tàn bạo; yêu cầu quan chức NYC từ bỏ việc cắt ngân sách cảnh sát và đóng cửa nhà tù"
+   },
+   "source": "https://x.com/RepLaLota/status/2130739303286194260",
+   "quote": "It’s time for NYC officials to wake up, abandon their misguided efforts to defund the police and close jails, and prioritize public safety.",
+   "condemn": 2,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "\"Brutally beaten to death\" names the violence (C2). Asks the city to drop two named policies (Dm2).",
+   "quote_tr": {
+    "zh": "纽约市官员该醒醒了，放弃削减警察经费、关闭监狱的错误做法，把公共安全放在首位。",
+    "es": "Es hora de que las autoridades de Nueva York despierten, abandonen sus equivocados esfuerzos por recortar a la policía y cerrar cárceles, y prioricen la seguridad pública.",
+    "fr": "Il est temps que les élus new-yorkais se réveillent, renoncent à leurs efforts malavisés pour réduire la police et fermer des prisons, et donnent la priorité à la sécurité publique.",
+    "ko": "뉴욕시 당국자들은 이제 깨어나 경찰 예산 삭감과 교도소 폐쇄라는 잘못된 시도를 버리고 공공 안전을 우선해야 한다.",
+    "ja": "ニューヨーク市の当局者は目を覚まし、警察予算削減と拘置所閉鎖という誤った取り組みをやめ、公共の安全を優先すべきだ。",
+    "vi": "Đã đến lúc các quan chức NYC tỉnh ngộ, từ bỏ nỗ lực sai lầm cắt ngân sách cảnh sát và đóng cửa nhà tù, và ưu tiên an toàn công cộng."
+   }
+  },
+  {
+   "official": "mace",
+   "type": "W",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "回复一条称梁杰财和 Iryna Zarutska 是“被谋杀的移民”的帖子，讽刺那些“什么都游行”的人为他们却不见踪影",
+    "en": "Replied to a post calling Jacky Liang and Iryna Zarutska murdered immigrants, saying the people who march for everything are nowhere to be found for them",
+    "es": "Respondió a una publicación que llamaba a Jacky Liang e Iryna Zarutska inmigrantes asesinados, diciendo que quienes marchan por todo no aparecen por ellos",
+    "fr": "A répondu à un message qualifiant Jacky Liang et Iryna Zarutska d’immigrés assassinés, en disant que ceux qui manifestent pour tout sont introuvables pour eux",
+    "ko": "재키 량과 이리나 자루츠카를 살해된 이민자라고 한 게시물에 답하며, 무엇이든 행진하는 사람들이 이들을 위해서는 보이지 않는다고 말함",
+    "ja": "ジャッキー・リャンさんとイリーナ・ザルツカさんを殺害された移民とする投稿に返信し、何にでもデモをする人々が彼らのためには姿を見せないと述べた",
+    "vi": "Trả lời bài đăng gọi Jacky Liang và Iryna Zarutska là người nhập cư bị sát hại, nói những người biểu tình vì mọi thứ lại vắng mặt vì họ"
+   },
+   "source": "https://x.com/NancyMace/status/2129658066014523756",
+   "quote": "Funny how the people who march for everything are nowhere to be found for Jacky or Iryna.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Reply to a post that calls Jacky Liang and Iryna Zarutska immigrants who were murdered; graded together with it (METHODOLOGY §2.8): C3. No demand.",
+   "quote_tr": {
+    "zh": "真有意思，那些什么都游行的人，为 Jacky 和 Iryna 却一个都不见。",
+    "es": "Qué curioso que quienes marchan por todo no aparezcan por Jacky ni por Iryna.",
+    "fr": "Curieux que ceux qui manifestent pour tout soient introuvables pour Jacky ou Iryna.",
+    "ko": "무엇이든 행진하는 사람들이 재키나 이리나를 위해서는 어디에도 보이지 않는다니 우습다.",
+    "ja": "何にでもデモをする人たちが、ジャッキーやイリーナのためには一人も見当たらないとはおかしなものだ。",
+    "vi": "Lạ thật, những người biểu tình vì mọi thứ lại chẳng thấy đâu vì Jacky hay Iryna."
+   }
+  },
+  {
+   "official": "mace",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "在国会接受采访时主张对 17 岁嫌犯判处死刑、对年幼嫌犯判处终身监禁",
+    "en": "In an interview on Capitol Hill, called for the death penalty for the 17-year-old suspect and life in prison for the younger one",
+    "es": "En una entrevista en el Capitolio pidió la pena de muerte para el sospechoso de 17 años y cadena perpetua para el menor",
+    "fr": "Dans une interview au Capitole, a réclamé la peine de mort pour le suspect de 17 ans et la perpétuité pour le plus jeune",
+    "ko": "의회에서 인터뷰를 통해 17세 용의자에게 사형, 더 어린 용의자에게 종신형을 요구",
+    "ja": "議会での取材に、17歳の容疑者に死刑、年少の容疑者に終身刑を求めた",
+    "vi": "Trong cuộc phỏng vấn tại Quốc hội, đòi án tử hình cho nghi phạm 17 tuổi và tù chung thân cho nghi phạm nhỏ tuổi hơn"
+   },
+   "source": "https://www.tmz.com/2026/12/08/nancy-mace-wants-death-penalty-for-nyc-subway-murder/",
+   "condemn": 0,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "TMZ reports her words mostly as paraphrase. A specific punishment is a specific demand (Dm2); condemnation is graded from her own posts."
+  },
+  {
+   "official": "mace",
+   "type": "W",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "称梁杰财再也回不了家，“年龄抹不掉谋杀”",
+    "en": "Said Jacky Liang is never coming home and that age doesn't erase murder",
+    "es": "Dijo que Jacky Liang nunca volverá a casa y que la edad no borra un asesinato",
+    "fr": "A dit que Jacky Liang ne rentrera jamais chez lui et que l’âge n’efface pas le meurtre",
+    "ko": "재키 량은 다시는 집에 돌아오지 못한다며 \"나이가 살인을 지우지 못한다\"고 말함",
+    "ja": "ジャッキー・リャンさんはもう家に帰れないとし、「年齢で殺人は消えない」と述べた",
+    "vi": "Nói Jacky Liang sẽ không bao giờ về nhà nữa và \"tuổi tác không xóa được tội giết người\""
+   },
+   "source": "https://x.com/RepNancyMace/status/2131109195068129591",
+   "quote": "Jacky Liang is never coming home. Age doesn't erase murder.",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Calls it murder (C3); age should not lessen the consequence is a general demand (Dm1).",
+   "quote_tr": {
+    "zh": "梁杰财再也回不了家了。年龄抹不掉谋杀。",
+    "es": "Jacky Liang nunca volverá a casa. La edad no borra un asesinato.",
+    "fr": "Jacky Liang ne rentrera jamais chez lui. L’âge n’efface pas le meurtre.",
+    "ko": "재키 량은 다시는 집에 돌아오지 못한다. 나이가 살인을 지우지는 못한다.",
+    "ja": "ジャッキー・リャンはもう二度と家に帰れない。年齢で殺人は消えない。",
+    "vi": "Jacky Liang sẽ không bao giờ về nhà nữa. Tuổi tác không xóa được tội giết người."
+   }
+  },
+  {
+   "official": "fallon",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "转发纽约州总检察长悼念梁杰财的帖子，批评纽约官员“站在暴徒和罪犯一边”",
+    "en": "Quote-posted the NY Attorney General's post about Liang and said New York officials are on the side of thugs and criminals",
+    "es": "Citó la publicación de la fiscal general de Nueva York sobre Liang y dijo que las autoridades neoyorquinas están del lado de matones y criminales",
+    "fr": "A repris le message de la procureure générale de New York sur Liang et dit que les élus new-yorkais sont du côté des voyous et des criminels",
+    "ko": "뉴욕주 법무장관의 량 관련 게시물을 인용하며 뉴욕 당국이 \"폭력배와 범죄자 편\"이라고 비판",
+    "ja": "ニューヨーク州司法長官の梁さんに関する投稿を引用し、州の当局者は「ならず者と犯罪者の味方」だと批判した",
+    "vi": "Trích đăng bài của Tổng chưởng lý New York về anh Liang, nói các quan chức New York đứng về phía côn đồ và tội phạm"
+   },
+   "source": "https://x.com/RepPatFallon/status/2130001960774611165",
+   "quote": "Radical Democrats like Letitia James and Alvin Bragg are on the side of thugs and criminals.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Quote-post of the Attorney General's 2026-12-04 post about Liang, graded together with it (METHODOLOGY §2.8). In that context \"thugs and criminals\" means the attackers: it calls them criminals (C3). No demand.",
+   "quote_tr": {
+    "zh": "像 Letitia James 和 Alvin Bragg 这样的激进民主党人站在暴徒和罪犯一边。",
+    "es": "Demócratas radicales como Letitia James y Alvin Bragg están del lado de matones y criminales.",
+    "fr": "Des démocrates radicaux comme Letitia James et Alvin Bragg sont du côté des voyous et des criminels.",
+    "ko": "레티샤 제임스와 앨빈 브래그 같은 급진 민주당원들은 폭력배와 범죄자 편이다.",
+    "ja": "レティシア・ジェームズやアルビン・ブラッグのような急進的民主党員は、ならず者と犯罪者の味方だ。",
+    "vi": "Những đảng viên Dân chủ cấp tiến như Letitia James và Alvin Bragg đứng về phía côn đồ và tội phạm."
+   }
+  },
+  {
+   "official": "luna",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "称梁杰财的遭遇“太可怕了”，“谋杀就是谋杀，不论年龄”",
+    "en": "Said what happened to Liang was absolutely horrible: murder is murder regardless of age",
+    "es": "Dijo que lo que le pasó a Liang es absolutamente horrible: un asesinato es un asesinato sin importar la edad",
+    "fr": "A dit que ce qui est arrivé à Liang est absolument horrible : un meurtre est un meurtre, quel que soit l’âge",
+    "ko": "량에게 일어난 일은 정말 끔찍하다며 \"나이와 상관없이 살인은 살인\"이라고 말함",
+    "ja": "梁さんに起きたことは本当にひどいとし、「年齢に関係なく殺人は殺人だ」と述べた",
+    "vi": "Nói điều xảy ra với anh Liang thật khủng khiếp: \"giết người là giết người, bất kể tuổi tác\""
+   },
+   "source": "https://x.com/RepLuna/status/2130492055785017462",
+   "quote": "What happened to Liang Jie Cai is absolutely horrible. Murder is murder regardless of age.",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Calls it murder (C3); age should not lessen the consequence is a general demand (Dm1).",
+   "quote_tr": {
+    "zh": "梁杰财的遭遇太可怕了。谋杀就是谋杀，不论年龄。",
+    "es": "Lo que le pasó a Liang Jie Cai es absolutamente horrible. Un asesinato es un asesinato, sin importar la edad.",
+    "fr": "Ce qui est arrivé à Liang Jie Cai est absolument horrible. Un meurtre est un meurtre, quel que soit l’âge.",
+    "ko": "량제차이에게 일어난 일은 정말 끔찍하다. 나이와 상관없이 살인은 살인이다.",
+    "ja": "梁傑財さんに起きたことは本当にひどい。年齢に関係なく殺人は殺人だ。",
+    "vi": "Điều xảy ra với Liang Jie Cai thật khủng khiếp. Giết người là giết người, bất kể tuổi tác."
+   }
+  },
+  {
+   "official": "fine",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "对 Fox News 说，被谋杀的人是移民，批评民主党在此案上的双重标准",
+    "en": "Told Fox News Digital the victim who was murdered was an immigrant, and criticized Democrats' double standard on the case",
+    "es": "Dijo a Fox News Digital que la víctima asesinada era un inmigrante y criticó el doble rasero de los demócratas",
+    "fr": "A déclaré à Fox News Digital que la victime assassinée était un immigré et dénoncé le double standard des démocrates",
+    "ko": "폭스뉴스에 살해된 피해자가 이민자였다며 민주당의 이중 잣대를 비판",
+    "ja": "フォックス・ニュースに、殺害された被害者は移民だったとして民主党の二重基準を批判した",
+    "vi": "Nói với Fox News Digital nạn nhân bị sát hại là người nhập cư, chỉ trích tiêu chuẩn kép của Đảng Dân chủ"
+   },
+   "source": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+   "quote": "the person that was murdered was an immigrant",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Calls it a murder (C3). No demand. Date is the article's.",
+   "quote_tr": {
+    "zh": "被谋杀的人是一名移民",
+    "es": "la persona que fue asesinada era un inmigrante",
+    "fr": "la personne qui a été assassinée était un immigré",
+    "ko": "살해된 사람은 이민자였다",
+    "ja": "殺害されたのは移民だった",
+    "vi": "người bị sát hại là một người nhập cư"
    }
   }
  ],

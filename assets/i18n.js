@@ -298,6 +298,9 @@ const PLACES = {
   NYC: { zh: "纽约市", en: "NYC", es: "Nueva York", fr: "New York", ko: "뉴욕시", ja: "ニューヨーク市", vi: "Thành phố New York" },
   MN:  { zh: "明尼苏达州", en: "Minnesota", es: "Minnesota", fr: "Minnesota", ko: "미네소타주", ja: "ミネソタ州", vi: "Minnesota" },
   MA:  { zh: "马萨诸塞州", en: "Massachusetts", es: "Massachusetts", fr: "Massachusetts", ko: "매사추세츠주", ja: "マサチューセッツ州", vi: "Massachusetts" },
+  SC:  { zh: "南卡罗来纳州", en: "South Carolina", es: "Carolina del Sur", fr: "Caroline du Sud", ko: "사우스캐롤라이나주", ja: "サウスカロライナ州", vi: "Nam Carolina" },
+  TX:  { zh: "得克萨斯州", en: "Texas", es: "Texas", fr: "Texas", ko: "텍사스주", ja: "テキサス州", vi: "Texas" },
+  FL:  { zh: "佛罗里达州", en: "Florida", es: "Florida", fr: "Floride", ko: "플로리다주", ja: "フロリダ州", vi: "Florida" },
   BK:  { zh: "布鲁克林", en: "Brooklyn", es: "Brooklyn", fr: "Brooklyn", ko: "브루클린", ja: "ブルックリン", vi: "Brooklyn" },
 };
 const DISTRICT_ROLES = {
