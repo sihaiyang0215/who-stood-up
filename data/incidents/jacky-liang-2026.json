@@ -3901,6 +3901,35 @@
    }
   },
   {
+   "official": "williams",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "对《纽约每日新闻》称梁杰财的遭遇“卑劣至极”、人人都应感到震惊，并说亚裔社区确实遭受了很多仇恨，必须正视",
+    "en": "Told the New York Daily News what happened to Liang was “just despicable” and should horrify everyone, and that the Asian community has dealt with a lot of hate that must be addressed",
+    "es": "Dijo al New York Daily News que lo ocurrido a Liang fue “simplemente despreciable” y debería horrorizar a todos, y que la comunidad asiática ha sufrido mucho odio que hay que enfrentar",
+    "fr": "A dit au New York Daily News que ce qui est arrivé à Liang était « tout simplement ignoble » et devrait horrifier tout le monde, et que la communauté asiatique a subi beaucoup de haine qu’il faut affronter",
+    "ko": "뉴욕 데일리 뉴스에 량이 당한 일은 “그야말로 비열한 일”이며 모두가 경악해야 한다고 말하고, 아시아계 커뮤니티가 많은 증오를 겪어 왔으며 이를 바로잡아야 한다고 말함",
+    "ja": "ニューヨーク・デイリー・ニュースに、リャンさんに起きたことは「ただただ卑劣」で誰もが戦慄すべきだと語り、アジア系社会は多くの憎悪にさらされてきた、向き合わねばならないと述べた",
+    "vi": "Nói với New York Daily News rằng điều xảy ra với Liang “thật đê hèn” và ai cũng phải kinh hoàng, đồng thời nói cộng đồng người gốc Á đã chịu nhiều thù ghét và phải giải quyết điều đó"
+   },
+   "source": "https://www.yahoo.com/news/us/articles/thousands-march-nyc-city-hall-001500626.html",
+   "quote": "I (don’t) even have the words to describe what happened to Jacky coming home from work. It is just despicable.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "New York Daily News story syndicated on Yahoo, published 2026-12-05 19:15 ET. C3: \"just despicable\" is a moral judgment of the attack.",
+   "quote_tr": {
+    "zh": "我甚至找不到词来形容 Jacky 下班回家路上的遭遇。这简直卑劣至极。",
+    "es": "Ni siquiera tengo palabras para describir lo que le pasó a Jacky al volver del trabajo. Es simplemente despreciable.",
+    "fr": "Je n’ai même pas les mots pour décrire ce qui est arrivé à Jacky en rentrant du travail. C’est tout simplement ignoble.",
+    "ko": "퇴근길에 재키에게 일어난 일을 표현할 말조차 찾을 수 없다. 그야말로 비열한 일이다.",
+    "ja": "仕事帰りのジャッキーに起きたことを言い表す言葉すら見つからない。ただただ卑劣だ。",
+    "vi": "Tôi thậm chí không có lời nào để diễn tả điều đã xảy ra với Jacky trên đường đi làm về. Thật là đê hèn."
+   }
+  },
+  {
    "official": "levine",
    "type": "W",
    "date": "2026-12-04",
@@ -4492,24 +4521,24 @@
   {
    "official": "williams",
    "type": "W",
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "summary": {
-    "zh": "表示在有关该案的讨论中黑人社群总是承受主要的舆论焦点。",
-    "en": "Stated that Black people always get the brunt end of the discussion regarding the case.",
-    "es": "Declaró que las personas negras siempre se llevan la peor parte de la discusión sobre el caso.",
-    "fr": "A déclaré que les personnes noires écopent toujours du pire de la discussion sur l'affaire.",
-    "ko": "이번 사건에 대한 논의에서 흑인들이 항상 가장 큰 비판을 받는다고 말했습니다.",
-    "ja": "この事件に関する議論において黒人が常に最も批判を受けると述べました。",
-    "vi": "Tuyên bố rằng người da đen luôn phải chịu gánh nặng chính trong cuộc thảo luận về vụ án."
+    "zh": "在视频中先说必须“追责不带偏见”，接着说在有关该案的讨论中黑人总是首当其冲",
+    "en": "In a video, said there must be “accountability without bias,” then that Black people always get the brunt of the discussion about the case",
+    "es": "En un video dijo que debe haber “rendición de cuentas sin prejuicios” y luego que los negros siempre se llevan la peor parte de la discusión sobre el caso",
+    "fr": "Dans une vidéo, a dit qu’il fallait « rendre des comptes sans préjugés », puis que les Noirs encaissent toujours le plus dans le débat sur l’affaire",
+    "ko": "영상에서 “편견 없는 책임 추궁”이 필요하다고 말한 뒤, 이 사건 논의에서 늘 흑인이 가장 큰 타격을 받는다고 말함",
+    "ja": "動画で「偏見のない責任追及」が必要だと述べた後、この事件の議論で矢面に立たされるのはいつも黒人だと語った",
+    "vi": "Trong một video, nói cần “truy cứu trách nhiệm không thiên kiến”, rồi nói người da đen luôn hứng chịu nặng nhất trong cuộc thảo luận về vụ án"
    },
-   "source": "https://twitchy.com/samj/2026/12/13/jumaane-williams-black-folks-always-get-brunt-of-discussion-n2435343",
+   "source": "https://x.com/WesternLensman/status/2131783247701139484",
    "quote": "We have to remember that black folks always get the brunt end of discussion.",
    "condemn": 1,
    "platitude": true,
    "status": "unverified",
    "collected_by": "auto",
    "retrieved": "2026-12-14",
-   "review_note": "Drafted by gemini-3.6-flash. No date provided in article for video clip; used article date 2026-12-13. Condemn=1 for glossing over the attack without naming or condemning the violence, demand=0.",
+   "review_note": "Drafted by gemini-3.6-flash. Re-dated to 2026-12-12, the date of the earliest post of the clip (8:08 ET); source changed from Twitchy to that post. Context from the Grabien clip listing: said right after \"we have to make sure we have accountability without bias\". Stays a platitude (0): it turns the discussion away from the victim. Not an excuse deduction: he called the killing \"just despicable\" on 2026-12-05 (C3).",
    "quote_tr": {
     "zh": "我们必须记住，在讨论中受冲击最大的总是黑人。",
     "es": "Hay que recordar que los negros siempre se llevan la peor parte de la discusión.",
