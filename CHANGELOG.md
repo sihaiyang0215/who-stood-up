@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.15 (2026-12-15)
+
+- Timeliness windows for words and showing up are twice as long for the President, Vice President and cabinet members (`reach: national`).
+
 ## v0.14 (2026-12-15)
 
 - Showing up weighs less for people whose job it is: tiers A and B ×0.25 (was ×0.5). Tier C now depends on where the person holds office: same city or state ×0.5, elsewhere ×1.0, President, Vice President or cabinet ×2.0 (all were ×1.5). New `reach` field on tier C officials.

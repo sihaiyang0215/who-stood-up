@@ -25,6 +25,8 @@
     // A record made only after documented public pressure on that person is discounted.
     pressure: { words: 0.5, action: 0.75 },
     silenceDay: 14,
+    // The President, Vice President and cabinet hear of a local case later: their words windows are this many times longer.
+    nationalWindow: 2,
     min: -50, max: 100,
   };
 
@@ -41,11 +43,13 @@
     const counted = (r) => r.status !== "claim" && r.status !== "excluded";
     const recs = incident.records.filter((r) => r.official === o.id && counted(r));
     const out = { W: 0, P: 0, A: 0, D: 0, silence: 0, first: null, total: 0 };
+    const stretch = o.reach === "national" ? RULES.nationalWindow : 1;
+    const tw = (date) => tWords(days(date, incident.day0) / stretch);
 
     // Words: best condemnation and best demand, each after timeliness and pressure factors.
     let c = 0, d = 0;
     for (const r of recs.filter((r) => r.type === "W")) {
-      const f = tWords(days(r.date, incident.day0)) * pw(r);
+      const f = tw(r.date) * pw(r);
       const cp = RULES.condemnPts[r.condemn ?? 0], dp = RULES.demandPts[r.demand ?? 0];
       if (cp === undefined || dp === undefined) throw new Error(`Bad condemn/demand on a ${o.id} record`);
       c = Math.max(c, cp * f);
@@ -54,7 +58,7 @@
     out.W = c + d;
     // Showed up: each appearance adds, capped.
     for (const r of recs.filter((r) => r.type === "P")) {
-      out.P += (r.light ? RULES.presenceLight : RULES.presencePts) * tWords(days(r.date, incident.day0)) * pw(r);
+      out.P += (r.light ? RULES.presenceLight : RULES.presencePts) * tw(r.date) * pw(r);
     }
     out.P = Math.min(out.P, RULES.presenceCap);
     // Action: best record per kind, summed, capped.

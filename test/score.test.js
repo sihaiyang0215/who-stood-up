@@ -133,3 +133,9 @@ test("every tier C official in the data has a reach", () => {
   const d = require("../data/incidents/jacky-liang-2026.json");
   for (const o of d.officials.filter((o) => o.tier === "C")) assert.ok(["local", "elsewhere", "national"].includes(o.reach), o.id);
 });
+
+test("timeliness: national officials get windows twice as long", () => {
+  const i = inc([], [rec({ official: "x", type: "P", date: "2026-01-06" })]); // day 5 when day 0 is 2026-01-01
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "elsewhere" }, i).P, 6.4);
+  assert.strictEqual(score({ id: "x", tier: "C", reach: "national" }, i).P, 8);
+});

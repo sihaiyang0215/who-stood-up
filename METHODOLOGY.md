@@ -1,4 +1,4 @@
-# Methodology (v0.14)
+# Methodology (v0.15)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -109,6 +109,8 @@ Day 0 is the first public report identifying the victim.
 | Words, showed up | 1.0 | 0.8 | 0.5 | 0.3 |
 
 Action takes time, so it gets a longer window: 1.0 up to day 30, 0.7 after.
+
+**National officials.** A local case reaches the President, the Vice President and cabinet members later than it reaches local officials, so their windows for words and showing up are twice as long: 1.0 up to day 6, 0.8 up to day 14, 0.5 up to day 28, 0.3 after (tier C, `reach: national`).
 
 ### 2.5 Position weight, R: more power, less credit for talk
 
