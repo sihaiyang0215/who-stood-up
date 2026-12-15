@@ -86,7 +86,10 @@ function timeline(list) {
       <span class="tdate">${esc(e.date)}${e.upcoming ? ` · ${esc(t("upcoming"))}` : ""}</span>
       <span class="ttext">${esc(I18n.pick(e.text))} ${(e.sources || []).map((u) => link(u, esc(host(u)), "src")).join(" ")}</span>
     </li>`;
-  return `<section class="timeline"><h3>${esc(t("timelineTitle"))}</h3><ol>${list.map(li).join("")}</ol></section>`;
+  // Only the latest entries show; earlier ones fold away so the rankings stay near the top.
+  const shown = 3, early = list.slice(0, -shown), late = list.slice(-shown);
+  const more = early.length ? `<details class="tearly"><summary>${esc(t("timelineEarlier").replace("{n}", early.length))}</summary><ol>${early.map(li).join("")}</ol></details>` : "";
+  return `<section class="timeline"><h3>${esc(t("timelineTitle"))}</h3>${more}<ol>${late.map(li).join("")}</ol></section>`;
 }
 
 // Videos under the summary, folded, behind a warning. YouTube embeds load only on click (privacy-enhanced
