@@ -680,6 +680,52 @@
    "reach": "elsewhere"
   },
   {
+   "id": "chu",
+   "name": {
+    "zh": "赵美心",
+    "en": "Judy Chu",
+    "es": "Judy Chu",
+    "fr": "Judy Chu",
+    "ko": "주디 추",
+    "ja": "ジュディ・チュー",
+    "vi": "Judy Chu"
+   },
+   "role": "us_rep",
+   "district": "CA-28",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Judychu.jpeg/250px-Judychu.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Judychu.jpeg",
+    "author": "U.S. House of Representatives",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere"
+  },
+  {
+   "id": "lieu",
+   "name": {
+    "zh": "刘云平",
+    "en": "Ted Lieu",
+    "es": "Ted Lieu",
+    "fr": "Ted Lieu",
+    "ko": "테드 류",
+    "ja": "テッド・リュウ",
+    "vi": "Ted Lieu"
+   },
+   "role": "us_rep",
+   "district": "CA-36",
+   "tier": "C",
+   "party": "D",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Congressman_Ted_Lieu_official_portrait.jpg/250px-Congressman_Ted_Lieu_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Congressman_Ted_Lieu_official_portrait.jpg",
+    "author": "U.S. House Office of Photography",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere"
+  },
+  {
    "id": "wu",
    "name": "Michelle Wu",
    "role": {
@@ -3906,19 +3952,30 @@
    "type": "W",
    "date": "2026-12-04",
    "summary": {
-    "zh": "表达哀悼",
-    "en": "Expressed sympathy",
-    "es": "Expresó sus condolencias",
-    "fr": "A exprimé ses condoléances",
-    "ko": "위로를 표함",
-    "ja": "同情の意を表明",
-    "vi": "Bày tỏ sự cảm thông"
+    "zh": "对梁杰财遭残暴殴打身亡深表悲痛，要求以可能的仇恨罪调查",
+    "en": "Deeply saddened by Liang’s death after a brutal assault; said it must be investigated as a possible hate crime",
+    "es": "Profundamente triste por la muerte de Liang tras una brutal agresión; pidió investigarla como posible delito de odio",
+    "fr": "Profondément attristé par la mort de Liang après une agression brutale ; a demandé une enquête pour possible crime de haine",
+    "ko": "잔혹한 폭행 끝에 숨진 량의 죽음에 깊은 슬픔을 표하고 증오범죄 가능성을 수사해야 한다고 말함",
+    "ja": "残忍な暴行の末のリャンさんの死を深く悼み、ヘイトクライムの可能性として捜査すべきだと述べた",
+    "vi": "Vô cùng đau buồn trước cái chết của anh Liang sau vụ hành hung tàn bạo; yêu cầu điều tra như một tội ác thù hận có thể xảy ra"
    },
    "source": "https://x.com/RepJeffries/status/2129014631012114730",
-   "condemn": 1,
+   "condemn": 2,
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "quote": "This attack must be investigated as a possible hate crime.",
+   "quote_tr": {
+    "zh": "这起袭击必须作为可能的仇恨犯罪进行调查。",
+    "es": "Este ataque debe investigarse como un posible delito de odio.",
+    "fr": "Cette agression doit faire l’objet d’une enquête pour possible crime de haine.",
+    "ko": "이번 공격은 증오범죄 가능성을 두고 수사되어야 한다.",
+    "ja": "この襲撃はヘイトクライムの可能性として捜査されなければならない。",
+    "vi": "Vụ tấn công này phải được điều tra như một tội ác thù hận có thể xảy ra."
+   },
+   "demand": 2,
+   "review_note": "\"Brutally assaulted\" names the violence (C2); asks for a hate-crime investigation (Dm2). \"My office is helping them secure visas\" has no document to check, so it is not scored as an action."
   },
   {
    "official": "velazquez",
@@ -4545,6 +4602,93 @@
    "collected_by": "auto",
    "retrieved": "2026-12-15",
    "review_note": "Drafted by claude-sonnet-5-5. Rejects the defense's characterization of the attackers' behavior as lighthearted; describes it as harassment but does not call the act a crime or murder in this quote; no new demand."
+  },
+  {
+   "official": "chu",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "称这是“骇人的暴力行为”，要求彻底调查、全面追责",
+    "en": "Called it a horrific act of violence; demanded a thorough investigation and full accountability",
+    "es": "Lo calificó de acto de violencia horrible; exigió una investigación exhaustiva y plena rendición de cuentas",
+    "fr": "A parlé d’un acte de violence horrible ; a exigé une enquête approfondie et que des comptes soient rendus",
+    "ko": "끔찍한 폭력 행위라며 철저한 수사와 완전한 책임 규명을 요구",
+    "ja": "恐ろしい暴力行為だとし、徹底した捜査と全面的な責任追及を求めた",
+    "vi": "Gọi đây là hành vi bạo lực kinh hoàng; yêu cầu điều tra triệt để và truy cứu trách nhiệm đầy đủ"
+   },
+   "source": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+   "quote": "demanding a thorough investigation and full accountability for this horrific act of violence",
+   "condemn": 2,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Names the violence (\"horrific act of violence\", \"senseless killing\") but does not call it a crime or condemn the attackers: C2. A thorough investigation and accountability is a general demand: Dm1.",
+   "quote_tr": {
+    "zh": "要求对这一骇人的暴力行为展开彻底调查并全面追责",
+    "es": "exigiendo una investigación exhaustiva y plena rendición de cuentas por este horrible acto de violencia",
+    "fr": "exigeant une enquête approfondie et que des comptes soient rendus pour cet acte de violence horrible",
+    "ko": "이 끔찍한 폭력 행위에 대한 철저한 수사와 완전한 책임 규명을 요구하며",
+    "ja": "この恐ろしい暴力行為について徹底した捜査と全面的な責任追及を求め",
+    "vi": "yêu cầu điều tra triệt để và truy cứu trách nhiệm đầy đủ đối với hành vi bạo lực kinh hoàng này"
+   }
+  },
+  {
+   "official": "chu",
+   "type": "P",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "在洛杉矶市政厅前的集会上发言",
+    "en": "Spoke at the rally at Los Angeles City Hall",
+    "es": "Habló en la concentración ante el Ayuntamiento de Los Ángeles",
+    "fr": "A pris la parole au rassemblement devant l’hôtel de ville de Los Angeles",
+    "ko": "로스앤젤레스 시청 앞 집회에서 연설",
+    "ja": "ロサンゼルス市庁舎前の集会で演説",
+    "vi": "Phát biểu tại cuộc mít tinh trước Tòa thị chính Los Angeles"
+   },
+   "source": "https://www.nbclosangeles.com/news/local/jacky-liang-los-angeles-rally/3982231/",
+   "quote": "Today, everybody across the country must say his name, Jacky Liang",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "quote_tr": {
+    "zh": "今天，全国每一个人都必须说出他的名字：梁杰财",
+    "es": "Hoy, todos en el país deben decir su nombre, Jacky Liang",
+    "fr": "Aujourd’hui, partout dans le pays, chacun doit dire son nom, Jacky Liang",
+    "ko": "오늘 전국의 모든 사람이 그의 이름, 재키 량을 불러야 한다",
+    "ja": "今日、全国の誰もが彼の名前、ジャッキー・リャンを口にしなければならない",
+    "vi": "Hôm nay, mọi người trên khắp đất nước phải gọi tên anh, Jacky Liang"
+   }
+  },
+  {
+   "official": "lieu",
+   "type": "W",
+   "date": "2026-12-06",
+   "summary": {
+    "zh": "向梁杰财的家人和朋友致哀，要求继续调查、追究行凶者责任",
+    "en": "Sent condolences to Liang’s family and friends; said investigations must proceed and the perpetrators be held accountable",
+    "es": "Dio el pésame a la familia y amigos de Liang; dijo que las investigaciones deben seguir y los autores rendir cuentas",
+    "fr": "A adressé ses condoléances à la famille et aux amis de Liang ; a dit que les enquêtes doivent se poursuivre et les auteurs rendre des comptes",
+    "ko": "량의 가족과 친구들에게 애도를 표하고 수사가 계속되어 가해자들이 책임져야 한다고 말함",
+    "ja": "リャンさんの家族と友人に哀悼の意を示し、捜査を進め加害者の責任を問うべきだと述べた",
+    "vi": "Chia buồn với gia đình và bạn bè anh Liang; nói cuộc điều tra phải tiếp tục và thủ phạm phải chịu trách nhiệm"
+   },
+   "source": "https://x.com/tedlieu/status/2129616194768707812",
+   "quote": "My heart goes out to the family and friends of Jacky Jie Cai Liang. Investigations must proceed and the perpetrators must be held accountable.",
+   "condemn": 1,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-14",
+   "review_note": "Quote-post of Rep. Jeffries's 2026-12-04 post. Graded on his own words: mourning without naming the violence (C1), a general demand (Dm1).",
+   "quote_tr": {
+    "zh": "我向梁杰财的家人和朋友致以慰问。调查必须继续，行凶者必须被追究责任。",
+    "es": "Mi corazón está con la familia y los amigos de Jacky Jie Cai Liang. Las investigaciones deben seguir y los autores deben rendir cuentas.",
+    "fr": "Mes pensées vont à la famille et aux amis de Jacky Jie Cai Liang. Les enquêtes doivent se poursuivre et les auteurs doivent rendre des comptes.",
+    "ko": "재키 제 차이 량의 가족과 친구들에게 마음을 전합니다. 수사는 계속되어야 하고 가해자들은 책임을 져야 합니다.",
+    "ja": "ジャッキー・ジエ・ツァイ・リャンさんのご家族とご友人に心を寄せます。捜査は進められ、加害者は責任を問われなければなりません。",
+    "vi": "Tôi xin chia buồn với gia đình và bạn bè của Jacky Jie Cai Liang. Cuộc điều tra phải tiếp tục và thủ phạm phải chịu trách nhiệm."
+   }
   }
  ],
  "silence_checked": [],
