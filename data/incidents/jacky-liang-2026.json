@@ -1998,24 +1998,24 @@
   },
   {
    "official": "trump",
-   "type": "D",
+   "type": "A",
+   "kind": "resource",
    "date": "2026-12-06",
    "summary": {
-    "zh": "将案件主要表述为对市长的考验（“只要 Mamdani 市长打电话，我们会立即行动”）",
-    "en": "Framed the case mainly as a test of the mayor (\"If Mayor Mamdani would call, we will act, IMMEDIATELY\")",
-    "es": "Presentó el caso sobre todo como una prueba para el alcalde",
-    "fr": "A surtout présenté l'affaire comme un test pour le maire",
-    "ko": "사건을 주로 시장에 대한 시험으로 규정(“맘다니 시장이 전화하면 우리는 즉시 행동할 것”)",
-    "ja": "事件を主に市長への試金石と位置づけた（「マムダニ市長が電話をくれれば、我々は直ちに行動する」）",
-    "vi": "Chủ yếu mô tả vụ việc như phép thử đối với thị trưởng (“Nếu Thị trưởng Mamdani gọi, chúng tôi sẽ hành động, NGAY LẬP TỨC”)"
+    "zh": "表示只要 Mamdani 市长提出请求，联邦政府会立即出手协助纽约",
+    "en": "Offered immediate federal help to New York if Mayor Mamdani asked for it",
+    "es": "Ofreció ayuda federal inmediata a Nueva York si el alcalde Mamdani la pedía",
+    "fr": "A proposé une aide fédérale immédiate à New York si le maire Mamdani la demandait",
+    "ko": "맘다니 시장이 요청하면 연방 정부가 즉시 뉴욕을 돕겠다고 제안",
+    "ja": "マムダニ市長が要請すれば、連邦政府が直ちにニューヨークを支援すると申し出た",
+    "vi": "Đề nghị chính phủ liên bang hỗ trợ New York ngay lập tức nếu Thị trưởng Mamdani yêu cầu"
    },
    "source": "https://qns.com/2026/12/mamdani-says-he-told-trump-nyc-doesnt-need-federal-troops-in-subways-as-he-meets-with-asian-american-leaders-after-jacky-liang-killing/",
    "quote": "If Mayor Mamdani would call, we will act, IMMEDIATELY.",
-   "kind": "exploit",
-   "review_note": "Methodology v0.10 removed the partisan-attack deduction; kept for the record, not scored.",
-   "status": "excluded",
+   "status": "claim",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
+   "retrieved": "2026-12-14",
+   "review_note": "An offer of federal help. Mamdani said the city did not need federal troops in the subways, so the offer was not taken up. Recorded as a promise: not scored (METHODOLOGY §2.3). Re-typed 2026-12-15 from an old 'exploit' deduction that v0.10 had already stopped scoring."
   },
   {
    "official": "trump",
@@ -2083,26 +2083,6 @@
    "kind": "resource",
    "review_note": "An offer, not a deployment. Reviewer decides whether it counts as resource. Find the letter itself.",
    "status": "unverified",
-   "collected_by": "claude-research",
-   "retrieved": "2026-12-14"
-  },
-  {
-   "official": "blanche",
-   "type": "D",
-   "date": "2026-12-09",
-   "summary": {
-    "zh": "信中主要指责市政府的“失败”",
-    "en": "The letter mainly blamed \"your administration's failures\"",
-    "es": "La carta culpaba sobre todo a los «fracasos» de la administración municipal",
-    "fr": "La lettre accusait surtout les « échecs » de l'administration municipale",
-    "ko": "서한은 주로 “귀하 행정부의 실패”를 탓했다",
-    "ja": "書簡は主に「あなたの政権の失敗」を非難した",
-    "vi": "Bức thư chủ yếu đổ lỗi cho “những thất bại của chính quyền ông”"
-   },
-   "source": "https://townhall.com/news/amy-curtis/2026/12/10/todd-blanche-nyc-subway-murders-n2687836",
-   "kind": "exploit",
-   "review_note": "Methodology v0.10 removed the partisan-attack deduction; kept for the record, not scored.",
-   "status": "excluded",
    "collected_by": "claude-research",
    "retrieved": "2026-12-14"
   },
