@@ -40,12 +40,13 @@
    "vi": "Jie Cai “Jacky” Liang"
   },
   "photo": {
-   "src": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jacky-liang-gofundme.png?ve=1&tl=1",
+   "src": "assets/photos/jacky-liang.jpg",
    "source": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
    "author": "Jimmy Wu / GoFundMe",
    "license": "Family photo, not freely licensed; shown with credit by owner's decision",
-   "position": "38% 40%",
-   "fallback": "assets/photos/memorial-chrysanthemum.svg"
+   "position": "50% 40%",
+   "fallback": "assets/photos/memorial-chrysanthemum.svg",
+   "note": "Square crop of the family photo (Jimmy Wu / GoFundMe) as published by Fox News on 2026-12-07, saved 2026-12-14."
   }
  },
  "sources": [
