@@ -303,6 +303,7 @@ function renderPanel() {
     if (x.type === "W") {
       parts.push(part(c.condemn, it.c.base, it, it.c.v, it.c.used));
       if (it.d) parts.push(part(c.demand, it.d.base, it, it.d.v, it.d.used));
+      if (it.race) parts.push(part(c.race, it.race.base, it, it.race.v, it.race.used));
     } else if (x.type === "P") parts.push(`${esc(c.show)} ${num(it.base)}${factors(it)} = ${num(it.v)}`);
     else if (x.type === "A") parts.push(part(c.action, it.base, it, it.v, it.used));
     else if (x.type === "D") parts.push(`${esc(c.deduct)} ${num(it.v).replace("-", "−")}`);
@@ -312,7 +313,7 @@ function renderPanel() {
   const fill = (str, o) => str.replace(/\{(\w+)\}/g, (_, k) => o[k]);
   const mult = (m) => (m !== 1 ? ` × ${num(m)}` : "");
   const sums = [];
-  if (s.W || s.S) sums.push(`${esc(fill(c.sumW, { c: num(s.Wbest.c), d: num(s.Wbest.d) }))} = ${num(s.W)}${s.r !== 1 || s.S ? `${mult(s.r)}${s.S ? ` + ${esc(c.sustained)} ${num(s.S)}` : ""} = ${num(s.Wx + s.S)}` : ""}`);
+  if (s.W || s.S) sums.push(`${esc(fill(c.sumW, { c: num(s.Wbest.c), d: num(s.Wbest.d) }))}${s.race ? ` + ${esc(c.race)} ${num(s.race)}` : ""} = ${num(s.W)}${s.r !== 1 || s.S ? `${mult(s.r)}${s.S ? ` + ${esc(c.sustained)} ${num(s.S)}` : ""} = ${num(s.Wx + s.S)}` : ""}`);
   if (s.Praw) sums.push(`${esc(fill(c.sumP, { p: num(s.Praw) }))}${s.Praw > s.P ? ` → ${esc(fill(c.cap, { n: num(s.P) }))}` : ""}${s.pMult !== 1 ? `${mult(s.pMult)} = ${num(s.Px)}` : ""}`);
   if (s.Araw) sums.push(`${esc(c.sumA)} = ${num(s.Araw)}${s.Araw > s.A ? ` → ${esc(fill(c.cap, { n: num(s.A) }))}` : ""}`);
   if (s.D) sums.push(`${esc(c.deduct)} −${num(s.D)}`);

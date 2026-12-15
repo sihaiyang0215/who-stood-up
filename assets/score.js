@@ -1,7 +1,7 @@
 // Scoring engine v0.2. Rules: METHODOLOGY.md. Party is never read here.
 (function (root) {
   const RULES = {
-    version: "0.24",
+    version: "0.25",
     // Words = best condemnation strength + best concrete demand (max 12 + 8 = 20).
     // condemn 1 = mourns the victim, or only makes a demand, without naming the violence.
     condemnPts: [0, 2, 5, 9, 12],
@@ -9,6 +9,9 @@
     // makes a demand: only general appeals (unity, peace, love) or another topic.
     platitudePts: 0,
     demandPts: [0, 4, 8],
+    // Facing the race issue: names anti-Asian prejudice or hate as a problem in the person's own words,
+    // or confronts tension between communities and says what the problem is. Once per person.
+    racePts: 5,
     // Tier C showing up, by where the person holds office: coming is expected of New York officials,
     // less so of officials from elsewhere, and a visit by the President or a cabinet member weighs most.
     reach: { local: 0.5, elsewhere: 1.0, national: 2.0 },
@@ -73,6 +76,7 @@
 
     // Words: best condemnation and best demand, each after timeliness and pressure factors.
     const cs = [], ds = [];
+    let raceBest = null;
     for (const r of recs.filter((r) => r.type === "W")) {
       const t = tw(r.date), p = pw(r), f = t * p;
       if (r.platitude && (r.condemn !== 1 || r.demand)) throw new Error(`A platitude is condemn 1 with no demand (${o.id})`);
@@ -82,10 +86,16 @@
       items.set(r, it);
       cs.push(it.c);
       if (it.d) ds.push(it.d);
+      if (r.race_candor) {
+        it.race = { base: RULES.racePts, v: RULES.racePts * f };
+        if (!raceBest || it.race.v > raceBest.v) raceBest = it.race;
+      }
     }
+    if (raceBest) raceBest.used = true;
+    out.race = raceBest ? raceBest.v : 0;
     const count = tier.count || RULES.count;
     const c = topSum(cs, count.condemn), d = topSum(ds, count.demand);
-    out.W = c + d;
+    out.W = c + d + out.race;
     out.Wbest = { c, d };
     // Showed up: each appearance adds, capped.
     for (const r of recs.filter((r) => r.type === "P")) {

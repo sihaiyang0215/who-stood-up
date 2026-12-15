@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.25 (2026-12-15)
+
+- New words bonus, facing the race issue: +5 once per person, with timeliness and position weight. It counts for naming anti-Asian prejudice or hate as a problem, confronting tension between communities, or pointing out a double standard in how victims are treated. Calls for unity, slogans, solidarity alone, or turning the subject to another group do not count.
+- Effect: Williams 13.2 to 17.2, Laufey 2 to 7, Mace 20.1 to 24.1, Fine 7.2 to 11.2.
+
 ## v0.24 (2026-12-15)
 
 - Public figures: demands now count only the best two, as for politicians. Every condemnation still counts.

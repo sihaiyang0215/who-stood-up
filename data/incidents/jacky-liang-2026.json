@@ -3919,7 +3919,7 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-15",
-   "review_note": "New York Daily News story syndicated on Yahoo, published 2026-12-05 19:15 ET. C3: \"just despicable\" is a moral judgment of the attack.",
+   "review_note": "New York Daily News story syndicated on Yahoo, published 2026-12-05 19:15 ET. C3: \"just despicable\" is a moral judgment of the attack. Faces the race issue (v0.25): in the same interview said \"It’s true that this community has dealt with a lot of Asian hate. We have to address that.\"",
    "quote_tr": {
     "zh": "我甚至找不到词来形容 Jacky 下班回家路上的遭遇。这简直卑劣至极。",
     "es": "Ni siquiera tengo palabras para describir lo que le pasó a Jacky al volver del trabajo. Es simplemente despreciable.",
@@ -3927,7 +3927,8 @@
     "ko": "퇴근길에 재키에게 일어난 일을 표현할 말조차 찾을 수 없다. 그야말로 비열한 일이다.",
     "ja": "仕事帰りのジャッキーに起きたことを言い表す言葉すら見つからない。ただただ卑劣だ。",
     "vi": "Tôi thậm chí không có lời nào để diễn tả điều đã xảy ra với Jacky trên đường đi làm về. Thật là đê hèn."
-   }
+   },
+   "race_candor": true
   },
   {
    "official": "levine",
@@ -4774,7 +4775,7 @@
     "ja": "インスタグラムで、この悲劇はアジア系への根強い偏見を反映していると投稿",
     "vi": "Đăng trên Instagram rằng thảm kịch phản ánh định kiến vẫn tồn tại đối với cộng đồng người gốc Á"
    },
-   "review_note": "Calls it a tragedy without naming the violence: C1. \"We must do better\" is not a demand: Dm0. Date is the report's (posted by Dec. 9).",
+   "review_note": "Calls it a tragedy without naming the violence: C1. \"We must do better\" is not a demand: Dm0. Date is the report's (posted by Dec. 9). Faces the race issue (v0.25): names the prevalent prejudice toward the Asian community as the cause.",
    "type": "W",
    "status": "unverified",
    "collected_by": "claude-research",
@@ -4786,7 +4787,8 @@
     "ko": "누구도 생명을 위협받는다고 느껴서는 안 된다. 특히 공공장소나 일상적인 출퇴근길에서는 더욱 그렇다. 이 비극은 아시아계 공동체를 향한 편견이 여전히 매우 만연하다는 것을 보여 준다.",
     "ja": "誰も命の危険を感じるべきではない。公共の場や日々の通勤ではなおさらだ。この悲劇は、アジア系コミュニティへの偏見が今なお極めて根強いことを映し出している。",
     "vi": "Không ai phải lo sợ cho tính mạng của mình, nhất là ở nơi công cộng hay trên đường đi làm hằng ngày. Thảm kịch này phản ánh định kiến vẫn còn rất phổ biến đối với cộng đồng người gốc Á."
-   }
+   },
+   "race_candor": true
   },
   {
    "official": "ningning",
@@ -5236,7 +5238,7 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-15",
-   "review_note": "Reply to a post that calls Jacky Liang and Iryna Zarutska immigrants who were murdered; graded together with it (METHODOLOGY §2.8): C3. No demand.",
+   "review_note": "Reply to a post that calls Jacky Liang and Iryna Zarutska immigrants who were murdered; graded together with it (METHODOLOGY §2.8): C3. No demand. Faces the race issue (v0.25): points out the double standard: those who march for other victims are absent for Liang.",
    "quote_tr": {
     "zh": "真有意思，那些什么都游行的人，为 Jacky 和 Iryna 却一个都不见。",
     "es": "Qué curioso que quienes marchan por todo no aparezcan por Jacky ni por Iryna.",
@@ -5244,7 +5246,8 @@
     "ko": "무엇이든 행진하는 사람들이 재키나 이리나를 위해서는 어디에도 보이지 않는다니 우습다.",
     "ja": "何にでもデモをする人たちが、ジャッキーやイリーナのためには一人も見当たらないとはおかしなものだ。",
     "vi": "Lạ thật, những người biểu tình vì mọi thứ lại chẳng thấy đâu vì Jacky hay Iryna."
-   }
+   },
+   "race_candor": true
   },
   {
    "official": "mace",
@@ -5375,7 +5378,7 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-15",
-   "review_note": "Calls it a murder (C3). No demand. Date is the article's.",
+   "review_note": "Calls it a murder (C3). No demand. Date is the article's. Faces the race issue (v0.25): points out the double standard in how the case is treated.",
    "quote_tr": {
     "zh": "被谋杀的人是一名移民",
     "es": "la persona que fue asesinada era un inmigrante",
@@ -5383,7 +5386,8 @@
     "ko": "살해된 사람은 이민자였다",
     "ja": "殺害されたのは移民だった",
     "vi": "người bị sát hại là một người nhập cư"
-   }
+   },
+   "race_candor": true
   },
   {
    "official": "newsom",

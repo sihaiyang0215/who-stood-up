@@ -218,3 +218,12 @@ test("public figures: every condemnation counts, but only the best two demands",
   const s = score({ id: "x", tier: "P" }, inc([], [w(), w(), w()]));
   assert.strictEqual(s.W, 27 + 16);
 });
+
+test("facing the race issue adds 5 once, with timeliness and position weight", () => {
+  const w = (extra) => rec({ official: "x", type: "W", condemn: 3, date: "2026-01-02", ...extra });
+  const one = inc([], [w({ race_candor: true })]);
+  const two = inc([], [w({ race_candor: true }), w({ race_candor: true })]);
+  assert.strictEqual(score({ id: "x", tier: "B" }, one).W, 9 + 5);
+  assert.strictEqual(score({ id: "x", tier: "B" }, two).W, 9 + 9 + 5);
+  assert.strictEqual(score({ id: "x", tier: "P" }, one).Wx, 2 * (9 + 5));
+});
