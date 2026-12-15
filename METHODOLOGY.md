@@ -1,4 +1,4 @@
-# Methodology (v0.6)
+# Methodology (v0.7)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -135,7 +135,7 @@ The rule applies the same way to every person and every party. Public figures ca
 
 Harsh condemnation of the attacker is **not** penalized (§2.1).
 
-### 2.7 Total and rating
+### 2.7 Total
 
 ```
 total = clamp( R × (W + P) + A − D − silence , −50, 100 )
@@ -143,13 +143,7 @@ total = clamp( R × (W + P) + A − D − silence , −50, 100 )
 
 W, P, and A already include their timeliness factor (§2.4) and any pressure factor (§2.5a), applied per record.
 
-| Score | Rating |
-|---|---|
-| ≥ 60 | Stood up |
-| 30–59 | Some action |
-| 1–29 | Token gesture |
-| ≤ 0 | Failed / harmful |
-| no record, silence not confirmed | Not yet checked |
+There are no rating labels: the site shows the score itself. A person with no record and no confirmed silence shows "—" (not yet checked).
 
 ## 3. Process safeguards
 

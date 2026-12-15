@@ -62,8 +62,12 @@ th { font-size: .8rem; color: var(--muted); font-weight: 500; white-space: nowra
 .tag.politician { background: #1d2130; color: #aab4d4; }
 .tag.public { background: #1a2620; color: #9cc6ad; }
 .party { font-size: .75rem; color: var(--muted); }
-.band { font-size: .85rem; white-space: nowrap; }
-.band.good { color: var(--good); } .band.some { color: var(--some); } .band.token { color: var(--muted); } .band.fail { color: var(--fail); }
+.party::before { content: ""; display: inline-block; width: .6em; height: .6em; border-radius: 50%; margin-right: .3em; vertical-align: .05em; background: var(--muted); }
+.who-text { display: flex; flex-direction: column; min-width: 0; }
+.who-text .party { white-space: nowrap; }
+.party.p-R::before { background: #d93a3a; }
+.party.p-D::before { background: #3a6fd9; }
+.total .status { font-weight: 400; }
 .status { background: #2a2414; color: #e0c27a; }
 .pressure { background: #4a1c1c; color: #f2d0d0; text-decoration: none; }
 .grade { border: 1px solid var(--line); color: var(--muted); }

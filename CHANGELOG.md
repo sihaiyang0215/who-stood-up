@@ -2,6 +2,10 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.7 (2026-12-14)
+
+- Rating labels (Stood up, Some action, Token gesture, Failed / harmful) removed; only the score is shown. Scoring is unchanged.
+
 ## v0.6 (2026-12-14)
 
 - No manual review step: every record except a `claim` is scored. The "preliminary" toggle is removed and the site states that records are not reviewed by a person. §3.2 "Two reviewers" is replaced.

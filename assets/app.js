@@ -69,6 +69,9 @@ function memorial(v) {
   return `<figure class="memorial">${img}${credit}</figure>`;
 }
 
+// Party label with a colored dot: red for Republicans, blue for Democrats.
+const partyTag = (p) => `<span class="party p-${esc(p)}">${esc(I18n.t("party")[p] || p)}</span>`;
+
 function renderStatic() {
   document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = I18n.t(el.dataset.i18n); });
   document.title = I18n.lang === "en" ? "Who Stood Up" : `${I18n.t("siteName")} · Who Stood Up`;
@@ -111,18 +114,17 @@ function render() {
     .sort((a, b) => (b.s.checked - a.s.checked) || (b.s.total - a.s.total));
 
   document.querySelector("#board tbody").innerHTML = rows.map(({ o, s, cat }, i) => {
-    const party = state.party && o.party ? `<span class="party">${esc(t("party")[o.party] || o.party)}</span>` : "";
+    const party = state.party && o.party ? partyTag(o.party) : "";
     const r = Score.RULES.tier[o.tier].r;
     const ded = s.D + s.silence;
     return `
       <tr data-id="${esc(o.id)}" tabindex="0" class="row ${state.sel === o.id ? "open" : ""}">
         <td class="rank">${s.checked ? i + 1 : ""}</td>
-        <td class="who">${avatar(o)}<span>${esc(I18n.pick(o.name))} ${party}</span></td>
+        <td class="who">${avatar(o)}<span class="who-text"><span class="name">${esc(I18n.pick(o.name))}</span>${party}</span></td>
         <td>${esc(I18n.role(o.role))}<br><span class="tag ${cat}">${esc(t("tier")[o.tier])}</span></td>
         <td class="num">${fmt(s.W * r)}</td><td class="num">${fmt(s.P * r)}</td><td class="num">${fmt(s.A)}</td>
         <td class="num">${ded ? "−" + fmt(ded) : "–"}</td>
-        <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}</td>
-        <td><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span>${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
+        <td class="num total">${s.checked ? String(s.total).replace("-", "−") : "—"}${claims(o) ? `<br><span class="status">+${claims(o)} ${esc(t("status").claim)}</span>` : ""}</td>
       </tr>`;
   }).join("");
 
@@ -139,7 +141,7 @@ function render() {
       if (s.checked) (g[o.party] ||= []).push(s.total);
     }
     bal.querySelector("ul").innerHTML = Object.entries(g).map(([p, v]) =>
-      `<li>${esc(t("party")[p] || p)}: ${esc(t("avg"))} ${(v.reduce((a, b) => a + b, 0) / v.length).toFixed(1)} (n=${v.length})</li>`).join("");
+      `<li>${partyTag(p)}: ${esc(t("avg"))} ${(v.reduce((a, b) => a + b, 0) / v.length).toFixed(1)} (n=${v.length})</li>`).join("");
   }
 
   const people = [inc.victim, ...inc.officials].filter((p) => p?.photo?.src);
@@ -165,7 +167,7 @@ function renderPanel() {
   const r = Score.RULES.tier[o.tier].r;
   const typeLabel = { W: t("colW"), P: t("colP"), A: t("colA"), D: t("colD") };
   const recs = state.inc.records.filter((x) => x.official === o.id).sort((a, b) => a.date.localeCompare(b.date));
-  const party = state.party && o.party ? ` · ${esc(t("party")[o.party] || o.party)}` : "";
+  const party = state.party && o.party ? ` · ${partyTag(o.party)}` : "";
   const stat = (label, v, neg) => `<div><span class="muted">${esc(label)}</span><b>${v ? (neg ? "−" : "") + fmt(v) : "–"}</b></div>`;
 
   const items = recs.map((x) => `
@@ -194,7 +196,7 @@ function renderPanel() {
       </div>
     </div>
     <div class="p-score">
-      <div class="big"><b>${s.checked ? String(s.total).replace("-", "−") : "—"}</b><span class="band ${Score.band(s)}">${esc(t("band")[Score.band(s)])}</span></div>
+      <div class="big"><b>${s.checked ? String(s.total).replace("-", "−") : "—"}</b></div>
       ${stat(t("colW"), s.W * r)}${stat(t("colP"), s.P * r)}${stat(t("colA"), s.A)}${stat(t("colD"), s.D + s.silence, true)}
     </div>
     ${o.note ? `<p class="note">${esc(I18n.pick(o.note))}</p>` : ""}
