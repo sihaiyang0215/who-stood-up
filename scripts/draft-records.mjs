@@ -117,7 +117,7 @@ Find every response to this incident that the article attributes to a specific p
 - type A: kind is formal | organize | resource | outcome. Promises are not actions.
 - type D: kind is blame | false_claim.
 - A reply or quote-post counts as a statement; grade it together with the post it answers.
-- If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person".
+- If a person not in the list responded and is a politician with a role in this case or a notable public figure, set "person_id" to null and fill "new_person". For an elected official, "role" is the office and "district" is the state and district, e.g. "NY-11" for a U.S. Representative or state legislator, "NYC-43" for a city council member, "NY" for a U.S. Senator; leave "district" empty for anyone else.
 - "pressure": true if the article says this person was publicly criticized or pressured by name before responding.
 - "summary": one neutral sentence describing what they said or did, no adjectives about the person, in all of: ${LANGS.join(", ")}.
 - "date": the day the person said or did it (YYYY-MM-DD), NOT the article's publication date. Work it out from the article ("on Sunday", "last week"); if you cannot, use ${lead.published} and say so in "reason".
@@ -126,7 +126,7 @@ Find every response to this incident that the article attributes to a specific p
 - If the article has no such responses, return {"items": []}.
 
 Return JSON only:
-{"items":[{"person_id":"id or null","new_person":{"name":"","role":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}
+{"items":[{"person_id":"id or null","new_person":{"name":"","role":"","district":""} or null,"type":"W|P|A|D","date":"YYYY-MM-DD","quote":"","condemn":0,"demand":0,"light":false,"kind":"","pressure":false,"reason":"one line: why this grade","summary":{${LANGS.map((l) => `"${l}":""`).join(",")}}}]}
 
 ARTICLE (${lead.outlet || ""}, ${lead.published}): ${lead.title}
 ${text}`;
@@ -245,8 +245,8 @@ if (report.records.length) {
   }
 }
 if (report.people.length) {
-  md += `\n### Responses by people not on the list (${report.people.length})\n\nAdd them by hand if they meet METHODOLOGY §1.\n\n| Name | Role | Type | Quote | Source |\n|---|---|---|---|---|\n`;
-  for (const p of report.people) md += `| ${esc(p.name)} | ${esc(p.role)} | ${p.type} | ${esc(p.quote)} | [link](${p.url}) |\n`;
+  md += `\n### Responses by people not on the list (${report.people.length})\n\nAdd them by hand if they meet METHODOLOGY §1.\n\n| Name | Role | District | Type | Quote | Source |\n|---|---|---|---|---|---|\n`;
+  for (const p of report.people) md += `| ${esc(p.name)} | ${esc(p.role)} | ${esc(p.district)} | ${p.type} | ${esc(p.quote)} | [link](${p.url}) |\n`;
 }
 if (report.manual.length) {
   md += `\n### Google News leads naming listed people (${report.manual.length}): open by hand\n\n| Date | Names | Title |\n|---|---|---|\n`;

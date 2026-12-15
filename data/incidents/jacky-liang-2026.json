@@ -572,6 +572,12 @@
    }
   },
   {
+   "id": "lucyliu",
+   "name": "Lucy Liu",
+   "role": "actor",
+   "tier": "P"
+  },
+  {
    "id": "yin",
    "name": {
     "zh": "殷若宁",
@@ -3650,6 +3656,30 @@
    "condemn": 3,
    "demand": 1,
    "review_note": "Graded with the quoted post (methodology 2.1a): it calls the case a \"brutal murder\" (C3) and asks to stop letting violent people roam the streets, a general demand (Dm1).",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15"
+  },
+  {
+   "official": "lucyliu",
+   "type": "W",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "发文称梁杰财“本应还活着”，“他的生命很重要”，为家属祈求公道",
+    "en": "Posted that Liang \"should still be here\" and \"his life mattered\", and prayed for justice for his family",
+    "es": "Publicó que Liang «debería seguir aquí» y que «su vida importaba», y pidió justicia para su familia",
+    "fr": "A écrit que Liang « devrait encore être là » et que « sa vie comptait », et a prié pour que justice soit rendue",
+    "ko": "량이 “아직 여기 있어야 했다”, “그의 생명은 소중했다”며 유족을 위해 정의를 기도한다고 게시",
+    "ja": "リャンさんは「まだここにいるべきだった」「彼の命は大切だった」と投稿し、遺族のために正義を祈った",
+    "vi": "Đăng rằng Liang “lẽ ra vẫn còn ở đây”, “mạng sống của anh ấy có ý nghĩa”, và cầu mong công lý cho gia đình"
+   },
+   "quote": "Behind this horrific headline is a life that cannot be replaced. His life mattered. ... My heart goes out to his family, and I pray for justice.",
+   "source": "https://faroutmagazine.co.uk/lucy-liu-shares-statement-amid-horrific-jacky-liang-murder/",
+   "condemn": 2,
+   "demand": 1,
+   "under_pressure": true,
+   "pressure_source": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
+   "review_note": "Date is the report's publication date (Dec. 10); her post is undated in the report. \"Horrific\" describes the act without calling it a crime (C2); \"I pray for justice\" is a general demand (Dm1). Under pressure: SCMP reported by Dec. 9 that she faced calls by name to speak out.",
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-15"
