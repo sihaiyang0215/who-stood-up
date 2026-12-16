@@ -9317,7 +9317,7 @@
    "source": "https://x.com/VickieforNYC/status/2127657342409867679",
    "quote": "it’s not innocent Asian men who get beaten to death on the subway by savages.",
    "condemn": 4,
-   "review_note": "Posted 13:27 ET on Nov. 30, while the victim was in a coma; the word \"death\" is hers. Quote-post of a post about Mamdani (METHODOLOGY §2.8). Calls the attackers \"savages\": C4, consistent with her Dec. 4 record. No demand. Not marked race_candor: the double-standard point is aimed at the mayor, not stated as a problem in her own words; owner to decide.",
+   "review_note": "Posted 13:27 ET on Nov. 30, while the victim was in a coma; the word \"death\" is hers. Quote-post of a post about Mamdani (METHODOLOGY §2.8). Calls the attackers \"savages\": C4, consistent with her Dec. 4 record. No demand. race_candor: points out a double standard in how Asian victims are treated (METHODOLOGY §2.1); owner decided to count it.",
    "quote_tr": {
     "zh": "而不是那些在地铁上被野蛮人殴打致死的无辜亚裔男子。",
     "es": "no son los hombres asiáticos inocentes que mueren a golpes en el metro a manos de salvajes.",
@@ -9328,7 +9328,8 @@
    },
    "status": "unverified",
    "collected_by": "claude-research",
-   "retrieved": "2026-12-16"
+   "retrieved": "2026-12-16",
+   "race_candor": true
   },
   {
    "official": "malliotakis",
