@@ -3551,6 +3551,147 @@
     "group": "asian",
     "source": "https://en.wikipedia.org/wiki/Derek_Tran"
    }
+  },
+  {
+   "id": "calvert",
+   "name": "Ken Calvert",
+   "role": "us_rep",
+   "district": "CA-41",
+   "tier": "C",
+   "party": "R",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ken_Calvert.jpg/250px-Ken_Calvert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Ken_Calvert.jpg",
+    "author": "U.S. House of Representatives",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere",
+   "floyd": {
+    "date": "2020-09-15",
+    "source": "https://x.com/KenCalvert/status/1305939295971106816",
+    "quote": "Speaker Pelosi’s “Defund-Dismantle-Destroy” agenda has failed our country.",
+    "text": {
+     "zh": "2020 年抗议期间，时任联邦众议员，批评“削减警察经费”主张",
+     "en": "During the 2020 protests, as a U.S. Representative, attacked the “defund the police” agenda",
+     "es": "Durante las protestas de 2020, como representante federal, criticó la propuesta de recortar fondos a la policía",
+     "fr": "Pendant les manifestations de 2020, représentant fédéral, a critiqué l’appel à « définancer la police »",
+     "ko": "2020년 시위 당시 연방 하원의원으로서 \"경찰 예산 삭감\" 주장을 비판",
+     "ja": "2020年の抗議の間、連邦下院議員として「警察予算削減」の主張を批判",
+     "vi": "Trong đợt biểu tình 2020, khi là Hạ nghị sĩ, chỉ trích chủ trương “cắt ngân sách cảnh sát”"
+    },
+    "quote_tr": {
+     "zh": "佩洛西议长“削减经费、拆解、摧毁”的议程让我们的国家失败了。",
+     "es": "La agenda de «desfinanciar, desmantelar, destruir» de la presidenta Pelosi le ha fallado a nuestro país.",
+     "fr": "Le programme « définancer, démanteler, détruire » de la présidente Pelosi a échoué pour notre pays.",
+     "ko": "펠로시 의장의 \"예산 삭감·해체·파괴\" 의제는 우리나라를 실패하게 했다.",
+     "ja": "ペロシ議長の「予算削減・解体・破壊」路線はこの国を失敗させた。",
+     "vi": "Chương trình “cắt ngân sách, giải thể, phá hủy” của Chủ tịch Pelosi đã làm đất nước thất bại."
+    }
+   }
+  },
+  {
+   "id": "timmons",
+   "name": "William Timmons",
+   "role": "us_rep",
+   "district": "SC-4",
+   "tier": "C",
+   "party": "R",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/William_Timmons%2C_official_portrait_%28119th_Congress%29.png/250px-William_Timmons%2C_official_portrait_%28119th_Congress%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Timmons,_official_portrait_(119th_Congress).png",
+    "author": "U.S. House of Representatives",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere"
+  },
+  {
+   "id": "fry",
+   "name": "Russell Fry",
+   "role": "us_rep",
+   "district": "SC-7",
+   "tier": "C",
+   "party": "R",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Russell_Fry_119th_Congress.jpg/250px-Russell_Fry_119th_Congress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Russell_Fry_119th_Congress.jpg",
+    "author": "House Creative Services",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere",
+   "floyd": {
+    "date": "2024-05-15",
+    "source": "https://x.com/RepRussellFry/status/1790799142819635476",
+    "quote": "The Defund the Police movement should be condemned.",
+    "text": {
+     "zh": "时任联邦众议员，称“削减警察经费”运动应受谴责",
+     "en": "As a U.S. Representative, said the “defund the police” movement should be condemned",
+     "es": "Como representante federal, dijo que el movimiento para desfinanciar a la policía debe ser condenado",
+     "fr": "Représentant fédéral, a dit que le mouvement « définancer la police » devait être condamné",
+     "ko": "연방 하원의원으로서 \"경찰 예산 삭감\" 운동은 규탄받아야 한다고 말함",
+     "ja": "連邦下院議員として、「警察予算削減」運動は非難されるべきだと述べた",
+     "vi": "Khi là Hạ nghị sĩ, nói phong trào “cắt ngân sách cảnh sát” cần bị lên án"
+    },
+    "quote_tr": {
+     "zh": "“削减警察经费”运动应当受到谴责。",
+     "es": "El movimiento para desfinanciar a la policía debe ser condenado.",
+     "fr": "Le mouvement « définancer la police » doit être condamné.",
+     "ko": "\"경찰 예산 삭감\" 운동은 규탄받아야 한다.",
+     "ja": "「警察予算削減」運動は非難されるべきだ。",
+     "vi": "Phong trào “cắt ngân sách cảnh sát” cần bị lên án."
+    }
+   }
+  },
+  {
+   "id": "moreno",
+   "name": "Bernie Moreno",
+   "role": "us_senator",
+   "district": "OH",
+   "tier": "C",
+   "party": "R",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Sen._Bernie_Moreno_official_photo%2C_119th_Congress_%28HR%29.jpg/250px-Sen._Bernie_Moreno_official_photo%2C_119th_Congress_%28HR%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Sen._Bernie_Moreno_official_photo,_119th_Congress_(HR).jpg",
+    "author": "United States Senate",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere",
+   "floyd": {
+    "date": "2022-01-16",
+    "source": "https://x.com/berniemoreno/status/1482739264328773635",
+    "quote": "Today, BLM organizations and CRT advocates want to take us backwards.",
+    "text": {
+     "zh": "任联邦参议员前，在马丁·路德·金纪念日前夕称 BLM 组织想让美国倒退",
+     "en": "Before entering the Senate, on the eve of Martin Luther King Jr. Day, said BLM organizations want to take America backwards",
+     "es": "Antes de llegar al Senado, en vísperas del Día de Martin Luther King Jr., dijo que las organizaciones de BLM quieren hacer retroceder al país",
+     "fr": "Avant d’entrer au Sénat, à la veille du jour de Martin Luther King, a dit que les organisations BLM veulent faire reculer le pays",
+     "ko": "상원 입성 전, 마틴 루서 킹 기념일 전날 BLM 단체들이 미국을 후퇴시키려 한다고 말함",
+     "ja": "上院議員になる前、キング牧師記念日の前日に、BLM団体は米国を後退させようとしていると述べた",
+     "vi": "Trước khi vào Thượng viện, đêm trước Ngày Martin Luther King, nói các tổ chức BLM muốn kéo nước Mỹ lùi lại"
+    },
+    "quote_tr": {
+     "zh": "如今，BLM 组织和批判性种族理论的倡导者想让我们倒退。",
+     "es": "Hoy, las organizaciones de BLM y los defensores de la teoría crítica de la raza quieren hacernos retroceder.",
+     "fr": "Aujourd’hui, les organisations BLM et les partisans de la théorie critique de la race veulent nous faire reculer.",
+     "ko": "오늘날 BLM 단체와 비판적 인종 이론 옹호자들은 우리를 후퇴시키려 한다.",
+     "ja": "今日、BLM団体と批判的人種理論の支持者は私たちを後退させようとしている。",
+     "vi": "Ngày nay, các tổ chức BLM và những người ủng hộ thuyết chủng tộc phê phán muốn kéo chúng ta lùi lại."
+    }
+   }
+  },
+  {
+   "id": "rileymoore",
+   "name": "Riley Moore",
+   "role": "us_rep",
+   "district": "WV-2",
+   "tier": "C",
+   "party": "R",
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Moore_Riley_119th_Congress_%28cropped2%29.jpg/250px-Moore_Riley_119th_Congress_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Moore_Riley_119th_Congress_(cropped2).jpg",
+    "author": "Ike Hayman, House Creative Services",
+    "license": "Public domain"
+   },
+   "reach": "elsewhere"
   }
  ],
  "records": [
@@ -7768,6 +7909,272 @@
     "ko": "사랑받는 아들이자 아버지, 남편, 요리사였던 재키 제이 차이 량의 잔혹한 살해에 속이 메스껍다.",
     "ja": "愛された息子であり父、夫、料理人だったジャッキー・ジエ・ツァイ・リャンさんの残忍な殺害に吐き気を覚える。",
     "vi": "Tôi ghê tởm trước vụ sát hại tàn bạo Jacky Jie Cai Liang, người con, người cha, người chồng và đầu bếp được yêu quý."
+   }
+  },
+  {
+   "official": "calvert",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "称应对这起卑劣袭击负责的人必须被追究责任；心系梁杰财家人和全国亚裔，称他们和所有美国人一样有权在社区里感到安全",
+    "en": "Said those responsible for this reprehensible attack must be held to account; thoughts with Liang’s family and Asian Americans, who like all Americans have a right to feel safe",
+    "es": "Dijo que los responsables de este ataque reprobable deben rendir cuentas; pensó en la familia de Liang y en los asiático-estadounidenses, que como todos tienen derecho a sentirse seguros",
+    "fr": "A dit que les responsables de cette attaque répréhensible doivent rendre des comptes ; pensées pour la famille de Liang et les Asio-Américains, qui ont droit comme tous à se sentir en sécurité",
+    "ko": "이 비열한 공격의 책임자들은 책임을 져야 한다며 량의 가족과 아시아계 미국인에게 마음을 전하고, 모든 미국인처럼 안전할 권리가 있다고 말함",
+    "ja": "この卑劣な襲撃の責任者は責任を問われなければならないとし、梁さんの家族とアジア系米国人に思いを寄せ、すべての米国人と同様に安全を感じる権利があると述べた",
+    "vi": "Nói những kẻ chịu trách nhiệm cho vụ tấn công đê hèn này phải bị truy cứu; hướng về gia đình anh Liang và người Mỹ gốc Á, những người có quyền được an toàn như mọi người Mỹ"
+   },
+   "source": "https://x.com/KenCalvert/status/2130812464363450657",
+   "quote": "Those responsible for this reprehensible attack must held to account.",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Quote-post of a Fox News clip of the Brooklyn DA (METHODOLOGY §2.8); his own words: \"reprehensible attack\" is a moral judgment, graded C3 as for Rep. Pressley's \"horrific attack\". \"Must be held to account\" is a general demand: Dm1.",
+   "quote_tr": {
+    "zh": "必须追究这起卑劣袭击责任人的责任。",
+    "es": "Los responsables de este ataque reprobable deben rendir cuentas.",
+    "fr": "Les responsables de cette attaque répréhensible doivent rendre des comptes.",
+    "ko": "이 비열한 공격의 책임자들은 책임을 져야 한다.",
+    "ja": "この卑劣な襲撃の責任者は責任を問われなければならない。",
+    "vi": "Những kẻ chịu trách nhiệm cho vụ tấn công đê hèn này phải bị truy cứu."
+   }
+  },
+  {
+   "official": "timmons",
+   "type": "W",
+   "date": "2026-12-05",
+   "summary": {
+    "zh": "回应霍楚尔州长的悼念帖，称一名 12 岁少年把梁杰财踩死，两名袭击者却由家事法庭审理，批评州长捍卫的政策让凶手难受实质惩罚",
+    "en": "Replying to Gov. Hochul’s tribute, said a 12-year-old stomped Liang to death and two attackers go to family court; blamed the policies she defends",
+    "es": "En respuesta al homenaje de la gobernadora Hochul, dijo que un niño de 12 años mató a pisotones a Liang y que dos atacantes irán a un tribunal de familia; culpó a las políticas que ella defiende",
+    "fr": "En réponse à l’hommage de la gouverneure Hochul, a dit qu’un enfant de 12 ans avait piétiné Liang à mort et que deux agresseurs iraient au tribunal des familles ; a mis en cause ses politiques",
+    "ko": "호컬 주지사의 추모 글에 대해 12세 소년이 량을 짓밟아 숨지게 했고 가해자 둘은 가정법원에 간다며 주지사가 옹호하는 정책을 비판",
+    "ja": "ホークル知事の追悼投稿に対し、12歳の少年が梁さんを踏みつけて死なせ、加害者2人は家庭裁判所に送られるとし、知事が擁護する政策を批判",
+    "vi": "Đáp lại bài tưởng niệm của Thống đốc Hochul, nói một cậu bé 12 tuổi đã giẫm chết anh Liang và hai kẻ tấn công ra tòa gia đình; chỉ trích chính sách bà bảo vệ"
+   },
+   "source": "https://x.com/RepTimmons/status/2129361078824095909",
+   "quote": "A 12-year-old stomped him to death and two of the attackers go to family court.",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Quote-post of Gov. Hochul's tribute (METHODOLOGY §2.8). Names the violence; the moral judgment is aimed at the governor's policies, not the act: C2. No demand.",
+   "quote_tr": {
+    "zh": "一个 12 岁的孩子把他踩死，两名袭击者却去了家事法庭。",
+    "es": "Un niño de 12 años lo mató a pisotones y dos de los atacantes van a un tribunal de familia.",
+    "fr": "Un enfant de 12 ans l’a piétiné à mort et deux des agresseurs vont au tribunal des familles.",
+    "ko": "12세 아이가 그를 짓밟아 죽였고 가해자 중 둘은 가정법원으로 간다.",
+    "ja": "12歳の子どもが彼を踏みつけて死なせ、加害者のうち2人は家庭裁判所に行く。",
+    "vi": "Một đứa trẻ 12 tuổi đã giẫm chết anh và hai kẻ tấn công ra tòa gia đình."
+   }
+  },
+  {
+   "official": "timmons",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "回应纽约州总检察长的帖子，称杀害梁杰财的男孩可能只面临 18 个月，纽约市的政策完全颠倒",
+    "en": "Replying to the New York Attorney General, said the boy who murdered Liang faces 18 months and New York City’s policies are backwards",
+    "es": "En respuesta a la fiscal general de Nueva York, dijo que el chico que asesinó a Liang enfrenta 18 meses y que las políticas de la ciudad están al revés",
+    "fr": "En réponse à la procureure générale de New York, a dit que le garçon qui a assassiné Liang risque 18 mois et que les politiques de la ville sont à l’envers",
+    "ko": "뉴욕주 법무장관의 글에 대해 량을 살해한 소년이 18개월형에 그칠 수 있다며 뉴욕시 정책이 거꾸로라고 말함",
+    "ja": "ニューヨーク州司法長官の投稿に対し、梁さんを殺害した少年は18か月の刑で済む見通しで、市の政策はあべこべだと述べた",
+    "vi": "Đáp lại Tổng chưởng lý New York, nói cậu bé sát hại anh Liang chỉ đối mặt 18 tháng và chính sách của thành phố là ngược đời"
+   },
+   "source": "https://x.com/RepTimmons/status/2130048522221215792",
+   "quote": "Now the boy who MURDERED Jacky Liang is looking at 18 months.",
+   "condemn": 3,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Quote-post of the New York Attorney General's statement (METHODOLOGY §2.8). Calls it murder, with emphasis, and judges the outcome: C3. No demand. The comparison with a past subway case is about how defenders are prosecuted, not victims from different groups, so it is not counted as facing the race issue.",
+   "quote_tr": {
+    "zh": "如今，杀害梁杰财的男孩可能只面临 18 个月。",
+    "es": "Ahora el chico que ASESINÓ a Jacky Liang se enfrenta a 18 meses.",
+    "fr": "Aujourd’hui, le garçon qui a ASSASSINÉ Jacky Liang risque 18 mois.",
+    "ko": "이제 재키 량을 살해한 소년은 18개월형을 바라보고 있다.",
+    "ja": "今、ジャッキー・リャンさんを殺害した少年は18か月の刑を見込んでいる。",
+    "vi": "Giờ đây cậu bé đã SÁT HẠI Jacky Liang chỉ đối mặt 18 tháng."
+   }
+  },
+  {
+   "official": "fry",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "称梁杰财来美追寻美国梦，每月寄钱养家，下班途中被殴打致死，被控的 12 岁少年可能 18 个月就出来；称这不是正义",
+    "en": "Said Liang came to chase the American dream and sent money home; he was beaten to death and the 12-year-old charged could be out in 18 months; “That’s not justice”",
+    "es": "Dijo que Liang vino a perseguir el sueño americano y enviaba dinero a casa; fue asesinado a golpes y el niño de 12 años acusado podría salir en 18 meses; «Eso no es justicia»",
+    "fr": "A dit que Liang était venu poursuivre le rêve américain et envoyait de l’argent chez lui ; battu à mort, l’enfant de 12 ans inculpé pourrait sortir dans 18 mois ; « Ce n’est pas la justice »",
+    "ko": "량이 아메리칸드림을 좇아 와서 가족에게 돈을 보냈는데 맞아 숨졌고, 기소된 12세 소년은 18개월이면 나올 수 있다며 \"정의가 아니다\"라고 말함",
+    "ja": "梁さんはアメリカンドリームを追って来て仕送りをしていたが殴り殺され、起訴された12歳は18か月で出られるかもしれないとし、「正義ではない」と述べた",
+    "vi": "Nói anh Liang sang Mỹ theo đuổi giấc mơ Mỹ và gửi tiền về nhà; bị đánh chết và cậu bé 12 tuổi bị buộc tội có thể ra sau 18 tháng; “Đó không phải công lý”"
+   },
+   "source": "https://x.com/RepRussellFry/status/2130790341762744482",
+   "quote": "He was beaten to death on his way home from work, and the 12-year-old charged in his brutal killing could be out in just 18 months.",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Quote-post of a CBS News report (METHODOLOGY §2.8). \"Beaten to death\", \"brutal killing\" name the violence; the judgment (\"lunacy\") is aimed at the sentence, not the act: C2. No demand.",
+   "quote_tr": {
+    "zh": "他在下班回家途中被殴打致死，被控残忍杀害他的 12 岁少年可能只需 18 个月就能出来。",
+    "es": "Lo mataron a golpes cuando volvía del trabajo, y el niño de 12 años acusado de su brutal asesinato podría salir en solo 18 meses.",
+    "fr": "Il a été battu à mort en rentrant du travail, et l’enfant de 12 ans inculpé de ce meurtre brutal pourrait sortir dans 18 mois seulement.",
+    "ko": "그는 퇴근길에 맞아 숨졌고, 잔혹한 살해로 기소된 12세 소년은 겨우 18개월 만에 나올 수 있다.",
+    "ja": "彼は仕事帰りに殴り殺され、残忍な殺害で起訴された12歳はわずか18か月で出てくるかもしれない。",
+    "vi": "Anh bị đánh chết trên đường đi làm về, và cậu bé 12 tuổi bị buộc tội giết anh tàn bạo có thể ra tù chỉ sau 18 tháng."
+   }
+  },
+  {
+   "official": "moreno",
+   "type": "W",
+   "date": "2026-12-08",
+   "summary": {
+    "zh": "批评奥卡西奥-科尔特斯近两周后才就梁杰财案发声，称梁杰财是一名在地铁上被殴打致死的劳动者",
+    "en": "Attacked Rep. Ocasio-Cortez for taking almost two weeks to comment on Liang, “a working man beaten to death” on the subway",
+    "es": "Criticó a la representante Ocasio-Cortez por tardar casi dos semanas en comentar el caso de Liang, «un trabajador asesinado a golpes» en el metro",
+    "fr": "A reproché à la représentante Ocasio-Cortez d’avoir mis près de deux semaines à réagir sur Liang, « un travailleur battu à mort » dans le métro",
+    "ko": "오카시오코르테스 의원이 지하철에서 \"맞아 숨진 노동자\" 량에 대해 2주 가까이 지나서야 언급했다고 비판",
+    "ja": "オカシオコルテス議員が地下鉄で「殴り殺された労働者」梁さんについて2週間近く経ってから発言したと批判",
+    "vi": "Chỉ trích Hạ nghị sĩ Ocasio-Cortez mất gần hai tuần mới lên tiếng về anh Liang, “một người lao động bị đánh chết” trên tàu điện ngầm"
+   },
+   "source": "https://x.com/berniemoreno/status/2130299096254619650",
+   "quote": "It took AOC almost 2 whole weeks to comment on Jacky Liang, a working man beaten to death on a subway car in her own backyard.",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Quote-post of Rep. Ocasio-Cortez's Senate announcement (METHODOLOGY §2.8). \"Beaten to death\" names the violence; the rest is about the congresswoman, with no judgment of the act: C2. No demand.",
+   "quote_tr": {
+    "zh": "AOC 花了将近整整两周，才对梁杰财发表评论，一个在她自家后院的地铁车厢里被殴打致死的劳动者。",
+    "es": "A AOC le tomó casi dos semanas enteras comentar sobre Jacky Liang, un trabajador asesinado a golpes en un vagón del metro en su propio patio.",
+    "fr": "Il a fallu près de deux semaines à AOC pour commenter la mort de Jacky Liang, un travailleur battu à mort dans une rame de métro dans son propre fief.",
+    "ko": "AOC가 자기 뒷마당 지하철 객차에서 맞아 숨진 노동자 재키 량에 대해 언급하는 데 거의 2주가 걸렸다.",
+    "ja": "AOCは、自分の地元の地下鉄車内で殴り殺された労働者ジャッキー・リャンさんについてコメントするのに丸2週間近くかかった。",
+    "vi": "AOC mất gần tròn hai tuần mới bình luận về Jacky Liang, một người lao động bị đánh chết trên toa tàu điện ngầm ngay sân sau của bà."
+   }
+  },
+  {
+   "official": "rileymoore",
+   "type": "W",
+   "date": "2026-12-12",
+   "summary": {
+    "zh": "称梁杰财惨遭谋杀，为其家人祈祷；称 18 个月刑期荒唐，如果纽约市司法系统放过凶手，就应追究这些“暴力暴徒”父母的责任",
+    "en": "Called it a horrific murder and prayed for the family; called an 18-month sentence outrageous and said if New York lets the perpetrators off, the parents of “these violent thugs” should be pursued",
+    "es": "Lo llamó un asesinato horrible y rezó por la familia; dijo que una pena de 18 meses es indignante y que, si Nueva York deja libres a los autores, hay que ir contra los padres de «estos matones violentos»",
+    "fr": "A parlé d’un meurtre horrible et prié pour la famille ; a jugé scandaleuse une peine de 18 mois et dit que si New York laisse filer les auteurs, il faut poursuivre les parents de « ces voyous violents »",
+    "ko": "끔찍한 살인이라며 가족을 위해 기도하고, 18개월형은 터무니없으며 뉴욕시가 가해자를 풀어 준다면 \"이 폭력배들\"의 부모를 추궁해야 한다고 말함",
+    "ja": "恐ろしい殺人だとして家族のために祈り、18か月の刑はとんでもない、市が加害者を見逃すなら「この暴力的な悪党ども」の親を追及すべきだと述べた",
+    "vi": "Gọi đây là vụ giết người khủng khiếp và cầu nguyện cho gia đình; nói án 18 tháng là quá đáng và nếu New York tha cho thủ phạm thì phải truy cứu cha mẹ của “những tên côn đồ bạo lực này”"
+   },
+   "source": "https://x.com/RepRileyMoore/status/2131875485781012906",
+   "quote": "If the NYC justice system is going to let the perpetrators off, we need to be going after the parents who are responsible for these violent thugs.",
+   "condemn": 4,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"Horrific murder\" plus \"violent thugs\" condemns the attackers themselves in strong moral terms: C4 (the table's own example). Going after the parents is a specific accountability measure: Dm2.",
+   "quote_tr": {
+    "zh": "如果纽约市司法系统要放过行凶者，我们就需要追究这些暴力暴徒的父母的责任。",
+    "es": "Si el sistema judicial de Nueva York va a dejar libres a los autores, tenemos que ir contra los padres responsables de estos matones violentos.",
+    "fr": "Si la justice new-yorkaise laisse filer les auteurs, il faut poursuivre les parents responsables de ces voyous violents.",
+    "ko": "뉴욕시 사법 체계가 가해자를 풀어 줄 거라면, 이 폭력배들을 책임져야 할 부모들을 추궁해야 한다.",
+    "ja": "市の司法制度が加害者を見逃すつもりなら、この暴力的な悪党どもに責任のある親を追及する必要がある。",
+    "vi": "Nếu hệ thống tư pháp New York định tha cho thủ phạm, chúng ta cần truy cứu cha mẹ của những tên côn đồ bạo lực này."
+   }
+  },
+  {
+   "official": "malliotakis",
+   "type": "W",
+   "date": "2026-12-07",
+   "summary": {
+    "zh": "要求联邦政府依据联邦仇恨犯罪法等法律调查这起致命地铁袭击，称纽约宽松的法律无法给家属公道",
+    "en": "Called for a federal investigation of the fatal subway attack under federal hate crime and other statutes; said New York’s lax laws won’t deliver justice",
+    "es": "Pidió una investigación federal del ataque mortal según las leyes federales de delitos de odio y otras; dijo que las leyes laxas de Nueva York no harán justicia",
+    "fr": "A demandé une enquête fédérale sur l’attaque mortelle au titre des lois fédérales sur les crimes de haine et d’autres ; a dit que les lois laxistes de New York ne rendront pas justice",
+    "ko": "연방 증오범죄법 등에 따라 치명적 지하철 공격을 연방 차원에서 수사하라고 요구하고, 뉴욕의 느슨한 법으로는 정의를 실현할 수 없다고 말함",
+    "ja": "連邦ヘイトクライム法などに基づく致命的な地下鉄襲撃の連邦捜査を求め、ニューヨークの緩い法律では正義は果たされないと述べた",
+    "vi": "Kêu gọi điều tra liên bang vụ tấn công chết người theo luật tội ác thù hận liên bang và các luật khác; nói luật lỏng lẻo của New York sẽ không mang lại công lý"
+   },
+   "source": "https://x.com/RepNicole/status/2129975463137493174",
+   "quote": "I’m calling for a federal investigation into the fatal subway attack on Chef Jie Cai “Jackie” Liang in Brooklyn under federal hate crime and other statues.",
+   "condemn": 2,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "\"Fatal subway attack\" names the violence without a moral judgment: C2. A federal hate-crime investigation is a specific demand: Dm2.",
+   "quote_tr": {
+    "zh": "我呼吁联邦政府依据联邦仇恨犯罪法和其他法规，调查布鲁克林厨师梁杰财遭受的致命地铁袭击。",
+    "es": "Pido una investigación federal del ataque mortal en el metro contra el cocinero Jie Cai «Jackie» Liang en Brooklyn, según las leyes federales de delitos de odio y otras.",
+    "fr": "J’appelle à une enquête fédérale sur l’attaque mortelle dans le métro contre le chef Jie Cai « Jackie » Liang à Brooklyn, au titre des lois fédérales sur les crimes de haine et d’autres textes.",
+    "ko": "브루클린에서 요리사 제 차이 \"재키\" 량이 당한 치명적 지하철 공격에 대해 연방 증오범죄법 등에 따른 연방 수사를 촉구한다.",
+    "ja": "ブルックリンで料理人ジエ・ツァイ「ジャッキー」・リャンさんが受けた致命的な地下鉄襲撃について、連邦ヘイトクライム法などに基づく連邦捜査を求める。",
+    "vi": "Tôi kêu gọi điều tra liên bang vụ tấn công chết người trên tàu điện ngầm nhắm vào đầu bếp Jie Cai “Jackie” Liang ở Brooklyn theo luật tội ác thù hận liên bang và các luật khác."
+   }
+  },
+  {
+   "official": "mace",
+   "type": "W",
+   "date": "2026-12-11",
+   "summary": {
+    "zh": "称“谋杀就是谋杀，年龄改变不了什么”，指出被控谋杀的 13 岁少年已有两起未结的伤害案，批评法官拒绝将其转到封闭式拘留所；称家属应得到公道",
+    "en": "Said “Murder is murder”; noted the 13-year-old accused already had two open assault cases and criticized the judge for refusing a locked facility; said the family deserves justice",
+    "es": "Dijo «Un asesinato es un asesinato»; señaló que el acusado de 13 años ya tenía dos causas abiertas por agresión y criticó al juez; dijo que la familia merece justicia",
+    "fr": "A dit « Un meurtre est un meurtre » ; a relevé que l’accusé de 13 ans avait déjà deux affaires d’agression en cours et critiqué le juge ; a dit que la famille mérite justice",
+    "ko": "\"살인은 살인\"이라며 기소된 13세가 이미 폭행 사건 두 건이 진행 중이었다고 지적하고 판사를 비판, 가족은 정의를 누려야 한다고 말함",
+    "ja": "「殺人は殺人だ」とし、起訴された13歳にはすでに2件の暴行事件が係属中だったと指摘して判事を批判、家族は正義を受けるべきだと述べた",
+    "vi": "Nói “Giết người là giết người”; chỉ ra bị cáo 13 tuổi đã có hai vụ hành hung chưa xử và chỉ trích thẩm phán; nói gia đình xứng đáng có công lý"
+   },
+   "source": "https://x.com/RepNancyMace/status/2131501779984797896",
+   "quote": "Murder is murder. Age does not change a thing.",
+   "condemn": 3,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Calls it murder and judges it (\"Murder is murder\"): C3. \"His family deserves justice\" is a general demand: Dm1.",
+   "quote_tr": {
+    "zh": "谋杀就是谋杀。年龄改变不了任何事。",
+    "es": "Un asesinato es un asesinato. La edad no cambia nada.",
+    "fr": "Un meurtre est un meurtre. L’âge n’y change rien.",
+    "ko": "살인은 살인이다. 나이는 아무것도 바꾸지 않는다.",
+    "ja": "殺人は殺人だ。年齢は何も変えない。",
+    "vi": "Giết người là giết người. Tuổi tác không thay đổi điều gì."
+   }
+  },
+  {
+   "official": "lawler",
+   "type": "W",
+   "date": "2026-12-14",
+   "summary": {
+    "zh": "称纽约州的根本问题是民选官员支持取消现金保释、“提高刑责年龄”等政策，必须有后果；称梁杰财今天本该还和我们在一起",
+    "en": "Blamed New York officials who backed cashless bail and Raise the Age, saying there must be consequences; said Liang should be here today",
+    "es": "Culpó a los cargos de Nueva York que apoyaron la fianza sin efectivo y Raise the Age, y dijo que debe haber consecuencias; dijo que Liang debería estar aquí",
+    "fr": "A accusé les élus new-yorkais ayant soutenu la caution sans numéraire et Raise the Age, en réclamant des conséquences ; a dit que Liang devrait être là aujourd’hui",
+    "ko": "현금 없는 보석과 \"형사책임 연령 상향\"을 지지한 뉴욕 공직자들을 비판하며 결과가 따라야 한다고 말하고, 량은 오늘 우리와 함께 있어야 했다고 말함",
+    "ja": "現金なし保釈や「刑事責任年齢引き上げ」を支持したニューヨークの公職者を批判し、結果が伴うべきだとし、梁さんは今日ここにいるべきだったと述べた",
+    "vi": "Chỉ trích các quan chức New York ủng hộ bảo lãnh không tiền mặt và nâng tuổi chịu trách nhiệm hình sự, nói phải có hậu quả; nói anh Liang lẽ ra hôm nay vẫn còn ở đây"
+   },
+   "source": "https://x.com/RepMikeLawler/status/2132515337060991145",
+   "quote": "Jacky Liang should be here with us today.",
+   "condemn": 1,
+   "demand": 1,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Mourns the victim without naming the violence: C1. \"There need to be consequences\" is a general demand: Dm1.",
+   "quote_tr": {
+    "zh": "梁杰财今天本该还和我们在一起。",
+    "es": "Jacky Liang debería estar hoy con nosotros.",
+    "fr": "Jacky Liang devrait être parmi nous aujourd’hui.",
+    "ko": "재키 량은 오늘 우리와 함께 있어야 했다.",
+    "ja": "ジャッキー・リャンさんは今日も私たちと一緒にいるはずだった。",
+    "vi": "Jacky Liang lẽ ra hôm nay vẫn ở bên chúng ta."
    }
   }
  ],

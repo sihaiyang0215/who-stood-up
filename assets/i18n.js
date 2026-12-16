@@ -309,6 +309,8 @@ const PLACES = {
   HI:  { zh: "夏威夷州", en: "Hawaii", es: "Hawái", fr: "Hawaï", ko: "하와이주", ja: "ハワイ州", vi: "Hawaii" },
   WA:  { zh: "华盛顿州", en: "Washington", es: "Washington", fr: "Washington", ko: "워싱턴주", ja: "ワシントン州", vi: "Washington" },
   VA:  { zh: "弗吉尼亚州", en: "Virginia", es: "Virginia", fr: "Virginie", ko: "버지니아주", ja: "バージニア州", vi: "Virginia" },
+  OH:  { zh: "俄亥俄州", en: "Ohio", es: "Ohio", fr: "Ohio", ko: "오하이오주", ja: "オハイオ州", vi: "Ohio" },
+  WV:  { zh: "西弗吉尼亚州", en: "West Virginia", es: "Virginia Occidental", fr: "Virginie-Occidentale", ko: "웨스트버지니아주", ja: "ウェストバージニア州", vi: "Tây Virginia" },
   BK:  { zh: "布鲁克林", en: "Brooklyn", es: "Brooklyn", fr: "Brooklyn", ko: "브루클린", ja: "ブルックリン", vi: "Brooklyn" },
 };
 const DISTRICT_ROLES = {
