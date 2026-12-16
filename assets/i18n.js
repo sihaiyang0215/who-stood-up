@@ -8,7 +8,7 @@ const UI = {
     platitude: "轻描淡写", condemn: { 1: "表达哀悼", 2: "承认是暴力", 3: "明确谴责", 4: "强烈谴责行凶者" }, demand: { 1: "一般诉求", 2: "具体诉求" },
     pressure: "压力之下",
     firstSaid: "首次表态", daysAfter: "事发后 {n} 天", statements: "表态 {n} 次", actionsN: "行动 {n} 次", noStatement: "暂无表态", photoBy: "照片：", photoVia: "转自 ", inMemory: "沉痛悼念", notice: "记录整理自新闻报道和官方发布。每条记录都附有来源链接。", incidentSources: "事件来源",
-    siteName: "谁站出来了",
+    siteName: "谁为我们发声",
     lede: "亚裔遭受严重暴力袭击后，政治人物和公众人物说了什么、做了什么。同一套规则适用于每一个人，党派不进入任何公式。",
     tabPolitician: "政治人物", tabPublic: "公众人物", tabAsian: "亚裔政治人物",
     showParty: "显示党派", showOther: "显示对其他暴力事件的表态", asianNote: "亚裔按美国人口普查的定义，包括东亚、东南亚和南亚裔，依据本人公开认同和公开资料，每人附出处。", asianOtherNote: "在这个分页，每人名下还列出其对其他几起暴力事件的公开反应：2022 年 Michelle Go 和 Christina Yuna Lee 遇害、2023 年 Jordan Neely 之死；只列出找到的。",

@@ -1,6 +1,6 @@
 # Who Stood Up
 
-谁站出来了 · Quién Dio la Cara · Qui S'est Levé · 누가 나섰나 · 誰が立ち上がったか · Ai Đã Lên Tiếng
+谁为我们发声 · Quién Dio la Cara · Qui S'est Levé · 누가 나섰나 · 誰が立ち上がったか · Ai Đã Lên Tiếng
 
 A static site that tracks what politicians and public figures **said and did** after serious violent attacks on Asian Americans, scored by one set of party-blind rules.
 
