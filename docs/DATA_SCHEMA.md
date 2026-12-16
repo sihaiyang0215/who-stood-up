@@ -114,7 +114,7 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 `laws` on the incident: bills, executive orders and existing laws with a clear link to the case, shown in their own "Related laws" section after the scoring criteria. Not scored. List only laws an official named in a record, or that news reports tie to the case. Each item:
 
 - `group`: `new` (new bills and executive orders) or `existing` (existing laws under criticism or calls for change).
-- `id` (bill numbers, may be empty), `name`, `where` (jurisdiction and kind), `status`, `summary`, `relation` (how it ties to the case): text in every language.
+- `id` (bill numbers, may be empty), `name`, `where` (jurisdiction and kind), `status`, `summary`, `relation` (how it ties to the case): text in every language. Optional `relation_source`: a url backing the relation, shown as a small link after it.
 - `state`: `pending` (shown highlighted) or `done`; `checked`: the date the status was last checked by hand.
 - `people`: each has `role` (`sponsor_assembly`, `sponsor_senate`, `cosponsors`, `signer`) and either `official` (an id in `officials`, shown as a button that opens their panel) with `name`, or `names` (plain list) with optional `more: true`.
 - `match`: phrases searched in each record's English summary and quote; matching records (not `claim` or `excluded`) are listed as "Who mentioned it".

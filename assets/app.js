@@ -318,7 +318,7 @@ function renderLaws() {
         <span class="lstate ${l.state === "pending" ? "pending" : ""}">${esc(pick(l.status))}</span></p>
       <h3>${esc(pick(l.name))}</h3>
       <p class="lsum">${esc(pick(l.summary))}</p>
-      <p class="lrel"><span class="muted">${esc(t("lawRelation"))}</span>${esc(pick(l.relation))}</p>
+      <p class="lrel"><span class="muted">${esc(t("lawRelation"))}</span>${esc(pick(l.relation))}${l.relation_source ? " " + link(l.relation_source, esc(host(l.relation_source)), "src") : ""}</p>
       <table class="lpeople">${(l.people || []).map(person).join("")}${mentions(l)}</table>
       <p class="llinks">${l.friend && state.inc.friends?.[0] ? link(state.inc.friends[0].url, esc(t("lawWrite")), "fgo") : ""}${(l.links || []).map((x) => link(x.url, esc(pick(x.label)))).join("")}</p>
     </article>`;

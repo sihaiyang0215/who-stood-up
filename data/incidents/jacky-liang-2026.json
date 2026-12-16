@@ -421,13 +421,13 @@
     "vi": "Yêu cầu Bộ Tư pháp soạn luật mẫu cho các bang trong 45 ngày; bang nào tham gia được ưu tiên một số khoản tài trợ liên bang. Luật mẫu gồm: xét xử như người lớn với trẻ vị thành niên phạm tội bạo lực nghiêm trọng, án tối thiểu 30 năm cho một số trọng tội bạo lực, và chung thân không ân xá cho trọng tội nghiêm trọng lần thứ ba. Bản thân sắc lệnh không thay đổi luật bang nào."
    },
    "relation": {
-    "zh": "Trump 在签署时提到本案。",
-    "en": "Trump cited this case when he signed it.",
-    "es": "Trump citó este caso al firmarla.",
-    "fr": "Trump a cité cette affaire en le signant.",
-    "ko": "트럼프는 서명하며 이 사건을 언급했습니다.",
-    "ja": "トランプ氏は署名の際に本件に言及しました。",
-    "vi": "Trump nhắc đến vụ này khi ký."
+    "zh": "Trump 签署时以本案为例，呼吁改革少年司法：“正如纽约地铁上的惨剧所示，我们还必须改革少年司法，允许对少年暴徒和恶人判处终身监禁。”",
+    "en": "When signing, Trump cited this case and called for juvenile justice reform: \"As the horror on the New York subway shows, we must also reform juvenile justice to allow lifetime sentences for juvenile thugs and horrible people.\"",
+    "es": "Al firmarla, Trump citó este caso y pidió reformar la justicia juvenil: «Como muestra el horror en el metro de Nueva York, también debemos reformar la justicia juvenil para permitir cadenas perpetuas a matones juveniles y gente horrible».",
+    "fr": "En le signant, Trump a cité cette affaire et appelé à réformer la justice des mineurs : « Comme le montre l’horreur dans le métro de New York, nous devons aussi réformer la justice des mineurs pour permettre la perpétuité pour les jeunes voyous et les gens horribles. »",
+    "ko": "트럼프는 서명하며 이 사건을 예로 들어 소년 사법 개혁을 촉구했습니다. “뉴욕 지하철의 참극이 보여 주듯, 소년 폭력배와 끔찍한 자들에게 종신형을 내릴 수 있도록 소년 사법도 개혁해야 한다.”",
+    "ja": "トランプ氏は署名の際に本件を例に挙げ、少年司法の改革を求めました。「ニューヨークの地下鉄での惨劇が示すように、少年の暴漢やひどい者に終身刑を科せるよう少年司法も改革しなければならない」",
+    "vi": "Khi ký, Trump lấy vụ này làm ví dụ và kêu gọi cải cách tư pháp vị thành niên: “Như thảm kịch trên tàu điện ngầm New York cho thấy, chúng ta cũng phải cải cách tư pháp vị thành niên để cho phép tuyên án chung thân với những kẻ côn đồ vị thành niên và những kẻ khủng khiếp.”"
    },
    "people": [
     {
@@ -452,7 +452,8 @@
       "vi": "Văn bản sắc lệnh (Nhà Trắng)"
      }
     }
-   ]
+   ],
+   "relation_source": "https://www.ktvu.com/news/trump-executive-order-violent-crime-try-minors-as-adults"
   },
   {
    "group": "existing",

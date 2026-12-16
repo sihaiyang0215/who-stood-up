@@ -237,3 +237,4 @@ html { scroll-behavior: smooth; }
 .law .llinks { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: .88rem; margin: 0; }
 .law .llinks a { color: var(--link); }
 .law .llinks a.fgo { background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 500; border-radius: 8px; padding: 8px 16px; }
+.law .lrel .src { font-size: .75rem; color: #d8b56a; margin-left: .3em; }
