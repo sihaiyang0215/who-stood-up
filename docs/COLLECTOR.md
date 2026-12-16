@@ -1,6 +1,6 @@
 # Automated collector
 
-A GitHub Actions workflow (`.github/workflows/collector.yml`) runs twice a day, at 10:00 and 22:00 Eastern (11:00 and 23:00 during daylight saving), and on demand from the Actions tab.
+A GitHub Actions workflow (`.github/workflows/collector.yml`) runs twice a day, at about 10:17 and 22:17 Eastern (11:17 and 23:17 during daylight saving; GitHub may start scheduled runs some minutes late), and on demand from the Actions tab.
 Records it adds count toward scores as soon as they land on `main` (METHODOLOGY §3.2); there is no manual review step.
 
 ## What a run does

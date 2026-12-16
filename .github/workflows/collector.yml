@@ -13,7 +13,8 @@ name: Daily collector
 
 on:
   schedule:
-    - cron: "0 3,15 * * *"   # 15:00 and 03:00 UTC = 10:00 and 22:00 New York (11:00 and 23:00 during daylight saving)
+    # 17 past the hour: GitHub delays or drops scheduled runs at the top of the hour under load.
+    - cron: "17 3,15 * * *"   # 15:17 and 03:17 UTC = 10:17 and 22:17 New York (11:17 and 23:17 during daylight saving)
   workflow_dispatch:
     inputs:
       days:
