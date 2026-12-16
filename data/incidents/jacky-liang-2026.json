@@ -8835,6 +8835,28 @@
    "collected_by": "auto",
    "retrieved": "2026-12-16",
    "review_note": "Drafted by claude-sonnet-5-5. Calls it a murder and expresses outrage (C3); calls for subway safety measures, more NYPD hiring and a National Guard surge (specific). Date is Tuesday before the Dec. 15 article, estimated as Dec. 9."
+  },
+  {
+   "official": "hochul",
+   "type": "W",
+   "date": "2026-12-15",
+   "summary": {
+    "zh": "Hochul呼吁NYPD招募更多警察巡逻地铁，并表示需要再次增派警力。",
+    "en": "Hochul called on the NYPD to hire more officers to patrol the subway and said another surge of police and Guard is needed.",
+    "es": "Hochul pidió al NYPD contratar más agentes para patrullar el metro y dijo que se necesita otro refuerzo.",
+    "fr": "Hochul a appelé le NYPD à recruter plus d'agents pour patrouiller dans le métro et a dit qu'il faut un nouveau renfort.",
+    "ko": "Hochul은 NYPD에 지하철 순찰 인력을 더 채용하라고 요구하고 다시 증원이 필요하다고 말했다.",
+    "ja": "HochulはNYPDに地下鉄パトロールのため警官を増員するよう求め、再び増強が必要だと述べた。",
+    "vi": "Hochul kêu gọi NYPD tuyển thêm cảnh sát tuần tra tàu điện ngầm và nói cần tăng cường lực lượng một lần nữa."
+   },
+   "source": "https://abc7chicago.com/story/new-york-city-news-200-extra-officers-deployed-nyc-subway-system-wake-jie-cai-liang-beating-police-say/20169141/",
+   "quote": "We cannot go backwards on subway safety.",
+   "condemn": 0,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-16",
+   "review_note": "Drafted by claude-sonnet-5-5. Called on the NYPD to hire more officers and for another surge; the quote is a safety demand without naming the violence, so condemn 0 here and the demand is specific."
   }
  ],
  "silence_checked": [],
