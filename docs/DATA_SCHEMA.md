@@ -111,6 +111,8 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 ## Related laws
 
+Laws with `"state": "pending"` also appear in the side rail, above friend sites, under "Bills in progress", with the letter tool (when `friend` is true) and a link to the full card.
+
 `laws` on the incident: bills, executive orders and existing laws with a clear link to the case, shown in their own "Related laws" section after the scoring criteria. Not scored. List only laws an official named in a record, or that news reports tie to the case. Each item:
 
 - `group`: `new` (new bills and executive orders) or `existing` (existing laws under criticism or calls for change).

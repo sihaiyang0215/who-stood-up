@@ -203,6 +203,12 @@ html { scroll-behavior: smooth; }
 .friend details.xpost { margin: 0 0 .5rem; font-size: .85rem; }
 .friend details.xpost summary { cursor: pointer; color: var(--link); }
 .friends h3 { font-size: .9rem; margin: 0 0 .4rem; }
+.friends h3 ~ h3 { margin-top: 1rem; }
+.friends .fintro { font-size: .78rem; color: var(--muted); margin: 0 0 .5rem; line-height: 1.5; }
+.friend.plaw { border-color: #6b5422; }
+.friend.plaw .plwhere { font-size: .75rem; margin: 0 0 .25rem; }
+.friend.plaw .ftext { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.law { scroll-margin-top: 70px; }
 .friend { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 0 0 .6rem; }
 .friend p { margin: 0 0 .5rem; }
 .friend .ftitle { font-weight: 500; line-height: 1.5; }
@@ -223,8 +229,8 @@ html { scroll-behavior: smooth; }
 .law p { margin: 0 0 .5rem; }
 .law h3 { font-size: 1.05rem; margin: 0 0 .4rem; font-weight: 500; }
 .law .lhead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: .82rem; }
-.law .lstate { font-size: .75rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--muted); }
-.law .lstate.pending { border-color: #b38a3a; color: var(--some); }
+.law .lstate, .plaw .lstate { font-size: .75rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--muted); }
+.law .lstate.pending, .plaw .lstate.pending { border-color: #b38a3a; color: var(--some); }
 .law .lsum { font-size: .9rem; color: var(--muted); line-height: 1.6; }
 .law .lrel { font-size: .88rem; font-weight: 400; background: #221d12; border-left: 3px solid #b38a3a; border-radius: 0; color: #e6d3a8; padding: 8px 12px; }
 .law .lrel .muted { color: #d8b56a; font-weight: 500; }
@@ -238,3 +244,4 @@ html { scroll-behavior: smooth; }
 .law .llinks a { color: var(--link); }
 .law .llinks a.fgo { background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 500; border-radius: 8px; padding: 8px 16px; }
 .law .lrel .src { font-size: .75rem; color: #d8b56a; margin-left: .3em; }
+.plaw .lstate { display: inline-block; line-height: 1.5; }

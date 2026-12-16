@@ -105,8 +105,31 @@ function timeline(list) {
   return `<section class="timeline" id="timeline"><h3>${esc(t("timelineTitle"))}</h3>${more}<ol>${late.map(li).join("")}</ol></section>`;
 }
 
+// The side rail: pending laws people can still act on, then friend sites. A narrow column fixed in the
+// right margin on wide screens, below the case summary on narrow ones.
+function rail(inc) {
+  const inner = pendingLaws(inc) + friends(inc.friends);
+  return inner ? `<aside class="friends">${inner}</aside>` : "";
+}
+
+// Laws still in progress (state "pending"): a short card each, with the letter tool when there is one
+// and a jump to the full card under "Related laws".
+function pendingLaws(inc) {
+  const ls = (inc.laws || []).filter((l) => l.state === "pending");
+  if (!ls.length) return "";
+  const t = (k) => I18n.t(k), pick = (x) => I18n.pick(x);
+  const card = (l) => `<div class="friend plaw">
+      <p class="muted plwhere">${esc(pick(l.where))}${l.id ? ` · ${esc(l.id)}` : ""}</p>
+      <p class="ftitle">${esc(pick(l.name))}</p>
+      <p><span class="lstate pending">${esc(pick(l.status))}</span></p>
+      <p class="ftext">${esc(pick(l.summary))}</p>
+      <p class="factions">${l.friend && inc.friends?.[0] ? link(inc.friends[0].url, esc(t("lawWrite")), "fgo") : ""}<a href="#${lawAnchor(l)}">${esc(t("railLawDetails"))}</a></p>
+    </div>`;
+  return `<h3>${esc(t("railLawsTitle"))}</h3><p class="fintro">${esc(t("railLawsIntro"))}</p>${ls.map(card).join("")}`;
+}
+const lawAnchor = (l) => "law-" + String(l.id || I18n.pick(l.name)).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
 // Friend sites: other people's sites that help with this case (letters, fundraisers, vigils).
-// A narrow column to the right of the case summary on wide screens, below it on narrow ones.
 // Not scored, not run by us; each card says so in its note.
 function friends(list) {
   if (!list?.length) return "";
@@ -119,7 +142,7 @@ function friends(list) {
       <p class="factions">${link(s.url, esc(pick(s.button)), "fgo")}${(s.links || []).map((l) => link(l.url, esc(pick(l.label)))).join("")}</p>
       ${s.note ? `<p class="fnote">${esc(pick(s.note)).replace("{by}", s.by_url ? link(s.by_url, esc(pick(s.by))) : esc(pick(s.by)))}</p>` : ""}
     </div>`;
-  return `<aside class="friends"><h3>${esc(I18n.t("friendsTitle"))}</h3>${list.map(card).join("")}</aside>`;
+  return `<h3>${esc(I18n.t("friendsTitle"))}</h3>${list.map(card).join("")}`;
 }
 
 // X posts sit folded; opening one turns its placeholder into the embedded post with X's own script
@@ -240,7 +263,7 @@ function render() {
         ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
           `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
       </div>
-      ${friends(inc.friends)}
+      ${rail(inc)}
     </div>`;
   loadXPosts();
 
@@ -313,7 +336,7 @@ function renderLaws() {
     return `<tr><th>${esc(t("lawMentions"))}</th><td><ul>${rs.map((r) =>
       `<li>${who(r.official, r.official)} <span class="muted">${esc(r.date.slice(5))}</span> · ${esc(pick(r.summary))}</li>`).join("")}</ul></td></tr>`;
   };
-  const card = (l) => `<article class="law">
+  const card = (l) => `<article class="law" id="${lawAnchor(l)}">
       <p class="lhead"><span class="muted">${esc(pick(l.where))}${l.id ? ` · ${esc(l.id)}` : ""}</span>
         <span class="lstate ${l.state === "pending" ? "pending" : ""}">${esc(pick(l.status))}</span></p>
       <h3>${esc(pick(l.name))}</h3>
