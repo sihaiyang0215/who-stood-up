@@ -22,7 +22,8 @@ a { color: var(--link); text-underline-offset: 3px; }
 .langs button:hover, .tabs button:hover { color: var(--fg); }
 .langs button[aria-pressed="true"], .tabs button[aria-selected="true"] { background: var(--fg); border-color: var(--fg); color: var(--bg); }
 
-.victim { display: flex; gap: 20px; align-items: flex-start; }
+.victim { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+.victim .incmain { flex: 1 1 0; min-width: 0; }
 .controls { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; margin: 24px 0 12px; }
 .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 .toggles { display: flex; gap: 16px; flex-wrap: wrap; font-size: .9rem; color: var(--muted); }
@@ -189,7 +190,12 @@ html { scroll-behavior: smooth; }
 .who-text .said.then q { font-style: italic; }
 
 /* Friend sites: a quiet card, one clear button. */
-.friends { margin: .8rem 0; }
+.victim > .friends { flex: 0 0 280px; margin: 0; }
+@media (max-width: 899px) { .victim > .friends { flex-basis: 100%; } }
+@media (min-width: 900px) {
+  .friend .ftitle { font-size: .95rem; }
+  .friend .ftext { font-size: .82rem; }
+}
 .friends h3 { font-size: .9rem; margin: 0 0 .4rem; }
 .friend { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 0 0 .6rem; }
 .friend p { margin: 0 0 .5rem; }

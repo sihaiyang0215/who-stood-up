@@ -106,6 +106,7 @@ function timeline(list) {
 }
 
 // Friend sites: other people's sites that help with this case (letters, fundraisers, vigils).
+// A narrow column to the right of the case summary on wide screens, below it on narrow ones.
 // Not scored, not run by us; each card says so in its note.
 function friends(list) {
   if (!list?.length) return "";
@@ -118,7 +119,7 @@ function friends(list) {
       <p class="factions">${link(s.url, esc(pick(s.button)), "fgo")}${(s.links || []).map((l) => link(l.url, esc(pick(l.label)))).join("")}</p>
       ${s.note ? `<p class="fnote">${esc(pick(s.note)).replace("{by}", s.by_url ? link(s.by_url, esc(pick(s.by))) : esc(pick(s.by)))}</p>` : ""}
     </div>`;
-  return `<section class="friends"><h3>${esc(I18n.t("friendsTitle"))}</h3>${list.map(card).join("")}</section>`;
+  return `<aside class="friends"><h3>${esc(I18n.t("friendsTitle"))}</h3>${list.map(card).join("")}</aside>`;
 }
 
 // Turns the X post placeholders into embedded posts with X's own script (loaded once, do-not-track on).
@@ -228,17 +229,17 @@ function render() {
     <p class="note">${esc(t("notice"))}</p>
     <div class="victim">
       ${inc.victim ? memorial(inc.victim) : ""}
-      <div>
+      <div class="incmain">
         <p class="in-memory">${esc(t("inMemory"))}</p>
         <h2>${esc(I18n.pick(inc.title))}</h2>
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>
         ${timeline(inc.timeline)}
-        ${friends(inc.friends)}
         ${videos(inc.videos)}
         ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
           `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
       </div>
+      ${friends(inc.friends)}
     </div>`;
   loadXPosts();
 
