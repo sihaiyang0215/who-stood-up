@@ -155,6 +155,23 @@
    }
   },
   {
+   "date": "2026-12-18",
+   "text": {
+    "zh": "梁先生的葬礼定于12月18日在布鲁克林万寿殡仪馆举行。",
+    "en": "Liang's funeral is scheduled for Dec. 18 at Wan Shou Funeral Home in Brooklyn.",
+    "es": "El funeral de Liang está programado para el 18 de diciembre en la funeraria Wan Shou de Brooklyn.",
+    "fr": "Les obsèques de Liang sont prévues le 18 décembre au Wan Shou Funeral Home à Brooklyn.",
+    "ko": "량의 장례식은 12월 18일 브루클린의 완서우 장례식장에서 열릴 예정이다.",
+    "ja": "リャンさんの葬儀は12月18日、ブルックリンのWan Shou Funeral Homeで行われる予定。",
+    "vi": "Tang lễ của ông Liang dự kiến diễn ra ngày 18/12 tại Wan Shou Funeral Home ở Brooklyn."
+   },
+   "sources": [
+    "https://www.newsweek.com/lil-tjay-releases-music-video-defending-jacky-liang-murder-suspect-12825650"
+   ],
+   "drafted": true,
+   "upcoming": true
+  },
+  {
    "date": "2027-02-08",
    "upcoming": true,
    "sources": [
@@ -764,7 +781,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-15",
+ "last_collected": "2026-12-16",
  "officials": [
   {
    "id": "mamdani",
@@ -8713,6 +8730,111 @@
     "ja": "近年見た中で最も衝撃的で残忍な事件の一つだ。",
     "vi": "Đây là một trong những vụ gây sốc và tàn bạo nhất chúng ta thấy trong thời gian gần đây."
    }
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-15",
+   "summary": {
+    "zh": "Mamdani表示，Liang的惨死促使许多亚裔纽约人讲述自己因种族或族裔遭受攻击和骚扰的经历。",
+    "en": "Mamdani said Liang's killing led many Asian New Yorkers to share experiences of being attacked and harassed because of their ethnicity or race.",
+    "es": "Mamdani dijo que el asesinato de Liang llevó a muchos neoyorquinos asiáticos a compartir experiencias de ataques y acoso por su etnia o raza.",
+    "fr": "Mamdani a déclaré que le meurtre de Liang a poussé de nombreux New-Yorkais asiatiques à partager leurs expériences d'agressions et de harcèlement en raison de leur origine ou race.",
+    "ko": "Mamdani는 Liang의 죽음으로 많은 아시아계 뉴요커가 인종이나 민족 때문에 겪은 공격과 괴롭힘 경험을 나누고 있다고 말했다.",
+    "ja": "Mamdaniは、Liangさんの死をきっかけに多くのアジア系ニューヨーカーが民族や人種ゆえの攻撃や嫌がらせの経験を語り始めたと述べた。",
+    "vi": "Mamdani nói cái chết của Liang khiến nhiều người New York gốc Á chia sẻ trải nghiệm bị tấn công và quấy rối vì sắc tộc hoặc chủng tộc."
+   },
+   "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/teen-pleads-not-guilty-to-murder-in-new-york-subway-beating-of-chinese-chef-jacky-liang",
+   "quote": "Jacky’s horrific killing has brought forth so many Asian New Yorkers and Chinese-American New Yorkers specifically in sharing their own experiences of being attacked, of facing harassment solely because of their ethnicity or their race",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-16",
+   "review_note": "Drafted by claude-sonnet-5-5. Descriptive 'horrific killing' is C2; names anti-Asian harassment as a problem, so race_candor applies."
+  },
+  {
+   "official": "tisch",
+   "type": "A",
+   "date": "2026-12-14",
+   "summary": {
+    "zh": "Tisch 与联邦官员举行联合记者会，宣布在 Jacky Liang 去世后改善纽约地铁安全的新执法举措。",
+    "en": "Tisch and federal officials held a joint press conference announcing new law enforcement initiatives to improve subway safety after Jacky Liang's death.",
+    "es": "Tisch y funcionarios federales ofrecieron una conferencia de prensa conjunta para anunciar nuevas iniciativas policiales para mejorar la seguridad del metro tras la muerte de Jacky Liang.",
+    "fr": "Tisch et des responsables fédéraux ont tenu une conférence de presse conjointe pour annoncer de nouvelles initiatives policières visant à améliorer la sécurité du métro après la mort de Jacky Liang.",
+    "ko": "Tisch와 연방 당국자들은 Jacky Liang 사망 이후 지하철 안전을 높이기 위한 새로운 법 집행 조치를 공동 기자회견에서 발표했다.",
+    "ja": "Tisch と連邦当局者は、Jacky Liang の死を受け、地下鉄の安全向上に向けた新たな法執行の取り組みを共同記者会見で発表した。",
+    "vi": "Tisch và các quan chức liên bang đã họp báo chung công bố các biện pháp thực thi pháp luật mới nhằm cải thiện an toàn tàu điện ngầm sau cái chết của Jacky Liang."
+   },
+   "source": "https://www.foxnews.com/video/6409803177112",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-16",
+   "review_note": "Drafted by claude-sonnet-5-5. The article says Tisch and federal officials held a joint press conference announcing new law enforcement initiatives for subway safety after Liang's death. The date is not stated, so 2026-12-14 (the"
+  },
+  {
+   "official": "tisch",
+   "type": "A",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "Tisch 领导的纽约警察局宣布加快向地铁系统增派200名警察,此前已增派100名。",
+    "en": "The NYPD under Tisch announced it will speed up deployment of 200 additional officers to the subway, on top of the 100 already added.",
+    "es": "El NYPD, bajo Tisch, anunció que acelerará el despliegue de 200 agentes adicionales en el metro, además de los 100 ya añadidos.",
+    "fr": "Le NYPD, dirigé par Tisch, a annoncé l'accélération du déploiement de 200 agents supplémentaires dans le métro, en plus des 100 déjà ajoutés.",
+    "ko": "Tisch가 이끄는 NYPD는 이미 추가한 100명에 더해 지하철에 경찰 200명을 추가로 앞당겨 배치한다고 발표했다.",
+    "ja": "Tisch率いるNYPDは、すでに追加した100人に加え、地下鉄に警官200人を前倒しで増派すると発表した。",
+    "vi": "NYPD do Tisch đứng đầu thông báo đẩy nhanh việc triển khai thêm 200 cảnh sát vào tàu điện ngầm, ngoài 100 người đã bổ sung."
+   },
+   "source": "https://abcnews.com/US/200-extra-officers-deployed-nyc-subway-system-wake/story?id=138969745",
+   "kind": "resource",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-16",
+   "review_note": "Drafted by claude-sonnet-5-5. NYPD announced speeding up deployment of 200 additional transit officers (article published Dec. 15; 'Wednesday' is ambiguous, so the date is best estimated as 2026-12-10)."
+  },
+  {
+   "official": "tisch",
+   "type": "W",
+   "date": "2026-12-10",
+   "summary": {
+    "zh": "Tisch 表示地铁十起凶杀不可接受,必须解决精神健康、累犯和少年暴力激增等根本因素。",
+    "en": "Tisch said ten subway murders is unacceptable and that underlying factors such as mental health, recidivism and juvenile violence must be addressed.",
+    "es": "Tisch dijo que diez asesinatos en el metro es inaceptable y que hay que abordar factores como la salud mental, la reincidencia y la violencia juvenil.",
+    "fr": "Tisch a déclaré que dix meurtres dans le métro sont inacceptables et qu'il faut s'attaquer à la santé mentale, à la récidive et à la violence juvénile.",
+    "ko": "Tisch는 지하철 살인 10건은 용납할 수 없으며 정신건강, 재범, 청소년 폭력 등 근본 원인을 해결해야 한다고 말했다.",
+    "ja": "Tischは、地下鉄での殺人10件は容認できず、精神衛生、再犯、少年暴力などの根本要因に対処すべきだと述べた。",
+    "vi": "Tisch nói mười vụ giết người trong tàu điện ngầm là không thể chấp nhận và cần giải quyết các nguyên nhân gốc như sức khỏe tâm thần, tái phạm và bạo lực vị thành niên."
+   },
+   "source": "https://abcnews.com/US/200-extra-officers-deployed-nyc-subway-system-wake/story?id=138969745",
+   "quote": "Ten murders is unacceptable. Nothing changes if we don't address the underlying factors that we know are driving them: the mental health crisis, recidivism and in the case, unfortunately, of Mr. Liang, the explosion of juvenile violence",
+   "condemn": 1,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-16",
+   "review_note": "Drafted by claude-sonnet-5-5. Does not name the act as a crime or murder of Liang; calls for addressing juvenile violence and other factors (named measures), so C1 with a specific demand. Date estimated from 'Wednesday'."
+  },
+  {
+   "official": "hochul",
+   "type": "W",
+   "date": "2026-12-09",
+   "summary": {
+    "zh": "Hochul 称 Liang 之死是毫无意义的谋杀,并表示必须采取一切手段行动。",
+    "en": "Hochul called Liang's death a senseless murder, said he should still be alive, and said action must be taken with everything under state control.",
+    "es": "Hochul calificó la muerte de Liang de asesinato sin sentido y dijo que se debe actuar con todo lo que esté bajo su control.",
+    "fr": "Hochul a qualifié la mort de Liang de meurtre insensé et dit qu'il faut agir avec tous les moyens disponibles.",
+    "ko": "Hochul은 Liang의 죽음을 무의미한 살인이라 부르며 가능한 모든 수단으로 조치해야 한다고 말했다.",
+    "ja": "Hochulは、Liangの死を無意味な殺人と呼び、持てる力のすべてで行動すべきだと述べた。",
+    "vi": "Hochul gọi cái chết của Liang là vụ giết người vô nghĩa và nói phải hành động bằng mọi nguồn lực có thể."
+   },
+   "source": "https://abcnews.com/US/200-extra-officers-deployed-nyc-subway-system-wake/story?id=138969745",
+   "quote": "Jacky should still be alive today, and I join in the outrage of New Yorkers over this senseless, senseless murder, and we must take action with everything under our control.",
+   "condemn": 3,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-16",
+   "review_note": "Drafted by claude-sonnet-5-5. Calls it a murder and expresses outrage (C3); calls for subway safety measures, more NYPD hiring and a National Guard surge (specific). Date is Tuesday before the Dec. 15 article, estimated as Dec. 9."
   }
  ],
  "silence_checked": [],
