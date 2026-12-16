@@ -18,7 +18,6 @@ on:
     - cron: "0 8 * * *"
     - cron: "0 9 * * *"
     - cron: "7 5 * * *"    # TEMP schedule test (21:07 Pacific)
-    - cron: "10 5 * * *"   # TEMP schedule test (21:10 Pacific); the "when" job skips the collect job for it
   workflow_dispatch:
     inputs:
       days:
