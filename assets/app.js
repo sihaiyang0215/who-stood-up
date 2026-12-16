@@ -17,13 +17,17 @@ async function load() {
     const cat = e.target.dataset?.cat;
     if (!cat) return;
     state.cat = cat; state.asian = e.target.dataset.asian === "1";
-    // The Asian American tab always shows reactions to other incidents; the other tabs follow the checkbox.
+    // "Other violent incidents" is ticked by default on the Asian American tab and off on the others; each
+    // remembers the reader's own choice.
     const box = document.getElementById("showOther");
-    state.other = box.dataset.user === "1" || asianOnly(); box.disabled = asianOnly(); box.checked = state.other;
+    state.other = asianOnly() ? box.dataset.asian !== "0" : box.dataset.user === "1"; box.checked = state.other;
     render(); resetBoxes();
   };
   document.getElementById("showParty").onchange = (e) => { state.party = e.target.checked; render(); };
-  document.getElementById("showOther").onchange = (e) => { e.target.dataset.user = e.target.checked ? "1" : ""; state.other = e.target.checked; render(); };
+  document.getElementById("showOther").onchange = (e) => {
+    e.target.dataset[asianOnly() ? "asian" : "user"] = e.target.checked ? "1" : "0";
+    state.other = e.target.checked; render();
+  };
   document.querySelector("#board tbody").onclick = (e) => {
     const tr = e.target.closest("tr[data-id]");
     if (tr) select(tr.dataset.id === state.sel ? null : tr.dataset.id);
@@ -198,7 +202,7 @@ function floydLine(o) {
   const said = state.other && f ? one(f) : "";
   // Further statements on other violent incidents (floyd_more), each on its own line.
   const extra = state.other && f ? (o.floyd_more || []).map((x) => `<br><span class="said then">${one(x)}</span>`).join("") : "";
-  const more = extra + (asianOnly() ? otherLines(o) : "");
+  const more = extra + (asianOnly() && state.other ? otherLines(o) : "");
   const her = asianOnly() && o.heritage?.source ? link(o.heritage.source, esc(t("heritageSrc")), "src") : "";
   if (!said && !her && !more) return "";
   return `<br><span class="said then">${said}${said && her ? " · " : ""}${her}</span>${more}`;
@@ -273,7 +277,7 @@ function render() {
     .filter((r) => !asianOnly() || r.o.heritage?.group === "asian")
     .sort((a, b) => (b.s.checked - a.s.checked) || (b.s.total - a.s.total));
   const an = document.getElementById("asianNote");
-  an.textContent = [asianOnly() ? t("asianNote") : "", state.other ? t("blmNote").replace("{date}", inc.floyd_checked || "") : ""].filter(Boolean).join(" ");
+  an.textContent = [asianOnly() ? t("asianNote") : "", asianOnly() && state.other ? t("asianOtherNote") : "", state.other ? t("blmNote").replace("{date}", inc.floyd_checked || "") : ""].filter(Boolean).join(" ");
   an.hidden = !an.textContent;
 
   document.querySelector("#board tbody").innerHTML = rows.map(({ o, s, cat }, i) => {
