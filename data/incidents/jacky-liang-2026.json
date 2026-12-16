@@ -269,6 +269,344 @@
    "by_url": "https://x.com/insight_alchemy"
   }
  ],
+ "laws": [
+  {
+   "group": "new",
+   "id": "A11222 / S9938",
+   "name": {
+    "zh": "《梁杰财公共安全法》",
+    "en": "Jacky Liang Public Safety Law",
+    "es": "Ley de Seguridad Pública Jacky Liang",
+    "fr": "Loi Jacky Liang sur la sécurité publique",
+    "ko": "재키 량 공공안전법",
+    "ja": "ジャッキー・リャン公共安全法",
+    "vi": "Luật An toàn Công cộng Jacky Liang"
+   },
+   "where": {
+    "zh": "纽约州 · 法案",
+    "en": "New York State · bill",
+    "es": "Estado de Nueva York · proyecto de ley",
+    "fr": "État de New York · projet de loi",
+    "ko": "뉴욕주 · 법안",
+    "ja": "ニューヨーク州・法案",
+    "vi": "Bang New York · dự luật"
+   },
+   "status": {
+    "zh": "州众议院、州参议院法典委员会审议中",
+    "en": "In Assembly and Senate Codes committees",
+    "es": "En los comités de Códigos de la Asamblea y el Senado",
+    "fr": "En commission des codes à l’Assemblée et au Sénat",
+    "ko": "주하원·주상원 법제위원회 심의 중",
+    "ja": "州下院・州上院の法典委員会で審議中",
+    "vi": "Đang ở ủy ban Bộ luật của Hạ viện và Thượng viện bang"
+   },
+   "state": "pending",
+   "checked": "2026-12-15",
+   "summary": {
+    "zh": "在车站、车厢等公共交通场所犯下特定罪行的，按高一级罪名论处；新设“公共交通鲁莽危害罪”（A-I 级重罪）。",
+    "en": "Specified crimes committed on public transit (stations, trains, buses) are charged one degree higher; reckless endangerment on public transit becomes a class A-I felony.",
+    "es": "Ciertos delitos cometidos en el transporte público (estaciones, trenes, autobuses) se juzgan un grado más alto; el peligro temerario en el transporte público pasa a ser delito grave de clase A-I.",
+    "fr": "Certains crimes commis dans les transports publics (stations, trains, bus) sont poursuivis un degré plus haut ; la mise en danger délibérée dans les transports publics devient un crime de classe A-I.",
+    "ko": "역·열차·버스 등 대중교통에서 저지른 특정 범죄를 한 단계 높은 죄로 처벌하고, 대중교통 내 무모한 위험 초래를 A-I급 중범죄로 신설합니다.",
+    "ja": "駅や車両など公共交通機関での特定の犯罪を一段階重い罪として扱い、公共交通機関での無謀な危険行為をA-I級重罪として新設します。",
+    "vi": "Một số tội phạm trên phương tiện công cộng (nhà ga, tàu, xe buýt) bị xử nặng hơn một bậc; hành vi gây nguy hiểm liều lĩnh trên phương tiện công cộng thành trọng tội loại A-I."
+   },
+   "relation": {
+    "zh": "2026-05-01 提出。案发后，12-12 由州众议院主提案人更名为《梁杰财公共安全法》，并扩大适用于未成年人。",
+    "en": "Introduced 2026-05-01. After the attack, on 12-12, the Assembly sponsor renamed it for Jacky Liang and extended it to minors.",
+    "es": "Presentado el 2026-05-01. Tras el ataque, el 12-12, su autor en la Asamblea le dio el nombre de Jacky Liang y lo amplió a menores.",
+    "fr": "Déposé le 2026-05-01. Après l’agression, le 12-12, son auteur à l’Assemblée l’a renommé d’après Jacky Liang et l’a étendu aux mineurs.",
+    "ko": "2026-05-01 발의. 사건 후 12-12 주하원 대표 발의자가 재키 량의 이름으로 개칭하고 미성년자까지 적용을 넓혔습니다.",
+    "ja": "2026-05-01提出。事件後の12-12、州下院の提出者がジャッキー・リャンさんの名を冠し、未成年者にも適用を広げました。",
+    "vi": "Đề xuất ngày 2026-05-01. Sau vụ tấn công, ngày 12-12, người đề xuất ở Hạ viện đổi tên theo Jacky Liang và mở rộng áp dụng cho trẻ vị thành niên."
+   },
+   "people": [
+    {
+     "role": "sponsor_assembly",
+     "official": "chang",
+     "name": "Lester Chang"
+    },
+    {
+     "role": "sponsor_senate",
+     "official": "chan",
+     "name": "Stephen Chan"
+    },
+    {
+     "role": "cosponsors",
+     "names": [
+      "Alec Brook-Krasny",
+      "Daniel Norber",
+      "Michael Novakhov",
+      "Edward Ra",
+      "George Borrello",
+      "Patricia Canzoneri-Fitzpatrick",
+      "Patrick Gallivan",
+      "Andrew Lanza"
+     ],
+     "more": true
+    }
+   ],
+   "match": [
+    "A11222",
+    "S9938",
+    "Jacky Liang Public Safety"
+   ],
+   "links": [
+    {
+     "url": "https://www.nysenate.gov/legislation/bills/2025/A11222",
+     "label": {
+      "zh": "州众议院版本 A11222",
+      "en": "Assembly bill A11222",
+      "es": "Proyecto A11222 de la Asamblea",
+      "fr": "Projet A11222 de l’Assemblée",
+      "ko": "주하원 법안 A11222",
+      "ja": "州下院法案 A11222",
+      "vi": "Dự luật Hạ viện A11222"
+     }
+    },
+    {
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S9938",
+     "label": {
+      "zh": "州参议院版本 S9938",
+      "en": "Senate bill S9938",
+      "es": "Proyecto S9938 del Senado",
+      "fr": "Projet S9938 du Sénat",
+      "ko": "주상원 법안 S9938",
+      "ja": "州上院法案 S9938",
+      "vi": "Dự luật Thượng viện S9938"
+     }
+    }
+   ],
+   "friend": true
+  },
+  {
+   "group": "new",
+   "id": "",
+   "name": {
+    "zh": "特朗普行政令《建立打击暴力犯罪全国协定》",
+    "en": "Executive order: Establishing the National Compact to Defeat Violent Crime",
+    "es": "Orden ejecutiva: Pacto Nacional para Derrotar el Crimen Violento",
+    "fr": "Décret : Pacte national pour vaincre la criminalité violente",
+    "ko": "행정명령: 폭력 범죄 근절을 위한 전국 협약 수립",
+    "ja": "大統領令「暴力犯罪撲滅のための全国協定の設立」",
+    "vi": "Sắc lệnh: Thiết lập Hiệp ước Quốc gia Đánh bại Tội phạm Bạo lực"
+   },
+   "where": {
+    "zh": "联邦 · 总统行政令",
+    "en": "Federal · executive order",
+    "es": "Federal · orden ejecutiva",
+    "fr": "Fédéral · décret présidentiel",
+    "ko": "연방 · 대통령 행정명령",
+    "ja": "連邦・大統領令",
+    "vi": "Liên bang · sắc lệnh tổng thống"
+   },
+   "status": {
+    "zh": "2026-12-10 签署",
+    "en": "Signed 2026-12-10",
+    "es": "Firmada el 2026-12-10",
+    "fr": "Signé le 2026-12-10",
+    "ko": "2026-12-10 서명",
+    "ja": "2026-12-10署名",
+    "vi": "Ký ngày 2026-12-10"
+   },
+   "state": "done",
+   "checked": "2026-12-15",
+   "summary": {
+    "zh": "要求司法部在 45 天内起草示范州法，各州自愿加入，加入的州在联邦拨款等方面优先。示范法包括：犯下严重暴力罪行的未成年人按成年人起诉，部分暴力重罪最低刑期 30 年，第三次严重重罪判终身监禁不得假释。行政令本身不改变任何州法。",
+    "en": "Directs the Justice Department to draft model state laws within 45 days; states may join and get priority for some federal grants. The model laws include trying minors who commit serious violent crimes as adults, a 30-year minimum for some violent felonies, and life without parole for a third serious felony. The order itself changes no state law.",
+    "es": "Ordena al Departamento de Justicia redactar en 45 días leyes estatales modelo; los estados pueden sumarse y tener prioridad en algunas subvenciones federales. Incluyen juzgar como adultos a menores que cometan delitos violentos graves, un mínimo de 30 años para ciertos delitos violentos y cadena perpetua sin libertad condicional por un tercer delito grave. La orden no cambia por sí sola ninguna ley estatal.",
+    "fr": "Charge le ministère de la Justice de rédiger sous 45 jours des lois types pour les États ; ceux qui y adhèrent sont prioritaires pour certaines subventions fédérales. Elles prévoient de juger comme des adultes les mineurs auteurs de crimes violents graves, un minimum de 30 ans pour certains crimes violents et la perpétuité sans libération conditionnelle au troisième crime grave. Le décret ne modifie lui-même aucune loi d’État.",
+    "ko": "법무부에 45일 안에 주(州) 모범 법안을 마련하도록 지시하며, 참여하는 주는 일부 연방 보조금에서 우선권을 받습니다. 모범 법안에는 중대한 폭력 범죄를 저지른 미성년자를 성인으로 기소, 일부 폭력 중범죄 최저 30년형, 세 번째 중범죄 시 가석방 없는 종신형이 포함됩니다. 행정명령 자체는 주법을 바꾸지 않습니다.",
+    "ja": "司法省に45日以内に州のモデル法案を作るよう指示し、参加した州は一部の連邦補助金で優先されます。モデル法には、重大な暴力犯罪を犯した未成年者を成人として起訴すること、一部の暴力重罪で最低30年の刑、3度目の重罪で仮釈放なしの終身刑が含まれます。大統領令自体は州法を変えません。",
+    "vi": "Yêu cầu Bộ Tư pháp soạn luật mẫu cho các bang trong 45 ngày; bang nào tham gia được ưu tiên một số khoản tài trợ liên bang. Luật mẫu gồm: xét xử như người lớn với trẻ vị thành niên phạm tội bạo lực nghiêm trọng, án tối thiểu 30 năm cho một số trọng tội bạo lực, và chung thân không ân xá cho trọng tội nghiêm trọng lần thứ ba. Bản thân sắc lệnh không thay đổi luật bang nào."
+   },
+   "relation": {
+    "zh": "特朗普在签署时提到本案。",
+    "en": "Trump cited this case when he signed it.",
+    "es": "Trump citó este caso al firmarla.",
+    "fr": "Trump a cité cette affaire en le signant.",
+    "ko": "트럼프는 서명하며 이 사건을 언급했습니다.",
+    "ja": "トランプ氏は署名の際に本件に言及しました。",
+    "vi": "Trump nhắc đến vụ này khi ký."
+   },
+   "people": [
+    {
+     "role": "signer",
+     "official": "trump",
+     "name": "Donald Trump"
+    }
+   ],
+   "match": [
+    "executive order"
+   ],
+   "links": [
+    {
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+     "label": {
+      "zh": "行政令原文（白宫官网）",
+      "en": "Order text (White House)",
+      "es": "Texto de la orden (Casa Blanca)",
+      "fr": "Texte du décret (Maison-Blanche)",
+      "ko": "행정명령 원문(백악관)",
+      "ja": "大統領令の原文（ホワイトハウス）",
+      "vi": "Văn bản sắc lệnh (Nhà Trắng)"
+     }
+    }
+   ]
+  },
+  {
+   "group": "existing",
+   "id": "",
+   "name": {
+    "zh": "Raise the Age（提高刑事责任年龄）",
+    "en": "Raise the Age",
+    "es": "Raise the Age (elevar la edad penal)",
+    "fr": "Raise the Age (relèvement de l’âge pénal)",
+    "ko": "Raise the Age(형사책임 연령 상향)",
+    "ja": "Raise the Age（刑事責任年齢の引き上げ）",
+    "vi": "Raise the Age (nâng tuổi chịu trách nhiệm hình sự)"
+   },
+   "where": {
+    "zh": "纽约州 · 2017 年通过",
+    "en": "New York State · passed 2017",
+    "es": "Estado de Nueva York · aprobada en 2017",
+    "fr": "État de New York · adoptée en 2017",
+    "ko": "뉴욕주 · 2017년 통과",
+    "ja": "ニューヨーク州・2017年成立",
+    "vi": "Bang New York · thông qua năm 2017"
+   },
+   "status": {
+    "zh": "现行有效",
+    "en": "In force",
+    "es": "En vigor",
+    "fr": "En vigueur",
+    "ko": "시행 중",
+    "ja": "施行中",
+    "vi": "Đang có hiệu lực"
+   },
+   "state": "done",
+   "checked": "2026-12-15",
+   "summary": {
+    "zh": "把成人刑事责任年龄提高到 18 岁：2018 年 10 月起适用于 16 岁，2019 年 10 月起适用于 17 岁。多数 16、17 岁被告的案件改由家事法庭或刑事法院的青少年庭审理。",
+    "en": "Raised the age of criminal responsibility to 18: from October 2018 for 16-year-olds and October 2019 for 17-year-olds. Most cases against 16- and 17-year-olds go to Family Court or a youth part of criminal court.",
+    "es": "Elevó la edad de responsabilidad penal a 18 años: desde octubre de 2018 para los de 16 y octubre de 2019 para los de 17. La mayoría de los casos de 16 y 17 años van al Tribunal de Familia o a una sala juvenil del tribunal penal.",
+    "fr": "A relevé l’âge de la responsabilité pénale à 18 ans : dès octobre 2018 pour les 16 ans et octobre 2019 pour les 17 ans. La plupart des affaires visant des 16-17 ans vont au tribunal de la famille ou à une chambre pour mineurs du tribunal pénal.",
+    "ko": "형사책임 연령을 18세로 올렸습니다. 16세는 2018년 10월, 17세는 2019년 10월부터 적용됩니다. 16·17세 피고인 사건 대부분은 가정법원이나 형사법원 청소년부에서 다룹니다.",
+    "ja": "刑事責任年齢を18歳に引き上げました。16歳は2018年10月、17歳は2019年10月から適用。16・17歳の被告の多くは家庭裁判所か刑事裁判所の少年部で審理されます。",
+    "vi": "Nâng tuổi chịu trách nhiệm hình sự lên 18: áp dụng cho người 16 tuổi từ tháng 10/2018 và 17 tuổi từ tháng 10/2019. Phần lớn vụ án của người 16, 17 tuổi được xử tại Tòa Gia đình hoặc phân tòa thanh thiếu niên của tòa hình sự."
+   },
+   "relation": {
+    "zh": "本案嫌犯都是未成年人，案发后有官员要求修改这部法律。",
+    "en": "All suspects in this case are minors; since the attack some officials have called for changing this law.",
+    "es": "Todos los sospechosos son menores; desde el ataque, algunos cargos piden cambiar esta ley.",
+    "fr": "Tous les suspects sont mineurs ; depuis l’agression, des élus demandent de modifier cette loi.",
+    "ko": "이 사건 용의자는 모두 미성년자이며, 사건 후 일부 공직자가 이 법의 개정을 요구했습니다.",
+    "ja": "本件の容疑者は全員未成年で、事件後この法律の改正を求める公職者が出ています。",
+    "vi": "Các nghi phạm trong vụ này đều là trẻ vị thành niên; sau vụ tấn công, một số quan chức đòi sửa luật này."
+   },
+   "people": [],
+   "match": [
+    "Raise the Age"
+   ],
+   "links": [
+    {
+     "url": "https://www.ny.gov/programs/raise-age-0",
+     "label": {
+      "zh": "州政府介绍",
+      "en": "State overview",
+      "es": "Información del estado",
+      "fr": "Présentation de l’État",
+      "ko": "주정부 안내",
+      "ja": "州政府の説明",
+      "vi": "Giới thiệu của bang"
+     }
+    }
+   ]
+  },
+  {
+   "group": "existing",
+   "id": "A10024 / S8944",
+   "name": {
+    "zh": "认罪协议低于法定最低刑期",
+    "en": "Pleas below mandatory minimums",
+    "es": "Acuerdos por debajo de la pena mínima",
+    "fr": "Plaidoyers sous les peines minimales",
+    "ko": "법정 최저형 미만 유죄 협상",
+    "ja": "法定最低刑を下回る司法取引",
+    "vi": "Nhận tội dưới mức án tối thiểu"
+   },
+   "where": {
+    "zh": "纽约州 · 法律",
+    "en": "New York State · law",
+    "es": "Estado de Nueva York · ley",
+    "fr": "État de New York · loi",
+    "ko": "뉴욕주 · 법률",
+    "ja": "ニューヨーク州・法律",
+    "vi": "Bang New York · luật"
+   },
+   "status": {
+    "zh": "州长 2026 年 11 月签署生效",
+    "en": "Signed by the governor, November 2026",
+    "es": "Firmada por la gobernadora, noviembre de 2026",
+    "fr": "Signée par la gouverneure, novembre 2026",
+    "ko": "주지사 2026년 11월 서명",
+    "ja": "知事が2026年11月に署名",
+    "vi": "Thống đốc ký tháng 11/2026"
+   },
+   "state": "done",
+   "checked": "2026-12-15",
+   "summary": {
+    "zh": "法官、检察官和被告三方同意、且符合“司法利益”时，法院可以接受低于法定最低刑期的认罪协议。",
+    "en": "When the judge, the prosecutor and the defendant all agree and it serves the interest of justice, a court may accept a plea below the statutory minimum.",
+    "es": "Si el juez, la fiscalía y el acusado están de acuerdo y sirve al interés de la justicia, el tribunal puede aceptar un acuerdo por debajo del mínimo legal.",
+    "fr": "Si le juge, le procureur et l’accusé sont d’accord et que c’est dans l’intérêt de la justice, le tribunal peut accepter un plaidoyer sous le minimum légal.",
+    "ko": "판사·검사·피고인이 모두 동의하고 '정의의 이익'에 부합하면, 법원은 법정 최저형 미만의 유죄 협상을 받아들일 수 있습니다.",
+    "ja": "裁判官・検察・被告の三者が同意し「司法の利益」にかなう場合、裁判所は法定最低刑を下回る司法取引を認めることができます。",
+    "vi": "Khi thẩm phán, công tố viên và bị cáo đều đồng ý và vì lợi ích công lý, tòa có thể chấp nhận thỏa thuận nhận tội dưới mức tối thiểu luật định."
+   },
+   "relation": {
+    "zh": "在案发前几天签署，案发后有官员批评这部法律。",
+    "en": "Signed days before the attack; since then some officials have criticized it.",
+    "es": "Firmada días antes del ataque; desde entonces, algunos cargos la critican.",
+    "fr": "Signée quelques jours avant l’agression ; depuis, des élus la critiquent.",
+    "ko": "사건 며칠 전 서명되었고, 사건 후 일부 공직자가 이 법을 비판했습니다.",
+    "ja": "事件の数日前に署名され、事件後に批判する公職者が出ています。",
+    "vi": "Được ký vài ngày trước vụ tấn công; sau đó một số quan chức chỉ trích luật này."
+   },
+   "people": [
+    {
+     "role": "signer",
+     "official": "hochul",
+     "name": "Kathy Hochul"
+    },
+    {
+     "role": "sponsor_assembly",
+     "name": "Gabriella Romero"
+    },
+    {
+     "role": "sponsor_senate",
+     "name": "Zellnor Myrie"
+    }
+   ],
+   "match": [
+    "signing a bill"
+   ],
+   "links": [
+    {
+     "url": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+     "label": {
+      "zh": "法律原文和进度",
+      "en": "Text and status",
+      "es": "Texto y estado",
+      "fr": "Texte et état",
+      "ko": "원문과 진행 상황",
+      "ja": "本文と経過",
+      "vi": "Văn bản và tiến trình"
+     }
+    }
+   ]
+  }
+ ],
  "videos": [
   {
    "youtube": "5FeTrFM65FU",

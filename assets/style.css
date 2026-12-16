@@ -204,3 +204,23 @@ html { scroll-behavior: smooth; }
 .friend .fnote { font-size: .75rem; color: var(--muted); margin: 0; }
 .friend .fnote a { color: var(--link); }
 .friend .twitter-tweet { margin: .2rem 0 .6rem !important; }
+
+/* Related laws: one card per law, two groups. */
+.laws .lgroup { font-size: .95rem; color: var(--muted); font-weight: 500; margin: 1.2rem 0 .5rem; }
+.law { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 0 0 .8rem; }
+.law p { margin: 0 0 .5rem; }
+.law h3 { font-size: 1.05rem; margin: 0 0 .4rem; font-weight: 500; }
+.law .lhead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: .82rem; }
+.law .lstate { font-size: .75rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--muted); }
+.law .lstate.pending { border-color: #b38a3a; color: var(--some); }
+.law .lsum { font-size: .9rem; color: var(--muted); line-height: 1.6; }
+.law .lrel { font-size: .88rem; font-weight: 400; }
+.law .lpeople { width: 100%; font-size: .85rem; border-collapse: collapse; margin: 0 0 .6rem; }
+.law .lpeople th { text-align: left; font-weight: 400; color: var(--muted); padding: 3px 12px 3px 0; vertical-align: top; white-space: nowrap; width: 1%; }
+.law .lpeople td { padding: 3px 0; }
+.law .lpeople ul { list-style: none; margin: 0; padding: 0; }
+.law .lpeople li { margin: 0 0 .25rem; }
+.law button.who { font: inherit; background: none; border: 0; padding: 0; color: var(--link); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.law .llinks { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: .88rem; margin: 0; }
+.law .llinks a { color: var(--link); }
+.law .llinks a.fgo { background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 500; border-radius: 8px; padding: 8px 16px; }

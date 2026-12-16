@@ -33,6 +33,10 @@ async function load() {
     if (tr && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); select(tr.dataset.id); }
   };
   document.getElementById("scrim").onclick = () => select(null);
+  document.getElementById("laws").onclick = (e) => {
+    const b = e.target.closest("button[data-who]");
+    if (b) select(b.dataset.who);
+  };
   document.getElementById("incident").onclick = (e) => {
     const b = e.target.closest("button[data-yt]");
     if (!b) return;
@@ -273,7 +277,56 @@ function render() {
     return `<li>${esc(I18n.pick(p.name))}: ${src}${ph.license ? ` · ${esc(ph.license)}` : ""}</li>`;
   }).join("");
 
+  renderLaws();
   renderToc();
+}
+
+// Related laws: bills, executive orders and existing laws tied to the case, in two groups.
+// Facts only, not scored. "Who mentioned it" is found by matching each law's `match` phrases
+// in the records' English summary and quote, so it stays in step with the records.
+function renderLaws() {
+  const el = document.getElementById("laws");
+  const laws = state.inc.laws || [];
+  el.hidden = !laws.length;
+  if (!laws.length) return;
+  const t = (k) => I18n.t(k), pick = (x) => I18n.pick(x);
+  const byId = (id) => state.inc.officials.find((o) => o.id === id);
+  // A person: a button that opens their panel when they are in the ranking, plain text otherwise.
+  const who = (id, name) => {
+    const o = id && byId(id);
+    if (!o) return esc(name);
+    const party = state.party && o.party ? " " + partyTag(o.party) : "";
+    return `<button class="who" data-who="${esc(o.id)}">${esc(pick(o.name))}</button>${party}`;
+  };
+  const roles = { sponsor_assembly: "lawSponsorAssembly", sponsor_senate: "lawSponsorSenate", cosponsors: "lawCosponsors", signer: "lawSigner" };
+  const person = (p) => {
+    const names = p.names ? p.names.map((n) => esc(n)).join(", ") + (p.more ? ` ${esc(t("lawMore"))}` : "") : who(p.official, p.name);
+    return `<tr><th>${esc(t(roles[p.role]))}</th><td>${names}</td></tr>`;
+  };
+  const mentions = (l) => {
+    const hit = (r) => (l.match || []).some((m) => `${r.summary?.en || ""} ${r.quote || ""}`.toLowerCase().includes(m.toLowerCase()));
+    const rs = state.inc.records.filter((r) => r.status !== "claim" && r.status !== "excluded" && hit(r))
+      .sort((x, y) => x.date.localeCompare(y.date));
+    if (!rs.length) return "";
+    return `<tr><th>${esc(t("lawMentions"))}</th><td><ul>${rs.map((r) =>
+      `<li>${who(r.official, r.official)} <span class="muted">${esc(r.date.slice(5))}</span> · ${esc(pick(r.summary))}</li>`).join("")}</ul></td></tr>`;
+  };
+  const card = (l) => `<article class="law">
+      <p class="lhead"><span class="muted">${esc(pick(l.where))}${l.id ? ` · ${esc(l.id)}` : ""}</span>
+        <span class="lstate ${l.state === "pending" ? "pending" : ""}">${esc(pick(l.status))}</span></p>
+      <h3>${esc(pick(l.name))}</h3>
+      <p class="lsum">${esc(pick(l.summary))}</p>
+      <p class="lrel"><span class="muted">${esc(t("lawRelation"))}</span>${esc(pick(l.relation))}</p>
+      <table class="lpeople">${(l.people || []).map(person).join("")}${mentions(l)}</table>
+      <p class="llinks">${l.friend && state.inc.friends?.[0] ? link(state.inc.friends[0].url, esc(t("lawWrite")), "fgo") : ""}${(l.links || []).map((x) => link(x.url, esc(pick(x.label)))).join("")}</p>
+    </article>`;
+  const group = (g, title) => {
+    const ls = laws.filter((l) => l.group === g);
+    return ls.length ? `<h3 class="lgroup">${esc(t(title))} · ${ls.length}</h3>${ls.map(card).join("")}` : "";
+  };
+  const checked = laws.map((l) => l.checked).filter(Boolean).sort().pop() || "";
+  el.innerHTML = `<h2>${esc(t("lawsTitle"))}</h2><p class="muted">${esc(t("lawsIntro").replace("{date}", checked))}</p>
+    ${group("new", "lawsNew")}${group("existing", "lawsExisting")}`;
 }
 
 // Section index: fixed on the left on wide screens, a sticky strip on top on narrow ones.
@@ -282,7 +335,7 @@ function renderToc() {
   const t = (k) => I18n.t(k);
   const items = [
     ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
-    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
+    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["laws", t("lawsTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
   ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
   const nav = document.getElementById("toc");
   nav.setAttribute("aria-label", t("navTitle"));

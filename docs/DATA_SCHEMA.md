@@ -109,6 +109,19 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 `friends` on the incident: other people's sites that help with the case (letter tools, fundraisers, vigils), shown under the case timeline as "Friend sites". Not scored and not run by us. Each item: `url`, `title` (text), `tags` (a list of short labels per language), `text`, `button` (label for the main link), `links` (optional extra links, each `url` and `label`), `by` (who made it, text) with optional `by_url`, `x_post` (optional: one X post url, embedded under the text), and `note` (who runs it; `{by}` in it becomes `by`, linked to `by_url`). Any fact in `text`, such as a bill's status, carries its own "as of" date and is updated by hand; the collector does not touch it.
 
+## Related laws
+
+`laws` on the incident: bills, executive orders and existing laws with a clear link to the case, shown in their own "Related laws" section after the scoring criteria. Not scored. List only laws an official named in a record, or that news reports tie to the case. Each item:
+
+- `group`: `new` (new bills and executive orders) or `existing` (existing laws under criticism or calls for change).
+- `id` (bill numbers, may be empty), `name`, `where` (jurisdiction and kind), `status`, `summary`, `relation` (how it ties to the case): text in every language.
+- `state`: `pending` (shown highlighted) or `done`; `checked`: the date the status was last checked by hand.
+- `people`: each has `role` (`sponsor_assembly`, `sponsor_senate`, `cosponsors`, `signer`) and either `official` (an id in `officials`, shown as a button that opens their panel) with `name`, or `names` (plain list) with optional `more: true`.
+- `match`: phrases searched in each record's English summary and quote; matching records (not `claim` or `excluded`) are listed as "Who mentioned it".
+- `links`: official pages, each `url` and `label`. `friend: true` adds a button to the first friend site.
+
+The collector does not update this section; update `status` and `checked` by hand.
+
 ## Quote translations
 
 `quote` stays in the speaker's own words: one unbroken passage, never shortened with "..." or "…". `quote_tr` (records and `floyd` entries) holds a translation for each other site language, keyed by language code; the page shows it under the original when that language is chosen.
