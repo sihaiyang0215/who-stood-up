@@ -202,3 +202,4 @@ html { scroll-behavior: smooth; }
 .friend .factions a.fgo { background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 500; border-radius: 8px; padding: 8px 16px; }
 .friend .factions a.fgo:hover { opacity: .9; }
 .friend .fnote { font-size: .75rem; color: var(--muted); margin: 0; }
+.friend .fnote a { color: var(--link); }

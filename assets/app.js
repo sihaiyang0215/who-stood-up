@@ -111,7 +111,7 @@ function friends(list) {
       ${(pick(s.tags) || []).length ? `<p class="ftags">${pick(s.tags).map((x) => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
       ${s.text ? `<p class="ftext">${esc(pick(s.text))}</p>` : ""}
       <p class="factions">${link(s.url, esc(pick(s.button)), "fgo")}${(s.links || []).map((l) => link(l.url, esc(pick(l.label)))).join("")}</p>
-      ${s.note ? `<p class="fnote">${esc(pick(s.note))}</p>` : ""}
+      ${s.note ? `<p class="fnote">${esc(pick(s.note)).replace("{by}", s.by_url ? link(s.by_url, esc(pick(s.by))) : esc(pick(s.by)))}</p>` : ""}
     </div>`;
   return `<section class="friends"><h3>${esc(I18n.t("friendsTitle"))}</h3>${list.map(card).join("")}</section>`;
 }
