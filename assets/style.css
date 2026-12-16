@@ -190,12 +190,18 @@ html { scroll-behavior: smooth; }
 .who-text .said.then q { font-style: italic; }
 
 /* Friend sites: a quiet card, one clear button. */
-.victim > .friends { flex: 0 0 280px; margin: 0; }
-@media (max-width: 899px) { .victim > .friends { flex-basis: 100%; } }
-@media (min-width: 900px) {
+/* Narrow screens: below the case summary. Wide screens: fixed in the right margin, outside the
+   main column, mirroring the section index on the left; the main column gives up room for it. */
+.victim > .friends { flex: 0 0 100%; margin: 0; }
+@media (min-width: 1240px) {
+  header, main { margin-right: max(300px, calc((100vw - 1040px) / 2)); }
+  .victim > .friends { position: fixed; top: 96px; right: max(16px, calc((100vw - 1040px) / 2 - 290px)); width: 270px;
+    max-height: calc(100vh - 120px); overflow-y: auto; z-index: 4; }
   .friend .ftitle { font-size: .95rem; }
   .friend .ftext { font-size: .82rem; }
 }
+.friend details.xpost { margin: 0 0 .5rem; font-size: .85rem; }
+.friend details.xpost summary { cursor: pointer; color: var(--link); }
 .friends h3 { font-size: .9rem; margin: 0 0 .4rem; }
 .friend { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 0 0 .6rem; }
 .friend p { margin: 0 0 .5rem; }
