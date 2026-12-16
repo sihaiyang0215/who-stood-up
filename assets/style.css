@@ -226,7 +226,8 @@ html { scroll-behavior: smooth; }
 .law .lstate { font-size: .75rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--muted); }
 .law .lstate.pending { border-color: #b38a3a; color: var(--some); }
 .law .lsum { font-size: .9rem; color: var(--muted); line-height: 1.6; }
-.law .lrel { font-size: .88rem; font-weight: 400; }
+.law .lrel { font-size: .88rem; font-weight: 400; background: #221d12; border-left: 3px solid #b38a3a; border-radius: 0; color: #e6d3a8; padding: 8px 12px; }
+.law .lrel .muted { color: #d8b56a; font-weight: 500; }
 .law .lpeople { width: 100%; font-size: .85rem; border-collapse: collapse; margin: 0 0 .6rem; }
 .law .lpeople th { text-align: left; font-weight: 400; color: var(--muted); padding: 3px 12px 3px 0; vertical-align: top; white-space: nowrap; width: 1%; }
 .law .lpeople td { padding: 3px 0; }
