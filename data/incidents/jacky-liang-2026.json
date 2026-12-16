@@ -8176,6 +8176,36 @@
     "ja": "ジャッキー・リャンさんは今日も私たちと一緒にいるはずだった。",
     "vi": "Jacky Liang lẽ ra hôm nay vẫn ở bên chúng ta."
    }
+  },
+  {
+   "official": "ra",
+   "type": "W",
+   "date": "2026-12-03",
+   "summary": {
+    "zh": "梁杰财仍靠生命维持系统时，称三名青少年被控殴打他，是近来最骇人、最残暴的案件之一；引用数据称青少年重罪极少被定罪，要求着手修改《提高刑事责任年龄法》",
+    "en": "While Liang was on life support, called the beating by three teens among the most shocking and brutal cases in some time; cited data on few felony convictions of 16- and 17-year-olds and called for fixing Raise the Age",
+    "es": "Cuando Liang seguía con soporte vital, calificó la paliza de tres adolescentes como uno de los casos más brutales en tiempo; citó datos de pocas condenas a jóvenes de 16 y 17 años y pidió reformar Raise the Age",
+    "fr": "Alors que Liang était sous assistance vitale, a qualifié l’agression par trois adolescents de l’un des cas les plus brutaux depuis longtemps ; a cité le faible taux de condamnations des 16-17 ans et demandé de réformer Raise the Age",
+    "ko": "량이 생명유지장치에 의존하던 때, 십대 3명의 폭행을 근래 가장 충격적이고 잔혹한 사건 중 하나라고 하고, 16·17세 중범죄 유죄율이 낮다는 자료를 들며 \"형사책임 연령 상향법\" 개정을 요구",
+    "ja": "梁さんが生命維持装置につながれていた時期に、少年3人による暴行を近年で最も衝撃的で残忍な事件の一つと述べ、16・17歳の重罪有罪率の低さを挙げて「刑事責任年齢引き上げ法」の見直しを求めた",
+    "vi": "Khi anh Liang còn thở máy, gọi vụ ba thiếu niên đánh anh là một trong những vụ gây sốc và tàn bạo nhất gần đây; dẫn số liệu ít án trọng tội với tuổi 16-17 và đòi sửa luật Raise the Age"
+   },
+   "source": "https://x.com/EdwardRa19/status/2128569204848894177",
+   "quote": "This is among the most shocking & brutal stories we’ve seen in some time.",
+   "condemn": 2,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-15",
+   "review_note": "Posted 2026-12-03 14:16 ET, before Liang died. \"Shocking & brutal\" names the violence without calling it a crime: C2. Calls to fix Raise the Age with the Assembly Republicans' bills: a named measure, Dm2.",
+   "quote_tr": {
+    "zh": "这是我们近来见过的最骇人、最残暴的案件之一。",
+    "es": "Es uno de los casos más impactantes y brutales que hemos visto en mucho tiempo.",
+    "fr": "C’est l’une des affaires les plus choquantes et brutales que nous ayons vues depuis longtemps.",
+    "ko": "근래 본 가장 충격적이고 잔혹한 사건 중 하나다.",
+    "ja": "近年見た中で最も衝撃的で残忍な事件の一つだ。",
+    "vi": "Đây là một trong những vụ gây sốc và tàn bạo nhất chúng ta thấy trong thời gian gần đây."
+   }
   }
  ],
  "silence_checked": [],
