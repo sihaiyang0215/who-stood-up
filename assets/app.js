@@ -172,7 +172,8 @@ function videos(list, label) {
     const cap = `<p class="vcap">${v.title ? esc(I18n.pick(v.title)) + " " : ""}<span class="muted">${v.title ? "· " : ""}${esc(v.by)} · ${esc(v.date)}</span></p>`;
     if (v.youtube) {
       const id = encodeURIComponent(v.youtube);
-      return `<div class="video">${cap}<button class="vload" data-yt="${esc(id)}">▶ ${esc(t("videoPlay"))}</button>
+      // A YouTube-style poster: the video's thumbnail (loaded only once the fold is open) with a play button.
+      return `<div class="video">${cap}<button class="vload" data-yt="${esc(id)}" aria-label="${esc(t("videoPlay"))}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy"><span class="vplay" aria-hidden="true"></span></button>
         ${v.source ? `<p class="muted">${link(v.source, esc(t("videoReport")))}</p>` : ""}</div>`;
     }
     return `<div class="video">${cap}<p>${link(v.url, esc(t("videoOpen")))}${v.source ? ` · ${link(v.source, esc(t("videoReport")))}` : ""}</p></div>`;

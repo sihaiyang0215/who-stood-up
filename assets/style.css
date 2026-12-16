@@ -141,7 +141,11 @@ body.panel-open { overflow: hidden; }
 .videos { margin: .6rem 0; }
 .videos .video { margin: .8rem 0; }
 .videos .vcap { margin: 0 0 .4rem; }
-.videos .vload { font: inherit; background: var(--soft); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 16px; cursor: pointer; }
+.videos .vload { position: relative; display: block; width: 100%; max-width: 640px; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: #000; cursor: pointer; }
+.videos .vload img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.videos .vplay { position: absolute; left: 50%; top: 50%; width: 68px; height: 48px; transform: translate(-50%, -50%); background: rgba(33, 33, 33, .8); border-radius: 14px; transition: background .15s; }
+.videos .vplay::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%); border-style: solid; border-width: 11px 0 11px 19px; border-color: transparent transparent transparent #fff; }
+.videos .vload:hover .vplay, .videos .vload:focus-visible .vplay { background: #f00; }
 .videos iframe { width: 100%; max-width: 640px; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }
 
 /* Case timeline under the summary: small type, latest entries only. */
