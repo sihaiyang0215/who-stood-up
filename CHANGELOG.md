@@ -2,6 +2,11 @@
 
 Rule changes to METHODOLOGY.md and `assets/score.js`.
 
+## v0.29 (2026-12-15)
+
+- C2 vs C3: saying "I condemn" with only descriptive words ("horrific", "brutal"), without calling the act a crime or murder or judging it in moral terms, is C2, not C3.
+- Effect: Pressley 7.2 to 4.0 (2026-12-07 statement). No public figure changes.
+
 ## v0.28 (2026-12-15)
 
 - Showing up by the President, Vice President or a cabinet member is multiplied by 1.2 (was 2.0). No current score changes: none of them has shown up.

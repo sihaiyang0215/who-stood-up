@@ -1,4 +1,4 @@
-# Methodology (v0.28)
+# Methodology (v0.29)
 
 Who Stood Up measures **what politicians and public figures said and did after a serious violent attack on an Asian American**.
 It does not measure policy positions, voting records, or party. **Party is never an input to any formula.**
@@ -70,7 +70,7 @@ Rules:
 - Condemnation must target the attacker or the act.
 - Harsh language about the attackers is never penalized. Condemning the attackers themselves in strong moral terms is the top grade, C4.
 - Naming who is responsible ("every one of them must answer for what they did") or the harm to the community adds nothing beyond C3.
-- **C2 vs C3.** Words that only describe the act ("horrific", "brutal", "senseless") are C2. C3 needs the act called a crime or murder, or an explicit moral judgment ("despicable", "inhumane", "must be condemned").
+- **C2 vs C3.** Words that only describe the act ("horrific", "brutal", "senseless") are C2. C3 needs the act called a crime or murder, or an explicit moral judgment ("despicable", "inhumane", "must be condemned"). The bare verb is not enough: "I condemn this horrific attack", with no crime or murder named and only descriptive words, is C2.
 - Asserting a hate-crime motive as fact before the evidence supports it is not extra credit. Asking for an investigation is (Dm 2).
 - **Facing the race issue** (`race_candor`): +5, once per person, with the same timeliness and position weight as other words. It counts when the person, in their own words, names anti-Asian prejudice or hate as a problem, confronts tension between communities and says what the problem is, or points out a double standard in how victims from different groups are treated. It does not count for: only asking for a hate-crime investigation (already a demand), only expressing solidarity with the Asian community, only naming the victim's background, only calling for unity, only a slogan ("Stop Asian Hate"), turning the subject to another group, or blaming a whole group.
 - **Platitudes.** A C1 statement is marked `platitude` only when it does none of these: name the violence, grieve for this victim or the family, or make a demand. A tribute post, a memorial image or a moment of silence counts as mourning. The test is the words alone, the same for everyone.
