@@ -203,3 +203,4 @@ html { scroll-behavior: smooth; }
 .friend .factions a.fgo:hover { opacity: .9; }
 .friend .fnote { font-size: .75rem; color: var(--muted); margin: 0; }
 .friend .fnote a { color: var(--link); }
+.friend .twitter-tweet { margin: .2rem 0 .6rem !important; }

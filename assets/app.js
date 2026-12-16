@@ -110,10 +110,22 @@ function friends(list) {
       <p class="ftitle">${esc(pick(s.title))}</p>
       ${(pick(s.tags) || []).length ? `<p class="ftags">${pick(s.tags).map((x) => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
       ${s.text ? `<p class="ftext">${esc(pick(s.text))}</p>` : ""}
+      ${s.x_post ? `<blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-lang="${esc(I18n.lang)}">${link(s.x_post, esc(I18n.t("xPostOpen")))}</blockquote>` : ""}
       <p class="factions">${link(s.url, esc(pick(s.button)), "fgo")}${(s.links || []).map((l) => link(l.url, esc(pick(l.label)))).join("")}</p>
       ${s.note ? `<p class="fnote">${esc(pick(s.note)).replace("{by}", s.by_url ? link(s.by_url, esc(pick(s.by))) : esc(pick(s.by)))}</p>` : ""}
     </div>`;
   return `<section class="friends"><h3>${esc(I18n.t("friendsTitle"))}</h3>${list.map(card).join("")}</section>`;
+}
+
+// Turns the X post placeholders into embedded posts with X's own script (loaded once, do-not-track on).
+// Without the script, or if X is blocked, the placeholder stays a plain link to the post.
+function loadXPosts() {
+  if (!document.querySelector("blockquote.twitter-tweet")) return;
+  if (window.twttr?.widgets) { window.twttr.widgets.load(document.getElementById("incident")); return; }
+  if (document.getElementById("x-widgets")) return;
+  const s = document.createElement("script");
+  s.id = "x-widgets"; s.async = true; s.src = "https://platform.twitter.com/widgets.js";
+  document.head.appendChild(s);
 }
 
 // Videos under the summary, folded, behind a warning. YouTube embeds load only on click (privacy-enhanced
@@ -224,6 +236,7 @@ function render() {
           `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
       </div>
     </div>`;
+  loadXPosts();
 
   const rows = inc.officials
     .map((o) => ({ o, s: scoreOf(o), cat: Score.category(o) }))

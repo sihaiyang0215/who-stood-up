@@ -107,7 +107,7 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 ## Friend sites
 
-`friends` on the incident: other people's sites that help with the case (letter tools, fundraisers, vigils), shown under the case timeline as "Friend sites". Not scored and not run by us. Each item: `url`, `title` (text), `tags` (a list of short labels per language), `text`, `button` (label for the main link), `links` (optional extra links, each `url` and `label`), `by` (who made it, text) with optional `by_url`, and `note` (who runs it; `{by}` in it becomes `by`, linked to `by_url`). Any fact in `text`, such as a bill's status, carries its own "as of" date and is updated by hand; the collector does not touch it.
+`friends` on the incident: other people's sites that help with the case (letter tools, fundraisers, vigils), shown under the case timeline as "Friend sites". Not scored and not run by us. Each item: `url`, `title` (text), `tags` (a list of short labels per language), `text`, `button` (label for the main link), `links` (optional extra links, each `url` and `label`), `by` (who made it, text) with optional `by_url`, `x_post` (optional: one X post url, embedded under the text), and `note` (who runs it; `{by}` in it becomes `by`, linked to `by_url`). Any fact in `text`, such as a bill's status, carries its own "as of" date and is updated by hand; the collector does not touch it.
 
 ## Quote translations
 

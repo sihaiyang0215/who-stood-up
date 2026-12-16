@@ -229,6 +229,7 @@
     "ja": "住所を入力すると、地元の州上院議員と州下院議員を探して手紙を作成します。あとは自分のメールから送るだけです。法案A11222 / S9938は州下院法典委員会で審議中（2026-12-15時点）で、有権者からの手紙は一通一通が力になります。",
     "vi": "Nhập địa chỉ, trang sẽ tìm thượng nghị sĩ và dân biểu bang của bạn và soạn thư; bạn gửi từ email của mình. Dự luật A11222 / S9938 đang ở Ủy ban Bộ luật Hạ viện bang (tính đến 2026-12-15), và mỗi lá thư của cử tri đều có giá trị."
    },
+   "x_post": "https://x.com/insight_alchemy/status/2132907930156482794",
    "button": {
     "zh": "去写支持信",
     "en": "Write a letter",
@@ -249,18 +250,6 @@
       "ko": "법안 원문과 진행 상황",
       "ja": "法案の本文と進捗",
       "vi": "Văn bản và tiến trình dự luật"
-     }
-    },
-    {
-     "url": "https://x.com/insight_alchemy/status/2132907930156482794",
-     "label": {
-      "zh": "作者的 X 帖子和教程",
-      "en": "The author's post and how-to on X",
-      "es": "Publicación y guía del autor en X",
-      "fr": "Publication et mode d’emploi de l’auteur sur X",
-      "ko": "제작자의 X 게시물과 사용법",
-      "ja": "作者のX投稿と使い方",
-      "vi": "Bài đăng và hướng dẫn của tác giả trên X"
      }
     }
    ],
