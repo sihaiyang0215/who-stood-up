@@ -101,6 +101,21 @@ function timeline(list) {
   return `<section class="timeline" id="timeline"><h3>${esc(t("timelineTitle"))}</h3>${more}<ol>${late.map(li).join("")}</ol></section>`;
 }
 
+// Friend sites: other people's sites that help with this case (letters, fundraisers, vigils).
+// Not scored, not run by us; each card says so in its note.
+function friends(list) {
+  if (!list?.length) return "";
+  const pick = (x) => I18n.pick(x);
+  const card = (s) => `<div class="friend">
+      <p class="ftitle">${esc(pick(s.title))}</p>
+      ${(pick(s.tags) || []).length ? `<p class="ftags">${pick(s.tags).map((x) => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
+      ${s.text ? `<p class="ftext">${esc(pick(s.text))}</p>` : ""}
+      <p class="factions">${link(s.url, esc(pick(s.button)), "fgo")}${(s.links || []).map((l) => link(l.url, esc(pick(l.label)))).join("")}</p>
+      ${s.note ? `<p class="fnote">${esc(pick(s.note))}</p>` : ""}
+    </div>`;
+  return `<section class="friends"><h3>${esc(I18n.t("friendsTitle"))}</h3>${list.map(card).join("")}</section>`;
+}
+
 // Videos under the summary, folded, behind a warning. YouTube embeds load only on click (privacy-enhanced
 // domain); anything else is a link. No video file is stored here.
 function videos(list) {
@@ -203,6 +218,7 @@ function render() {
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>
         ${timeline(inc.timeline)}
+        ${friends(inc.friends)}
         ${videos(inc.videos)}
         ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
           `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}

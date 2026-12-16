@@ -105,6 +105,10 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 `timeline` on the incident: legal developments in date order, shown under the summary. Each entry: `date`, `text` (in every language), `sources` (urls), `upcoming: true` for a scheduled date still ahead, and `drafted: true` when the collector added it. Name judges and courts; never name suspects who are minors.
 
+## Friend sites
+
+`friends` on the incident: other people's sites that help with the case (letter tools, fundraisers, vigils), shown under the case timeline as "Friend sites". Not scored and not run by us. Each item: `url`, `title` (text), `tags` (a list of short labels per language), `text`, `button` (label for the main link), `links` (optional extra links, each `url` and `label`), and `note` (who runs it and what it collects). Any fact in `text`, such as a bill's status, carries its own "as of" date and is updated by hand; the collector does not touch it.
+
 ## Quote translations
 
 `quote` stays in the speaker's own words: one unbroken passage, never shortened with "..." or "…". `quote_tr` (records and `floyd` entries) holds a translation for each other site language, keyed by language code; the page shows it under the original when that language is chosen.

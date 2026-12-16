@@ -187,3 +187,18 @@ html { scroll-behavior: smooth; }
 .method mark, #method mark { background: #fde68a; color: #1a1a1a; padding: 0 .2em; border-radius: 3px; font-weight: 600; }
 .who-text .said.then { display: inline-block; margin-top: 2px; }
 .who-text .said.then q { font-style: italic; }
+
+/* Friend sites: a quiet card, one clear button. */
+.friends { margin: .8rem 0; }
+.friends h3 { font-size: .9rem; margin: 0 0 .4rem; }
+.friend { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 0 0 .6rem; }
+.friend p { margin: 0 0 .5rem; }
+.friend .ftitle { font-weight: 500; line-height: 1.5; }
+.friend .ftags { display: flex; flex-wrap: wrap; gap: 6px; }
+.friend .ftags span { font-size: .75rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--fg); }
+.friend .ftext { font-size: .88rem; color: var(--muted); line-height: 1.55; }
+.friend .factions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: .88rem; }
+.friend .factions a { color: var(--link); }
+.friend .factions a.fgo { background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 500; border-radius: 8px; padding: 8px 16px; }
+.friend .factions a.fgo:hover { opacity: .9; }
+.friend .fnote { font-size: .75rem; color: var(--muted); margin: 0; }
