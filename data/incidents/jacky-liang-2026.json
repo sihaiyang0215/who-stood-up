@@ -254,13 +254,13 @@
     }
    ],
    "note": {
-    "zh": "工具由 X 用户 {by}制作，非本站运营。",
-    "en": "Made by {by} on X, not by us.",
-    "es": "Lo hizo {by} en X, no nosotros.",
-    "fr": "Créé par {by} sur X, pas par nous.",
-    "ko": "X 사용자 {by}가 만든 도구로, 본 사이트가 운영하지 않습니다.",
-    "ja": "X ユーザーの {by} が作ったツールで、当サイトの運営ではありません。",
-    "vi": "Công cụ do {by} trên X làm, không do chúng tôi vận hành."
+    "zh": "工具由 X 用户 {by}制作，非本站运营。信件代表选民本人，请只用自己的真实纽约住址发送；不在纽约州的朋友，欢迎转发和公开表态支持，但请不要借用别人的地址写信。填写的信息默认存进组织者的表格，可以取消勾选。",
+    "en": "Made by {by} on X, not by us. Each letter speaks for you as a constituent, so send it only with your own real New York address. If you live outside New York, share it and speak up publicly, but please don't write in under someone else's address. What you enter is saved to the organizer's spreadsheet by default; you can untick that.",
+    "es": "Lo hizo {by} en X, no nosotros. Cada carta habla por ti como elector, así que envíala solo con tu dirección real en Nueva York. Si vives fuera de Nueva York, compártelo y apóyalo públicamente, pero no escribas usando la dirección de otra persona. Lo que escribas se guarda por defecto en la hoja del organizador; puedes desmarcarlo.",
+    "fr": "Créé par {by} sur X, pas par nous. Chaque lettre parle en votre nom d’électeur : envoyez-la uniquement avec votre vraie adresse dans l’État de New York. Si vous vivez ailleurs, partagez et exprimez votre soutien publiquement, mais n’écrivez pas sous l’adresse de quelqu’un d’autre. Vos informations sont enregistrées par défaut dans le tableur de l’organisateur ; vous pouvez décocher.",
+    "ko": "X 사용자 {by}가 만든 도구로, 본 사이트가 운영하지 않습니다. 서한은 유권자 본인의 목소리이므로 본인의 실제 뉴욕 주소로만 보내세요. 뉴욕주 밖에 사신다면 공유와 공개 지지로 함께해 주시고, 다른 사람의 주소로 서한을 쓰지는 말아 주세요. 입력한 정보는 기본적으로 주최 측 스프레드시트에 저장되며, 체크를 해제할 수 있습니다.",
+    "ja": "X ユーザーの {by} が作ったツールで、当サイトの運営ではありません。手紙は有権者本人の声なので、自分の実際のニューヨークの住所でのみ送ってください。ニューヨーク州外の方は、共有や公の支持表明で応援してください。他人の住所を借りて手紙を書くのは避けてください。入力内容は既定で主催者の表に保存されます。チェックを外すこともできます。",
+    "vi": "Công cụ do {by} trên X làm, không do chúng tôi vận hành. Mỗi lá thư là tiếng nói của bạn với tư cách cử tri, nên chỉ gửi bằng địa chỉ thật của bạn ở New York. Nếu bạn sống ngoài bang New York, hãy chia sẻ và lên tiếng ủng hộ công khai, nhưng đừng viết thư bằng địa chỉ của người khác. Thông tin bạn nhập mặc định được lưu vào bảng tính của người tổ chức; bạn có thể bỏ chọn."
    },
    "by": {
     "zh": "Insight Alchemy/金乌术（@insight_alchemy）",
