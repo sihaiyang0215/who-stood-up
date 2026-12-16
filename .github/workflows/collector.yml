@@ -13,8 +13,10 @@ name: Daily collector
 
 on:
   schedule:
-    # 17 past the hour: GitHub delays or drops scheduled runs at the top of the hour under load.
-    - cron: "17 3,15 * * *"   # 15:17 and 03:17 UTC = 10:17 and 22:17 New York (11:17 and 23:17 during daylight saving)
+    # Daily at 04:00 New York. Cron is UTC, so both candidates are listed and the "when" job
+    # keeps the one that is 04:00 in New York today: 09:00 UTC in winter, 08:00 UTC in summer.
+    - cron: "0 8 * * *"
+    - cron: "0 9 * * *"
   workflow_dispatch:
     inputs:
       days:
@@ -32,7 +34,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  when:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - id: check
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          # Manual runs always go. A scheduled run goes only if its UTC hour is 04:00 in New York
+          # today (GitHub may start it late, so judge by the cron, not by the clock).
+          go=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            offset=$(TZ=America/New_York date +%z)   # -0500 in winter, -0400 in summer
+            if [ "$offset" = "-0400" ]; then want="0 8 * * *"; else want="0 9 * * *"; fi
+            [ "$CRON" = "$want" ] || go=false
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+          echo "cron='$CRON' offset=${offset:-n/a} go=$go"
+
   collect:
+    needs: when
+    if: needs.when.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     steps:
