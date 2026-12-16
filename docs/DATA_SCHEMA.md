@@ -107,6 +107,8 @@ Written by `scripts/collect-leads.mjs`. Not shown on the site and never scored.
 
 ## Friend sites
 
+Set `"hidden": true` on an entry to take its card off the page while keeping the data; the "Write a letter of support" buttons on law cards still link to the first entry.
+
 `friends` on the incident: other people's sites that help with the case (letter tools, fundraisers, vigils), shown as "Friend sites": fixed in the right margin on screens 1240px and wider, below the case summary otherwise. Not scored and not run by us. Each item: `url`, `title` (text), `tags` (a list of short labels per language), `text`, `button` (label for the main link), `links` (optional extra links, each `url` and `label`), `by` (who made it, text) with optional `by_url`, `x_post` (optional: one X post url, folded under the text and embedded when opened), and `note` (who runs it; `{by}` in it becomes `by`, linked to `by_url`). Any fact in `text`, such as a bill's status, carries its own "as of" date and is updated by hand; the collector does not touch it.
 
 ## Related laws

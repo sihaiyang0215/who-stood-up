@@ -190,6 +190,7 @@
  ],
  "friends": [
   {
+   "hidden": true,
    "url": "https://ny-a11222-support.web.app/",
    "title": {
     "zh": "支持《梁杰财公共安全法》的朋友，现在可以通过这个网站一键生成并发送支持信！",

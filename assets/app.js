@@ -137,8 +137,10 @@ const lawAnchor = (l) => "law-" + String(l.id || I18n.pick(l.name)).toLowerCase(
 
 // Friend sites: other people's sites that help with this case (letters, fundraisers, vigils).
 // Not scored, not run by us; each card says so in its note.
+// An entry with "hidden": true is kept in the data (the letter buttons on law cards still use it) but not shown here.
 function friends(list) {
-  if (!list?.length) return "";
+  list = (list || []).filter((s) => !s.hidden);
+  if (!list.length) return "";
   const pick = (x) => I18n.pick(x);
   const card = (s) => `<div class="friend">
       <p class="ftitle">${esc(pick(s.title))}</p>
