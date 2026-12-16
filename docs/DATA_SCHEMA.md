@@ -127,3 +127,15 @@ The collector does not update this section; update `status` and `checked` by han
 ## Quote translations
 
 `quote` stays in the speaker's own words: one unbroken passage, never shortened with "..." or "…". `quote_tr` (records and `floyd` entries) holds a translation for each other site language, keyed by language code; the page shows it under the original when that language is chosen.
+
+## Similar attacks
+
+`similar_attacks` lists other violent attacks on Asian people in a subway station, on a train or at a station entrance. It is rendered as "Other similar attacks" above Contact, newest first. It is not scored. `similar_checked` is the date the list was last checked.
+
+Each entry has:
+- `id` and `date` (`YYYY-MM-DD`, or `YYYY-MM` when the exact day is unknown). An optional `date_text` overrides the date shown.
+- `place` and `title`: text in every language.
+- `text`: two or three sentences in every language covering what happened, the victim's outcome and the suspect's case. Never name a suspect who is a minor.
+- `hate`: `convicted`, `charged`, `investigated`, `none` or `unknown`. `unknown` shows no label. The value follows the charges and court rulings.
+- `sources`: `[{ outlet, url }]`, news reports that were opened and checked.
+- `video`: `{ youtube, by, date }`, a news outlet's video. It is folded behind the violence warning and loads only on click.

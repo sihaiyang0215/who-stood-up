@@ -245,3 +245,14 @@ html { scroll-behavior: smooth; }
 .law .llinks a.fgo { background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 500; border-radius: 8px; padding: 8px 16px; }
 .law .lrel .src { font-size: .75rem; color: #d8b56a; margin-left: .3em; }
 .plaw .lstate { display: inline-block; line-height: 1.5; }
+
+/* Other similar attacks: cards like the law cards. */
+.sim { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 0 0 .8rem; }
+.sim h3 { margin: .2rem 0 .4rem; font-size: 1.02rem; }
+.sim .lhead { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 0; font-size: .85rem; }
+.sim .lsum { margin: 0 0 .5rem; line-height: 1.6; }
+.sim .llinks { display: flex; flex-wrap: wrap; gap: 12px; font-size: .85rem; margin: 0; }
+.sim .llinks a { color: var(--link); }
+.sim .lstate { font-size: .75rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--muted); }
+.sim .lstate.pending { border-color: #b38a3a; color: var(--some); }
+.sim .videos { margin: .5rem 0 0; }

@@ -41,7 +41,7 @@ async function load() {
     const b = e.target.closest("button[data-who]");
     if (b) select(b.dataset.who);
   };
-  document.getElementById("incident").onclick = (e) => {
+  const playVideo = (e) => {
     const b = e.target.closest("button[data-yt]");
     if (!b) return;
     const f = document.createElement("iframe");
@@ -50,6 +50,8 @@ async function load() {
     f.title = b.closest(".video").querySelector(".vcap").textContent;
     b.replaceWith(f);
   };
+  document.getElementById("incident").onclick = playVideo;
+  document.getElementById("similar").onclick = playVideo;
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && state.sel) select(null); });
   let resizing;
   window.addEventListener("resize", () => { clearTimeout(resizing); resizing = setTimeout(fitBoxes, 150); });
@@ -163,11 +165,11 @@ function loadXPosts() {
 
 // Videos under the summary, folded, behind a warning. YouTube embeds load only on click (privacy-enhanced
 // domain); anything else is a link. No video file is stored here.
-function videos(list) {
+function videos(list, label) {
   if (!list?.length) return "";
   const t = (k) => I18n.t(k);
   const item = (v) => {
-    const cap = `<p class="vcap">${esc(I18n.pick(v.title))} <span class="muted">· ${esc(v.by)} · ${esc(v.date)}</span></p>`;
+    const cap = `<p class="vcap">${v.title ? esc(I18n.pick(v.title)) + " " : ""}<span class="muted">${v.title ? "· " : ""}${esc(v.by)} · ${esc(v.date)}</span></p>`;
     if (v.youtube) {
       const id = encodeURIComponent(v.youtube);
       return `<div class="video">${cap}<button class="vload" data-yt="${esc(id)}">▶ ${esc(t("videoPlay"))}</button>
@@ -175,7 +177,7 @@ function videos(list) {
     }
     return `<div class="video">${cap}<p>${link(v.url, esc(t("videoOpen")))}${v.source ? ` · ${link(v.source, esc(t("videoReport")))}` : ""}</p></div>`;
   };
-  return `<details class="videos"><summary>${esc(t("videosTitle"))}</summary>
+  return `<details class="videos"><summary>${esc(label || t("videosTitle"))}</summary>
     <p class="warn">${esc(t("videoWarn"))}</p>${list.map(item).join("")}</details>`;
 }
 
@@ -307,6 +309,7 @@ function render() {
   }).join("");
 
   renderLaws();
+  renderSimilar();
   renderToc();
 }
 
@@ -358,13 +361,33 @@ function renderLaws() {
     ${group("new", "lawsNew")}${group("existing", "lawsExisting")}`;
 }
 
+// Other attacks on Asian people in or at a subway station, newest first: facts and a news video, not scored.
+function renderSimilar() {
+  const el = document.getElementById("similar");
+  const list = [...(state.inc.similar_attacks || [])].sort((x, y) => y.date.localeCompare(x.date));
+  el.hidden = !list.length;
+  if (!list.length) return;
+  const t = (k) => I18n.t(k), pick = (x) => I18n.pick(x);
+  const hate = { convicted: "hateConvicted", charged: "hateCharged", investigated: "hateInvestigated", none: "hateNone" };
+  const card = (x) => `<article class="sim">
+      <p class="lhead"><span class="muted">${esc(x.date_text || x.date)} · ${esc(pick(x.place))}</span>
+        ${hate[x.hate] ? `<span class="lstate ${x.hate === "none" ? "" : "pending"}">${esc(t(hate[x.hate]))}</span>` : ""}</p>
+      <h3>${esc(pick(x.title))}</h3>
+      <p class="lsum">${esc(pick(x.text))}</p>
+      <p class="llinks"><span class="muted">${esc(t("similarSources"))}</span>${(x.sources || []).map((s) => link(s.url, esc(s.outlet))).join("")}</p>
+      ${x.video ? videos([x.video], t("similarVideo")) : ""}
+    </article>`;
+  el.innerHTML = `<h2>${esc(t("similarTitle"))}</h2><p class="muted">${esc(t("similarIntro").replace("{date}", state.inc.similar_checked || ""))}</p>
+    ${list.map(card).join("")}`;
+}
+
 // Section index: fixed on the left on wide screens, a sticky strip on top on narrow ones.
 let tocObserver;
 function renderToc() {
   const t = (k) => I18n.t(k);
   const items = [
     ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
-    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["laws", t("lawsTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
+    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["laws", t("lawsTitle")], ["similar", t("similarTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
   ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
   const nav = document.getElementById("toc");
   nav.setAttribute("aria-label", t("navTitle"));

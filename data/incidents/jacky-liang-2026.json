@@ -695,6 +695,453 @@
    ]
   }
  ],
+ "similar_checked": "2026-12-16",
+ "similar_attacks": [
+  {
+   "id": "iqbal-ahmed",
+   "date": "2023-08-13",
+   "hate": "none",
+   "place": {
+    "zh": "曼哈顿 34 St–Herald Square 站",
+    "en": "34 St–Herald Square station, Manhattan",
+    "es": "Estación 34 St–Herald Square, Manhattan",
+    "fr": "Station 34 St–Herald Square, Manhattan",
+    "ko": "맨해튼 34 St–Herald Square역",
+    "ja": "マンハッタン 34 St–Herald Square駅",
+    "vi": "Ga 34 St–Herald Square, Manhattan"
+   },
+   "title": {
+    "zh": "Iqbal Ahmed 在站内被刺伤",
+    "en": "Iqbal Ahmed stabbed in the station",
+    "es": "Iqbal Ahmed, apuñalado en la estación",
+    "fr": "Iqbal Ahmed poignardé dans la station",
+    "ko": "이크발 아메드, 역 안에서 흉기에 찔려",
+    "ja": "イクバル・アーメドさん、駅構内で刺される",
+    "vi": "Iqbal Ahmed bị đâm trong ga"
+   },
+   "text": {
+    "zh": "76 岁的巴基斯坦裔 Iqbal Ahmed 下班回家途中，拒绝了一名男子要钱，被刺中左肩，伤口离心脏只有几英寸，随后摔下楼梯，一度危重。一名 38 岁男子被捕，被控重罪伤害，未按仇恨罪起诉。",
+    "en": "Iqbal Ahmed, 76, a Pakistani American on his way home from work, refused a man who demanded money and was stabbed in the left shoulder, inches from his heart, then fell down the stairs. He was in critical condition. A 38-year-old man was arrested and charged with felony assault; there was no hate crime charge.",
+    "es": "Iqbal Ahmed, de 76 años y origen pakistaní, volvía del trabajo cuando se negó a darle dinero a un hombre y recibió una puñalada en el hombro izquierdo, a centímetros del corazón; luego cayó por las escaleras. Estuvo en estado crítico. Un hombre de 38 años fue detenido y acusado de agresión grave, sin cargo de delito de odio.",
+    "fr": "Iqbal Ahmed, 76 ans, Américain d’origine pakistanaise, rentrait du travail quand il a refusé de donner de l’argent à un homme ; il a été poignardé à l’épaule gauche, à quelques centimètres du cœur, puis est tombé dans l’escalier. Son état était critique. Un homme de 38 ans a été arrêté et inculpé de coups et blessures graves, sans circonstance de crime de haine.",
+    "ko": "퇴근길이던 76세 파키스탄계 이크발 아메드 씨는 돈을 요구하는 남성을 거절했다가 왼쪽 어깨, 심장에서 몇 인치 떨어진 곳을 찔리고 계단에서 굴러떨어져 한때 위독했습니다. 38세 남성이 체포돼 중폭행 혐의로 기소됐으며 증오범죄 혐의는 없습니다.",
+    "ja": "仕事帰りの76歳のパキスタン系イクバル・アーメドさんは、金を要求した男を断ったところ、心臓から数インチの左肩を刺され、階段から転落し一時重体となりました。38歳の男が逮捕され重傷害罪で起訴されましたが、ヘイトクライムの罪には問われていません。",
+    "vi": "Ông Iqbal Ahmed, 76 tuổi, gốc Pakistan, trên đường đi làm về đã từ chối đưa tiền cho một người đàn ông và bị đâm vào vai trái, cách tim vài inch, rồi ngã xuống cầu thang, có lúc nguy kịch. Một người đàn ông 38 tuổi bị bắt và bị truy tố tội hành hung nghiêm trọng, không có cáo buộc tội thù ghét."
+   },
+   "sources": [
+    {
+     "outlet": "ABC7 New York",
+     "url": "https://abc7ny.com/post/nyc-stabbing-midtown-crime-subway-panhandler/13651349/"
+    },
+    {
+     "outlet": "amNY",
+     "url": "https://www.amny.com/new-york/manhattan/nyc-neighborhoods/midtown-manhattan/herald-square-stabbing-panhandler-arrested-subway/"
+    }
+   ],
+   "video": {
+    "youtube": "FFW0QfX7khA",
+    "by": "Eyewitness News ABC7NY",
+    "date": "2023-08-14"
+   }
+  },
+  {
+   "id": "sue-young",
+   "date": "2023-08",
+   "hate": "investigated",
+   "place": {
+    "zh": "曼哈顿 F 线车厢",
+    "en": "F train, Manhattan",
+    "es": "Tren F, Manhattan",
+    "fr": "Rame de la ligne F, Manhattan",
+    "ko": "맨해튼 F선 열차",
+    "ja": "マンハッタン F線の車内",
+    "vi": "Tàu tuyến F, Manhattan"
+   },
+   "title": {
+    "zh": "亚裔游客 Sue Young 在车厢被揪头发",
+    "en": "Tourist Sue Young pulled by the hair on the train",
+    "es": "La turista Sue Young, jalada del pelo en el tren",
+    "fr": "La touriste Sue Young tirée par les cheveux dans la rame",
+    "ko": "관광객 수 영, 열차에서 머리채 잡혀",
+    "ja": "観光客のスー・ヤングさん、車内で髪を引っ張られる",
+    "vi": "Du khách Sue Young bị giật tóc trên tàu"
+   },
+   "text": {
+    "zh": "来纽约旅游的亚裔 Sue Young（51 岁）一家在车厢里遭三名少女辱骂，其中一人揪住她的头发并说了针对族裔的话，拍视频的路人也被打。一名 16 岁少女被控两项伤害罪，警方按仇恨犯罪调查。Sue Young 本人说，她认为种族不是主要原因。",
+    "en": "Sue Young, 51, an Asian American visiting New York, and her family were berated by three teenage girls; one pulled her by the hair and made an ethnic remark, and a bystander who filmed it was also hit. A 16-year-old girl was charged with two counts of assault, investigated as a hate crime. Young herself said she did not think race was the main factor.",
+    "es": "Sue Young, de 51 años, de origen asiático y de visita en Nueva York, y su familia fueron insultadas por tres adolescentes; una le jaló el pelo e hizo un comentario étnico, y también golpearon a quien lo grababa. Una joven de 16 años fue acusada de dos cargos de agresión, investigados como delito de odio. La propia Young dijo que no cree que la raza fuera el motivo principal.",
+    "fr": "Sue Young, 51 ans, Américaine d’origine asiatique en visite à New York, et sa famille ont été prises à partie par trois adolescentes ; l’une l’a tirée par les cheveux en tenant des propos ethniques, et un passager qui filmait a aussi été frappé. Une adolescente de 16 ans a été inculpée de deux chefs de coups et blessures, avec une enquête pour crime de haine. Sue Young a dit elle-même ne pas penser que l’origine était la raison principale.",
+    "ko": "뉴욕을 여행 중이던 51세 아시아계 수 영 씨 가족이 열차에서 10대 소녀 3명에게 욕설을 들었고, 그중 한 명이 그의 머리채를 잡고 민족 비하 발언을 했으며 영상을 찍던 승객도 맞았습니다. 16세 소녀가 폭행 2건으로 기소됐고 경찰은 증오범죄로 수사했습니다. 수 영 씨는 인종이 주된 이유는 아니라고 생각한다고 말했습니다.",
+    "ja": "ニューヨーク旅行中だったアジア系のスー・ヤングさん（51）一家が車内で10代の少女3人に罵られ、1人が髪を引っ張って民族に関する暴言を吐き、撮影していた乗客も殴られました。16歳の少女が暴行2件で起訴され、警察はヘイトクライムとして捜査しました。ヤングさん本人は、人種が主な理由ではないと思うと話しています。",
+    "vi": "Gia đình bà Sue Young, 51 tuổi, người Mỹ gốc Á đang du lịch New York, bị ba thiếu nữ chửi bới trên tàu; một người giật tóc bà và nói lời miệt thị sắc tộc, người quay video cũng bị đánh. Một thiếu nữ 16 tuổi bị truy tố hai tội hành hung, được điều tra như tội thù ghét. Bản thân bà Young nói bà không nghĩ chủng tộc là lý do chính."
+   },
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/news/asian-america/nypd-arrests-16-year-old-girl-subway-attack-last-week-rcna98990"
+    }
+   ],
+   "video": {
+    "youtube": "zAAE644fIBY",
+    "by": "CBS New York",
+    "date": "2023-08-07"
+   }
+  },
+  {
+   "id": "hammer-14th-st",
+   "date": "2022-03-08",
+   "hate": "convicted",
+   "place": {
+    "zh": "曼哈顿 14 St–7 Av 站",
+    "en": "14 St–7 Av station, Manhattan",
+    "es": "Estación 14 St–7 Av, Manhattan",
+    "fr": "Station 14 St–7 Av, Manhattan",
+    "ko": "맨해튼 14 St–7 Av역",
+    "ja": "マンハッタン 14 St–7 Av駅",
+    "vi": "Ga 14 St–7 Av, Manhattan"
+   },
+   "title": {
+    "zh": "亚裔男子在站内被锤子击头",
+    "en": "Asian man hit in the head with a hammer",
+    "es": "Hombre asiático golpeado en la cabeza con un martillo",
+    "fr": "Un homme asiatique frappé à la tête au marteau",
+    "ko": "아시아계 남성, 망치로 머리 맞아",
+    "ja": "アジア系男性、ハンマーで頭を殴られる",
+    "vi": "Người đàn ông gốc Á bị đánh búa vào đầu"
+   },
+   "text": {
+    "zh": "一名 29 岁亚裔男子在站内和人碰撞后，对方掏出锤子多次猛击他的头部，他被送医。行凶者 2023 年 6 月以仇恨罪性质的一级伤害未遂等罪名被定罪，判处 12 年监禁，外加 5 年监外监管。",
+    "en": "A 29-year-old Asian man bumped into someone in the station, who pulled out a hammer and struck him in the head several times; he was hospitalized. In June 2023 the attacker was convicted of attempted first-degree assault as a hate crime, among other counts, and sentenced to 12 years plus 5 years of supervised release.",
+    "es": "Un hombre asiático de 29 años chocó con alguien en la estación, que sacó un martillo y lo golpeó varias veces en la cabeza; fue hospitalizado. En junio de 2023 el agresor fue condenado por intento de agresión en primer grado como delito de odio, entre otros cargos, y sentenciado a 12 años más 5 de libertad supervisada.",
+    "fr": "Un homme asiatique de 29 ans a heurté quelqu’un dans la station, qui a sorti un marteau et l’a frappé plusieurs fois à la tête ; il a été hospitalisé. En juin 2023, l’agresseur a été reconnu coupable notamment de tentative de coups et blessures au premier degré en tant que crime de haine, et condamné à 12 ans de prison plus 5 ans de mise à l’épreuve.",
+    "ko": "29세 아시아계 남성이 역 안에서 다른 사람과 부딪히자 상대가 망치를 꺼내 그의 머리를 여러 차례 내리쳤고, 그는 병원으로 옮겨졌습니다. 가해자는 2023년 6월 증오범죄로서의 1급 폭행 미수 등으로 유죄 판결을 받아 징역 12년과 보호관찰 5년을 선고받았습니다.",
+    "ja": "29歳のアジア系男性が駅構内で人とぶつかったところ、相手がハンマーを取り出して頭を何度も殴り、男性は病院に運ばれました。加害者は2023年6月、ヘイトクライムとしての第1級暴行未遂などで有罪となり、禁錮12年と保護観察5年の判決を受けました。",
+    "vi": "Một người đàn ông gốc Á 29 tuổi va phải một người trong ga; người này rút búa đánh nhiều lần vào đầu anh, anh phải nhập viện. Tháng 6/2023, kẻ tấn công bị kết tội cố ý hành hung cấp độ một với tính chất thù ghét cùng các tội khác, bị tuyên 12 năm tù và 5 năm quản chế."
+   },
+   "sources": [
+    {
+     "outlet": "ABC7 New York",
+     "url": "https://abc7ny.com/manhattan-hammer-attack-subway-man-with/11634193"
+    },
+    {
+     "outlet": "NextShark (Yahoo)",
+     "url": "https://www.yahoo.com/news/nyc-career-criminal-sentenced-12-211154663.html"
+    }
+   ],
+   "video": {
+    "youtube": "2znUiAmkjp8",
+    "by": "CBS New York",
+    "date": "2022-03-08"
+   }
+  },
+  {
+   "id": "michelle-go",
+   "date": "2022-01-15",
+   "hate": "none",
+   "place": {
+    "zh": "曼哈顿时报广场 Times Sq–42 St 站",
+    "en": "Times Sq–42 St station, Manhattan",
+    "es": "Estación Times Sq–42 St, Manhattan",
+    "fr": "Station Times Sq–42 St, Manhattan",
+    "ko": "맨해튼 타임스스퀘어 Times Sq–42 St역",
+    "ja": "マンハッタン タイムズスクエア Times Sq–42 St駅",
+    "vi": "Ga Times Sq–42 St, Manhattan"
+   },
+   "title": {
+    "zh": "Michelle Go 被推下站台遇害",
+    "en": "Michelle Go pushed in front of a train and killed",
+    "es": "Michelle Go, empujada frente a un tren y muerta",
+    "fr": "Michelle Go poussée devant une rame et tuée",
+    "ko": "미셸 고, 열차 앞으로 떠밀려 사망",
+    "ja": "ミシェル・ゴーさん、列車の前に突き落とされ死亡",
+    "vi": "Michelle Go bị đẩy trước đoàn tàu và tử vong"
+   },
+   "text": {
+    "zh": "40 岁的华裔 Michelle Go 早上在站台等 R 线列车时，被一名男子从背后推到进站的列车前，当场遇害。61 岁的嫌犯被控二级谋杀，未按仇恨罪起诉；2022 年被判无受审能力，2024 年检方称其已恢复受审能力，截至 2025 年 1 月检方仍在推动开庭。",
+    "en": "Michelle Go, 40, a Chinese American, was waiting for an R train in the morning when a man pushed her from behind in front of the arriving train; she was killed. The 61-year-old suspect was charged with second-degree murder, with no hate crime charge. He was found unfit for trial in 2022; prosecutors said in 2024 that he was fit again, and as of January 2025 they were still working to bring him to trial.",
+    "es": "Michelle Go, de 40 años y origen chino, esperaba un tren R por la mañana cuando un hombre la empujó por la espalda frente al tren que llegaba; murió. El sospechoso, de 61 años, fue acusado de asesinato en segundo grado, sin cargo de delito de odio. En 2022 fue declarado no apto para juicio; en 2024 la fiscalía dijo que ya lo era, y en enero de 2025 seguía intentando llevarlo a juicio.",
+    "fr": "Michelle Go, 40 ans, Américaine d’origine chinoise, attendait une rame R le matin quand un homme l’a poussée dans le dos devant la rame qui arrivait ; elle a été tuée. Le suspect, 61 ans, a été inculpé de meurtre au deuxième degré, sans circonstance de crime de haine. Jugé inapte à comparaître en 2022, il a été déclaré apte en 2024 selon le parquet, qui cherchait encore à le juger en janvier 2025.",
+    "ko": "40세 중국계 미셸 고 씨는 아침에 R선 열차를 기다리다 한 남성에게 등을 떠밀려 진입하던 열차에 치여 숨졌습니다. 61세 용의자는 2급 살인 혐의로 기소됐으며 증오범죄 혐의는 없습니다. 2022년 재판을 받을 능력이 없다는 판정을 받았고, 2024년 검찰은 능력이 회복됐다고 밝혔으며, 2025년 1월 기준 검찰은 여전히 재판을 추진 중이었습니다.",
+    "ja": "中国系のミシェル・ゴーさん（40）は朝、R線の列車を待っていたところ、男に背後から押されて進入してきた列車の前に落ち、死亡しました。61歳の容疑者は第2級殺人罪で起訴され、ヘイトクライムの罪には問われていません。2022年に訴訟能力なしと判断され、2024年に検察は能力が回復したと述べ、2025年1月時点でも公判開始を目指していました。",
+    "vi": "Chị Michelle Go, 40 tuổi, người Mỹ gốc Hoa, đang chờ tàu R buổi sáng thì bị một người đàn ông đẩy từ phía sau trước đoàn tàu đang vào ga và tử vong. Nghi phạm 61 tuổi bị truy tố tội giết người cấp độ hai, không có cáo buộc tội thù ghét. Năm 2022 ông ta bị xác định không đủ năng lực hầu tòa; năm 2024 công tố nói ông ta đã đủ năng lực, và đến tháng 1/2025 công tố vẫn đang tìm cách đưa ra xét xử."
+   },
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://www.nytimes.com/2022/01/16/nyregion/michelle-go-man-pushes-woman-subway.html"
+    },
+    {
+     "outlet": "ABC7 New York",
+     "url": "https://abc7ny.com/post/subway-crime-manhattan-da-working-prosecute-michelle-gos-alleged-killer-3-years-fatal-push/15801846/"
+    }
+   ],
+   "video": {
+    "youtube": "TsO6WK-X3tM",
+    "by": "CBS New York",
+    "date": "2022-01-15"
+   }
+  },
+  {
+   "id": "septa-central-hs",
+   "date": "2021-11-17",
+   "hate": "charged",
+   "place": {
+    "zh": "费城 SEPTA 地铁 Broad Street 线，Erie 站附近",
+    "en": "SEPTA Broad Street Line near Erie station, Philadelphia",
+    "es": "Línea Broad Street de SEPTA, cerca de la estación Erie, Filadelfia",
+    "fr": "Ligne Broad Street de la SEPTA, près de la station Erie, Philadelphie",
+    "ko": "필라델피아 SEPTA 브로드스트리트선 Erie역 인근",
+    "ja": "フィラデルフィア SEPTA ブロード・ストリート線 Erie駅付近",
+    "vi": "Tuyến Broad Street của SEPTA, gần ga Erie, Philadelphia"
+   },
+   "title": {
+    "zh": "费城亚裔高中生在地铁上被围殴",
+    "en": "Asian American high school students beaten on a Philadelphia train",
+    "es": "Estudiantes asiáticos de secundaria, golpeados en un tren de Filadelfia",
+    "fr": "Des lycéens asiatiques battus dans une rame à Philadelphie",
+    "ko": "필라델피아 아시아계 고교생들, 지하철에서 집단 폭행당해",
+    "ja": "フィラデルフィアのアジア系高校生、地下鉄で集団暴行受ける",
+    "vi": "Học sinh trung học gốc Á bị đánh hội đồng trên tàu ở Philadelphia"
+   },
+   "text": {
+    "zh": "几名 Central 高中的亚裔学生在车厢里被四名少女殴打，一名上前劝阻的 18 岁女生被踢倒踩踏。四名嫌犯均为未成年人，被控严重伤害和族裔恐吓（宾州的仇恨犯罪罪名）。",
+    "en": "Asian American students from Central High School were beaten on the train by four teenage girls; an 18-year-old student who stepped in was kicked and stomped. The four suspects, all minors, were charged with aggravated assault and ethnic intimidation, Pennsylvania's hate crime offense.",
+    "es": "Estudiantes asiáticos de la escuela Central fueron golpeados en el tren por cuatro adolescentes; una estudiante de 18 años que intervino fue pateada y pisoteada. Las cuatro sospechosas, todas menores, fueron acusadas de agresión agravada e intimidación étnica, el delito de odio de Pensilvania.",
+    "fr": "Des élèves asiatiques du lycée Central ont été battus dans la rame par quatre adolescentes ; une élève de 18 ans qui s’est interposée a été frappée à coups de pied et piétinée. Les quatre suspectes, toutes mineures, ont été inculpées de coups et blessures aggravés et d’intimidation ethnique, le crime de haine en Pennsylvanie.",
+    "ko": "센트럴 고등학교 아시아계 학생들이 열차에서 10대 소녀 4명에게 폭행당했고, 말리려던 18세 학생은 발로 차이고 짓밟혔습니다. 미성년자인 용의자 4명은 가중폭행과 민족 위협(펜실베이니아주의 증오범죄 혐의)으로 기소됐습니다.",
+    "ja": "セントラル高校のアジア系生徒が車内で10代の少女4人に殴られ、止めに入った18歳の生徒は蹴られ踏みつけられました。容疑者4人はいずれも未成年で、加重暴行と民族的威嚇（ペンシルベニア州のヘイトクライム）の罪で起訴されました。",
+    "vi": "Học sinh gốc Á của trường Central bị bốn thiếu nữ đánh trên tàu; một nữ sinh 18 tuổi can ngăn bị đá và giẫm đạp. Bốn nghi phạm, đều là trẻ vị thành niên, bị truy tố tội hành hung nghiêm trọng và đe dọa sắc tộc (tội thù ghét của bang Pennsylvania)."
+   },
+   "sources": [
+    {
+     "outlet": "CBS Philadelphia",
+     "url": "https://www.cbsnews.com/philadelphia/news/septa-attack-racial-philadelphia-students-viral-video-camera-charges/"
+    }
+   ],
+   "video": {
+    "youtube": "8mQNkLSPnq4",
+    "by": "6abc Philadelphia",
+    "date": "2021-11-18"
+   }
+  },
+  {
+   "id": "than-htwe",
+   "date": "2021-07-17",
+   "hate": "none",
+   "place": {
+    "zh": "曼哈顿唐人街 Canal St 站",
+    "en": "Canal St station, Chinatown, Manhattan",
+    "es": "Estación Canal St, Chinatown, Manhattan",
+    "fr": "Station Canal St, Chinatown, Manhattan",
+    "ko": "맨해튼 차이나타운 Canal St역",
+    "ja": "マンハッタン チャイナタウン Canal St駅",
+    "vi": "Ga Canal St, Chinatown, Manhattan"
+   },
+   "title": {
+    "zh": "Than Htwe 遭抢劫摔下楼梯身亡",
+    "en": "Than Htwe dies after a robbery on the station stairs",
+    "es": "Than Htwe muere tras un robo en las escaleras de la estación",
+    "fr": "Than Htwe meurt après un vol dans l’escalier de la station",
+    "ko": "탄 트웨, 역 계단 강도 사건 뒤 사망",
+    "ja": "タン・トゥエさん、駅の階段での強盗で死亡",
+    "vi": "Bà Than Htwe tử vong sau vụ cướp trên cầu thang ga"
+   },
+   "text": {
+    "zh": "58 岁的缅甸裔移民 Than Htwe 和儿子在站内楼梯上遇抢，劫匪抢儿子的背包时，母子一起摔下楼梯。她伤重，7 月底去世。一名 53 岁男子被控谋杀和过失杀人，未按仇恨罪起诉。",
+    "en": "Than Htwe, 58, a Burmese immigrant, was on the station stairs with her son when a robber grabbed his backpack and both fell down the stairs. She died of her injuries in late July. A 53-year-old man was charged with murder and manslaughter; there was no hate crime charge.",
+    "es": "Than Htwe, de 58 años e inmigrante birmana, estaba en las escaleras de la estación con su hijo cuando un ladrón le arrebató la mochila a él y ambos cayeron. Ella murió por las heridas a fines de julio. Un hombre de 53 años fue acusado de asesinato y homicidio involuntario, sin cargo de delito de odio.",
+    "fr": "Than Htwe, 58 ans, immigrée birmane, se trouvait dans l’escalier de la station avec son fils quand un voleur a arraché le sac à dos de celui-ci ; ils sont tombés tous les deux. Elle est morte de ses blessures fin juillet. Un homme de 53 ans a été inculpé de meurtre et d’homicide involontaire, sans circonstance de crime de haine.",
+    "ko": "58세 미얀마계 이민자 탄 트웨 씨는 아들과 역 계단에 있다가 강도가 아들의 배낭을 낚아채는 바람에 함께 계단에서 굴러떨어졌고, 7월 말 부상으로 숨졌습니다. 53세 남성이 살인과 과실치사 혐의로 기소됐으며 증오범죄 혐의는 없습니다.",
+    "ja": "ミャンマー系移民のタン・トゥエさん（58）は息子と駅の階段にいたところ、強盗が息子のリュックを奪い、2人とも階段から転落しました。彼女は7月末に亡くなりました。53歳の男が殺人と故殺の罪で起訴され、ヘイトクライムの罪には問われていません。",
+    "vi": "Bà Than Htwe, 58 tuổi, người nhập cư gốc Myanmar, đang ở cầu thang ga cùng con trai thì một kẻ cướp giật ba lô của con bà, khiến hai mẹ con ngã xuống cầu thang. Bà qua đời vì thương tích vào cuối tháng 7. Một người đàn ông 53 tuổi bị truy tố tội giết người và ngộ sát, không có cáo buộc tội thù ghét."
+   },
+   "sources": [
+    {
+     "outlet": "CBS New York",
+     "url": "https://www.cbsnews.com/newyork/news/david-robinson-arrested-for-murder-woman-died-falling-down-stairs-subway-station"
+    }
+   ],
+   "video": {
+    "youtube": "37_g5u8ikRI",
+    "by": "PIX11 News",
+    "date": "2021-07-29"
+   }
+  },
+  {
+   "id": "queensbridge",
+   "date": "2021-05-24",
+   "hate": "none",
+   "place": {
+    "zh": "皇后区 21 St–Queensbridge 站",
+    "en": "21 St–Queensbridge station, Queens",
+    "es": "Estación 21 St–Queensbridge, Queens",
+    "fr": "Station 21 St–Queensbridge, Queens",
+    "ko": "퀸스 21 St–Queensbridge역",
+    "ja": "クイーンズ 21 St–Queensbridge駅",
+    "vi": "Ga 21 St–Queensbridge, Queens"
+   },
+   "title": {
+    "zh": "亚裔男子被推下站台",
+    "en": "Asian man shoved onto the tracks",
+    "es": "Hombre asiático empujado a las vías",
+    "fr": "Un homme asiatique poussé sur les voies",
+    "ko": "아시아계 남성, 선로로 떠밀려",
+    "ja": "アジア系男性、線路に突き落とされる",
+    "vi": "Người đàn ông gốc Á bị đẩy xuống đường ray"
+   },
+   "text": {
+    "zh": "一名 35 岁亚裔男子早上被人推下站台，F 线列车正在进站，路人拦停列车，把他拉了上来。他手腕骨折，伤口缝了 14 针。2022 年 1 月一名 23 岁男子被捕，被控谋杀未遂和伤害；警方起初按仇恨犯罪调查，最终未以仇恨罪起诉。",
+    "en": "A 35-year-old Asian man was shoved off the platform in the morning as an F train was arriving; bystanders flagged down the train and pulled him out. He had a broken wrist and a wound that took 14 stitches. A 23-year-old man was arrested in January 2022 and charged with attempted murder and assault; police first investigated it as a hate crime, but no hate crime charge was filed.",
+    "es": "Un hombre asiático de 35 años fue empujado del andén por la mañana cuando llegaba un tren F; los presentes hicieron señas al tren para que parara y lo sacaron. Sufrió una fractura de muñeca y una herida de 14 puntos. Un hombre de 23 años fue detenido en enero de 2022 y acusado de intento de asesinato y agresión; la policía lo investigó primero como delito de odio, pero no se presentó ese cargo.",
+    "fr": "Un homme asiatique de 35 ans a été poussé du quai le matin alors qu’une rame F arrivait ; des passants ont fait arrêter la rame et l’ont sorti des voies. Il a eu le poignet cassé et une plaie de 14 points de suture. Un homme de 23 ans a été arrêté en janvier 2022 et inculpé de tentative de meurtre et de coups et blessures ; la police a d’abord enquêté pour crime de haine, mais ce chef n’a pas été retenu.",
+    "ko": "35세 아시아계 남성이 아침에 F선 열차가 들어오던 중 승강장에서 떠밀렸고, 주변 사람들이 열차를 세우고 그를 끌어올렸습니다. 손목이 부러지고 14바늘을 꿰맸습니다. 2022년 1월 23세 남성이 체포돼 살인 미수와 폭행 혐의로 기소됐으며, 경찰은 처음에 증오범죄로 수사했지만 증오범죄 혐의는 적용되지 않았습니다.",
+    "ja": "35歳のアジア系男性が朝、F線の列車が入ってくる中でホームから突き落とされ、居合わせた人々が列車を止めて引き上げました。手首を骨折し、14針縫うけがでした。2022年1月に23歳の男が逮捕され、殺人未遂と暴行の罪で起訴されました。警察は当初ヘイトクライムとして捜査しましたが、その罪では起訴されていません。",
+    "vi": "Một người đàn ông gốc Á 35 tuổi bị đẩy khỏi sân ga vào buổi sáng khi tàu F đang vào ga; người đi đường ra hiệu cho tàu dừng và kéo anh lên. Anh bị gãy cổ tay và vết thương phải khâu 14 mũi. Tháng 1/2022 một người đàn ông 23 tuổi bị bắt, bị truy tố tội cố ý giết người và hành hung; cảnh sát ban đầu điều tra như tội thù ghét nhưng không truy tố tội này."
+   },
+   "sources": [
+    {
+     "outlet": "NextShark (Yahoo)",
+     "url": "https://www.yahoo.com/news/suspect-shoved-asian-man-path-181951659.html"
+    }
+   ],
+   "video": {
+    "youtube": "lHyDwOou8t4",
+    "by": "CBS New York",
+    "date": "2021-05-24"
+   }
+  },
+  {
+   "id": "j-train",
+   "date": "2021-03-29",
+   "date_text": "2021-03",
+   "hate": "investigated",
+   "place": {
+    "zh": "布鲁克林 J 线车厢，Kosciuszko St 站附近",
+    "en": "J train near Kosciuszko St, Brooklyn",
+    "es": "Tren J cerca de Kosciuszko St, Brooklyn",
+    "fr": "Rame de la ligne J près de Kosciuszko St, Brooklyn",
+    "ko": "브루클린 J선 열차, Kosciuszko St역 인근",
+    "ja": "ブルックリン J線の車内、Kosciuszko St駅付近",
+    "vi": "Tàu tuyến J gần ga Kosciuszko St, Brooklyn"
+   },
+   "title": {
+    "zh": "亚裔男子在车厢被打到昏迷",
+    "en": "Asian man beaten unconscious on the train",
+    "es": "Hombre asiático golpeado hasta quedar inconsciente en el tren",
+    "fr": "Un homme asiatique battu jusqu’à perdre connaissance dans la rame",
+    "ko": "아시아계 남성, 열차에서 의식 잃을 때까지 맞아",
+    "ja": "アジア系男性、車内で意識を失うまで殴られる",
+    "vi": "Người đàn ông gốc Á bị đánh bất tỉnh trên tàu"
+   },
+   "text": {
+    "zh": "一名亚裔年轻男子在开往曼哈顿的 J 线车厢里被连续殴打，又被勒住脖子直到昏迷，过程被乘客拍下。纽约警察局仇恨犯罪专案组介入调查，本站未查到有人被捕的报道。",
+    "en": "A young Asian American man was punched repeatedly on a Manhattan-bound J train, then choked until he passed out; a rider filmed it. The NYPD Hate Crimes Task Force investigated. We found no report of an arrest.",
+    "es": "Un joven asiático fue golpeado varias veces en un tren J hacia Manhattan y luego estrangulado hasta desmayarse; un pasajero lo grabó. El grupo de delitos de odio del NYPD lo investigó. No encontramos noticias de un arresto.",
+    "fr": "Un jeune Américain d’origine asiatique a été frappé à plusieurs reprises dans une rame J vers Manhattan, puis étranglé jusqu’à perdre connaissance ; un passager a filmé la scène. La brigade des crimes de haine du NYPD a enquêté. Nous n’avons trouvé aucune mention d’arrestation.",
+    "ko": "맨해튼행 J선 열차에서 젊은 아시아계 남성이 연거푸 주먹으로 맞고 의식을 잃을 때까지 목이 졸렸으며, 한 승객이 이를 촬영했습니다. 뉴욕경찰 증오범죄 전담반이 수사했으며, 체포 소식은 찾지 못했습니다.",
+    "ja": "マンハッタン行きJ線の車内で若いアジア系男性が何度も殴られ、意識を失うまで首を絞められました。乗客が撮影していました。ニューヨーク市警のヘイトクライム対策班が捜査しましたが、逮捕の報道は見つかっていません。",
+    "vi": "Một thanh niên gốc Á bị đấm liên tiếp trên tàu J hướng về Manhattan rồi bị siết cổ đến bất tỉnh; một hành khách đã quay lại. Tổ điều tra tội thù ghét của NYPD vào cuộc. Chúng tôi không tìm thấy tin về việc bắt giữ."
+   },
+   "sources": [
+    {
+     "outlet": "amNY",
+     "url": "https://www.amny.com/new-york/manhattan/nyc-neighborhoods/midtown-manhattan/monstrous-midtown-beating-brutal-brooklyn-train-assault-were-anti-asian-hate-crimes-nypd/"
+    }
+   ],
+   "video": {
+    "youtube": "2qahF2rzEGI",
+    "by": "NBC New York",
+    "date": "2021-03-29"
+   }
+  },
+  {
+   "id": "franklin-st",
+   "date": "2021-03-19",
+   "date_text": "2021-03",
+   "hate": "charged",
+   "place": {
+    "zh": "曼哈顿翠贝卡 Franklin St 站，1 号线",
+    "en": "1 train at Franklin St, Tribeca, Manhattan",
+    "es": "Tren 1 en Franklin St, Tribeca, Manhattan",
+    "fr": "Rame de la ligne 1 à Franklin St, Tribeca, Manhattan",
+    "ko": "맨해튼 트라이베카 Franklin St역, 1호선",
+    "ja": "マンハッタン トライベッカ Franklin St駅、1号線",
+    "vi": "Tàu tuyến 1 tại ga Franklin St, Tribeca, Manhattan"
+   },
+   "title": {
+    "zh": "68 岁亚裔老人在车厢被打昏",
+    "en": "68-year-old Asian man knocked unconscious on the train",
+    "es": "Hombre asiático de 68 años, dejado inconsciente en el tren",
+    "fr": "Un Asiatique de 68 ans assommé dans la rame",
+    "ko": "68세 아시아계 노인, 열차에서 맞아 의식 잃어",
+    "ja": "68歳のアジア系男性、車内で殴られ意識失う",
+    "vi": "Cụ ông gốc Á 68 tuổi bị đánh bất tỉnh trên tàu"
+   },
+   "text": {
+    "zh": "一名来自斯里兰卡的 68 岁亚裔男子在 1 号线上被打昏，一度危重。目击者听到行凶者用反亚裔的话辱骂。一名 36 岁男子被控伤害，后加控仇恨罪。",
+    "en": "A 68-year-old Asian man from Sri Lanka was knocked unconscious on a 1 train and was in critical condition. A witness heard the attacker use an anti-Asian slur. A 36-year-old man was charged with assault, with hate crime charges added later.",
+    "es": "Un hombre asiático de 68 años, originario de Sri Lanka, quedó inconsciente tras ser golpeado en un tren 1 y estuvo en estado crítico. Un testigo oyó al agresor decir un insulto antiasiático. Un hombre de 36 años fue acusado de agresión, y luego se añadieron cargos de delito de odio.",
+    "fr": "Un homme asiatique de 68 ans, originaire du Sri Lanka, a été assommé dans une rame de la ligne 1 et son état était critique. Un témoin a entendu l’agresseur proférer une insulte anti-asiatique. Un homme de 36 ans a été inculpé de coups et blessures, puis de crime de haine.",
+    "ko": "스리랑카 출신 68세 아시아계 남성이 1호선 열차에서 맞아 의식을 잃고 한때 위독했습니다. 목격자는 가해자가 아시아계 비하 욕설을 하는 것을 들었습니다. 36세 남성이 폭행 혐의로 기소됐고, 이후 증오범죄 혐의가 추가됐습니다.",
+    "ja": "スリランカ出身の68歳のアジア系男性が1号線の車内で殴られて意識を失い、一時重体となりました。目撃者は加害者がアジア系への差別語を口にするのを聞いています。36歳の男が暴行罪で起訴され、後にヘイトクライムの罪が加わりました。",
+    "vi": "Một cụ ông gốc Á 68 tuổi đến từ Sri Lanka bị đánh bất tỉnh trên tàu tuyến 1, có lúc nguy kịch. Một nhân chứng nghe kẻ tấn công chửi lời miệt thị người gốc Á. Một người đàn ông 36 tuổi bị truy tố tội hành hung, sau đó bị thêm tội thù ghét."
+   },
+   "sources": [
+    {
+     "outlet": "NBC New York",
+     "url": "https://nbcnewyork.com/news/local/man-charged-with-hate-crime-in-subway-attack-that-left-68-year-old-asian-man-bloodied/2957690"
+    }
+   ],
+   "video": {
+    "youtube": "v7kF26Kcr6s",
+    "by": "NBC New York",
+    "date": "2021-03-23"
+   }
+  },
+  {
+   "id": "noel-quintana",
+   "date": "2021-02-03",
+   "hate": "unknown",
+   "place": {
+    "zh": "曼哈顿 1 Av 站，L 线",
+    "en": "L train at 1 Av, Manhattan",
+    "es": "Tren L en 1 Av, Manhattan",
+    "fr": "Rame de la ligne L à 1 Av, Manhattan",
+    "ko": "맨해튼 1 Av역, L선",
+    "ja": "マンハッタン 1 Av駅、L線",
+    "vi": "Tàu tuyến L tại ga 1 Av, Manhattan"
+   },
+   "title": {
+    "zh": "Noel Quintana 在车厢被割脸",
+    "en": "Noel Quintana's face slashed on the train",
+    "es": "A Noel Quintana le cortan la cara en el tren",
+    "fr": "Noel Quintana lacéré au visage dans la rame",
+    "ko": "노엘 퀸타나, 열차에서 얼굴 베여",
+    "ja": "ノエル・キンタナさん、車内で顔を切られる",
+    "vi": "Ông Noel Quintana bị rạch mặt trên tàu"
+   },
+   "text": {
+    "zh": "61 岁的菲律宾裔 Noel Quintana 在 L 线上请一名男子别再踢他的包，对方用刀从他一侧脸颊割到另一侧，伤口缝了约 100 针。嫌犯当场逃走，本站未能核实是否有人被捕。",
+    "en": "Noel Quintana, 61, a Filipino American, asked a man on an L train to stop kicking his bag; the man slashed his face from one cheek to the other, a wound that took about 100 stitches. The attacker fled; we could not confirm whether anyone was arrested.",
+    "es": "Noel Quintana, de 61 años y origen filipino, le pidió a un hombre en un tren L que dejara de patear su bolso; el hombre le cortó la cara de mejilla a mejilla, una herida de unos 100 puntos. El agresor huyó; no pudimos confirmar si hubo un arresto.",
+    "fr": "Noel Quintana, 61 ans, Américain d’origine philippine, a demandé à un homme dans une rame L d’arrêter de donner des coups de pied dans son sac ; l’homme lui a tailladé le visage d’une joue à l’autre, une plaie d’environ 100 points de suture. L’agresseur a pris la fuite ; nous n’avons pas pu confirmer d’arrestation.",
+    "ko": "61세 필리핀계 노엘 퀸타나 씨는 L선 열차에서 한 남성에게 자기 가방을 그만 차 달라고 했다가 한쪽 뺨에서 다른 쪽 뺨까지 얼굴을 베였고, 약 100바늘을 꿰맸습니다. 가해자는 달아났으며, 체포 여부는 확인하지 못했습니다.",
+    "ja": "フィリピン系のノエル・キンタナさん（61）はL線の車内で男に自分のかばんを蹴るのをやめるよう頼んだところ、片方の頬からもう片方の頬まで顔を切られ、約100針を縫いました。加害者は逃走し、逮捕の有無は確認できていません。",
+    "vi": "Ông Noel Quintana, 61 tuổi, người Mỹ gốc Philippines, nhắc một người đàn ông trên tàu L đừng đá túi của mình; người này rạch mặt ông từ má bên này sang má bên kia, vết thương khâu khoảng 100 mũi. Kẻ tấn công bỏ chạy; chúng tôi chưa xác minh được có ai bị bắt hay không."
+   },
+   "sources": [
+    {
+     "outlet": "ABC7 New York",
+     "url": "https://abc7ny.com/subway-slashing-l-train-man-slashed-on-1st-avenue-station/10312535"
+    }
+   ],
+   "video": {
+    "youtube": "fufp8Dm9Rfg",
+    "by": "GMA News",
+    "date": "2021-02-07"
+   }
+  }
+ ],
  "videos": [
   {
    "youtube": "5FeTrFM65FU",
