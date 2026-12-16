@@ -133,14 +133,14 @@ function statementLine(o) {
 // The Asian American politicians tab: politicians whose heritage is set.
 const asianOnly = () => state.asian && state.cat === "politician";
 
-// Under each person, when "other violent incidents" is ticked: what they said on Black Lives Matter cases
+// Under each person, when "other violent incidents" is ticked: what they said on other violent incidents (Floyd, Taylor, Nichols, ...)
 // (George Floyd, Breonna Taylor, Tyre Nichols and others). On the Asian American tab, also the source for their heritage.
 function floydLine(o) {
   const t = (k) => I18n.t(k);
   const f = o.floyd;
   const one = (f) => `${esc(t("floyd2020"))}${esc(f.date)} · ${esc(I18n.pick(f.text))}${f.quote ? `: <q>${esc(f.quote)}</q>${quoteTr(f.quote_tr) ? ` (${quoteTr(f.quote_tr)})` : ""}` : ""} ${link(f.source, esc(host(f.source)), "src")}${f.more ? " " + link(f.more, esc(host(f.more)), "src") : ""}`;
   const said = state.other && f ? one(f) : "";
-  // Further BLM-related statements (floyd_more), each on its own line.
+  // Further statements on other violent incidents (floyd_more), each on its own line.
   const extra = state.other && f ? (o.floyd_more || []).map((x) => `<br><span class="said then">${one(x)}</span>`).join("") : "";
   const more = extra + (asianOnly() ? otherLines(o) : "");
   const her = asianOnly() && o.heritage?.source ? link(o.heritage.source, esc(t("heritageSrc")), "src") : "";
