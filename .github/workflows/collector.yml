@@ -17,6 +17,7 @@ on:
     # keeps the one that is 04:00 in New York today: 09:00 UTC in winter, 08:00 UTC in summer.
     - cron: "0 8 * * *"
     - cron: "0 9 * * *"
+    - cron: "10 5 * * *"   # TEMP schedule test (21:10 Pacific); the "when" job skips the collect job for it
   workflow_dispatch:
     inputs:
       days:
