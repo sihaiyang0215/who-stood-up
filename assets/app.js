@@ -368,7 +368,8 @@ function renderSimilar() {
   el.hidden = !list.length;
   if (!list.length) return;
   const t = (k) => I18n.t(k), pick = (x) => I18n.pick(x);
-  const hate = { convicted: "hateConvicted", charged: "hateCharged", investigated: "hateInvestigated", none: "hateNone" };
+  // "investigated" and "unknown" get no label: only charges and rulings are shown.
+  const hate = { convicted: "hateConvicted", charged: "hateCharged", none: "hateNone" };
   const card = (x) => `<article class="sim">
       <p class="lhead"><span class="muted">${esc(x.date_text || x.date)} · ${esc(pick(x.place))}</span>
         ${hate[x.hate] ? `<span class="lstate ${x.hate === "none" ? "" : "pending"}">${esc(t(hate[x.hate]))}</span>` : ""}</p>

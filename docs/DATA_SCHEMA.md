@@ -136,6 +136,6 @@ Each entry has:
 - `id` and `date` (`YYYY-MM-DD`, or `YYYY-MM` when the exact day is unknown). An optional `date_text` overrides the date shown.
 - `place` and `title`: text in every language.
 - `text`: two or three sentences in every language covering what happened, the victim's outcome and the suspect's case. Never name a suspect who is a minor.
-- `hate`: `convicted`, `charged`, `investigated`, `none` or `unknown`. `unknown` shows no label. The value follows the charges and court rulings.
+- `hate`: `convicted`, `charged`, `investigated`, `none` or `unknown`. `investigated` and `unknown` show no label. The value follows the charges and court rulings.
 - `sources`: `[{ outlet, url }]`, news reports that were opened and checked.
 - `video`: `{ youtube, by, date }`, a news outlet's video. It is folded behind the violence warning and loads only on click.
