@@ -9300,6 +9300,94 @@
    "collected_by": "auto",
    "retrieved": "2026-12-16",
    "review_note": "Drafted by claude-sonnet-5-5. Called on the NYPD to hire more officers and for another surge; the quote is a safety demand without naming the violence, so condemn 0 here and the demand is specific."
+  },
+  {
+   "official": "paladino",
+   "type": "W",
+   "date": "2026-11-30",
+   "summary": {
+    "zh": "转发批评 Mamdani 的帖子，称他不关心“在地铁上被野蛮人殴打致死的无辜亚裔男子”",
+    "en": "Quote-posted criticism of Mamdani, saying he does not care about \"innocent Asian men who get beaten to death on the subway by savages\"",
+    "es": "Citó una crítica a Mamdani y dijo que a él no le importan los \"hombres asiáticos inocentes que mueren a golpes en el metro a manos de salvajes\"",
+    "fr": "A cité une critique de Mamdani en disant qu'il ne se soucie pas des « hommes asiatiques innocents battus à mort dans le métro par des sauvages »",
+    "ko": "맘다니를 비판하는 글을 인용하며 그가 \"지하철에서 야만인들에게 맞아 죽는 무고한 아시아계 남성\"에게는 관심이 없다고 말함",
+    "ja": "マムダニ氏を批判する投稿を引用し、同氏は「地下鉄で野蛮人に殴り殺される無実のアジア系男性」を気にかけないと述べた",
+    "vi": "Trích dẫn bài chỉ trích Mamdani, nói ông không quan tâm đến \"những người đàn ông gốc Á vô tội bị bọn man rợ đánh chết trên tàu điện ngầm\""
+   },
+   "source": "https://x.com/VickieforNYC/status/2127657342409867679",
+   "quote": "it’s not innocent Asian men who get beaten to death on the subway by savages.",
+   "condemn": 4,
+   "review_note": "Posted 13:27 ET on Nov. 30, while the victim was in a coma; the word \"death\" is hers. Quote-post of a post about Mamdani (METHODOLOGY §2.8). Calls the attackers \"savages\": C4, consistent with her Dec. 4 record. No demand. Not marked race_candor: the double-standard point is aimed at the mayor, not stated as a problem in her own words; owner to decide.",
+   "quote_tr": {
+    "zh": "而不是那些在地铁上被野蛮人殴打致死的无辜亚裔男子。",
+    "es": "no son los hombres asiáticos inocentes que mueren a golpes en el metro a manos de salvajes.",
+    "fr": "ce ne sont pas les hommes asiatiques innocents battus à mort dans le métro par des sauvages.",
+    "ko": "지하철에서 야만인들에게 맞아 죽는 무고한 아시아계 남성들은 아니다.",
+    "ja": "地下鉄で野蛮人に殴り殺される無実のアジア系男性ではない。",
+    "vi": "không phải những người đàn ông gốc Á vô tội bị bọn man rợ đánh chết trên tàu điện ngầm."
+   },
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "official": "malliotakis",
+   "type": "W",
+   "date": "2026-12-02",
+   "summary": {
+    "zh": "称这是青少年犯下的骇人罪行，要求州议会修改“提高刑事责任年龄”法、将此案升级为仇恨犯罪调查，并说正在协助家属办理签证",
+    "en": "Called it a horrific crime by teens; asked Albany to fix the Raise the Age law and to elevate the case to a hate crime investigation; said her office was helping the family with visas",
+    "es": "Lo llamó un crimen horrible cometido por adolescentes; pidió a Albany corregir la ley Raise the Age y elevar el caso a investigación por delito de odio; dijo que su oficina ayudaba a la familia con los visados",
+    "fr": "A qualifié l'acte de crime horrible commis par des adolescents ; a demandé à Albany de corriger la loi Raise the Age et d'enquêter pour crime de haine ; a dit que son bureau aidait la famille pour les visas",
+    "ko": "10대들이 저지른 끔찍한 범죄라며 주의회에 Raise the Age 법 개정과 증오범죄 수사로의 격상을 요구하고, 사무실이 유족의 비자를 돕고 있다고 밝힘",
+    "ja": "10代による恐ろしい犯罪だとし、州議会にRaise the Age法の修正とヘイトクライム捜査への格上げを求め、事務所が遺族のビザを支援していると述べた",
+    "vi": "Gọi đây là tội ác khủng khiếp do thiếu niên gây ra; yêu cầu Albany sửa luật Raise the Age và nâng vụ án lên điều tra tội ác thù hận; nói văn phòng bà đang giúp gia đình làm thị thực"
+   },
+   "source": "https://x.com/RepNicole/status/2128105001339744709",
+   "quote": "This is a horrific crime perpetrated by teens and must be treated as such.",
+   "condemn": 3,
+   "demand": 2,
+   "review_note": "Posted 07:32 ET on Dec. 2 from her House office account, before the victim died. Calls it a crime: C3. Asks Albany to fix Raise the Age and for a hate crime investigation: Dm2. Also her own statement that the office is helping with visas (see the Dec. 6 aid claim).",
+   "quote_tr": {
+    "zh": "这是一起由青少年犯下的骇人罪行，必须按此对待。",
+    "es": "Este es un crimen horrible cometido por adolescentes y debe tratarse como tal.",
+    "fr": "C'est un crime horrible commis par des adolescents et il doit être traité comme tel.",
+    "ko": "이것은 10대들이 저지른 끔찍한 범죄이며 그에 맞게 다뤄져야 한다.",
+    "ja": "これは10代による恐ろしい犯罪であり、そのように扱われなければならない。",
+    "vi": "Đây là một tội ác khủng khiếp do thiếu niên gây ra và phải được xử lý đúng như vậy."
+   },
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-16"
+  },
+  {
+   "official": "timmons",
+   "type": "W",
+   "date": "2026-12-04",
+   "summary": {
+    "zh": "转发福克斯新闻死讯报道，称一名移民厨师被一群青少年踩踏致死，杀害无辜者最高只判四年，称袭击者为“掠食者”，批评左派对犯罪从轻",
+    "en": "Quote-posting Fox News's report of the death, said an immigrant chef was stomped to death by teens and the attacker faces at most four years for murder; called the attackers \"predators\" and blamed the left's soft-on-crime policies",
+    "es": "Citando la noticia de Fox News sobre la muerte, dijo que un cocinero inmigrante murió pisoteado por adolescentes y que el agresor enfrenta como máximo cuatro años por asesinato; llamó \"depredadores\" a los atacantes y culpó a la izquierda",
+    "fr": "Citant l'annonce du décès par Fox News, a dit qu'un chef immigré avait été piétiné à mort par des adolescents et que l'agresseur risque au plus quatre ans pour meurtre ; a qualifié les agresseurs de « prédateurs » et accusé la gauche",
+    "ko": "폭스뉴스의 사망 보도를 인용하며 이민자 요리사가 10대들에게 짓밟혀 숨졌는데 살인에 최대 4년형이라며 가해자들을 \"포식자\"라 부르고 좌파의 관대한 범죄 정책을 비판",
+    "ja": "フォックスニュースの死亡報道を引用し、移民の料理人が10代の集団に踏みつけられて死亡したのに殺人で最高4年だとし、加害者を「捕食者」と呼んで左派の犯罪に甘い政策を批判",
+    "vi": "Trích dẫn tin Fox News về cái chết, nói một đầu bếp nhập cư bị nhóm thiếu niên giẫm chết mà kẻ tấn công tối đa chỉ 4 năm tù vì giết người; gọi chúng là \"kẻ săn mồi\" và chỉ trích cánh tả nương tay với tội phạm"
+   },
+   "source": "https://x.com/RepTimmons/status/2129000158985658532",
+   "quote": "FOUR YEARS FOR MURDERING AN INNOCENT MAN. A FATHER!",
+   "condemn": 4,
+   "review_note": "Posted 16:20 ET on Dec. 4. Quote-post of Fox News (METHODOLOGY §2.8). Calls it murder (C3) and the attackers \"predators\" (\"Predators get a slap on the wrist\"), a moral label for the attackers like \"thugs\": C4. No demand.",
+   "quote_tr": {
+    "zh": "杀害一名无辜男子只判四年。他还是个父亲！",
+    "es": "CUATRO AÑOS POR ASESINAR A UN HOMBRE INOCENTE. ¡UN PADRE!",
+    "fr": "QUATRE ANS POUR AVOIR ASSASSINÉ UN HOMME INNOCENT. UN PÈRE !",
+    "ko": "무고한 사람을 살해하고 4년. 아버지였다!",
+    "ja": "無実の男性を殺して4年。父親だったのに！",
+    "vi": "BỐN NĂM CHO TỘI GIẾT MỘT NGƯỜI VÔ TỘI. MỘT NGƯỜI CHA!"
+   },
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-16"
   }
  ],
  "silence_checked": [],
