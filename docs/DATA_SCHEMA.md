@@ -154,7 +154,7 @@ sites only help find it. Readers act on this page, so leave out what cannot be c
 |---|---|---|
 | `checked` | `YYYY-MM-DD` | When the whole file was last checked against its sources (US Eastern). |
 | `federal` | object | `who`, `age`, `process`, `prohibited`, `visa`, `travel` (text), `sources`. `visa` is also the warning shown when H-1B or F-1 is picked. |
-| `states[]` | object | One per state, in picker order. |
+| `states[]` | object | One per state, in picker order: by Chinese American population, largest first (ACS estimates as compiled by World Population Review, 2024). |
 | `states[].id` | string | Postal code, lower case. |
 | `states[].name` | text | |
 | `states[].level` | `strict` \| `moderate` \| `permissive` | Overall regulation level, shown as a tag. |
