@@ -140,7 +140,6 @@
   },
   {
    "date": "2026-12-17",
-   "upcoming": true,
    "sources": [
     "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
    ],
@@ -1224,7 +1223,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-16",
+ "last_collected": "2026-12-17",
  "officials": [
   {
    "id": "mamdani",
