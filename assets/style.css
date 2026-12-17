@@ -183,10 +183,20 @@ html { scroll-behavior: smooth; }
   #toc li { margin: 2px 0; }
   #toc a { padding: 3px 0 3px 10px; border-left: 2px solid var(--line); }
   #toc a.on { border-left-color: var(--fg); }
+  #toc .toc-row { display: flex; align-items: center; gap: 4px; }
+  #toc .toc-row a { flex: 1; min-width: 0; }
+  #toc .tsub { font: inherit; font-size: .72rem; line-height: 1; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 2px 7px; color: var(--muted); cursor: pointer; }
+  #toc .tsub::after { content: " ▸"; }
+  #toc .tsub[aria-expanded="true"]::after { content: " ▾"; }
+  #toc .tsub:hover { color: var(--fg); }
+  #toc .sub { margin: 2px 0 6px 10px; font-size: .8rem; }
+  #toc .sub a { padding: 2px 0 2px 10px; line-height: 1.35; }
 }
 @media (max-width: 1099px) {
   #toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-top: 16px; }
   #toc .toc-title { display: none; }
+  #toc .tsub, #toc .sub { display: none; }
+  #toc .toc-row { display: contents; }
   #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
   #incident, #timeline, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 56px; }
 }

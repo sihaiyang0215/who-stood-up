@@ -385,7 +385,7 @@ function renderSimilar() {
   const t = (k) => I18n.t(k), pick = (x) => I18n.pick(x);
   // Only hate crime charges and convictions get a label; "none", "investigated" and "unknown" show nothing.
   const hate = { convicted: "hateConvicted", charged: "hateCharged" };
-  const card = (x) => `<article class="sim">
+  const card = (x) => `<article class="sim" id="sim-${esc(x.id)}">
       <p class="lhead"><span class="muted">${esc(x.date_text || x.date)} · ${esc(pick(x.place))}</span>
         ${hate[x.hate] ? `<span class="lstate pending">${esc(t(hate[x.hate]))}</span>` : ""}</p>
       <h3>${esc(pick(x.title))}</h3>
@@ -438,24 +438,49 @@ function renderGuns() {
 }
 
 // Section index: fixed on the left on wide screens, a sticky strip on top on narrow ones.
-let tocObserver;
+let tocScroll = () => {};
+const tocOpen = new Set();
 function renderToc() {
   const t = (k) => I18n.t(k);
   const items = [
     ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
     ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["laws", t("lawsTitle")], ["similar", t("similarTitle")], ["guns", t("gunTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
   ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
+  // Sections made of several cards list each card underneath, folded until the reader opens them.
+  const subs = (id) => [...document.querySelectorAll(`#${id} > article[id]`)].map((a) => [a.id, a.querySelector("h3")?.textContent || a.id]);
   const nav = document.getElementById("toc");
   nav.setAttribute("aria-label", t("navTitle"));
-  nav.innerHTML = `<p class="toc-title">${esc(t("navTitle"))}</p><ul>${items.map(([id, label]) =>
-    `<li><a href="#${id}" data-id="${id}">${esc(label)}</a></li>`).join("")}</ul>`;
-  tocObserver?.disconnect();
-  const mark = (id) => nav.querySelectorAll("a").forEach((a) => a.classList.toggle("on", a.dataset.id === id));
-  tocObserver = new IntersectionObserver((entries) => {
-    const top = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-    if (top) mark(top.target.id);
-  }, { rootMargin: "0px 0px -70% 0px" });
-  items.forEach(([id]) => tocObserver.observe(document.getElementById(id)));
+  nav.innerHTML = `<p class="toc-title">${esc(t("navTitle"))}</p><ul>${items.map(([id, label]) => {
+    const kids = subs(id);
+    if (kids.length < 2) return `<li><a href="#${id}" data-id="${id}">${esc(label)}</a></li>`;
+    const open = tocOpen.has(id);
+    return `<li class="has-sub"><span class="toc-row"><a href="#${id}" data-id="${id}">${esc(label)}</a><button type="button" class="tsub" data-sub="${id}" aria-expanded="${open}" aria-controls="toc-${id}" aria-label="${esc(label)}">${kids.length}</button></span>
+      <ul class="sub" id="toc-${id}"${open ? "" : " hidden"}>${kids.map(([k, l]) => `<li><a href="#${k}" data-id="${k}" data-parent="${id}">${esc(l)}</a></li>`).join("")}</ul></li>`;
+  }).join("")}</ul>`;
+  nav.onclick = (e) => {
+    const b = e.target.closest("button[data-sub]");
+    if (!b) return;
+    const id = b.dataset.sub, open = b.getAttribute("aria-expanded") !== "true";
+    open ? tocOpen.add(id) : tocOpen.delete(id);
+    b.setAttribute("aria-expanded", open);
+    document.getElementById(`toc-${id}`).hidden = !open;
+  };
+  const mark = (id) => {
+    const parent = nav.querySelector(`a[data-id="${id}"]`)?.dataset.parent;
+    nav.querySelectorAll("a").forEach((a) => a.classList.toggle("on", a.dataset.id === id || a.dataset.id === parent));
+  };
+  // The current entry is the last section or card whose top has passed the upper 30% of the window;
+  // cards come after their section, so a card wins over the section around it.
+  const targets = [...nav.querySelectorAll("a[data-id]")].map((a) => document.getElementById(a.dataset.id)).filter(Boolean);
+  const update = () => {
+    const line = innerHeight * 0.3;
+    const cur = targets.filter((el) => el.getBoundingClientRect().top <= line).pop();
+    if (cur) mark(cur.id);
+  };
+  removeEventListener("scroll", tocScroll);
+  tocScroll = () => requestAnimationFrame(update);
+  addEventListener("scroll", tocScroll, { passive: true });
+  update();
 }
 
 // Long lists show their first VISIBLE entries and scroll inside their box; the table header stays in view.
