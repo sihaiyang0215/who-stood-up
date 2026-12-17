@@ -439,6 +439,10 @@ function renderGuns() {
 
 // Section index: fixed on the left on wide screens, a sticky strip on top on narrow ones.
 let tocScroll = () => {};
+let tocPinned = null;
+for (const ev of ["wheel", "touchmove", "keydown", "mousedown"]) {
+  addEventListener(ev, (e) => { if (!e.target.closest?.("#toc")) tocPinned = null; }, { passive: true });
+}
 const tocOpen = new Set();
 function renderToc() {
   const t = (k) => I18n.t(k);
@@ -458,6 +462,9 @@ function renderToc() {
       <ul class="sub" id="toc-${id}"${open ? "" : " hidden"}>${kids.map(([k, l]) => `<li><a href="#${k}" data-id="${k}" data-parent="${id}">${esc(l)}</a></li>`).join("")}</ul></li>`;
   }).join("")}</ul>`;
   nav.onclick = (e) => {
+    const link = e.target.closest("a[data-id]");
+    // A clicked entry stays current while the page scrolls to it; the reader's own scrolling releases it.
+    if (link) { tocPinned = link.dataset.id; mark(tocPinned); return; }
     const hit = e.target.closest("[data-sub]");
     if (!hit) return;
     const id = hit.dataset.sub, b = nav.querySelector(`button[data-sub="${id}"]`), open = b.getAttribute("aria-expanded") !== "true";
@@ -473,6 +480,7 @@ function renderToc() {
   // cards come after their section, so a card wins over the section around it.
   const targets = [...nav.querySelectorAll("a[data-id]")].map((a) => document.getElementById(a.dataset.id)).filter(Boolean);
   const update = () => {
+    if (tocPinned) return mark(tocPinned);
     const line = innerHeight * 0.3;
     const cur = targets.filter((el) => el.getBoundingClientRect().top <= line).pop();
     if (cur) mark(cur.id);
