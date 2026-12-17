@@ -423,7 +423,7 @@ function renderGuns() {
       ${sources(f.sources)}
     </article>
     <div class="gpick">
-      <span class="muted">${esc(t("gunStatus"))}</span><span class="tabs gstatus">${statuses}</span>
+      <span class="tabs gstatus" role="group" aria-label="${esc(t("gunStatus"))}">${statuses}</span>
       <label class="muted" for="gunState">${esc(t("gunState"))}</label><select id="gunState">${options}</select>
     </div>
     ${visa ? `<div class="gbad"><b>${esc(t("gunVisaTitle"))}</b><br>${esc(pick(f.visa))}</div>` : ""}
