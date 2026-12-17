@@ -314,6 +314,8 @@ function render() {
 
   const people = [inc.victim, ...inc.officials, ...(inc.not_yet?.people || [])].filter((p) => p?.photo?.src);
   document.querySelector(".credits").hidden = people.length === 0;
+  // Folded to save space; the heading stays visible and one click opens every author and license.
+  document.getElementById("creditsShow").textContent = t("creditsShow").replace("{n}", people.length);
   document.getElementById("credits").innerHTML = people.map((p) => {
     const ph = p.photo;
     const src = ph.source ? link(ph.source, esc(ph.author || ph.source)) : esc(ph.author || "");
