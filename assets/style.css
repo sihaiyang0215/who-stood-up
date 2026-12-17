@@ -183,7 +183,10 @@ html { scroll-behavior: smooth; }
   #toc li { margin: 2px 0; }
   #toc a { padding: 3px 0 3px 10px; border-left: 2px solid var(--line); }
   #toc a.on { border-left-color: var(--fg); }
-  #toc .toc-row { position: relative; display: block; }
+  #toc .toc-row { position: relative; display: flex; align-items: center; gap: 6px; }
+  #toc .toc-row a { flex: 1; min-width: 0; }
+  #toc .tcount { font-size: .72rem; line-height: 1; border: 1px solid var(--line); border-radius: 999px; padding: 2px 7px; color: var(--muted); cursor: pointer; }
+  #toc .tcount:hover { color: var(--fg); }
   #toc .tsub { position: absolute; left: -18px; top: 50%; transform: translateY(-50%); width: 16px; height: 20px; padding: 0; font: inherit; font-size: .8rem; line-height: 20px; text-align: center; background: none; border: 0; color: var(--muted); cursor: pointer; }
   #toc .tsub::before { content: "▸"; }
   #toc .tsub[aria-expanded="true"]::before { content: "▾"; }
@@ -194,7 +197,7 @@ html { scroll-behavior: smooth; }
 @media (max-width: 1099px) {
   #toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-top: 16px; }
   #toc .toc-title { display: none; }
-  #toc .tsub, #toc .sub { display: none; }
+  #toc .tsub, #toc .sub, #toc .tcount { display: none; }
   #toc .toc-row { display: contents; }
   #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
   #incident, #timeline, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 56px; }

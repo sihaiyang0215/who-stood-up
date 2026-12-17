@@ -454,13 +454,13 @@ function renderToc() {
     const kids = subs(id);
     if (kids.length < 2) return `<li><a href="#${id}" data-id="${id}">${esc(label)}</a></li>`;
     const open = tocOpen.has(id);
-    return `<li class="has-sub"><span class="toc-row"><button type="button" class="tsub" data-sub="${id}" aria-expanded="${open}" aria-controls="toc-${id}" aria-label="${esc(label)} (${kids.length})"></button><a href="#${id}" data-id="${id}">${esc(label)}</a></span>
+    return `<li class="has-sub"><span class="toc-row"><button type="button" class="tsub" data-sub="${id}" aria-expanded="${open}" aria-controls="toc-${id}" aria-label="${esc(label)} (${kids.length})"></button><a href="#${id}" data-id="${id}">${esc(label)}</a><span class="tcount" data-sub="${id}" aria-hidden="true">${kids.length}</span></span>
       <ul class="sub" id="toc-${id}"${open ? "" : " hidden"}>${kids.map(([k, l]) => `<li><a href="#${k}" data-id="${k}" data-parent="${id}">${esc(l)}</a></li>`).join("")}</ul></li>`;
   }).join("")}</ul>`;
   nav.onclick = (e) => {
-    const b = e.target.closest("button[data-sub]");
-    if (!b) return;
-    const id = b.dataset.sub, open = b.getAttribute("aria-expanded") !== "true";
+    const hit = e.target.closest("[data-sub]");
+    if (!hit) return;
+    const id = hit.dataset.sub, b = nav.querySelector(`button[data-sub="${id}"]`), open = b.getAttribute("aria-expanded") !== "true";
     open ? tocOpen.add(id) : tocOpen.delete(id);
     b.setAttribute("aria-expanded", open);
     document.getElementById(`toc-${id}`).hidden = !open;
