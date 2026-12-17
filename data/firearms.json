@@ -671,6 +671,612 @@
         }
       ],
       "uncertain": "Philadelphia street-carry rule (18 Pa.C.S. 6108) was held unconstitutional as applied to unlicensed open carry by the Superior Court in Commonwealth v. Sumpter (2025); no PA Supreme Court ruling found, so treat a license as required. LTCF fee: PSP says $19 total, statute adds $1 (about $20); counties may differ. Did not confirm SEPTA's own rule on licensed carry, or court-facility (913) and casino rules from official pages. Nonresident issuance varies by county. Lara (3d Cir.) on 18-20 year olds carrying during declared emergencies not checked."
+    },
+    {
+      "id": "va",
+      "name": {
+        "en": "Virginia",
+        "zh": "弗吉尼亚州"
+      },
+      "level": "moderate",
+      "highlight": {
+        "en": "Virginia changed many gun laws in 2026: since 2026 you must be 21 to buy a handgun, and from July 1, 2026 every sale, including private sales, needs a State Police background check. The new 2026 assault firearm and 15+ round magazine sales ban is blocked statewide by court order for now, but appeals are pending. Virginia law does not ban carry on Metro, but the Washington DC part of Metro is off-limits.",
+        "zh": "弗吉尼亚州2026年大幅修改枪支法律：现在购买手枪须年满21岁；自2026年7月1日起，所有枪支交易（包括私人买卖）都必须经过州警察局（Virginia State Police）背景调查。2026年通过的突击武器及超过15发弹匣销售禁令目前被法院在全州范围内暂停执行，但州政府仍在上诉。弗州法律本身不禁止在Metro上携枪，但Metro在华盛顿特区境内的部分禁止携枪。"
+      },
+      "handgun": {
+        "en": "No permit is needed to buy a handgun, and no safety course is required. A licensed dealer runs the check through the Virginia State Police; you must be 21 (HB 1525, 2026), show a Virginia photo ID with your address, and buy no more than one handgun in 30 days unless you hold a concealed handgun permit. Private sales must also go through a dealer for a background check starting July 1, 2026; there is no fixed waiting period, and if the State Police check is delayed the sale may go ahead after 5 business days.",
+        "zh": "购买手枪无需许可证，也不要求安全课程。由持牌枪店通过州警察局做背景调查；买家须年满21岁（2026年HB 1525法案），出示带有弗州地址的带照片证件，且30天内只能购买一支手枪（持有隐蔽持枪证者除外）。自2026年7月1日起，私人买卖也必须通过枪店做背景调查；没有固定等待期；若州警察局的调查延迟，5个工作日后可完成交易。"
+      },
+      "long_gun": {
+        "en": "No permit or course is needed to buy a rifle or shotgun; the same State Police background check applies at the dealer. The minimum age is 18, but 21 for an \"assault firearm\" (HB 1525). Out-of-state residents may buy long guns with home-state photo ID plus one other ID, and private sales need a dealer background check from July 1, 2026.",
+        "zh": "购买步枪或霰弹枪无需许可证或课程，在枪店同样要经过州警察局背景调查。最低年龄18岁，但购买“突击枪械”（assault firearm）须年满21岁（HB 1525）。外州居民可凭本州带照片证件加另一种证件购买长枪；自2026年7月1日起私人买卖也须经枪店背景调查。"
+      },
+      "carry": {
+        "en": "Concealed carry needs a Concealed Handgun Permit, issued \"shall issue\" by the circuit court clerk where you live; open carry without a permit is generally allowed for adults. You must be 21 and prove handgun competence in person (e.g. an NRA, USCCA, hunter education or certified instructor course; no set number of hours). The fee is up to $50, the court must decide within 45 days, and the permit lasts 5 years; nonresidents can get a 5-year permit from the State Police for up to $100.",
+        "zh": "隐蔽携带需要隐蔽手枪许可证（Concealed Handgun Permit），由居住地巡回法院书记官办公室按“应发放”原则签发；成年人一般可以无证公开携带。申请人须年满21岁，并须当面证明会使用手枪（如NRA、USCCA、狩猎教育或认证教练课程，法律未规定课时）。费用最高50美元，法院须在45天内决定，有效期5年；非本州居民可向州警察局申请5年期许可证，费用最高100美元。"
+      },
+      "weapons": {
+        "en": "A 2026 law (HB 217 / SB 749) bans selling or buying new \"assault firearms\" and magazines over 15 rounds, with already-owned items grandfathered, but state courts have blocked it statewide since July 2026 while appeals continue. Unserialized \"ghost gun\" sales are banned from January 1, 2027 and possession from July 1, 2027. There is no ammunition background check and no handgun roster.",
+        "zh": "2026年法律（HB 217 / SB 749）禁止新购买或出售“突击枪械”及超过15发的弹匣，此前已合法拥有的不受影响；但自2026年7月起该法被州法院在全州范围内暂停执行，上诉仍在进行。无序列号“幽灵枪”自2027年1月1日起禁止买卖，自2027年7月1日起禁止持有。弗州没有弹药背景调查，也没有手枪型号名单（roster）限制。"
+      },
+      "places": {
+        "en": "Carry is banned in K-12 school property (permit holders may keep a handgun in their car in the lot), courthouses, airport terminals, the Capitol and any building owned or leased by the state, and in local government buildings, parks and permitted events where a city or county has banned it. With a permit you may carry in a restaurant or bar that serves alcohol but you may not drink there, and carrying while under the influence is a crime. Private owners can ban guns on their property.",
+        "zh": "禁止携枪的地点包括：中小学校园（持证者可将手枪留在停车场的车内）、法院、机场航站楼、州议会大厦以及州政府拥有或租用的所有建筑；若市县政府立法禁止，还包括地方政府建筑、公园和经许可的活动场所。持证者可携枪进入供酒的餐厅或酒吧，但在场内不得饮酒，酒后或吸毒后携枪属于犯罪。私人业主可以禁止在其场所携枪。"
+      },
+      "status": {
+        "en": "Only US citizens and green card holders (lawful permanent residents) can get a Virginia concealed handgun permit. Dealers may not sell an assault firearm to anyone who is not a citizen or permanent resident. Buyers need a Virginia-issued photo ID showing a Virginia address, and if the ID was issued less than 30 days ago the dealer must wait unless you show a DMV record of an older license.",
+        "zh": "只有美国公民和绿卡持有人（合法永久居民）才能申请弗州隐蔽手枪许可证。枪店不得向非公民、非永久居民出售突击枪械。买家须出示弗州签发的、显示弗州地址的带照片证件；若证件签发不满30天，枪店须等待，除非能出示DMV记录证明原驾照签发已超过30天。"
+      },
+      "sources": [
+        {
+          "label": "Virginia State Police: Firearms (private sale background checks from July 1, 2026)",
+          "url": "https://vsp.virginia.gov/services/firearms/"
+        },
+        {
+          "label": "Code of Virginia 18.2-308.2:2 (dealer background checks, ID, one-handgun-a-month)",
+          "url": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.2:2/"
+        },
+        {
+          "label": "Code of Virginia 18.2-308.7 (under-21 purchase ban)",
+          "url": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.7/"
+        },
+        {
+          "label": "Code of Virginia 18.2-308.02 (concealed handgun permit application)",
+          "url": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.02/"
+        },
+        {
+          "label": "Code of Virginia 18.2-308.09 (permit disqualifications, incl. aliens)",
+          "url": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.09/"
+        },
+        {
+          "label": "Code of Virginia 18.2-308.5:2 (unserialized firearms, effective 2027)",
+          "url": "https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.5:2/"
+        }
+      ],
+      "uncertain": "Assault firearm / 15+ round magazine ban (HB 217/SB 749, signed May 14, 2026, effective July 1, 2026): state circuit courts (Santolla v. Katz, Washington County; Crump v. Katz, Lancaster County) issued preliminary injunctions, made statewide from July 21, 2026; the Attorney General appealed, and I could not confirm any appellate ruling or the current posture as of December 2026 (one report says a case is stayed pending a US Supreme Court assault-weapons case); a federal NRA/DOJ suit is also pending. Status was confirmed only from news sources, not a court or VSP page. The under-21 handgun purchase law (HB 1525, Chapter 1102) is reported effective April 22, 2026 via emergency clause, but some sources say a court pushed it to July 1, 2026; it is under challenge. 2026 amendments to the concealed permit statute (2026 c. 1034) and the restaurant/intoxication rule (2026 Sp. Sess. I c. 1) were seen in history lines but I could not read what they changed. HB 626 (2026) changed the state-building carry ban; exact effective date not confirmed. WMATA Metro: Virginia has no statewide transit carry ban, but this is based on older news statements, not a current official page."
+    },
+    {
+      "id": "md",
+      "name": {
+        "en": "Maryland",
+        "zh": "马里兰州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "To buy a handgun in Maryland you first need a Handgun Qualification License (HQL) from the Maryland State Police, then a 7-day wait for each purchase. Carrying is banned on mass transit and in many places even with a Wear and Carry Permit; since November 18, 2026 the bans on carry in places serving alcohol and near public demonstrations are also enforced. Maryland does not honor other states' carry permits.",
+        "zh": "在马里兰州购买手枪，须先向州警察局（Maryland State Police）申请手枪资格执照（HQL），每次购买还要等待7天。即使持有携枪许可证（Wear and Carry Permit），在公共交通和许多场所也禁止携枪；自2026年11月18日起，供酒场所和公众示威附近的禁枪规定也开始执行。马里兰州不承认其他州的持枪证。"
+      },
+      "handgun": {
+        "en": "You need an HQL first: a 4-hour safety course with live fire, Maryland LiveScan fingerprints, a $50 fee, and a decision within 30 days; it lasts 10 years. Then you file a purchase application (77R) through a dealer, must be 21, and wait 7 days while State Police check it. Private handgun sales must go through a licensed dealer or a designated police agency with the same application and 7-day wait.",
+        "zh": "须先取得HQL：完成含实弹射击的4小时安全课程、在马里兰州做LiveScan指纹、缴费50美元，州警察局在30天内决定，有效期10年。之后通过枪店提交购枪申请（77R表），须年满21岁，并等待7天由州警察局审核。私人之间的手枪买卖必须通过持牌枪店或指定警察机构，同样需要申请并等待7天。"
+      },
+      "long_gun": {
+        "en": "Ordinary rifles and shotguns need no HQL and no 7-day wait; a licensed dealer runs the federal NICS check, and the minimum age is 18. Rifles that count as \"assault weapons\" are banned (see below) and are handled like handguns where still legal.",
+        "zh": "普通步枪和霰弹枪无需HQL，也无需等待7天；由持牌枪店进行联邦NICS背景调查，最低年龄18岁。属于“突击武器”的步枪被禁止（见下文）。"
+      },
+      "carry": {
+        "en": "Concealed or open carry needs a Wear and Carry Permit from the Maryland State Police; there is no permitless carry. You must be 21, take a 16-hour approved course with a shooting qualification (8 hours to renew), and give Maryland LiveScan fingerprints. The fee is $125 new and $75 renewal, a decision can take up to 90 days, and the first permit lasts about 2 years, renewals 3 years; Maryland does not recognize any other state's permit.",
+        "zh": "无论隐蔽还是公开携带，都需要州警察局签发的携枪许可证（Wear and Carry Permit），马州没有免证携枪。申请人须年满21岁，完成16小时认证课程并通过射击考核（续期8小时），并在马里兰州做LiveScan指纹。首次申请费125美元、续期75美元，审批最长可达90天；首证有效期约2年，续期3年。马里兰州不承认任何其他州的持枪证。"
+      },
+      "weapons": {
+        "en": "Maryland bans buying, selling, possessing or bringing in listed assault weapons (those lawfully owned before October 1, 2013 are grandfathered). Selling, buying or receiving magazines over 10 rounds is banned, though possession is not. Dealers may only sell handguns on the state's Handgun Roster; there is no ammunition background check, but handgun ammunition cannot be sold to anyone under 21.",
+        "zh": "马里兰州禁止购买、出售、持有或带入列明的突击武器（2013年10月1日前合法拥有的可保留）。禁止买卖或接收超过10发的弹匣，但不禁止持有。枪店只能出售列入州手枪名单（Handgun Roster）的手枪；没有弹药背景调查，但不得向21岁以下的人出售手枪弹药。"
+      },
+      "places": {
+        "en": "Even with a permit you may not carry on mass transit vehicles, in government buildings, schools, colleges, hospitals and health care facilities, museums, stadiums, amusement parks, racetracks, casinos, state parks and forests, polling places, or places licensed to serve alcohol or cannabis for on-site use, and within 1,000 feet of a public demonstration after police notice. The rule that you need the owner's express permission to carry on private property open to the public was struck down, so stores and other businesses allow carry unless the owner says no.",
+        "zh": "即使持证，也不得在以下地点携枪：公共交通工具、政府建筑、中小学和大学、医院及医疗机构、博物馆、体育场、游乐园、赛马场、赌场、州立公园和森林、投票站、获准现场饮酒或使用大麻的场所，以及在警方通知后公众示威1000英尺范围内。“进入对公众开放的私人场所须获业主明确许可”的规定已被法院判定违宪，因此商店等场所默认可携枪，除非业主明确禁止。"
+      },
+      "status": {
+        "en": "An HQL is for Maryland residents, so you need proof of Maryland residency. Maryland adds no separate citizenship rule that we could confirm, so federal law decides: citizens and green card holders may buy, while H-1B and F-1 holders are generally barred unless they meet a federal exception.",
+        "zh": "HQL只发给马里兰州居民，需要提供马州居住证明。我们未查到马州另有公民身份要求，因此以联邦法律为准：公民和绿卡持有人可以购买；H-1B、F-1等非移民签证持有人一般被禁止，除非符合联邦法律规定的例外。"
+      },
+      "sources": [
+        {
+          "label": "Maryland State Police: Handgun Qualification License",
+          "url": "https://mdsp.maryland.gov/firearms-permits-professional-licenses/handgun-qualification-license"
+        },
+        {
+          "label": "Maryland State Police: Wear & Carry Permit",
+          "url": "https://mdsp.maryland.gov/firearms-permits-professional-licenses/wear-carry-permit"
+        },
+        {
+          "label": "Maryland State Police: Prohibited Places to Carry a Firearm (updated Nov 23, 2026)",
+          "url": "https://mdsp.maryland.gov/firearms-permits-professional-licenses/prohibited-places-carry-firearm"
+        },
+        {
+          "label": "Md. Public Safety 5-124 (private regulated firearm sales, 7-day wait)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gps&section=5-124&enactments=false"
+        },
+        {
+          "label": "Md. Criminal Law 4-303 (assault weapons)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&section=4-303&enactments=false"
+        },
+        {
+          "label": "Kipke v. Moore, 4th Cir. Jan. 20, 2026 (opinion)",
+          "url": "https://caselaw.findlaw.com/court/us-4th-circuit/118113804.html"
+        }
+      ],
+      "uncertain": "Kipke v. Moore: the 4th Circuit (Jan 20, 2026) upheld the SB 1 sensitive-place bans including mass transit (Transp. 7-705), alcohol-serving places and the 1,000-foot demonstration rule, and struck the private-property-open-to-public default rule; MSP says cert was denied and the mandate issued Nov 18, 2026, but I did not find the cert-denial date. Whether the consent rule still applies to private property NOT open to the public (e.g. someone's home) is unclear (plaintiffs lacked standing). Whether Maryland's transit carry ban (Transp. 7-705) covers WMATA Metro in Maryland, not only MTA vehicles, is not confirmed; older news says WMATA follows local law, and carry is banned on Metro in DC. Nonresident Wear and Carry permits: MSP requires Maryland LiveScan fingerprints; I did not find an MSP page detailing the nonresident process. Handgun Roster and the under-21 handgun ammunition rule are from statute (Public Safety 5-134 for ammo); I did not read the roster page. One-handgun-per-30-days rule (Public Safety 5-128) not verified, so omitted."
+    },
+    {
+      "id": "ga",
+      "name": {
+        "en": "Georgia",
+        "zh": "佐治亚州"
+      },
+      "level": "permissive",
+      "highlight": {
+        "en": "Since 2022 a 'lawful weapons carrier' (someone 21+ who would qualify for a license and is not barred by law) may carry a handgun openly or concealed without a license. State law does not list public transit as a banned place, so lawful carriers may carry on MARTA trains and buses; MARTA leaders asked the legislature in 2026 to ban guns on the system, so check for changes.",
+        "zh": "自2022年起，符合条件的“合法持械人”（年满21岁、本可获得许可证且未被法律禁止持枪者）无需许可证即可公开或隐蔽携带手枪。州法未把公共交通列为禁区，因此合法持枪者可在MARTA列车和公交上携带；MARTA管理层已于2026年要求州议会禁止在系统内携枪，请留意法律变化。"
+      },
+      "handgun": {
+        "en": "No state permit, registration or waiting period is needed to buy a handgun. Dealer sales use federal Form 4473 and a NICS background check (buyer 21+). State law does not require a background check for private sales between Georgia residents, but selling to a prohibited person is a crime.",
+        "zh": "在佐治亚州购买手枪无需州许可证、登记或等待期。向持牌枪店购买需填写联邦4473表并通过NICS背景调查（须年满21岁）。州法不要求佐治亚居民之间的私人交易做背景调查，但卖给法律禁止持枪者属犯罪。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns follow the same rules: no state permit, registration or waiting period. Dealer sales require Form 4473 and a NICS check (buyer 18+).",
+        "zh": "步枪和霰弹枪规则相同：无需州许可证、登记或等待期。向枪店购买需填写4473表并通过NICS背景调查（须年满18岁）。"
+      },
+      "carry": {
+        "en": "A Weapons Carry License (WCL) is optional; it is issued by the probate court of your home county to applicants generally 21+ (18 with qualifying military service), with fingerprints and a GBI/FBI check but no training requirement. Statute sets a $30 base fee but counties charge more (about $75 on average); it is valid 5 years and usually issued within about 30 to 45 days. Georgia issues no nonresident license, but it honors every other state's carry license and lets nonresidents who would otherwise qualify carry without one.",
+        "zh": "“武器携带许可证”（WCL）并非必需；由你居住县的遗嘱认证法院（probate court）签发，申请人一般须年满21岁（有合格军役者18岁），需采集指纹并经GBI/FBI背景调查，但无需培训课程。法定基本费用30美元，但各县实际收费更高（平均约75美元）；有效期5年，通常约30至45天内发放。佐治亚不向非居民签发许可证，但承认所有其他州的持枪许可证，并允许本可符合资格的非居民无证携枪。"
+      },
+      "weapons": {
+        "en": "Georgia has no state assault weapons ban, no magazine capacity limit, no ammunition background check and no handgun roster. Federal rules on machine guns, short-barreled rifles and similar items still apply.",
+        "zh": "佐治亚州没有州级攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名录。联邦关于机枪、短管步枪等的规定仍然适用。"
+      },
+      "places": {
+        "en": "Carry is banned in courthouses, jails and prisons, state mental health facilities, nuclear power facilities, and within 150 feet of a polling place during elections; government buildings with security screening at the entrance are also off-limits. K-12 school safety zones are banned except limited cases such as a weapon kept in a vehicle while dropping off or picking up a student; on public college campuses only concealed handguns are allowed and not in dorms, athletic venues or certain offices. Places of worship are banned unless the congregation allows it, and private property owners may exclude guns.",
+        "zh": "法院、监狱和看守所、州立精神卫生机构、核电设施，以及选举期间投票站150英尺内禁止携枪；入口设有安检的政府建筑也禁止。中小学“学校安全区”禁止携枪，仅有接送学生时把枪留在车内等有限例外；公立大学校园只允许隐蔽携带手枪，且宿舍、体育场馆和部分办公室除外。宗教场所除非其管理方允许否则禁止，私人业主也可禁止携枪进入。"
+      },
+      "status": {
+        "en": "A WCL requires Georgia residency (except active-duty military stationed there); non-citizen applicants must give their alien or admission number, and the probate judge has ICE records checked. Applicants in nonimmigrant status (e.g. H-1B, F-1) must prove they meet a federal 18 U.S.C. 922(y) exception, such as a valid hunting license.",
+        "zh": "申请WCL须为佐治亚居民（驻扎当地的现役军人除外）；非公民申请人须提供外国人登记号或入境号，法官会要求查核ICE记录。非移民身份（如H-1B、F-1）申请人须证明符合联邦18 U.S.C. 922(y)的例外条件，例如持有有效狩猎执照。"
+      },
+      "sources": [
+        {
+          "label": "Georgia.gov: Apply for a Weapons Carry License (updated April 2026)",
+          "url": "https://georgia.gov/apply-firearms-license"
+        },
+        {
+          "label": "Council of Probate Court Judges of Georgia: Weapons Carry Licenses",
+          "url": "https://gaprobate.gov/weapons-carry-licenses/"
+        },
+        {
+          "label": "O.C.G.A. 16-11-129 (license eligibility, aliens, nonimmigrants)",
+          "url": "https://codes.findlaw.com/ga/title-16-crimes-and-offenses/ga-code-sect-16-11-129/"
+        },
+        {
+          "label": "O.C.G.A. 16-11-127 (unauthorized locations)",
+          "url": "https://codes.findlaw.com/ga/title-16-crimes-and-offenses/ga-code-sect-16-11-127/"
+        },
+        {
+          "label": "O.C.G.A. 16-11-127.1 (school safety zones, college campuses)",
+          "url": "https://codes.findlaw.com/ga/title-16-crimes-and-offenses/ga-code-sect-16-11-127-1/"
+        },
+        {
+          "label": "O.C.G.A. 16-11-125.1 (definition of lawful weapons carrier)",
+          "url": "https://codes.findlaw.com/ga/title-16-crimes-and-offenses/ga-code-sect-16-11-125-1/"
+        }
+      ],
+      "uncertain": "Statute text was read from FindLaw copies current as of 2024 (official Justia/legis pages blocked); 2025-2026 amendments not fully verified. MARTA's interim CEO asked lawmakers in mid-2026 to ban weapons on MARTA; the 2026 session had already adjourned (April 3, 2026) and no ban was found, but the 2027 session could change this. MARTA's own code-of-conduct PDF could not be read. Processing time (30-45 days) is from the statute's 5+30+10 day deadlines and Georgia.gov; real county times vary. Private-sale and no-waiting-period statements reflect absence of a state law, not a specific official page."
+    },
+    {
+      "id": "az",
+      "name": {
+        "en": "Arizona",
+        "zh": "亚利桑那州"
+      },
+      "level": "permissive",
+      "highlight": {
+        "en": "Adults 21 and older who may legally possess a gun can carry concealed without a permit; under 21, concealed carry is a crime. A state CCW permit is optional but lets you carry in reciprocal states and, with a concealed handgun, in bars and restaurants that serve alcohol (no drinking while armed). State law does not list public transit as a banned place.",
+        "zh": "年满21岁且可合法持枪的成年人无需许可证即可隐蔽携枪；未满21岁隐蔽携枪属犯罪。州CCW许可证并非必需，但可在互认州携枪，并可在供应酒精的酒吧和餐厅隐蔽携带手枪（携枪时不得饮酒）。州法未把公共交通列为禁区。"
+      },
+      "handgun": {
+        "en": "No state permit, registration or waiting period is needed to buy a handgun. Dealer sales use federal Form 4473 and an FBI NICS background check (buyer 21+). Arizona does not require background checks on private sales, but selling to a prohibited possessor is a crime.",
+        "zh": "在亚利桑那购买手枪无需州许可证、登记或等待期。向持牌枪店购买需填写联邦4473表，并由FBI进行NICS背景调查（须年满21岁）。州法不要求私人交易做背景调查，但卖给禁止持枪者属犯罪。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns follow the same rules: no state permit, registration or waiting period. Dealer sales require Form 4473 and an FBI NICS check (buyer 18+).",
+        "zh": "步枪和霰弹枪规则相同：无需州许可证、登记或等待期。向枪店购买需填写4473表并由FBI进行NICS背景调查（须年满18岁）。"
+      },
+      "carry": {
+        "en": "Permitless carry is allowed at 21+; the optional CCW permit is issued by the Arizona Department of Public Safety (DPS) to applicants 21+ (19 with military service) who show firearms competence, such as a DPS-approved or NRA course, hunter education, or military service (no set number of hours). The fee is $60 new and $43 renewal, fingerprints are required, the permit lasts 5 years, and DPS says to allow up to 75 days. Nonresidents who are US citizens may apply.",
+        "zh": "年满21岁可无证携枪；可选的CCW许可证由亚利桑那公共安全部（DPS）签发，申请人须年满21岁（有军役者19岁），并证明具备枪支使用能力，如DPS认可或NRA课程、狩猎安全教育或服役经历（未规定课时）。新证费用60美元、续期43美元，需采集指纹，有效期5年，DPS建议预留最多75天。美国公民即使非本州居民也可申请。"
+      },
+      "weapons": {
+        "en": "Arizona has no state assault weapons ban, no magazine capacity limit, no ammunition background check and no handgun roster. Federal rules on machine guns, short-barreled rifles and similar items still apply.",
+        "zh": "亚利桑那没有州级攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名录。联邦关于机枪、短管步枪等的规定仍然适用。"
+      },
+      "places": {
+        "en": "Carry is banned on K-12 school grounds (an unloaded gun locked in a vehicle is an exception), at polling places on election day, and at nuclear and hydroelectric plants. Government buildings and public events may ban weapons if they offer secure storage when asked; bars and restaurants posting the official 4-229 'no firearms' sign are off-limits, and only CCW permit holders carrying a concealed handgun may carry in unposted ones. Private property owners may ask you to leave with a gun.",
+        "zh": "中小学校园（未上膛并锁在车内的枪除外）、选举日的投票站、核电站和水电站禁止携枪。政府场所和公共活动若提供寄存，可要求寄存武器；张贴官方4-229“禁止枪支”标志的酒吧和餐厅禁止携枪，未张贴的只有持CCW许可证并隐蔽携带手枪者可以进入。私人业主可要求携枪者离开。"
+      },
+      "status": {
+        "en": "A CCW permit requires being an Arizona resident or a US citizen, so green card holders must live in Arizona and show their Resident Alien Card. State law also makes undocumented and most nonimmigrant aliens (e.g. H-1B, F-1) prohibited possessors, with exceptions mirroring federal 922(y) such as holding a valid state hunting license.",
+        "zh": "申请CCW许可证须为亚利桑那居民或美国公民，因此绿卡持有人必须居住在本州并出示绿卡。州法还将无合法身份者和大多数非移民（如H-1B、F-1）列为禁止持枪者，例外情形与联邦922(y)类似，例如持有有效的州狩猎执照。"
+      },
+      "sources": [
+        {
+          "label": "Arizona DPS: Concealed Weapons Permit",
+          "url": "https://www.azdps.gov/services/public/cwp"
+        },
+        {
+          "label": "A.R.S. 13-3112 (concealed weapons permit)",
+          "url": "https://www.azleg.gov/ars/13/03112.htm"
+        },
+        {
+          "label": "A.R.S. 13-3101 (definitions, prohibited possessor incl. aliens)",
+          "url": "https://www.azleg.gov/ars/13/03101.htm"
+        },
+        {
+          "label": "A.R.S. 13-3102 (misconduct involving weapons, prohibited places)",
+          "url": "https://www.azleg.gov/ars/13/03102.htm"
+        },
+        {
+          "label": "A.R.S. 4-229 (handguns in liquor establishments)",
+          "url": "https://www.azleg.gov/ars/4/00229.htm"
+        },
+        {
+          "label": "A.R.S. 4-244 (unlawful acts, firearms in on-sale premises)",
+          "url": "https://www.azleg.gov/ars/4/00244.htm"
+        }
+      ],
+      "uncertain": "Valley Metro (Phoenix light rail/bus) rider rules on firearms were not found; state law does not list transit as a banned place. 2026 bills (e.g. HB 2422 adding an 8-hour CCW training minimum; SB 1069 on suppressors) were not confirmed as enacted. Statute says DPS issues within 15 working days after checks (checks up to 60 days); DPS page says allow 75 days. Whether a nonresident green-card holder (not an AZ resident) can get a permit appears to be no based on 'resident of this state or a United States citizen', but DPS was not asked. No-waiting-period and private-sale statements reflect absence of a state law."
+    },
+    {
+      "id": "mi",
+      "name": {
+        "en": "Michigan",
+        "zh": "密歇根州"
+      },
+      "level": "moderate",
+      "highlight": {
+        "en": "Since February 13, 2024, Michigan requires a background check for every firearm purchase, including private sales. Unless you hold a Michigan CPL, you need a License to Purchase from local police for a pistol, and for a rifle or shotgun either that license or a dealer-run NICS check.",
+        "zh": "自2024年2月13日起，密歇根州所有枪支购买（包括私人交易）都必须经过背景调查。除非持有密歇根州 CPL，购买手枪须先向当地警局申请 License to Purchase；购买步枪或霰弹枪则须持该许可，或由持牌枪店做 NICS 背景调查。"
+      },
+      "handgun": {
+        "en": "Get a License to Purchase from your city/township police or county sheriff (no safety course needed); it is void if not used within 30 days. You must be 21 to buy a pistol from a dealer (18 in a private sale), and a Michigan CPL holder may buy without this license. Every pistol sale, dealer or private, is recorded on a state form and sent to police within 10 days; there is no state waiting period.",
+        "zh": "先向所在市镇警局或县 sheriff 申请 License to Purchase（无需上安全课程），30天内未使用即失效。从持牌枪店购买手枪须年满21岁（私人交易18岁），持密歇根州 CPL 者可免此许可。每次手枪交易（枪店或私人）都要填写州表格并在10天内报送警方登记；州法没有等待期。"
+      },
+      "long_gun": {
+        "en": "You need a License to Purchase, a Michigan CPL, or a NICS check run by a federally licensed dealer no more than 5 days before the purchase. Minimum age is 18. In a private sale the buyer must hold a license or CPL, or the sale can go through a dealer for a NICS check.",
+        "zh": "购买步枪或霰弹枪须持 License to Purchase 或密歇根州 CPL，或在购买前5天内由联邦持牌枪店做 NICS 背景调查。最低年龄18岁。私人交易中买方须持许可或 CPL，或通过枪店办理 NICS 调查。"
+      },
+      "carry": {
+        "en": "Concealed carry requires a Concealed Pistol License (CPL); apply in person at your county clerk. You must be 21, a Michigan resident for at least 6 months, and finish an 8-hour course (3 hours on a range, at least 30 rounds). The fee is $100 plus $15 for fingerprints, and a decision is due within 45 days of fingerprinting; Michigan has no regular nonresident CPL.",
+        "zh": "隐蔽持枪须持 Concealed Pistol License（CPL），亲自到县书记官（county clerk）办公室申请。须年满21岁、在密歇根州居住满6个月，并完成8小时课程（其中3小时靶场实弹，至少30发）。费用为$100加$15指纹费，录指纹后45天内须作出决定；密歇根州不向非居民发放普通 CPL。"
+      },
+      "weapons": {
+        "en": "Michigan has no assault weapons ban, no magazine capacity limit, no ammunition background check and no handgun roster. Pistols must be recorded with police after each sale.",
+        "zh": "密歇根州没有攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名册。每次手枪交易后须向警方登记。"
+      },
+      "places": {
+        "en": "Even with a CPL you may not carry concealed in schools, child care centers, sports arenas or stadiums, bars, places of worship (unless the leaders allow it), entertainment venues seating 2,500 or more, hospitals, and college dorms or classrooms. Parking areas of these places are not included, and a parent may stay armed in a vehicle while dropping off or picking up a student. Federal buildings are also off limits under federal law.",
+        "zh": "即使持有 CPL，也不得在以下场所隐蔽持枪：学校、托儿机构、体育馆和体育场、酒吧、宗教场所（除非其负责人允许）、2500座以上的娱乐场所、医院、大学宿舍和教室。这些场所的停车区不在禁区内；家长在车内接送学生时可持枪。联邦建筑依联邦法同样禁止。"
+      },
+      "status": {
+        "en": "The License to Purchase is limited to US citizens and aliens lawfully admitted to the US who are Michigan residents (Michigan driver license or state ID, or registered voter). The CPL has the same citizenship rule plus 6 months of Michigan residency. Federal law still bars most nonimmigrant visa holders (H-1B, F-1) from buying guns.",
+        "zh": "License to Purchase 仅发给美国公民和合法入境的外国人，且须为密歇根州居民（持密歇根州驾照或州身份证，或已登记选民）。CPL 的身份要求相同，另须在本州居住满6个月。联邦法仍禁止大多数非移民签证持有人（H-1B、F-1）购枪。"
+      },
+      "sources": [
+        {
+          "label": "MCL 28.422 - License to purchase (Michigan Legislature)",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-422"
+        },
+        {
+          "label": "MCL 28.422a - Exemptions and pistol sales record",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-422a"
+        },
+        {
+          "label": "MCL 28.425b - Concealed pistol license application",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-425b"
+        },
+        {
+          "label": "MCL 28.425j - CPL training requirements",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-425j"
+        },
+        {
+          "label": "MCL 28.425o - Pistol-free zones",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-425o"
+        }
+      ],
+      "uncertain": "Michigan State Police pages (michigan.gov/msp) blocked automated access, so facts come from the statutes on legislature.mi.gov (complete through 2026). Not confirmed: CPL validity period; whether a Michigan CPL currently counts with ATF as a NICS alternative at dealers (search results conflict: one MSP snippet cites a June 3, 2025 ATF determination, a Nov 2025 state task force report says otherwise); private-property posting rules and court/Capitol building bans outside MCL 28.425o; any transit-specific rules (none found in state statute). How 'alien lawfully admitted' is applied to nonimmigrants by local police was not confirmed."
+    },
+    {
+      "id": "oh",
+      "name": {
+        "en": "Ohio",
+        "zh": "俄亥俄州"
+      },
+      "level": "permissive",
+      "highlight": {
+        "en": "Since June 13, 2022, adults 21 and older who may legally own a gun can carry a concealed handgun in Ohio without a license. The same no-carry places still apply, and if a police officer asks whether you are armed you must answer truthfully.",
+        "zh": "自2022年6月13日起，年满21岁且可合法拥枪的成年人在俄亥俄州无需执照即可隐蔽携带手枪。原有的禁枪场所仍然适用；警察询问你是否带枪时，必须如实回答。"
+      },
+      "handgun": {
+        "en": "Ohio has no state permit to purchase. A dealer runs the federal NICS check with Form 4473, and Ohio law bars selling a handgun to anyone under 21. Ohio law does not require a background check in private sales, but selling to a prohibited person is a crime.",
+        "zh": "俄亥俄州没有州级购枪许可。持牌枪店通过联邦 4473 表格和 NICS 系统做背景调查，州法禁止向未满21岁者出售手枪。州法不要求私人交易做背景调查，但向禁止拥枪者出售属于犯罪。"
+      },
+      "long_gun": {
+        "en": "No state permit is needed. Dealers run the federal NICS check, and Ohio law bars selling any firearm to anyone under 18. Private sales do not require a background check under Ohio law.",
+        "zh": "无需州级许可。枪店做联邦 NICS 背景调查，州法禁止向未满18岁者出售任何枪支。州法不要求私人交易做背景调查。"
+      },
+      "carry": {
+        "en": "A license is optional, but a Concealed Handgun License (CHL) from the county sheriff is still useful for carrying in other states, at bars and in a car in school zones. You must be 21 and complete 8 hours of training (2 hours in person on a range); the fee is $67 for 5+ year residents (plus FBI check cost otherwise), and the sheriff must decide within 45 days. Nonresidents may apply only if they work in Ohio; the license lasts 5 years.",
+        "zh": "执照是自愿的，但向县 sheriff 申请的 Concealed Handgun License（CHL）在外州、酒吧以及开车进入学校区域时仍有用。须年满21岁并完成8小时培训（其中2小时为现场靶场实弹）；在俄亥俄州居住满5年者费用为$67（否则另加 FBI 背景调查费），sheriff 须在45天内作出决定。非居民仅在俄亥俄州工作时可申请；执照有效期5年。"
+      },
+      "weapons": {
+        "en": "Ohio has no state assault weapons ban, no magazine limit, no ammunition background check and no handgun roster. Machine guns, suppressors and similar items are 'dangerous ordnance' under state law and follow federal NFA rules.",
+        "zh": "俄亥俄州没有州级攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名册。机枪、消音器等属于州法中的“dangerous ordnance”，须遵守联邦 NFA 规定。"
+      },
+      "places": {
+        "en": "With or without a license you may not carry in police stations, jails, airport areas past security, courthouses, school safety zones, college property (except locked in your car), places of worship that do not allow it, and most government buildings. In bars only CHL holders may carry, and only if not drinking; only CHL holders may keep a gun locked in a car in a school zone. Private owners may post no-gun signs, and ignoring one is criminal trespass.",
+        "zh": "无论是否持照，都不得在以下场所持枪：警局、监狱、机场安检后区域、法院、学校安全区、大学校园（锁在车内除外）、未允许持枪的宗教场所，以及大多数政府建筑。只有 CHL 持有人可在酒吧持枪且不得饮酒；也只有 CHL 持有人可在学校区域将枪锁在车内。私人业主可张贴禁枪标志，无视标志属刑事非法侵入。"
+      },
+      "status": {
+        "en": "Both the CHL and license-free carry require that you are legally living in the US and, if not a citizen, were not admitted on a nonimmigrant visa. So green card holders qualify, while H-1B and F-1 holders generally do not. Noncitizen CHL applicants must give their country of citizenship and alien registration number.",
+        "zh": "无论是 CHL 还是免照携带，都要求合法居住在美国，非公民不得以非移民签证入境。因此绿卡持有人符合条件，H-1B 和 F-1 持有人一般不符合。非公民申请 CHL 须提供国籍和外国人登记号（A-number）。"
+      },
+      "sources": [
+        {
+          "label": "Ohio Attorney General - Permitless carry law takes effect (June 2022)",
+          "url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/June-2022/Ohio-Permitless-Carry-Law-Goes-into-Effect-Today"
+        },
+        {
+          "label": "Ohio Attorney General - No Permit Needed (Aug 2022)",
+          "url": "https://www.ohioattorneygeneral.gov/Media/Newsletters/Criminal-Justice-Update/August-2022/No-Permit-Needed"
+        },
+        {
+          "label": "ORC 2923.125 - Concealed handgun license application",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-2923.125"
+        },
+        {
+          "label": "ORC 2923.126 - Where a licensee may not carry",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-2923.126"
+        },
+        {
+          "label": "ORC 2923.111 - Carry by qualifying adults without a license",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-2923.111"
+        },
+        {
+          "label": "ORC 2923.21 - Age limits on selling firearms",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-2923.21"
+        }
+      ],
+      "uncertain": "No state waiting period or purchase permit is stated from the absence of such provisions in ORC Chapter 2923, not from a single official page; the AG concealed carry manual PDF could not be read. Not confirmed: whether an Ohio CHL currently counts with ATF as a NICS alternative (the AG newsletter says it exempts holders from the purchase background check; ATF chart was not reachable); local transit agency rules (no state transit ban found); city ordinances (e.g. Columbus) that conflict with state preemption and have been in litigation. A pending bill (S.B. 278, 136th GA) would lower the carry age to 18; it was not confirmed enacted."
+    },
+    {
+      "id": "nc",
+      "name": {
+        "en": "North Carolina",
+        "zh": "北卡罗来纳州"
+      },
+      "level": "permissive",
+      "highlight": {
+        "en": "North Carolina repealed its pistol purchase permit on March 29, 2023, so no state permit is needed to buy a handgun. Concealed carry still requires a Concealed Handgun Permit (CHP): the 2025 permitless carry bill (SB 50) was vetoed, and the House failed to override the veto on December 15, 2026.",
+        "zh": "北卡已于2023年3月29日废除手枪购买许可证，购买手枪不再需要州许可。但隐蔽携枪仍须持有隐蔽手枪许可证（CHP）：2025年的免许可携枪法案（SB 50）被州长否决，州众议院于2026年12月15日推翻否决失败，该法案未生效。"
+      },
+      "handgun": {
+        "en": "No state permit or waiting period. At a licensed dealer you fill out ATF Form 4473 and pass a federal background check; private sales between residents need no background check, but selling to a prohibited person is a crime.",
+        "zh": "无需州许可，也没有等待期。在持照枪店购买需填写ATF 4473表格并通过联邦背景调查；州内居民之间的私人交易不强制背景调查，但卖给法律禁止持枪的人属犯罪。"
+      },
+      "long_gun": {
+        "en": "No state permit, registration or waiting period for rifles and shotguns. Dealer sales go through Form 4473 and the federal background check; private sales have no state background check requirement.",
+        "zh": "购买步枪和霰弹枪无需州许可、登记或等待期。枪店销售需填写4473表格并做联邦背景调查；私人交易无州背景调查要求。"
+      },
+      "carry": {
+        "en": "Apply to the sheriff of your county for a CHP: age 21+, 30 days of NC residency, and an approved course that includes live handgun firing and NC law on deadly force. The fee is $80 plus up to $10 for fingerprints (e.g. $90 in Wake County); the sheriff must decide within 45 days after receiving all records, and the permit lasts 5 years.",
+        "zh": "向居住地所在县的sheriff申请CHP：须年满21岁、在北卡居住满30天，并完成包含实弹射击和北卡致命武力法律内容的认证课程。费用为80美元加最多10美元指纹费（如Wake县共90美元）；sheriff须在收齐所有记录后45天内作出决定，许可有效期5年。"
+      },
+      "weapons": {
+        "en": "North Carolina has no assault weapons ban, no magazine capacity limit, no ammunition background check and no handgun roster. Federal rules on machine guns and other NFA items still apply.",
+        "zh": "北卡没有攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名册。机枪等NFA管制物品仍受联邦法律约束。"
+      },
+      "places": {
+        "en": "Even with a CHP you may not carry in schools (K-12 and colleges; a handgun may stay in a locked vehicle), courthouses, the State Capitol, law enforcement or correctional facilities, state or federal office buildings, parades and funerals, or private property posted with a no-concealed-handgun sign. You may carry a handgun in restaurants and bars that sell alcohol unless posted, but it is illegal to carry while consuming alcohol.",
+        "zh": "即使持有CHP，也不得在学校（中小学及大学；手枪可锁在车内）、法院、州议会大楼、执法或监管设施、州或联邦政府办公楼、游行和葬礼，以及张贴禁止隐蔽携枪标志的私人场所携枪。可在出售酒精的餐厅和酒吧携带手枪（除非张贴禁止标志），但饮酒时携枪属违法。"
+      },
+      "status": {
+        "en": "A CHP is issued only to US citizens and lawful permanent residents (green card holders); LPRs show their Permanent Resident Card. North Carolina does not issue permits to nonresidents, so H-1B and F-1 holders cannot get a CHP.",
+        "zh": "CHP只发给美国公民和合法永久居民（绿卡持有人）；绿卡持有人需出示永久居民卡。北卡不向非居民发证，H-1B和F-1持有人无法申请CHP。"
+      },
+      "sources": [
+        {
+          "label": "NC General Assembly: SB 50 (2025) bill history, veto override failed 12/15/2026",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/S50"
+        },
+        {
+          "label": "NC Session Law 2023-8 (repeal of pistol purchase permit)",
+          "url": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2023-2024/SL2023-8.html"
+        },
+        {
+          "label": "N.C.G.S. 14-415.12 (CHP eligibility)",
+          "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_14/GS_14-415.12.html"
+        },
+        {
+          "label": "N.C.G.S. 14-415.11 (permit scope and prohibited places)",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_14/GS_14-415.11.html"
+        },
+        {
+          "label": "N.C.G.S. 14-415.15 (45-day decision deadline)",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_14/GS_14-415.15.html"
+        },
+        {
+          "label": "Wake County Sheriff: Concealed Carry Handgun Permits",
+          "url": "https://www.wake.gov/departments-government/sheriffs-office/divisions/administration/concealed-carry-handgun-permits"
+        }
+      ],
+      "uncertain": "Fees vary slightly by county ($80 state fee plus fingerprint fee). The statute sets no minimum course hours; sheriffs and instructors set course length. Whether the incoming 2027 legislature will revive permitless carry is unknown. The place list is a summary; G.S. 14-269.2, 14-269.3, 14-269.4 and 14-277.2 have more exceptions. Did not separately verify whether a CHP is accepted by ATF as a NICS alternative in NC."
+    },
+    {
+      "id": "nv",
+      "name": {
+        "en": "Nevada",
+        "zh": "内华达州"
+      },
+      "level": "moderate",
+      "highlight": {
+        "en": "Almost every private gun sale in Nevada must go through a licensed dealer for a background check (immediate family transfers are exempt). Concealed carry needs a sheriff-issued permit, and the 2025 gun-control bills were all vetoed, so the rules did not change in 2025-2026.",
+        "zh": "内华达几乎所有私人枪支交易都必须通过持照枪店进行背景调查（直系亲属之间转让除外）。隐蔽携枪需由sheriff签发的许可证；2025年的控枪法案均被州长否决，因此2025至2026年规则未变。"
+      },
+      "handgun": {
+        "en": "No purchase permit, registration or waiting period. Dealers run the background check through the Nevada Department of Public Safety (the state point of contact) after you fill out ATF Form 4473. A private sale requires both parties to bring the gun to a dealer for a check, except between immediate family and a few other exceptions.",
+        "zh": "无需购买许可、登记或等待期。填写ATF 4473表格后，枪店通过内华达公共安全部（州联络点）进行背景调查。私人交易须双方携枪到持照枪店做背景调查，直系亲属之间等少数情况除外。"
+      },
+      "long_gun": {
+        "en": "Same as handguns: no permit or waiting period, a state-run background check at the dealer, and private sales must go through a dealer. Unfinished frames or receivers (\"ghost gun\" kits) without serial numbers are banned.",
+        "zh": "与手枪相同：无需许可、无等待期，在枪店由州政府进行背景调查，私人交易须经枪店。没有序列号的未完成枪架或机匣（“幽灵枪”套件）被禁止。"
+      },
+      "carry": {
+        "en": "Apply to your county sheriff (nonresidents may apply in any Nevada county): age 21+, or 18+ for active or honorably discharged military, and a sheriff-approved firearm safety course covering handgun use and Nevada law. The sheriff fee is capped at $60 plus the background check fee (about $100 total in Las Vegas); the sheriff must decide within 120 days, and the permit lasts 5 years.",
+        "zh": "向所在县sheriff申请（非居民可向内华达任一县申请）：须年满21岁，现役或光荣退役军人18岁即可，并完成sheriff认可的枪支安全课程（含手枪使用和内华达法律）。sheriff收费上限60美元，另加背景调查费（拉斯维加斯合计约100美元）；sheriff须在120天内作出决定，许可有效期5年。"
+      },
+      "weapons": {
+        "en": "Nevada has no assault weapons ban, no magazine limit, no ammunition background check and no handgun roster. Unserialized unfinished frames and receivers are illegal to sell or possess.",
+        "zh": "内华达没有攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪型号名册。无序列号的未完成枪架和机匣禁止买卖或持有。"
+      },
+      "places": {
+        "en": "Permit holders may not carry at K-12 schools, child care facilities or Nevada System of Higher Education campuses without written permission, in public buildings with metal detectors or no-firearms signs at every public entrance, or in public buildings at public airports. Federal law also bans guns in federal buildings and post offices.",
+        "zh": "持证人未经书面许可不得在中小学、托儿机构或内华达高等教育系统校园携枪；也不得在每个公共入口都设有金属探测器或禁枪标志的公共建筑、以及公共机场内的公共建筑携枪。联邦法律还禁止在联邦大楼和邮局携枪。"
+      },
+      "status": {
+        "en": "Nevada's permit law has no separate citizenship requirement; applicants must be allowed to possess a handgun under state and federal law. Nevada law also bars anyone illegally or unlawfully in the US from having a gun, and federal limits on visa holders apply.",
+        "zh": "内华达许可证法律没有单独的公民身份要求，但申请人必须依州和联邦法律有资格持有手枪。州法同样禁止非法在美人员持枪，签证持有人还受联邦法律限制。"
+      },
+      "sources": [
+        {
+          "label": "Nevada Revised Statutes Chapter 202 (NRS 202.2547-.2548 background checks, 202.3653-.3673 permits, 202.3625 unfinished frames, 202.265 schools)",
+          "url": "https://www.leg.state.nv.us/NRS/NRS-202.html"
+        },
+        {
+          "label": "Washoe County Sheriff: Concealed Weapons Permits",
+          "url": "https://www.washoesheriff.com/administrative_bureau/administrative-services-division/records/concealed-weapons-permits-ccw.php"
+        },
+        {
+          "label": "Nevada Governor: 2025 Veto Messages",
+          "url": "https://gov.nv.gov/Newsroom/vetos/2025_Veto_Messages/"
+        }
+      ],
+      "uncertain": "Could not open the official LVMPD CCW pages (blocked); the ~8-hour initial course and ~$100 Las Vegas fee come from search summaries of LVMPD pages and should be checked with the sheriff. Could not confirm what immigration documents sheriffs ask for. The 2025 vetoes (AB 105 polling-place ban, AB 245 under-21 semi-auto ban, SB 89, hate-crime bill) are from news reports; no firearm bill signed in 2025 was found, but this was not checked bill by bill. The DPS private-party check fee ($25 or waived) is unclear. Nevada's legislature next meets in 2027."
+    },
+    {
+      "id": "or",
+      "name": {
+        "en": "Oregon",
+        "zh": "俄勒冈州"
+      },
+      "level": "moderate",
+      "highlight": {
+        "en": "Measure 114 (permit-to-purchase for all guns and a 10-round magazine limit) is NOT in effect yet: HB 4145 (signed April 2026) delays it to January 1, 2028. On December 3, 2026 the Oregon Supreme Court upheld the permit and magazine limit but struck the mandatory in-person training/proficiency test; federal challenges are still pending.",
+        "zh": "Measure 114（所有枪支购买许可证 + 10发弹匣上限）目前尚未生效：HB 4145（2026年4月签署）将其推迟至2028年1月1日。2026年12月3日俄勒冈州最高法院维持了购枪许可证和弹匣上限，但否决了强制线下培训/射击考核；联邦层面的诉讼仍在进行。"
+      },
+      "handgun": {
+        "en": "Today no state permit is needed: buy from a licensed dealer, who runs a background check through Oregon State Police (FICS, $10) with your thumbprint; a dealer may transfer after 3 business days if OSP has not answered. Private sales must go through a dealer background check (close-family transfers are exempt). From Jan 1, 2028 a permit-to-purchase from your local police chief or county sheriff will be required.",
+        "zh": "目前无需州许可证：在持牌枪店购买，枪店通过 Oregon State Police（FICS，$10）做背景调查并采集拇指指纹；若 OSP 3个工作日内未答复，枪店可以交付。私人交易必须经枪店做背景调查（直系亲属间转让除外）。2028年1月1日起需先向当地警察局长或县 sheriff 申请购枪许可证。"
+      },
+      "long_gun": {
+        "en": "Same process as handguns: dealer sale with an OSP background check, and private sales go through a dealer. State law bars transfers to anyone under 18; federal law sets 21 for dealer handgun sales. The 2028 permit-to-purchase will cover rifles and shotguns too.",
+        "zh": "与手枪流程相同：在枪店购买并经 OSP 背景调查，私人交易也须经枪店办理。州法禁止向未满18岁者转让枪支；联邦法规定从枪店买手枪须满21岁。2028年起的购枪许可证同样适用于步枪和霰弹枪。"
+      },
+      "carry": {
+        "en": "A Concealed Handgun License (CHL) is required to carry concealed; apply to the sheriff of the county where you live. You must be 21+ and show handgun competence (e.g. a safety course); fee is $100 plus $15 for the OSP fingerprint check, valid 4 years. Nonresident licenses are only at sheriff discretion for residents of neighboring states with a demonstrated need.",
+        "zh": "隐蔽携带手枪须持 Concealed Handgun License（CHL），向居住地所在县的 sheriff 申请。须年满21岁并证明手枪使用能力（如安全课程）；费用$100，另加$15 OSP 指纹审查费，有效期4年。非本州居民仅限相邻州居民且有正当需求，由 sheriff 酌情发放。"
+      },
+      "weapons": {
+        "en": "No assault weapons ban and no handgun roster. Rapid-fire activators (bump stocks, binary and forced-reset triggers) are banned. The 10-round magazine limit under Measure 114 is delayed to Jan 1, 2028 and was narrowed by the Oregon Supreme Court.",
+        "zh": "无攻击性武器禁令，也无手枪名录限制。快速射击装置（bump stock、binary trigger、forced-reset trigger）被禁止。Measure 114 的10发弹匣上限推迟至2028年1月1日，且已被州最高法院收窄。"
+      },
+      "places": {
+        "en": "Guns are banned in court facilities. CHL holders may carry in most public buildings, but not in the Capitol, large airport passenger terminals, or schools, colleges and local government meeting buildings that adopt a no-carry policy and post signs. Private owners may ban guns on their property.",
+        "zh": "法院设施内禁止携枪。CHL 持有人可进入大多数公共建筑，但不得在州议会大厦、大型机场航站楼，以及已通过禁枪政策并张贴标识的中小学、大学和地方政府会议建筑内携枪。私人业主可禁止在其场所携枪。"
+      },
+      "status": {
+        "en": "A CHL is limited to US citizens and to lawful permanent residents who have lived in the county at least 6 months and have declared in writing to USCIS their intent to become citizens. H-1B and F-1 holders cannot get a CHL and are generally barred by federal law from buying guns.",
+        "zh": "CHL 仅限美国公民，以及在该县居住满6个月、并已书面向 USCIS 声明入籍意向的绿卡持有人。H-1B 和 F-1 持有人无法申请 CHL，且联邦法一般禁止其购枪。"
+      },
+      "sources": [
+        {
+          "label": "Oregon Revised Statutes ch. 166 (CHL 166.291, public buildings 166.370/166.377, transfers 166.412/166.435, permit 166.505)",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors166.html"
+        },
+        {
+          "label": "Oregon Legislature: HB 4145 (2026), Oregon Laws 2026 ch. 120",
+          "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4145"
+        },
+        {
+          "label": "Oregon State Police: Firearms Instant Check System",
+          "url": "https://www.oregon.gov/osp/programs/cjis/Pages/Firearms-Instant-Check-System.aspx"
+        },
+        {
+          "label": "OPB: Oregon Supreme Court upholds most of Measure 114 (Dec 3, 2026, context)",
+          "url": "https://opb.org/article/2026/12/03/oregon-supreme-court-upholds-most-of-measure-114/"
+        }
+      ],
+      "uncertain": "Measure 114 start date (Jan 1, 2028) may change: lawmakers plan new legislation (SB 1) in the January 2027 session, the case was remanded to circuit court, and federal Second Amendment challenges are pending in the Ninth Circuit. HB 4145 also changes permit fees, a 60-day decision window and training alternatives; the online ORS text may not yet reflect these, so permit details (fee, timeline) are omitted. Could not confirm CHL processing time or any transit-specific (e.g. TriMet) carry rule. Oregon Supreme Court opinion read only via news coverage, not the official opinion."
+    },
+    {
+      "id": "co",
+      "name": {
+        "en": "Colorado",
+        "zh": "科罗拉多州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "Since August 1, 2026 (SB25-003), buying most semi-automatic rifles and shotguns with detachable magazines (and gas-operated semi-auto pistols) requires a firearms safety course eligibility card from your county sheriff, after a 4-hour or 12-hour CPW course. All gun buyers must be 21+ and wait at least 3 days after the background check starts.",
+        "zh": "自2026年8月1日起（SB25-003），购买大多数可拆卸弹匣的半自动步枪、霰弹枪（以及导气式半自动手枪）须先完成 CPW 的4小时或12小时课程，并取得县 sheriff 签发的枪械安全课程资格卡。所有购枪者须年满21岁，并在背景调查开始后至少等待3天。"
+      },
+      "handgun": {
+        "en": "No permit is needed for most handguns (gas-operated semi-auto pistols with detachable magazines need the SB25-003 card). The dealer runs a background check through CBI InstaCheck and must have CBI approval; delivery waits at least 3 days after the check starts. Private sales must go through a licensed dealer background check. Minimum age to buy is 21.",
+        "zh": "购买大多数手枪无需许可证（可拆卸弹匣的导气式半自动手枪需 SB25-003 资格卡）。枪店通过 CBI InstaCheck 做背景调查，须获 CBI 批准；背景调查开始后至少等待3天才能交付。私人交易必须经持牌枪店做背景调查。购枪最低年龄21岁。"
+      },
+      "long_gun": {
+        "en": "Same CBI background check, 3-day wait and age 21. For semi-auto rifles and shotguns with detachable magazines you must first get the sheriff-issued eligibility card: CPW course (4 hours if you have verified hunter education, otherwise 12 hours over 2 days), name-based background check, $52 CPW fee plus a county fee; the card is valid 5 years. Bolt, lever and pump guns are not covered.",
+        "zh": "同样须经 CBI 背景调查、等待3天、年满21岁。购买可拆卸弹匣的半自动步枪或霰弹枪须先取得 sheriff 签发的资格卡：完成 CPW 课程（有已认证猎人教育者4小时，否则12小时、分两天）、姓名背景调查、$52 CPW 费用加县收费，资格卡有效5年。栓动、杠杆、泵动枪不受此限。"
+      },
+      "carry": {
+        "en": "A Concealed Handgun Permit (CHP) from the sheriff of your county is required; you must be 21+ and a legal Colorado resident. Since July 1, 2025 new applicants need an 8-hour class with live fire and a written exam from a sheriff-verified instructor. Fees vary by county (about $150 total); sheriffs have up to 90 days; valid 5 years. Colorado does not issue permits to nonresidents (except some military).",
+        "zh": "隐蔽携带须持居住地县 sheriff 签发的 Concealed Handgun Permit（CHP）；须年满21岁且为科州合法居民。自2025年7月1日起新申请者须参加经 sheriff 认证教练的8小时课程，含实弹射击和笔试。费用因县而异（合计约$150）；sheriff 最多90天内处理；有效期5年。科州不向非居民发证（部分军人除外）。"
+      },
+      "weapons": {
+        "en": "Magazines over 15 rounds are banned for sale, transfer and possession (pre-2013 grandfathering applies). SB25-003 restricts sale of specified semi-automatic firearms to card holders and bans rapid-fire devices. Since July 1, 2026 retail ammunition buyers generally must be 21+ (with exceptions). No handgun roster.",
+        "zh": "禁止销售、转让和持有超过15发的弹匣（2013年前已持有的除外）。SB25-003 规定特定半自动枪支仅可售予资格卡持有人，并禁止快速射击装置。自2026年7月1日起零售购买弹药一般须年满21岁（有例外）。无手枪名录限制。"
+      },
+      "places": {
+        "en": "Since July 1, 2024 (SB24-131) carry is banned, even with a CHP, in the state legislative buildings, local government council buildings (unless the local government allows it), courthouses, schools, child care centers, colleges and universities, and polling places. Cities and counties may also set their own carry restrictions, so check local rules. No statewide ban on public transit was found.",
+        "zh": "自2024年7月1日起（SB24-131），即使持有 CHP 也禁止在州议会建筑、地方政府议会建筑（除非当地允许）、法院、中小学、托儿中心、大学和投票站携枪。市县也可自行设定携枪限制，请查询当地规定。未发现全州性的公共交通禁枪规定。"
+      },
+      "status": {
+        "en": "A CHP requires being a legal resident of Colorado and lawfully able to possess a firearm under federal law; the statute does not list citizenship itself. H-1B and F-1 holders are generally barred by federal law from buying guns or ammunition.",
+        "zh": "申请 CHP 须为科州合法居民，且依联邦法可合法持枪；州法本身未要求公民身份。H-1B 和 F-1 持有人一般受联邦法禁止购买枪支或弹药。"
+      },
+      "sources": [
+        {
+          "label": "Colorado General Assembly: SB25-003 Semiautomatic Firearms & Rapid-Fire Devices",
+          "url": "https://leg.colorado.gov/bills/sb25-003"
+        },
+        {
+          "label": "Colorado Parks and Wildlife: Specified Semiautomatic Firearms",
+          "url": "https://cpw.state.co.us/specified-semiautomatic-firearms"
+        },
+        {
+          "label": "Colorado General Assembly: SB24-131 Prohibiting Carrying Firearms in Sensitive Spaces",
+          "url": "https://leg.colorado.gov/bills/sb24-131"
+        },
+        {
+          "label": "Colorado General Assembly: HB24-1174 Concealed Carry Permits & Training",
+          "url": "https://leg.colorado.gov/bills/HB24-1174"
+        },
+        {
+          "label": "Colorado General Assembly: HB25-1133 Ammunition sale age",
+          "url": "https://leg.colorado.gov/bills/hb25-1133"
+        },
+        {
+          "label": "Boulder County Sheriff: Concealed Handgun Permit",
+          "url": "https://bouldercounty.gov/safety/firearms/concealed-handgun-permit/"
+        }
+      ],
+      "uncertain": "The 3-day waiting period is under federal challenge (RMGO v. Polis, D. Colo.; hearing Aug 24, 2026) after the Tenth Circuit's Ortega ruling against New Mexico's waiting period; no decision found, so it is treated as still in effect. Exact list of covered SB25-003 models comes from a state guidance list and may change; some counties process the card differently. Could not read current C.R.S. 18-12-203 text directly or confirm how sheriffs treat green card vs. visa holders. CHP fee and 90-day timeline taken from Boulder County; other counties vary. The 15-round magazine limit and waiting/age details were not re-read from the statute text; age-21 law was upheld by the Tenth Circuit in 2024 (secondary source)."
     }
   ]
 }
