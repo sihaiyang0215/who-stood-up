@@ -4658,6 +4658,63 @@
     "license": "Public domain"
    },
    "reach": "elsewhere"
+  },
+  {
+   "id": "yang",
+   "name": "Andrew Yang",
+   "role": {
+    "zh": "前进党联合主席，前总统及纽约市长候选人",
+    "en": "Forward Party co-chair; former presidential and NYC mayoral candidate",
+    "es": "Copresidente del Forward Party; excandidato presidencial y a la alcaldía de Nueva York",
+    "fr": "Coprésident du Forward Party ; ancien candidat à la présidence et à la mairie de New York",
+    "ko": "포워드당 공동대표, 전 대선 및 뉴욕시장 후보",
+    "ja": "フォワード党共同代表、元大統領候補・元ニューヨーク市長候補",
+    "vi": "Đồng chủ tịch Đảng Forward; cựu ứng viên tổng thống và thị trưởng New York"
+   },
+   "tier": "C",
+   "party": "F",
+   "reach": "local",
+   "note": {
+    "zh": "没有公职，按自愿回应的政治人物评分。",
+    "en": "Holds no office; scored as a politician responding voluntarily.",
+    "es": "No ocupa ningún cargo; se puntúa como político que responde voluntariamente.",
+    "fr": "N'occupe aucune fonction ; noté comme responsable politique répondant volontairement.",
+    "ko": "공직이 없으며 자발적으로 대응한 정치인으로 평가.",
+    "ja": "公職には就いておらず、自発的に対応した政治家として評価。",
+    "vi": "Không giữ chức vụ; được chấm điểm là chính trị gia phản hồi tự nguyện."
+   },
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Andrew_Yang_by_Gage_Skidmore.jpg/250px-Andrew_Yang_by_Gage_Skidmore.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Andrew_Yang_by_Gage_Skidmore.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   },
+   "heritage": {
+    "group": "asian",
+    "source": "https://en.wikipedia.org/wiki/Andrew_Yang"
+   },
+   "floyd": {
+    "date": "2020-05-26",
+    "source": "https://x.com/AndrewYang/status/1265381216892706818",
+    "quote": "Heartbreaking - George Floyd should be alive today. “I can’t breathe.” Feels just like Eric Garner - nothing has changed.",
+    "text": {
+     "zh": "时任前总统候选人，在 Floyd 遇害次日发帖",
+     "en": "As a former presidential candidate, posted the day after Floyd was killed",
+     "es": "Como excandidato presidencial, publicó al día siguiente de la muerte de Floyd",
+     "fr": "Ancien candidat à la présidence, a publié le lendemain de la mort de Floyd",
+     "ko": "전 대선 후보로서 플로이드 사망 다음 날 게시",
+     "ja": "元大統領候補として、フロイド氏が殺害された翌日に投稿",
+     "vi": "Với tư cách cựu ứng viên tổng thống, đăng bài một ngày sau khi Floyd bị giết"
+    },
+    "quote_tr": {
+     "zh": "令人心碎——George Floyd 今天本该还活着。“我无法呼吸。”就像 Eric Garner 一样——什么都没有改变。",
+     "es": "Desgarrador: George Floyd debería estar vivo hoy. «No puedo respirar». Se siente igual que Eric Garner: nada ha cambiado.",
+     "fr": "Déchirant – George Floyd devrait être en vie aujourd'hui. « Je ne peux pas respirer. » Exactement comme Eric Garner – rien n'a changé.",
+     "ko": "가슴 아프다. 조지 플로이드는 오늘 살아 있어야 했다. \"숨을 쉴 수 없다.\" 에릭 가너 때와 똑같다. 아무것도 변하지 않았다.",
+     "ja": "胸が張り裂ける。ジョージ・フロイド氏は今日も生きているべきだった。「息ができない」。エリック・ガーナー氏の時とまったく同じだ。何も変わっていない。",
+     "vi": "Đau lòng – George Floyd lẽ ra hôm nay vẫn còn sống. \"Tôi không thở được.\" Giống hệt Eric Garner – không có gì thay đổi."
+    }
+   }
   }
  ],
  "records": [
@@ -9388,6 +9445,114 @@
    "status": "unverified",
    "collected_by": "claude-research",
    "retrieved": "2026-12-16"
+  },
+  {
+   "official": "yang",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-17",
+   "type": "W",
+   "date": "2026-12-05",
+   "source": "https://x.com/AndrewYang/status/2129432370419765257",
+   "quote": "Asian Americans feel unsafe in their own home and are looking for answers. There’s a lot of anger, frustration and sadness - and an 11-year old boy who will never see his father again.",
+   "summary": {
+    "zh": "说梁杰财下班途中在地铁遇害引发前所未有的情感宣泄，亚裔在自己的家园感到不安全，并提到他 11 岁的儿子再也见不到父亲",
+    "en": "Said the outpouring over Liang's death on the subway home from work was historic, that Asian Americans feel unsafe in their own home, and that an 11-year-old boy will never see his father again",
+    "es": "Dijo que la reacción a la muerte de Liang en el metro de camino a casa no tenía precedentes, que los asiático-estadounidenses se sienten inseguros en su propio hogar y que un niño de 11 años no volverá a ver a su padre",
+    "fr": "A dit que l'émotion suscitée par la mort de Liang dans le métro en rentrant du travail était historique, que les Américains d'origine asiatique ne se sentent pas en sécurité chez eux et qu'un garçon de 11 ans ne reverra jamais son père",
+    "ko": "퇴근길 지하철에서 숨진 량 씨에 대한 반응이 전례 없다며, 아시아계가 자기 나라에서 불안을 느끼고 11살 아들은 다시는 아버지를 볼 수 없다고 말함",
+    "ja": "仕事帰りの地下鉄で亡くなった梁さんへの反響は歴史的だとし、アジア系は自国で安全を感じられず、11歳の息子は二度と父親に会えないと述べた",
+    "vi": "Nói rằng làn sóng cảm xúc trước cái chết của Liang trên tàu điện ngầm khi đi làm về là chưa từng có, người Mỹ gốc Á thấy không an toàn ngay tại nhà mình, và một cậu bé 11 tuổi sẽ không bao giờ gặp lại cha"
+   },
+   "quote_tr": {
+    "zh": "亚裔美国人在自己的家园里感到不安全，正在寻找答案。人们充满愤怒、沮丧和悲伤——还有一个 11 岁的男孩再也见不到父亲了。",
+    "es": "Los asiático-estadounidenses se sienten inseguros en su propio hogar y buscan respuestas. Hay mucha ira, frustración y tristeza, y un niño de 11 años que nunca volverá a ver a su padre.",
+    "fr": "Les Américains d'origine asiatique ne se sentent pas en sécurité chez eux et cherchent des réponses. Il y a beaucoup de colère, de frustration et de tristesse – et un garçon de 11 ans qui ne reverra jamais son père.",
+    "ko": "아시아계 미국인들은 자기 나라에서 불안을 느끼며 답을 찾고 있다. 분노와 좌절과 슬픔이 크다. 그리고 다시는 아버지를 볼 수 없는 11살 소년이 있다.",
+    "ja": "アジア系アメリカ人は自分の国で安全を感じられず、答えを求めている。怒りと苛立ちと悲しみがあふれている。そして二度と父親に会えない11歳の少年がいる。",
+    "vi": "Người Mỹ gốc Á cảm thấy không an toàn ngay tại nhà mình và đang tìm câu trả lời. Có rất nhiều giận dữ, thất vọng và buồn bã – và một cậu bé 11 tuổi sẽ không bao giờ gặp lại cha mình."
+   },
+   "condemn": 1,
+   "review_note": "Posted 23:26 ET on Dec. 5. Speaks of his death and grieves the family but does not describe the violence: C1, not a platitude (grieves the family). No demand."
+  },
+  {
+   "official": "yang",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-17",
+   "type": "W",
+   "date": "2026-12-06",
+   "source": "https://blog.andrewyang.com/p/jacky-liang",
+   "quote": "Asian Americans are increasingly fed up with feeling like victims or second-class citizens whose concerns get ignored, up to and including getting beaten to death on the way home from work.",
+   "summary": {
+    "zh": "在个人通讯发文，写明梁杰财下班途中被三名少年袭击；称亚裔越来越受够了被当作诉求被忽视的“二等公民”，提到仇恨犯罪上升 13%",
+    "en": "Wrote in his newsletter that Liang was assaulted by three teenagers on his way home; said Asian Americans are fed up with being treated as \"second-class citizens\" whose concerns get ignored, and noted hate crimes are up 13%",
+    "es": "Escribió en su boletín que Liang fue agredido por tres adolescentes de camino a casa; dijo que los asiático-estadounidenses están hartos de ser tratados como \"ciudadanos de segunda\" cuyas preocupaciones se ignoran, y señaló que los delitos de odio subieron un 13 %",
+    "fr": "A écrit dans sa newsletter que Liang a été agressé par trois adolescents en rentrant chez lui ; a dit que les Américains d'origine asiatique en ont assez d'être traités en « citoyens de seconde zone » dont les préoccupations sont ignorées, et noté une hausse de 13 % des crimes de haine",
+    "ko": "뉴스레터에 량 씨가 귀갓길에 10대 3명에게 폭행당했다고 쓰고, 아시아계가 우려를 무시당하는 \"2등 시민\" 취급에 지쳤다며 증오범죄가 13% 늘었다고 지적",
+    "ja": "ニュースレターで、梁さんが帰宅途中に10代の3人に暴行されたと書き、アジア系は懸念を無視される「二級市民」扱いにうんざりしていると述べ、ヘイトクライムが13%増えたと指摘",
+    "vi": "Viết trong bản tin rằng Liang bị ba thiếu niên tấn công trên đường về nhà; nói người Mỹ gốc Á đã chán bị đối xử như \"công dân hạng hai\" bị phớt lờ, và nêu tội phạm thù ghét tăng 13%"
+   },
+   "quote_tr": {
+    "zh": "亚裔美国人越来越受够了被当作受害者或“二等公民”、诉求被忽视的感觉，甚至到了下班回家路上被活活打死的地步。",
+    "es": "Los asiático-estadounidenses están cada vez más hartos de sentirse víctimas o ciudadanos de segunda cuyas preocupaciones se ignoran, hasta el punto de morir a golpes de camino a casa del trabajo.",
+    "fr": "Les Américains d'origine asiatique en ont de plus en plus assez de se sentir victimes ou citoyens de seconde zone dont les préoccupations sont ignorées, jusqu'à être battus à mort en rentrant du travail.",
+    "ko": "아시아계 미국인들은 우려가 무시당하는 피해자나 2등 시민처럼 느끼는 데 점점 지쳐 가고 있다. 퇴근길에 맞아 죽는 일까지 포함해서.",
+    "ja": "アジア系アメリカ人は、懸念を無視される被害者や二級市民のように感じることに、ますますうんざりしている。仕事帰りに殴り殺されることまで含めて。",
+    "vi": "Người Mỹ gốc Á ngày càng chán ngấy cảm giác là nạn nhân hay công dân hạng hai bị phớt lờ, đến mức bị đánh chết trên đường đi làm về."
+   },
+   "condemn": 2,
+   "race_candor": true,
+   "review_note": "Newsletter essay, also linked from his X post that day. Describes the act (assaulted by three teenagers, beaten to death): C2. No demand. race_candor: in his own words names the neglect of Asian Americans' concerns as a problem (\"second-class citizens whose concerns get ignored\"), and cites the observation that coverage would differ if the races were reversed."
+  },
+  {
+   "official": "yang",
+   "status": "unverified",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-17",
+   "type": "W",
+   "date": "2026-12-08",
+   "source": "https://x.com/AndrewYang/status/2130307738760810788",
+   "quote": "Went on CNN @thelauracoates to talk the killing of Jacky Liang on a subway platform in Brooklyn - there’s a lot of anger, sadness and frustration in the community and a desire to feel safe trying to get home.",
+   "summary": {
+    "zh": "上 CNN Laura Coates 节目谈梁杰财在布鲁克林地铁站台被杀，称社区充满愤怒、悲伤和挫败，只想安全回家",
+    "en": "Went on CNN with Laura Coates to talk about Liang's killing on a Brooklyn subway platform; said the community is full of anger, sadness and frustration and wants to feel safe getting home",
+    "es": "Habló en CNN con Laura Coates sobre el asesinato de Liang en un andén del metro de Brooklyn; dijo que la comunidad siente ira, tristeza y frustración y quiere volver a casa segura",
+    "fr": "Est passé sur CNN chez Laura Coates pour parler du meurtre de Liang sur un quai du métro de Brooklyn ; a dit que la communauté ressent colère, tristesse et frustration et veut rentrer chez elle en sécurité",
+    "ko": "CNN 로라 코츠 쇼에 출연해 브루클린 지하철 승강장에서 량 씨가 살해된 일을 이야기하며, 지역사회가 분노·슬픔·좌절로 가득하고 안전한 귀갓길을 원한다고 말함",
+    "ja": "CNNのローラ・コーツの番組で、ブルックリンの地下鉄ホームで梁さんが殺害された事件について語り、地域社会は怒りと悲しみと苛立ちに満ち、安全に帰宅したいと願っていると述べた",
+    "vi": "Lên CNN với Laura Coates nói về việc Liang bị giết trên sân ga tàu điện ngầm Brooklyn; nói cộng đồng tràn đầy giận dữ, buồn bã, thất vọng và muốn được về nhà an toàn"
+   },
+   "quote_tr": {
+    "zh": "上了 CNN 的 Laura Coates 节目，谈梁杰财在布鲁克林地铁站台被杀一事——社区里有许多愤怒、悲伤和挫败，大家只想安全回家。",
+    "es": "Fui a CNN con Laura Coates para hablar del asesinato de Jacky Liang en un andén del metro de Brooklyn: hay mucha ira, tristeza y frustración en la comunidad y el deseo de sentirse seguros al volver a casa.",
+    "fr": "Je suis passé sur CNN chez Laura Coates pour parler du meurtre de Jacky Liang sur un quai du métro de Brooklyn – il y a beaucoup de colère, de tristesse et de frustration dans la communauté, et l'envie de rentrer chez soi en sécurité.",
+    "ko": "CNN 로라 코츠 쇼에 나가 브루클린 지하철 승강장에서 재키 량이 살해된 일을 이야기했다. 지역사회에는 분노와 슬픔, 좌절이 크고 안전하게 집에 가고 싶다는 바람이 있다.",
+    "ja": "CNNのローラ・コーツの番組で、ブルックリンの地下鉄ホームでジャッキー・リャンさんが殺害された件について話した。地域には怒りと悲しみと苛立ちがあり、安全に家に帰りたいという願いがある。",
+    "vi": "Lên CNN với Laura Coates để nói về vụ Jacky Liang bị giết trên sân ga tàu điện ngầm ở Brooklyn – cộng đồng có rất nhiều giận dữ, buồn bã và thất vọng, và mong muốn được an toàn trên đường về nhà."
+   },
+   "condemn": 2,
+   "review_note": "TV interview, posted 09:25 ET. Calls it a killing, which describes the act without calling it a crime: C2. No demand."
+  },
+  {
+   "official": "yang",
+   "status": "claim",
+   "collected_by": "claude-research",
+   "retrieved": "2026-12-17",
+   "type": "P",
+   "date": "2026-12-12",
+   "kind": "vigil",
+   "source": "https://x.com/AndrewYang/status/2131858773333377070",
+   "summary": {
+    "zh": "发了布鲁克林守夜现场照片",
+    "en": "Posted photos from the Brooklyn vigil",
+    "es": "Publicó fotos de la vigilia en Brooklyn",
+    "fr": "A publié des photos de la veillée à Brooklyn",
+    "ko": "브루클린 추모식 현장 사진을 게시",
+    "ja": "ブルックリンの追悼集会の写真を投稿",
+    "vi": "Đăng ảnh từ lễ tưởng niệm ở Brooklyn"
+   },
+   "review_note": "Posted 16:08 ET with crowd photos: \"A lot of people out in Brooklyn today for a vigil.\" He does not say he attended and no report places him there, so it is kept as a claim and not scored."
   }
  ],
  "silence_checked": [],

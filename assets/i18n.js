@@ -37,7 +37,7 @@ const UI = {
     footer: "看到我们漏掉的表态，或者哪里写错了？把原话或报道链接发来，核实后就更新。也欢迎来帮忙整理记录：",
     band: { good: "尽责", some: "有所作为", token: "表面功夫", fail: "失职 / 有害", unchecked: "待核查" },
     tier: { A: "直接责任", B: "属地责任", C: "自愿回应", P: "公众人物" },
-    party: { D: "民主党", R: "共和党", I: "无党派" },
+    party: { D: "民主党", R: "共和党", I: "无党派", F: "前进党" },
   },
   en: {
     readSource: "Read the source", close: "Close", districtSource: "District evidence",
@@ -74,7 +74,7 @@ const UI = {
     footer: "Spotted a statement we missed, or something we got wrong? Send us the quote or a link to the report and we'll check it and update the page. Help with sorting records is welcome too:",
     band: { good: "Stood up", some: "Some action", token: "Token gesture", fail: "Failed / harmful", unchecked: "Not yet checked" },
     tier: { A: "Direct authority", B: "Responsible representative", C: "Voluntary", P: "Public figure" },
-    party: { D: "Democrat", R: "Republican", I: "Independent" },
+    party: { D: "Democrat", R: "Republican", I: "Independent", F: "Forward Party" },
   },
   es: {
     readSource: "Leer la fuente", close: "Cerrar", districtSource: "Prueba del distrito",
@@ -111,7 +111,7 @@ const UI = {
     footer: "¿Vio una declaración que se nos pasó o algo que está mal? Envíenos la cita o el enlace a la noticia; lo verificaremos y actualizaremos la página. También agradecemos ayuda para ordenar registros:",
     band: { good: "Dio la cara", some: "Algo de acción", token: "Gesto simbólico", fail: "Ausente / dañino", unchecked: "Pendiente de revisión" },
     tier: { A: "Autoridad directa", B: "Representante responsable", C: "Voluntario", P: "Figura pública" },
-    party: { D: "Demócrata", R: "Republicano", I: "Independiente" },
+    party: { D: "Demócrata", R: "Republicano", I: "Independiente", F: "Forward Party" },
   },
   fr: {
     readSource: "Lire la source", close: "Fermer", districtSource: "Justificatif de circonscription",
@@ -148,7 +148,7 @@ const UI = {
     footer: "Une déclaration nous a échappé, ou une erreur s'est glissée ? Envoyez-nous la citation ou le lien vers l'article : nous vérifierons et mettrons la page à jour. Toute aide pour trier les fiches est aussi bienvenue :",
     band: { good: "S'est mobilisé·e", some: "Quelques actions", token: "Geste symbolique", fail: "Défaillant·e / nuisible", unchecked: "Non vérifié" },
     tier: { A: "Autorité directe", B: "Élu·e responsable", C: "Volontaire", P: "Personnalité publique" },
-    party: { D: "Démocrate", R: "Républicain", I: "Indépendant" },
+    party: { D: "Démocrate", R: "Républicain", I: "Indépendant", F: "Forward Party" },
   },
   ko: {
     readSource: "원문 보기", close: "닫기", districtSource: "선거구 근거",
@@ -185,7 +185,7 @@ const UI = {
     footer: "빠진 발언이나 잘못된 내용을 발견하셨나요? 원문이나 기사 링크를 보내 주시면 확인 후 반영하겠습니다. 기록 정리를 도와주실 분도 환영합니다:",
     band: { good: "나섰다", some: "일부 행동", token: "형식적 대응", fail: "실패 / 해로움", unchecked: "미확인" },
     tier: { A: "직접 책임", B: "지역 책임", C: "자발적 대응", P: "공인" },
-    party: { D: "민주당", R: "공화당", I: "무소속" },
+    party: { D: "민주당", R: "공화당", I: "무소속", F: "포워드당" },
   },
   ja: {
     readSource: "元記事を読む", close: "閉じる", districtSource: "選挙区の根拠",
@@ -222,7 +222,7 @@ const UI = {
     footer: "載っていない発言や誤りに気づきましたか？発言の原文か記事のリンクを送ってください。確認して更新します。記録の整理を手伝ってくださる方も歓迎です：",
     band: { good: "立ち上がった", some: "一定の行動", token: "形だけ", fail: "不十分 / 有害", unchecked: "未確認" },
     tier: { A: "直接の責任", B: "地元の責任", C: "自主的な対応", P: "著名人" },
-    party: { D: "民主党", R: "共和党", I: "無所属" },
+    party: { D: "民主党", R: "共和党", I: "無所属", F: "フォワード党" },
   },
   vi: {
     readSource: "Đọc nguồn", close: "Đóng", districtSource: "Căn cứ khu vực bầu cử",
@@ -259,7 +259,7 @@ const UI = {
     footer: "Bạn thấy một phát biểu chúng tôi bỏ sót, hoặc chỗ nào sai? Hãy gửi nguyên văn hoặc đường dẫn bài báo, chúng tôi sẽ kiểm tra và cập nhật. Rất hoan nghênh ai muốn giúp sắp xếp hồ sơ:",
     band: { good: "Đã lên tiếng", some: "Có hành động", token: "Hình thức", fail: "Thất bại / có hại", unchecked: "Chưa kiểm tra" },
     tier: { A: "Thẩm quyền trực tiếp", B: "Trách nhiệm địa phương", C: "Tự nguyện", P: "Người nổi tiếng" },
-    party: { D: "Dân chủ", R: "Cộng hòa", I: "Độc lập" },
+    party: { D: "Dân chủ", R: "Cộng hòa", I: "Độc lập", F: "Đảng Forward" },
   },
 };
 
