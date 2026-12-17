@@ -260,3 +260,15 @@ html { scroll-behavior: smooth; }
 .sim .lstate { font-size: .75rem; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; color: var(--muted); }
 .sim .lstate.pending { border-color: #b38a3a; color: var(--some); }
 .sim .videos { margin: .5rem 0 0; }
+.guns .gcard b { font-weight: 500; font-size: 1.02rem; }
+.guns .ggrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 4px 18px; margin: .4rem 0 .6rem; }
+.guns .ggrid p { margin: 0 0 .5rem; font-size: .9rem; line-height: 1.6; }
+.guns .ggrid .gk { font-size: .78rem; color: var(--muted); margin: 0 0 2px; }
+.guns .lrel { font-size: .88rem; background: #221d12; border-left: 3px solid #b38a3a; color: #e6d3a8; padding: 8px 12px; margin: .5rem 0; }
+.guns .gpick { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 1.2rem 0 .6rem; font-size: .9rem; }
+.guns .gpick select { font: inherit; background: var(--soft); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; }
+.guns .gbad { background: #2a1515; border-left: 3px solid var(--fail); color: #f0c4c4; padding: 10px 12px; margin: 0 0 .8rem; font-size: .9rem; line-height: 1.6; }
+.guns .gbad b { font-weight: 500; }
+.guns .gdim { opacity: .55; }
+.guns .gstatus button[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+.guns .gnote { font-size: .8rem; }

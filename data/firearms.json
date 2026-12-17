@@ -1,0 +1,676 @@
+{
+  "checked": "2026-12-16",
+  "federal": {
+    "who": {
+      "en": "US citizens and lawful permanent residents (green card holders) may buy and possess guns and ammunition if they are not in a prohibited category. People unlawfully in the US, and people admitted on a nonimmigrant visa (such as H-1B or F-1), are generally prohibited under 18 U.S.C. 922(g)(5) unless an exception applies. State and local law can add more requirements.",
+      "zh": "美国公民和合法永久居民（绿卡持有人）只要不属于禁止类别，即可购买和持有枪支及弹药。非法在美人员，以及持非移民签证（如 H-1B、F-1）入境的人，依 18 U.S.C. 922(g)(5) 原则上被禁止，除非符合例外。各州和地方法律可能另有更严格的要求。"
+    },
+    "age": {
+      "en": "By statute, licensed dealers may not sell long guns to anyone under 18, or handguns and handgun ammunition to anyone under 21. On Sept 18, 2026 the Justice Department said it will no longer criminally enforce the under-21 handgun rule against dealers, but the law is still on the books and many dealers and states still require 21. In private sales, federal law sets no minimum age for long guns, but people under 18 generally may not possess handguns or handgun ammunition (922(x)).",
+      "zh": "按联邦法律条文，持照经销商不得向未满 18 岁者出售长枪，不得向未满 21 岁者出售手枪及手枪弹药。2026 年 9 月 18 日，司法部表示不再对向 18–20 岁者出售手枪的经销商追究刑责，但该法条仍然有效，许多经销商和州仍要求年满 21 岁。私人交易中，联邦法律对长枪没有最低年龄，但未满 18 岁者原则上不得持有手枪或手枪弹药（922(x)）。"
+    },
+    "process": {
+      "en": "At a licensed dealer you fill out ATF Form 4473, show government photo ID, and the dealer runs a NICS background check (through the FBI or a state agency). If the check is delayed, federal law lets the dealer transfer after 3 business days; buyers under 21 can face up to 10 business days, and some states wait longer. Handguns may only be bought from a dealer in your state of residence; non-citizens must give their alien or admission number on the form.",
+      "zh": "在持照经销商处购枪须填写 ATF Form 4473，出示政府签发的带照片证件，由经销商通过 FBI 或州机构进行 NICS 背景调查。若调查被延迟，联邦法律允许经销商在 3 个工作日后交付；未满 21 岁者最长可能需 10 个工作日，部分州等待时间更长。手枪只能向您居住州的经销商购买；非公民须在表上填写外国人登记号或入境记录号（admission number）。"
+    },
+    "prohibited": {
+      "en": "You may not possess guns or ammunition if you: have a conviction punishable by more than one year in prison, are a fugitive, are an unlawful user of or addicted to a controlled substance (including marijuana, which is still federally illegal), were committed to a mental institution or adjudicated mentally incompetent, are unlawfully present or on a nonimmigrant visa, were dishonorably discharged, renounced US citizenship, are under a qualifying domestic violence protective order, or have a misdemeanor domestic violence conviction. People under felony indictment may not receive new guns.",
+      "zh": "以下人员不得持有枪支或弹药：被判可处一年以上监禁之罪者、在逃者、管制药物非法使用者或成瘾者（包括大麻，联邦层面仍属违法）、曾被强制送入精神病院或被裁定精神上无行为能力者、非法在美或持非移民签证者、被开除军籍（dishonorable discharge）者、放弃美国国籍者、受符合条件的家暴保护令约束者、有家暴轻罪定罪者。受重罪起诉者不得接收新的枪支。"
+    },
+    "visa": {
+      "en": "If you were admitted on a nonimmigrant visa (H-1B, F-1 and their dependents), you may not buy or possess guns or ammunition unless an exception in 922(y)(2) applies. The main exception for ordinary visa holders is a valid hunting license or permit lawfully issued in the US; others cover people admitted for hunting or sporting purposes, accredited diplomats and foreign officials, and foreign police on official business. A visa holder with 180+ days of US residence can also petition the Attorney General for a waiver with a written statement from their embassy; the dealer must see and copy proof of any exception.",
+      "zh": "持非移民签证入境者（H-1B、F-1 及其家属）不得购买或持有枪支或弹药，除非符合 922(y)(2) 的例外。普通签证持有人最主要的例外是持有在美国合法签发且有效的狩猎执照或许可；其他例外包括以狩猎或体育目的入境者、获认可的外交人员和外国官员、执行公务的外国执法人员。在美连续居住满 180 天的签证持有人也可附上本国使领馆的书面声明，向司法部长申请豁免；经销商必须查看并复印例外证明。"
+    },
+    "travel": {
+      "en": "There is no national concealed carry reciprocity: each state decides which out-of-state permits it honors, and some honor none. Under the federal safe-passage law (18 U.S.C. 926A), you may drive through a state with a gun only if it is legal at both your start and end points, the gun is unloaded, and neither gun nor ammunition is reachable from the passenger area (use a locked container, not the glove box or console, if the vehicle has no trunk).",
+      "zh": "美国没有全国性的隐蔽持枪互认：每个州自行决定承认哪些外州持枪证，有些州一个都不承认。根据联邦“安全通行”条款（18 U.S.C. 926A），只有在出发地和目的地均可合法持有时才能携枪驾车经过其他州，且枪支必须卸弹，枪和弹药都不能放在乘客区伸手可及之处（车辆无后备箱时须放在上锁容器内，不能放在手套箱或中控台）。"
+    },
+    "sources": [
+      {
+        "label": "18 U.S.C. 922 (Cornell LII)",
+        "url": "https://www.law.cornell.edu/uscode/text/18/922"
+      },
+      {
+        "label": "18 U.S.C. 926A (Cornell LII)",
+        "url": "https://www.law.cornell.edu/uscode/text/18/926A"
+      },
+      {
+        "label": "27 CFR 478.11 definitions (Cornell LII)",
+        "url": "https://www.law.cornell.edu/cfr/text/27/478.11"
+      },
+      {
+        "label": "27 CFR 478.124 Form 4473 (Cornell LII)",
+        "url": "https://www.law.cornell.edu/cfr/text/27/478.124"
+      },
+      {
+        "label": "DOJ press release, Sept 18, 2026: under-21 handgun sales",
+        "url": "https://www.justice.gov/opa/pr/justice-department-concludes-federal-ban-handgun-sales-18-20-year-olds-unconstitutional-and"
+      }
+    ],
+    "uncertain": "ATF and FBI NICS pages blocked automated access, so ATF's own guidance was not read directly. How ATF and dealers are applying the Sept 2026 DOJ opinion on under-21 handgun sales is unclear; the Supreme Court denied review of the 18-20 cases on June 30, 2026, leaving a circuit split. United States v. Hemani (June 18, 2026) held 922(g)(3) unconstitutional only as applied to that defendant; the drug-user ban otherwise remains and is still being litigated. Treatment of visitors admitted without a visa (Visa Waiver Program, Canadians) and of people with pending green card applications was not confirmed. National reciprocity bill H.R. 38 was reported out of House committee in 2025; no enactment found."
+  },
+  "states": [
+    {
+      "id": "ny",
+      "name": {
+        "en": "New York",
+        "zh": "纽约州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "You need a license before you can buy or possess a handgun, and a New York State license is not valid in New York City, which issues its own through the NYPD License Division. Even with a carry license, carrying on the subway, buses, trains, ferries, in stations and airports, and in Times Square is a felony.",
+        "zh": "购买或持有手枪前必须先取得许可证；纽约州其他地方签发的许可证在纽约市无效，纽约市由 NYPD License Division 单独签发。即使持有持枪证，在地铁、公交、火车、渡轮、车站和机场以及时代广场携枪也属重罪。"
+      },
+      "handgun": {
+        "en": "Apply for a pistol license to the licensing officer where you live or work (usually a county judge or sheriff; in NYC the NYPD License Division; in Nassau and Suffolk the county police). Buy only from a licensed dealer; the dealer runs the background check through the New York State Police, and if it is not answered the dealer must wait up to 30 days. Each handgun must be added to your license, and private sales must go through a dealer except between spouses, domestic partners and children.",
+        "zh": "向居住地或工作地的发证官员申请手枪许可证（通常是县法官或警长；纽约市为 NYPD License Division；Nassau 和 Suffolk 县为县警察局）。只能通过持照经销商购买，由经销商经 New York State Police 做背景调查；若无答复，经销商最长须等待 30 天。每把手枪都必须登记到您的许可证上；私人转让须经经销商办理，配偶、同居伴侣和子女之间除外。"
+      },
+      "long_gun": {
+        "en": "Outside NYC, most rifles and shotguns need no state permit, but buying a semi-automatic rifle requires a semi-automatic rifle license and you must be 21. In NYC you need an NYPD rifle/shotgun permit (age 21) for any rifle or shotgun. All sales, including private sales, go through a dealer and a State Police background check.",
+        "zh": "在纽约市以外，大多数步枪和霰弹枪无需州许可，但购买半自动步枪须持有半自动步枪许可证且年满 21 岁。在纽约市，任何步枪或霰弹枪都需要 NYPD 步枪/霰弹枪许可（须满 21 岁）。所有交易（包括私人交易）都须通过经销商并经 State Police 背景调查。"
+      },
+      "carry": {
+        "en": "A concealed carry license is required; there is no permitless carry and New York honors no other state's permits. You must be 21, show good moral character, take 16 hours of classroom plus 2 hours of live-fire training, give four character references, list three years of social media accounts, and sit for an interview. The law gives officials six months to decide; NYC charges $340 plus $89.75 for fingerprints, while counties elsewhere charge $3 to $10 plus training and fingerprint costs.",
+        "zh": "须持有隐蔽持枪许可证；纽约州不允许无证持枪，也不承认任何外州持枪证。申请人须年满 21 岁、品行良好，完成 16 小时课堂和 2 小时实弹训练，提供四位品格推荐人，列出过去三年的社交媒体账号，并参加面谈。法律规定发证机关须在六个月内作出决定；纽约市收费 $340 外加指纹费 $89.75，其他县收费 $3 至 $10，另加培训和指纹费用。"
+      },
+      "weapons": {
+        "en": "New York bans assault weapons (semi-automatic guns with a detachable magazine and certain features, such as a pistol grip or folding stock) and magazines holding more than 10 rounds. Every ammunition purchase requires a State Police background check and a fee, and ammunition must be bought from a registered seller. There is no handgun roster, but body armor sales are restricted.",
+        "zh": "纽约州禁止攻击性武器（可装可拆卸弹匣并带有手枪式握把、折叠枪托等特定特征的半自动枪支），并禁止容量超过 10 发的弹匣。每次购买弹药都须经 State Police 背景调查并缴费，且只能向登记的卖家购买。纽约州没有手枪型号名录，但限制防弹衣销售。"
+      },
+      "places": {
+        "en": "Carry is banned even with a license in 'sensitive places', including government buildings, schools and colleges, public transit and stations, airports, places of worship, parks, libraries, health facilities, bars and restaurants serving alcohol, theaters and stadiums, polling places, protests and Times Square. New York's rule banning carry on private property open to the public without the owner's consent has been permanently blocked in court, so owners must post signs or say so. Private property not open to the public still requires the owner's consent.",
+        "zh": "即使持证，以下“敏感场所”也禁止携枪：政府建筑、中小学和大学、公共交通工具及车站、机场、宗教场所、公园、图书馆、医疗机构、供应酒精的酒吧和餐厅、剧院和体育场、投票站、抗议集会以及时代广场。纽约州关于未经业主同意不得携枪进入对公众开放的私人场所的规定已被法院永久禁止执行，因此业主须张贴标识或明确告知。不对公众开放的私人财产仍须业主同意。"
+      },
+      "status": {
+        "en": "State law follows federal law: people unlawfully present or admitted on a nonimmigrant visa (H-1B, F-1) cannot get a license unless they meet a federal 922(y)(2) exception. Green card holders may apply; the application asks about citizenship, and licenses issued to non-citizens must state why they were issued.",
+        "zh": "州法律与联邦法律一致：非法在美者或持非移民签证（H-1B、F-1）入境者不得获发许可证，除非符合联邦 922(y)(2) 例外。绿卡持有人可以申请；申请表会询问公民身份，发给非公民的许可证须注明签发理由。"
+      },
+      "sources": [
+        {
+          "label": "NY Penal Law 400.00 (licensing)",
+          "url": "https://www.nysenate.gov/legislation/laws/PEN/400.00"
+        },
+        {
+          "label": "NY Penal Law 265.01-e (sensitive places)",
+          "url": "https://www.nysenate.gov/legislation/laws/PEN/265.01-E"
+        },
+        {
+          "label": "NY Gun Safety: Concealed Carry Law FAQ",
+          "url": "https://gunsafety.ny.gov/frequently-asked-questions-new-concealed-carry-law"
+        },
+        {
+          "label": "NYPD Firearms Licensing",
+          "url": "https://www.nyc.gov/site/nypd/services/vehicles-property/firearms-licensing.page"
+        },
+        {
+          "label": "NY General Business Law 898 (private sales)",
+          "url": "https://www.nysenate.gov/legislation/laws/GBS/898"
+        },
+        {
+          "label": "US Supreme Court docket 26-374, Christian v. James",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-374.html"
+        }
+      ],
+      "uncertain": "Concealed Carry Improvement Act litigation is ongoing: the Second Circuit (Christian v. James, May 18, 2026) affirmed the block on the private-property-open-to-the-public default rule and upheld the public parks ban against a facial challenge; a cert petition on the parks ban (No. 26-374) is pending at the Supreme Court (state's opposition filed Dec 3, 2026). A Sept 30, 2026 N.D.N.Y. ruling in Antonyuk v. James was found but its outcome could not be confirmed. Wolford v. Lopez (June 25, 2026) struck down Hawaii's similar private-property rule. Exact ammunition/firearm background check fees ($2.50 / $9 per news reports) and the pending challenge to them were not confirmed on an official page. Nonresident license availability varies by county; the state says officers may accept nonresident applications. NYC rifle/shotgun permit fee, NYC purchase authorization steps and any NYC-only magazine/weapon rules were not confirmed."
+    },
+    {
+      "id": "nj",
+      "name": {
+        "en": "New Jersey",
+        "zh": "新泽西州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "You need a state permit before buying any gun: a Firearms Purchaser ID Card (FPIC) for rifles and shotguns, plus a separate Permit to Purchase for each handgun. Carrying requires a NJ Permit to Carry, and carry is banned in many places, including airports and public transportation hubs.",
+        "zh": "在新泽西买任何枪之前都需要州许可：买步枪和霰弹枪需要 Firearms Purchaser ID Card（FPIC），每买一把手枪还需单独的 Permit to Purchase。携枪需要新泽西 Permit to Carry，而且很多地方禁止携枪，包括机场和公共交通枢纽。"
+      },
+      "handgun": {
+        "en": "Apply online (FARS) to your local police department, or NJSP if State Police covers your town: you need an FPIC ($50, first-time fingerprinting, safety course) and a $25 Permit to Purchase for each handgun (age 21+). Each permit is valid 90 days and auto-renews once for 90 more; one handgun per 30 days unless exempted. All sales, including private ones, go through a dealer's NICS check, and both parties must be NJ residents.",
+        "zh": "通过 FARS 网上向当地警局申请（州警辖区则向 NJSP 申请）：需要 FPIC（50 美元，首次需指纹和安全课程），每把手枪还需一份 25 美元的 Permit to Purchase（须年满 21 岁）。每份许可有效 90 天，自动续期一次再 90 天；除非获得豁免，每 30 天只能买一把手枪。所有交易（包括私人买卖）都须通过持牌经销商做 NICS 背景审查，双方须为新泽西居民。"
+      },
+      "long_gun": {
+        "en": "You need an FPIC (age 18+, issued by your local police or NJSP through FARS); it now carries a photo and is valid about 10 years. Initial applicants must complete a course in safe handling and storage and be fingerprinted. Private sales need a dealer NICS check and a Certificate of Eligibility (SP 634) for each long gun.",
+        "zh": "购买长枪需要 FPIC（年满 18 岁，由当地警局或 NJSP 通过 FARS 签发）；现在的卡带照片，有效期约 10 年。首次申请须完成安全操作与存放课程并采指纹。私人买卖须经销商做 NICS 审查，并为每把长枪填写 Certificate of Eligibility（SP 634）。"
+      },
+      "carry": {
+        "en": "A Permit to Carry is required; apply online to your local police chief or NJSP (age 21+). You must pass in-person CCARE range training with a NJ-certified instructor, give four non-family references, and pay $226 in total; the law says the decision is due within 90 days of a complete application. Permits last 2 years; nonresidents can apply to NJSP but must meet the same NJ training, and NJ honors no other state's permit.",
+        "zh": "必须持有 Permit to Carry；向当地警察局长或 NJSP 网上申请（年满 21 岁）。须由新泽西认证教官完成线下 CCARE 射击考核，提供四位非亲属推荐人，总费用 226 美元；法律规定申请完整后 90 天内应作出决定。许可有效 2 年；非居民可向 NJSP 申请，但须满足同样的新泽西培训要求，且新泽西不承认任何外州许可。"
+      },
+      "weapons": {
+        "en": "NJ bans 'assault firearms' and magazines over 10 rounds; a federal appeals court ruled both bans unconstitutional in July 2026, but that ruling is stayed while the state appeals to the US Supreme Court, so the bans are still enforced. Buying handgun ammunition requires showing an FPIC or permit plus photo ID. Hollow-point ammunition may not be used for concealed carry.",
+        "zh": "新泽西禁止“攻击性枪支”和超过 10 发的弹匣；联邦上诉法院于 2026 年 7 月裁定这两项禁令违宪，但在州政府向美国最高法院上诉期间该裁决被暂缓执行，因此禁令仍然有效。购买手枪弹药须出示 FPIC 或许可证及带照片证件。空尖弹不得用于隐蔽携带。"
+      },
+      "places": {
+        "en": "Even with a permit, carry is banned in government buildings, courts, schools, child care, polling places, parks designated gun-free, bars and restaurants serving alcohol, entertainment venues, casinos, hospitals, airports and public transportation hubs. Private property that is not open to the public is off-limits unless the owner consents. Open carry is not allowed.",
+        "zh": "即使持有许可，以下地方仍禁止携枪：政府机关、法院、学校、托儿所、投票站、被指定为禁枪区的公园、供应酒精的酒吧和餐馆、娱乐场所、赌场、医院、机场和公共交通枢纽。不对公众开放的私人财产，除非业主同意，否则不得携枪。不允许公开携枪。"
+      },
+      "status": {
+        "en": "NJ adds no citizenship requirement beyond federal law; non-citizens give their Alien Registration Number when applying for an FPIC, purchase permit or carry permit.",
+        "zh": "新泽西在联邦法律之外没有额外的公民身份要求；非公民在申请 FPIC、购枪许可或携枪许可时须提供外国人登记号（Alien Registration Number）。"
+      },
+      "sources": [
+        {
+          "label": "NJSP Concealed Carry Facts & FAQs",
+          "url": "https://njsp.njoag.gov/concealed-carry-facts-faqs/"
+        },
+        {
+          "label": "NJSP Concealed Carry Permit instructions (NJ residents, 03/03/2026)",
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/2026/03/Conceal-Carry-Permit-Instructions-for-N.J.-Residents-Dual-Residents-of-New-Jersey_03032026.pdf"
+        },
+        {
+          "label": "NJSP FARS instructions (FPIC and Permit to Purchase, 02/16/2026)",
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/2026/08/FARS-Instructions-for-N.J.-Residents-Dual-Residents-of-New-Jersey-02162026.pdf"
+        },
+        {
+          "label": "NJSP list of prohibited places, N.J.S.A. 2C:58-4.6 (current as of 12/11/2025)",
+          "url": "https://njsp.njoag.gov/wp/wp-content/uploads/2025/12/Places_where_the_carrying_of_a_firearm_or_destructive_device_is_prohibited_20251211.pdf"
+        },
+        {
+          "label": "NJSP Firearms FAQs",
+          "url": "https://njsp.njoag.gov/firearms-faqs/"
+        },
+        {
+          "label": "NJ Attorney General statement on stay in assault weapons/magazine case (Aug 2026)",
+          "url": "https://www.njoag.gov/statement-from-attorney-general-jennifer-davenport-on-third-circuits-grant-of-a-stay-in-assault-weapons-large-capacity-magazines-case/"
+        }
+      ],
+      "uncertain": "Sensitive-places law (2C:58-4.6, Koons/Siegel case) is still on appeal; NJSP list is current as of 12/11/2025 and the private-property-open-to-public rule, film-set rule and loaded-in-vehicle rule are not enforced. Assault firearm and 10-round magazine bans: en banc Third Circuit struck them down July 2026 but stayed the ruling; state cert petition No. 26-452 pending, Supreme Court action not confirmed. Could not confirm whether NJ Transit vehicles themselves (not just hubs) bar permit holders, or any separate waiting period after a purchase permit is issued. Pending 2026 bills would raise FPIC age to 21; not confirmed enacted. FPIC fee $50 and handgun permit $25 are from NJSP instructions; municipal departments collect them and processing times vary widely in practice."
+    },
+    {
+      "id": "ca",
+      "name": {
+        "en": "California",
+        "zh": "加利福尼亚州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "Every gun sale in California, including private sales, must go through a licensed California dealer, with a Firearm Safety Certificate (FSC), a state background check and a 10-day wait. To carry a loaded handgun in public you need a CCW license from your county sheriff or city police chief, and SB 2 bans carry in many places. The SB 2 ban on carry in public transit is currently blocked by a court order, but that case is still being decided.",
+        "zh": "在加州买任何枪（包括私人之间的交易）都必须通过加州持牌枪店办理，需要持有枪支安全证书（FSC）、通过州背景审查并等待10天。要在公共场所携带上膛手枪，必须向所在县 Sheriff 或市警察局长申请 CCW 持枪证，而且 SB 2 法案禁止在许多场所携枪。SB 2 中禁止在公共交通上携枪的条款目前被法院禁令暂停执行，但相关诉讼仍在进行中。"
+      },
+      "handgun": {
+        "en": "You must be 21, hold a valid FSC (30-question test given at dealers, up to $25, valid 5 years) and do a safe-handling demonstration, and show proof of California residency such as a utility bill or lease. The dealer submits your purchase (DROS) to the California DOJ for the background check, and you pick up the gun after 10 days; new handguns sold by dealers must be on the state Roster of certified handguns. Private sales must be done in person through a licensed dealer, and you may buy no more than three firearms in any 30-day period.",
+        "zh": "须年满21岁，持有有效 FSC（在枪店考试，30道题，费用最多25美元，有效期5年），并完成安全操作演示，还需出示加州居住证明，如水电账单或租约。枪店会把购买记录（DROS）提交给加州 DOJ 做背景审查，10天后才能取枪；枪店出售的新手枪必须在州政府认证手枪名录（Roster）上。私人转让必须双方本人到持牌枪店办理，且任意30天内最多购买三支枪。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns follow the same process: FSC (a valid hunting license exempts you from the FSC for long guns), a DOJ background check through a licensed dealer, and a 10-day wait. Dealers generally may not sell to anyone under 21, with limited exceptions for adults 18 and over (for example, holders of a valid hunting license). Private sales must also go through a dealer.",
+        "zh": "步枪和霰弹枪的流程相同：需要 FSC（持有有效狩猎证者购买长枪可免 FSC）、通过持牌枪店做 DOJ 背景审查，并等待10天。枪店一般不得卖给21岁以下的人，但对18岁以上者有少量例外（例如持有有效狩猎证者）。私人转让同样必须通过枪店办理。"
+      },
+      "carry": {
+        "en": "A CCW license is required to carry; apply to your county sheriff or city police chief, which must issue it if you meet the legal requirements. You must be 21, own the handguns listed on the license, and complete at least 16 hours of training plus a live-fire test with each listed gun; fees vary by agency (Los Angeles County: $43 at application plus $173 at issuance). A standard license lasts 2 years (3 years for licenses issued from Jan 1, 2027), and since Jan 1, 2026 non-residents of California can also apply.",
+        "zh": "在加州携枪必须持有 CCW 持枪证，向所在县 Sheriff 或市警察局长申请；符合法定条件者必须获批。申请人须年满21岁、是证上所列手枪的登记持有人，并完成至少16小时培训及每支所列枪的实弹考核；费用因机构而异（洛杉矶县：申请时43美元，发证时173美元）。标准持枪证有效期2年（2027年1月1日起新发证件为3年）；自2026年1月1日起，非加州居民也可申请。"
+      },
+      "weapons": {
+        "en": "California bans assault weapons and magazines holding more than 10 rounds; the magazine ban was upheld by the Ninth Circuit in 2025 and a Supreme Court appeal is pending. Every ammunition purchase requires a DOJ eligibility check through a licensed ammunition vendor. New handgun sales by dealers are limited to models on the state Roster.",
+        "zh": "加州禁止攻击性武器，以及容量超过10发的弹匣；弹匣禁令已于2025年被第九巡回上诉法院维持，目前在最高法院的上诉仍待决定。每次购买弹药都必须通过持牌弹药商接受 DOJ 资格审查。枪店出售的新手枪只限于州 Roster 名录上的型号。"
+      },
+      "places": {
+        "en": "Under SB 2 (Penal Code 26230), CCW holders may not carry in many places, including schools, government buildings, bars and restaurants that serve alcohol, parks and playgrounds, stadiums, libraries, museums, zoos, casinos and polling places. Courts have blocked (for now) the bans on hospitals, public transit, permitted public gatherings, places of worship and banks, plus the rule banning carry on private property open to the public unless the owner posts permission. The U.S. Supreme Court struck down a similar private-property rule in Wolford v. Lopez (June 2026), and the California case was reopened in July 2026.",
+        "zh": "根据 SB 2（刑法第26230条），持证人不得在许多场所携枪，包括学校、政府建筑、供应酒精的酒吧和餐厅、公园和游乐场、体育场、图书馆、博物馆、动物园、赌场和投票站。法院目前暂停执行医院、公共交通、需许可的公共集会、宗教场所和银行的禁令，以及“除非业主贴出允许标志，否则禁止在对公众开放的私人场所携枪”的规定。美国最高法院在 Wolford v. Lopez 案（2026年6月）中推翻了类似的私人场所规定，加州的相关案件已于2026年7月重新开审。"
+      },
+      "status": {
+        "en": "Buyers who are not U.S. citizens must show the dealer their Alien Registration Number or I-94 number to prove lawful presence. California follows federal law, so nonimmigrant visa holders (H-1B, F-1) are generally barred unless they fit a federal exception such as a valid hunting license. Handgun buyers of any status must also prove California residency.",
+        "zh": "非美国公民购枪时须向枪店出示外国人登记号（A-Number）或 I-94 号码，以证明合法在美身份。加州遵循联邦法律，因此非移民签证持有人（H-1B、F-1）一般不得购枪，除非符合联邦例外情况，如持有有效狩猎证。任何身份的手枪购买者都必须证明自己是加州居民。"
+      },
+      "sources": [
+        {
+          "label": "California DOJ – Firearms FAQ",
+          "url": "https://oag.ca.gov/firearms/pubfaqs"
+        },
+        {
+          "label": "California DOJ – Ammunition Purchase Authorization Program",
+          "url": "https://oag.ca.gov/firearms/apap"
+        },
+        {
+          "label": "California DOJ – FSC FAQ",
+          "url": "https://oag.ca.gov/firearms/fscfaqs"
+        },
+        {
+          "label": "California DOJ Information Bulletin 2026-DLE-13 (AB 1078, nonresident CCW)",
+          "url": "https://oag.ca.gov/system/files/media/2026-dle-13.pdf"
+        },
+        {
+          "label": "Los Angeles County Sheriff – CCW licenses",
+          "url": "https://lasd.org/ccw/"
+        },
+        {
+          "label": "Ninth Circuit – Wolford v. Lopez / May v. Bonta (Sept. 6, 2024)",
+          "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/09/06/23-16164.pdf"
+        }
+      ],
+      "uncertain": "SB 2 sensitive-place injunctions are preliminary (Ninth Circuit, Sept 2024); May v. Bonta / Carralero v. Bonta was reopened in July 2026 after Wolford v. Lopez (SCOTUS, June 25, 2026, 6-3) and could change which places are enforceable. The ammunition background check was struck by a Ninth Circuit panel in July 2025 but en banc rehearing was granted (argued March 2026) and no en banc decision was found; the law remains in effect. Duncan v. Bonta (magazines) cert petition 25-198 status not confirmed. AB 1127 (dealer sales ban on Glock-style 'machinegun-convertible' pistols, reported effective July 1, 2026, challenged in Jaymes v. Bonta) was confirmed only by news sources, so it was left out. Could not read Penal Code text directly (leginfo blocked): CCW decision deadline (reported as 120 days after a complete application or 30 days after the DOJ report, whichever is later), exact 18-20 long-gun exceptions (semi-auto centerfire rifles), and ammo check fee were not confirmed from official text. Exact Roster feature requirements not checked."
+    },
+    {
+      "id": "tx",
+      "name": {
+        "en": "Texas",
+        "zh": "德克萨斯州"
+      },
+      "level": "permissive",
+      "highlight": {
+        "en": "Since September 1, 2021, adults 21 and older who may legally possess a firearm can carry a handgun without a license (permitless carry). The optional License to Carry (LTC) is still issued by Texas DPS and adds benefits such as out-of-state reciprocity and skipping the NICS check at purchase.",
+        "zh": "自2021年9月1日起，年满21岁且依法可持有枪支的成年人无需执照即可携带手枪（免证携枪）。Texas DPS 仍签发可选的 License to Carry (LTC)，它带来额外好处，例如在其他州的互认以及购枪时可免做 NICS 背景调查。"
+      },
+      "handgun": {
+        "en": "Texas requires no state permit, registration or waiting period to buy a handgun. A licensed dealer runs the federal NICS background check on Form 4473, but a valid Texas LTC can be used instead of the NICS check. Private sales between Texas residents need no state background check, but selling to someone you know is prohibited is a crime.",
+        "zh": "德州购买手枪不需要州许可证、不需要登记，也没有等待期。持牌枪店会填写 Form 4473 并做联邦 NICS 背景调查；持有有效的 Texas LTC 可替代 NICS 调查。德州居民之间的私人交易没有州背景调查要求，但明知对方属于禁止持枪者仍出售是犯罪。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns follow the same process: no state permit, registration or waiting period. Dealers run the federal NICS check (age 18 under federal law); private sales have no state background check requirement.",
+        "zh": "步枪和霰弹枪流程相同：无需州许可证、无需登记、没有等待期。枪店做联邦 NICS 背景调查（联邦法律规定须满18岁）；私人交易没有州背景调查要求。"
+      },
+      "carry": {
+        "en": "No license is needed to carry a handgun at 21+ if you may legally possess one and are not barred by certain recent convictions; it may be visible only in a holster. The optional LTC from Texas DPS costs $40, needs 4 to 6 hours of classroom training plus a written test and shooting proficiency test with a DPS-certified instructor, and takes about 60 days. Since a federal court ruling, DPS no longer denies LTCs only because the applicant is 18 to 20; nonresidents can apply but must take the training in Texas.",
+        "zh": "年满21岁、依法可持枪且没有特定近期定罪记录者，无需执照即可携带手枪；如外露须放在枪套内。Texas DPS 签发的可选 LTC 费用为$40，需完成4到6小时课堂培训、笔试及由 DPS 认证教练主持的射击考核，审批约60天。因联邦法院判决，DPS 不再仅因申请人为18至20岁而拒发 LTC；非德州居民也可申请，但须在德州完成培训。"
+      },
+      "weapons": {
+        "en": "Texas has no state assault weapons ban, magazine capacity limit, ammunition background check or handgun roster. Federal rules on machine guns, short-barreled rifles and suppressors (NFA) still apply.",
+        "zh": "德州没有州级攻击性武器禁令、弹匣容量限制、弹药背景调查或手枪名录。联邦对机枪、短管步枪、消音器等（NFA）的规定仍然适用。"
+      },
+      "places": {
+        "en": "Carry is banned even with an LTC at schools (K-12), polling places on election days, courts, racetracks, airport secured areas, and on the premises of bars that earn 51% or more from on-site alcohol sales. Private businesses can ban carry with posted signs, and an LTC is still required to carry on public university campuses. Texas has no statewide ban on carrying on public transit.",
+        "zh": "即使持有 LTC，以下场所也禁止携枪：中小学校、选举日的投票站、法院、赛马场、机场安检区，以及51%以上收入来自店内酒类销售的酒吧。私人商家可张贴标志禁止携枪；在公立大学校园携枪仍须持有 LTC。德州没有全州性的公共交通禁枪规定。"
+      },
+      "status": {
+        "en": "DPS says resident aliens and certain nonimmigrant aliens who are lawfully present may obtain an LTC, but federal law still applies: most nonimmigrant visa holders (H-1B, F-1) are federally barred from possessing guns unless an exception such as a valid hunting license applies. Applicants must show proof of citizenship or lawful presence, such as a green card (I-551) or a foreign passport with visa and I-94.",
+        "zh": "DPS 表示，合法在美的永久居民及部分非移民身份者可申请 LTC，但联邦法律仍然适用：大多数非移民签证持有人（H-1B、F-1）依联邦法律不得持有枪支，除非符合例外（如持有有效狩猎执照）。申请人须提供公民身份或合法居留证明，例如绿卡 (I-551) 或附签证及 I-94 的外国护照。"
+      },
+      "sources": [
+        {
+          "label": "Texas DPS - Handgun Licensing Application FAQs",
+          "url": "https://www.dps.texas.gov/section/handgun-licensing/faq/application-faqs"
+        },
+        {
+          "label": "Texas DPS - Apply for or Renew an LTC",
+          "url": "https://www.dps.texas.gov/section/service/apply-ltc-renew-ltc"
+        },
+        {
+          "label": "Texas DPS - Firearm Carry Act (HB 1927)",
+          "url": "https://www.dps.texas.gov/section/training-operations-tod/firearm-carry-act"
+        },
+        {
+          "label": "Texas DPS - Eligibility FAQs",
+          "url": "https://www.dps.texas.gov/section/handgun-licensing/faq/eligibility-faqs"
+        },
+        {
+          "label": "Texas DPS - LTC Benefits",
+          "url": "https://www.dps.texas.gov/section/handgun-licensing/ltc-benefits"
+        }
+      ],
+      "uncertain": "Could not read the official statute site directly (it is a JavaScript app); Penal Code 46.02/46.03 text was read via a public mirror (texas.public.law), which showed 46.035 repealed in 2023. The 51% bar rule is stated from knowledge of the 2023 recodification into 46.03 and was not confirmed in the current statute text. Did not confirm whether the 2025 (89th) legislative session changed LTC fees or prohibited places. Whether permitless carry is available to 18-20 year olds was not confirmed beyond the statute's age-21 text."
+    },
+    {
+      "id": "wa",
+      "name": {
+        "en": "Washington",
+        "zh": "华盛顿州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "Today every gun purchase needs a safety-training certificate (within 5 years), a Washington State Patrol background check and a 10-business-day wait. Starting May 1, 2027, you will also need a 5-year permit to purchase from the State Patrol before buying any firearm.",
+        "zh": "目前在华盛顿州购买任何枪支都需要5年内的安全培训证书、Washington State Patrol 背景调查，并等待10个工作日。自2027年5月1日起，购买任何枪支前还必须先向 State Patrol 申领有效期5年的购枪许可（permit to purchase）。"
+      },
+      "handgun": {
+        "en": "You must be 21. Show proof of a recognized firearm safety course taken in the last 5 years; the dealer runs the check through the Washington State Patrol, and you wait 10 business days before pickup. Private sales must go through a licensed dealer (close-family gifts excepted). From May 1, 2027 you also need a State Patrol permit to purchase (fingerprints, live-fire training, issued within 30 days, or 60 days without a WA ID).",
+        "zh": "须年满21岁。需出示5年内完成的认可枪支安全课程证明；由枪店通过 Washington State Patrol 做背景调查，并等待10个工作日才能取枪。私人交易必须通过持牌枪店进行（直系亲属赠与等除外）。自2027年5月1日起还需持有 State Patrol 签发的购枪许可（需录指纹、完成含实弹射击的培训，30天内审批，无华州证件则60天）。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns follow the same rules: safety training certificate, State Patrol background check through a dealer, and a 10-business-day wait; private sales go through a dealer. Federal law lets 18-year-olds buy long guns, but Washington bans the sale of guns it defines as assault weapons. The permit to purchase will cover all firearms from May 1, 2027.",
+        "zh": "步枪和霰弹枪规则相同：安全培训证书、经枪店由 State Patrol 背景调查、等待10个工作日；私人交易须经枪店。联邦法允许18岁购买长枪，但华州禁止销售其定义的突击武器。2027年5月1日起购枪许可适用于所有枪支。"
+      },
+      "carry": {
+        "en": "A concealed pistol license (CPL) is required; it is shall-issue from your city police chief or county sheriff. You must be 21; the fee is $36 plus FBI fingerprint charges, it is issued within 30 days (60 days without a WA ID or 90 days of residence), and it lasts 5 years. Nonresidents may apply at any WA agency. From May 1, 2027 applicants need certified training including at least 50 rounds of live fire.",
+        "zh": "隐蔽携枪需持 concealed pistol license (CPL)，由所在市警察局长或县 sheriff 依法签发（shall-issue）。须年满21岁；费用36美元另加 FBI 指纹费，30天内签发（无华州证件或居住不满90天则60天），有效期5年。非本州居民可向华州任一机构申请。自2027年5月1日起申请人须完成认证培训，含至少50发实弹射击。"
+      },
+      "weapons": {
+        "en": "Sale, import and manufacture of listed assault weapons have been banned since April 25, 2023 (owning ones you already had is allowed). Sale of magazines over 10 rounds is banned; the Washington Supreme Court upheld this in May 2025. There is no ammunition background check and no handgun roster.",
+        "zh": "自2023年4月25日起禁止销售、进口和制造法定突击武器（此前已合法拥有的可以保留）。禁止销售容量超过10发的弹匣；华州最高法院于2025年5月维持该禁令。华州没有弹药背景调查，也没有手枪型号名录（roster）。"
+      },
+      "places": {
+        "en": "Guns are banned in courts, jails, restricted areas of airports and mental health facilities, and 21+ areas of bars, even with a CPL. K-12 school premises and school buses are banned, with narrow exceptions (e.g., a CPL holder picking up or dropping off a student). Libraries, zoos, aquariums and transit stations are off-limits without a CPL, but CPL holders are exempt; buses and trains themselves are not covered, and open carry is banned at legislative and local government meetings.",
+        "zh": "即使持有 CPL，也禁止在法院、监狱、机场和精神卫生机构的限制区以及酒吧等仅限21岁以上区域携枪。中小学校园及校车禁止携枪，仅有少数例外（如 CPL 持有人接送学生）。图书馆、动物园、水族馆和公交站点对无 CPL 者禁枪，CPL 持有人豁免；公交车和列车本身不在该禁令内；州议会及地方政府会议场所禁止公开携枪。"
+      },
+      "status": {
+        "en": "A noncitizen may possess a firearm only as a green card holder or with a Noncitizen Firearm License (formerly Alien Firearm License) from the county sheriff. Nonimmigrant visa holders (H-1B, F-1) living in WA must show passport, visa and either a WA hunting license or sport shooting club membership; it lasts 2 years and is not renewable, and federal law (a valid hunting license exception) must also be met. CPL and permit applications ask for your alien or admission number.",
+        "zh": "非公民只有持绿卡，或持县 sheriff 签发的 Noncitizen Firearm License（原 Alien Firearm License），才可持有枪支。居住在华州的非移民签证持有人（H-1B、F-1）须出示护照、签证，以及华州狩猎证或射击俱乐部会员证明；该执照有效期2年、不可续期，并且还必须满足联邦法（有效狩猎证等）例外条件。申请 CPL 和购枪许可时须填写外国人登记号或入境号。"
+      },
+      "sources": [
+        {
+          "label": "RCW 9.41.090 - Dealer delivery, training, background check (current and May 2027 versions)",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.090"
+        },
+        {
+          "label": "HB 1163 session law (Chapter 370, Laws of 2025) - permit to purchase, effective May 1, 2027",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/1163-S2.SL.htm"
+        },
+        {
+          "label": "RCW 9.41.070 - Concealed pistol license",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.070"
+        },
+        {
+          "label": "RCW 9.41.300 - Weapons prohibited in certain places",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.300"
+        },
+        {
+          "label": "RCW 9.41.173 - Noncitizen firearm license",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.173"
+        },
+        {
+          "label": "King County Sheriff - Noncitizen Firearm License",
+          "url": "https://kingcounty.gov/en/dept/sheriff/courts-jails-legal-system/sheriff-services/concealed-pistol-license/noncitizen-firearm-license"
+        }
+      ],
+      "uncertain": "Federal challenges to the 2023 assault-weapons sales ban (Hartford v. Ferguson, Banta v. Ferguson) were still pending; I could not confirm their late-2026 posture. A cert petition on the magazine ban (Gator's Custom Guns, No. 25-153) appeared still pending as of the last docket entry I saw (Aug 2026). The permit-to-purchase fee is set by WSP rule and was not confirmed; any lawsuit against HB 1163 was not checked. The 10-business-day wait and training rule were confirmed in statute, but I did not confirm whether the permit replaces the training-certificate step at the counter beyond what RCW 9.41.090 (May 2027 version) shows. SB 5098 (parks, public buildings, county fairs) had not passed per the Legislature's bill page. Private-property rules were not checked."
+    },
+    {
+      "id": "ma",
+      "name": {
+        "en": "Massachusetts",
+        "zh": "马萨诸塞州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "You need a state license before you may own or even keep any gun at home: an FID card (age 18+) for basic rifles and shotguns, or a License to Carry (LTC, age 21+) for handguns and semi-automatic guns. Licenses go only to US citizens and green card holders, and Massachusetts honors no other state's carry permit. The MBTA's rider rules list firearms as prohibited on its trains, buses and stations.",
+        "zh": "在麻州，拥有任何枪支（哪怕只是放在家里）都必须先取得州执照：FID 卡（18 岁以上）只限普通步枪和霰弹枪；手枪和半自动枪必须持有 License to Carry（LTC，21 岁以上）。执照只发给美国公民和绿卡持有人，麻州不承认任何外州的持枪证。MBTA 乘客规则把枪支列为地铁、公交和车站的禁带物品。"
+      },
+      "handgun": {
+        "en": "You must already hold an LTC, issued by the police department of the city or town where you live after an interview, fingerprints and a state and federal background check. Licensed dealers may only sell handguns on the state's Approved Handgun Roster and report each sale to the state. A private sale is allowed only between properly licensed Massachusetts residents (up to 4 guns a year per seller) and must be reported in the MIRCS Unified Gun Portal at or before the sale.",
+        "zh": "购买手枪前必须先持有 LTC，由你居住城镇的警察局签发，需面谈、按指纹，并通过州和联邦背景调查。持牌枪店只能出售州 Approved Handgun Roster 上的手枪，并向州政府报备每笔交易。私人买卖只能在持有相应执照的麻州居民之间进行（每位卖家每年最多 4 支），并须在交易时或之前通过 MIRCS Unified Gun Portal 申报。"
+      },
+      "long_gun": {
+        "en": "An FID card (age 18+) lets you buy rifles and shotguns that are not semi-automatic and hold no more than 10 rounds (5 shotgun shells). Under Chapter 135 of the Acts of 2024 you must be 21 and hold an LTC to buy or own a semi-automatic rifle or shotgun. Dealer sales are reported by the dealer; private sales follow the same licensed-resident, 4-per-year and portal-reporting rules as handguns.",
+        "zh": "FID 卡（18 岁以上）可购买非半自动、容量不超过 10 发（霰弹不超过 5 发）的步枪和霰弹枪。根据 2024 年第 135 号法案（Chapter 135 of the Acts of 2024），购买或拥有半自动步枪或霰弹枪须年满 21 岁并持有 LTC。从枪店购买由枪店申报；私人买卖与手枪规则相同：双方须是持照麻州居民、每年最多 4 支、须在系统中申报。"
+      },
+      "carry": {
+        "en": "A permit is required: the LTC is the carry license, issued by your local police chief (in Boston, the Boston Police Licensing Unit at One Schroeder Plaza), age 21+, fee $100, valid up to 6 years. New applicants need a Massachusetts Basic Firearms Safety certificate that now includes live-fire training; the licensing authority must approve or deny within 40 days of a complete application, and Boston also requires a qualification at its Moon Island range. Non-residents may apply to the state Firearms Records Bureau for a one-year non-resident LTC ($100), but it cannot be used to buy guns in Massachusetts.",
+        "zh": "必须持证：LTC 就是持枪证，由当地警察局长签发（波士顿由位于 One Schroeder Plaza 的 Boston Police Licensing Unit 办理），21 岁以上，费用 100 美元，有效期最长 6 年。新申请人须提交麻州基础枪支安全课程证书，该课程现已包含实弹射击训练；发证机关须在收到完整申请后 40 天内批准或拒绝，波士顿还要求在 Moon Island 靶场通过射击考核。非居民可向州 Firearms Records Bureau 申请有效期一年的非居民 LTC（100 美元），但不能用它在麻州买枪。"
+      },
+      "weapons": {
+        "en": "Assault-style firearms and large-capacity magazines (over 10 rounds, or over 5 shotgun shells) are banned; only those lawfully owned before the cutoff dates (August 1, 2024 for assault-style guns, September 13, 1994 for magazines) may be kept, under strict conditions. Dealers may sell only handguns on the Approved Handgun Roster. Buying ammunition requires an FID or LTC, all guns must carry serial numbers (no untraceable 'ghost guns'), and from October 28, 2026 guns must be registered and serialized through the state portal.",
+        "zh": "禁止攻击型枪支和大容量弹匣（超过 10 发，或霰弹超过 5 发）；只有在截止日期前合法拥有的（攻击型枪支为 2024 年 8 月 1 日，弹匣为 1994 年 9 月 13 日）可以在严格条件下保留。枪店只能出售 Approved Handgun Roster 上的手枪。购买弹药须持 FID 或 LTC；所有枪支必须有序列号（禁止无法追踪的“鬼枪”），自 2026 年 10 月 28 日起枪支须通过州系统登记和取得序列号。"
+      },
+      "places": {
+        "en": "Even with a license you may not carry in schools, colleges or universities (including school buses), in government administrative buildings and courthouses (and their grounds and parking areas), or at polling places and ballot-counting sites while open, including within 150 feet of the entrance. A licensed person has a defense only if the gun stays securely stored in a vehicle; cities and towns may vote to allow guns in their own administrative buildings. The MBTA's rider rules list firearms as prohibited, and carrying a loaded gun while intoxicated is a crime.",
+        "zh": "即使持证，也不得在中小学、大学（包括校车）、政府行政办公楼和法院（包括其场地和停车区）、以及开放期间的投票站和计票点（包括入口 150 英尺内）携带枪支。持证人只有在枪支安全存放在车内时才能以此作为抗辩；城镇可投票允许在其行政大楼内持枪。MBTA 乘客规则将枪支列为禁带物品，酒醉状态下携带上膛枪支属犯罪。"
+      },
+      "status": {
+        "en": "State law treats anyone who is not a US citizen or national and does not have lawful permanent residency as a prohibited person, so H-1B, F-1 and other nonimmigrant visa holders cannot get an FID card or LTC and therefore cannot legally possess a gun in Massachusetts. Green card holders who live in Massachusetts may apply through their local police department; Boston asks for the Permanent Resident Card. The non-resident LTC is open to citizens and, only for firearms competition, to lawful permanent residents.",
+        "zh": "州法规定，既非美国公民或国民、也没有合法永久居留身份的人属于禁止持枪人员，因此 H-1B、F-1 等非移民签证持有人无法取得 FID 卡或 LTC，也就不能在麻州合法持有枪支。居住在麻州的绿卡持有人可向当地警察局申请；波士顿要求提供绿卡（Permanent Resident Card）。非居民 LTC 面向公民，绿卡持有人仅限用于射击比赛。"
+      },
+      "sources": [
+        {
+          "label": "Mass.gov (DCJIS): Apply for or renew a firearms license",
+          "url": "https://www.mass.gov/how-to/apply-for-or-renew-a-firearms-license"
+        },
+        {
+          "label": "Mass.gov (DCJIS): Firearms License and Transaction FAQ",
+          "url": "https://www.mass.gov/info-details/firearms-license-and-transaction-frequently-asked-questions"
+        },
+        {
+          "label": "Secretary of the Commonwealth: 2026 Ballot Question 9 (Chapter 135 of the Acts of 2024)",
+          "url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-Information-for-voters/2026-ballot-question9.htm"
+        },
+        {
+          "label": "M.G.L. c. 140, s. 121F (license process, prohibited persons)",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121F"
+        },
+        {
+          "label": "M.G.L. c. 269, s. 10 (schools and prohibited areas)",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter269/Section10"
+        },
+        {
+          "label": "Boston Police Department: Apply for a License to Carry",
+          "url": "https://police.boston.gov/apply-for-a-license-to-carry/"
+        }
+      ],
+      "uncertain": "Chapter 135 of the Acts of 2024 (effective Oct 2, 2024) was upheld by voters as Question 9 on Nov 3, 2026 (about two-thirds Yes per news reports); I did not see the certified official result. Federal lawsuits against parts of Chapter 135 remain pending; the First Circuit has upheld the state's assault weapons ban, but rulings could still change specific rules. The live-fire training requirement took effect in 2026 (c. 140 s. 131P, amended version effective Jan 25, 2026); State Police regulations (515 CMR 3.00) were still being amended mid-2026, so exact course hours are not confirmed. The MBTA rider rules list firearms as prohibited without a stated exception for LTC holders; I could not confirm how this applies to licensed carriers. I did not confirm a statutory waiting period or a default rule for carry on private property or in bars, so these are omitted. Boston's page says payment is by cash or money order and requires a range qualification within two weeks of applying; procedures may change."
+    },
+    {
+      "id": "il",
+      "name": {
+        "en": "Illinois",
+        "zh": "伊利诺伊州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "You need a FOID card from the Illinois State Police before you may buy or even possess any gun or ammunition. Carrying a gun on public transit (CTA, Metra, Pace buses and trains and their stations) is banned even with a concealed carry license; courts upheld this ban and the US Supreme Court declined review in April 2026.",
+        "zh": "在伊利诺伊州购买甚至持有任何枪支或弹药前，必须先取得 Illinois State Police 签发的 FOID 卡。即使持有隐蔽携枪执照，也禁止在公共交通（CTA、Metra、Pace 的公交车、列车及车站）上携枪；法院已维持该禁令，美国最高法院于2026年4月拒绝受理上诉。"
+      },
+      "handgun": {
+        "en": "Apply online to the Illinois State Police for a FOID card ($10, valid 10 years, issued within 30 days); applicants under 21 need a parent or guardian sponsor. Dealers check your FOID and run the background check with the State Police, and there is a 72-hour waiting period before delivery. Private sales also require a background check since January 1, 2024, usually done through a licensed dealer.",
+        "zh": "向 Illinois State Police 在线申请 FOID 卡（10美元，有效期10年，30天内审批）；未满21岁需父母或监护人担保。枪店会核验 FOID 并通过州警做背景调查，交付前须等待72小时。自2024年1月1日起私人交易也需背景调查，通常通过持牌枪店办理。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns need the same FOID card, State Police background check and 72-hour wait as handguns. Most semi-automatic rifles that count as assault weapons under the 2023 PICA law can no longer be bought. Buying ammunition also requires a valid FOID card.",
+        "zh": "购买步枪和霰弹枪同样需要 FOID 卡、州警背景调查和72小时等待期。属于2023年 PICA 法定义的突击武器的大多数半自动步枪已不能购买。购买弹药同样需要有效的 FOID 卡。"
+      },
+      "carry": {
+        "en": "A Concealed Carry License (CCL) from the Illinois State Police is required; you must be 21 and hold a FOID card. Training is 16 hours with live fire; the fee is $150 for residents and $300 for nonresidents; the State Police decide within 90 days (plus 30 if no electronic fingerprints) and the license lasts 5 years. Nonresident licenses are only for residents of Arkansas, Idaho, Mississippi, Nevada, Texas and Virginia.",
+        "zh": "需向 Illinois State Police 申请隐蔽携枪执照（CCL）；须年满21岁并持有 FOID 卡。须完成16小时含实弹射击的培训；本州居民费用150美元，外州居民300美元；州警在90天内决定（未提交电子指纹则再加30天），执照有效期5年。外州居民执照仅向 Arkansas、Idaho、Mississippi、Nevada、Texas 和 Virginia 居民开放。"
+      },
+      "weapons": {
+        "en": "Under the Protect Illinois Communities Act (PICA, January 2023), the sale of assault weapons and of magazines over 10 rounds (long guns) or 15 rounds (handguns) is banned; owners had to file an endorsement affidavit by January 1, 2024 to keep pre-ban guns. The Seventh Circuit upheld PICA on July 9, 2026; a petition to the US Supreme Court (No. 26-734) was filed December 4, 2026 and is pending. Chicago also has its own city assault weapons ban.",
+        "zh": "根据《保护伊利诺伊社区法》（PICA，2023年1月），禁止销售突击武器以及容量超过10发（长枪）或15发（手枪）的弹匣；禁令前已拥有者须在2024年1月1日前提交登记声明方可保留。第七巡回上诉法院于2026年7月9日维持 PICA；向美国最高法院提出的上诉（No. 26-734）于2026年12月4日提交，尚待处理。Chicago 另有市级突击武器禁令。"
+      },
+      "places": {
+        "en": "Even with a CCL, carry is banned on public transit (buses, trains and transit property), in schools and colleges, government buildings and courts, hospitals, public parks and playgrounds, libraries, museums, zoos, stadiums, casinos, airports, and businesses that earn over half their sales from alcohol. Private property owners can ban guns by posting the official 4 x 6 inch State Police sign. In Chicago this means CTA trains, buses and stations are off-limits.",
+        "zh": "即使持有 CCL，也禁止在公共交通（公交车、列车及交通设施）、中小学及大学、政府大楼和法院、医院、公园和游乐场、图书馆、博物馆、动物园、体育场、赌场、机场以及酒类销售占一半以上营业额的场所携枪。私人业主可张贴州警规定的4x6英寸标志禁止携枪。在 Chicago，这意味着 CTA 列车、公交车和车站都禁止携枪。"
+      },
+      "status": {
+        "en": "The FOID card, and therefore the CCL, is not available to anyone unlawfully present or admitted on a nonimmigrant visa (such as H-1B or F-1), except for a narrow exception. Green card holders can apply and must give their Alien Registration (USCIS) number. Nonresidents generally cannot get a FOID card.",
+        "zh": "非法居留者以及以非移民签证（如 H-1B、F-1）入境者不能申请 FOID 卡，因而也无法取得 CCL，仅有极窄例外。绿卡持有人可以申请，须提供外国人登记号（USCIS 号码）。非本州居民一般不能申请 FOID 卡。"
+      },
+      "sources": [
+        {
+          "label": "Illinois State Police - FOID",
+          "url": "https://isp.illinois.gov/Foid/Foid"
+        },
+        {
+          "label": "Illinois State Police - Concealed Carry License",
+          "url": "https://isp.illinois.gov/Foid/CCL"
+        },
+        {
+          "label": "ISP Firearms Services Bureau - FOID/CCL FAQ",
+          "url": "https://ispfsb.com/Public/FAQ.aspx"
+        },
+        {
+          "label": "Illinois State Police - Protect Illinois Communities Act (PICA)",
+          "url": "https://isp.illinois.gov/Home/AssaultWeapons"
+        },
+        {
+          "label": "US Supreme Court docket 26-734, Barnett v. Raoul (PICA)",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-734.html"
+        },
+        {
+          "label": "US Supreme Court docket 25-541, Schoenthal v. Raoul (transit ban, cert denied Apr 6, 2026)",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-541.html"
+        }
+      ],
+      "uncertain": "ilga.gov statute pages failed to load (certificate error), so 430 ILCS 65/3 private-transfer mechanics (dealer vs. State Police check, 10-year record keeping) and the full 430 ILCS 66/65 prohibited-places list were confirmed only via search snippets, ISP materials and secondary summaries, not the statute text itself. The 72-hour waiting period is from an ISP dealer FAQ snippet (720 ILCS 5/24-3), page not fully read. The exact narrow FOID exception for nonimmigrant visa holders was not confirmed. Chicago and Cook County ordinances could not be fetched (403), so city magazine limits and other city-only rules are left out. Barnett v. Raoul cert petition (No. 26-734) was pending with a response due Jan 8, 2027; PICA remains in force meanwhile."
+    },
+    {
+      "id": "pa",
+      "name": {
+        "en": "Pennsylvania",
+        "zh": "宾夕法尼亚州"
+      },
+      "level": "moderate",
+      "highlight": {
+        "en": "No permit is needed to buy a gun, but carrying concealed or keeping a gun in a vehicle requires a License to Carry Firearms (LTCF). In Philadelphia, the LTCF comes from the Philadelphia Police Gun Permits Unit, and state law also requires a license to carry on Philadelphia streets.",
+        "zh": "在宾州买枪不需要许可，但隐蔽携枪或在车内放枪需要 License to Carry Firearms（LTCF）。在费城，LTCF 由 Philadelphia Police Gun Permits Unit 签发，且州法规定在费城街道携枪也须持有执照。"
+      },
+      "handgun": {
+        "en": "No purchase permit; a licensed dealer runs a Pennsylvania Instant Check System (PICS) check through the State Police, usually in minutes, and an LTCF does not skip it. There is no waiting period. Private handgun sales must take place at a licensed dealer or county sheriff's office (spouse, parent-child and grandparent-grandchild transfers are exempt).",
+        "zh": "无需购枪许可；持牌经销商通过州警的 Pennsylvania Instant Check System（PICS）做背景审查，通常几分钟完成，持有 LTCF 也不能免检。没有等待期。私人之间买卖手枪必须在持牌经销商或县警长办公室完成（配偶、父母子女、祖孙之间的转让除外）。"
+      },
+      "long_gun": {
+        "en": "No permit; dealer sales use the PICS check. A Pennsylvania resident may sell a standard-length rifle or shotgun privately to another PA resident who is not prohibited, without going through a dealer. Sales to residents of other states must go through a dealer in the buyer's state.",
+        "zh": "无需许可；经销商销售同样走 PICS 审查。宾州居民可将标准长度的步枪或霰弹枪私下卖给另一位不属于禁止持枪人员的宾州居民，无需经过经销商。卖给外州居民必须通过买方所在州的经销商。"
+      },
+      "carry": {
+        "en": "An LTCF is required for concealed carry and for carrying in a vehicle; there is no permitless carry. Apply to your county sheriff, or in Philadelphia online to the Police Gun Permits Unit (age 21+, two references there); no training is required, the fee is about $20, the decision is due within 45 days, and the license lasts 5 years. Sheriffs may issue to nonresidents who hold a home-state permit, but some counties do not.",
+        "zh": "隐蔽携枪和在车内携枪都需要 LTCF；宾州没有免证携枪。向所在县的警长申请，费城居民则在网上向 Police Gun Permits Unit 申请（须年满 21 岁，费城要求两位推荐人）；不要求培训，费用约 20 美元，须在 45 天内作出决定，执照有效 5 年。警长可向持有本州许可的非居民签发执照，但有些县不签发。"
+      },
+      "weapons": {
+        "en": "Pennsylvania has no assault weapons ban, no magazine capacity limit, no handgun roster and no ammunition background check.",
+        "zh": "宾州没有攻击性武器禁令，没有弹匣容量限制，没有手枪型号名录，也不对购买弹药做背景审查。"
+      },
+      "places": {
+        "en": "Carry is banned in court facilities and on K-12 school grounds and school buses (with narrow exceptions), plus federal buildings under federal law. State law does not ban licensed carry in bars or on public transit, but private property owners and businesses may forbid guns and you must leave if asked.",
+        "zh": "在法院设施、K-12 学校场地和校车上禁止携枪（有少量例外），联邦建筑依联邦法律也禁止。州法未禁止持照者在酒吧或公共交通上携枪，但私人业主和商家可以禁止携枪，被要求离开时必须离开。"
+      },
+      "status": {
+        "en": "Lawful permanent residents may apply for an LTCF; in Philadelphia they must attach a copy of their green card and give their alien registration or I-94 number. Nonimmigrant visa holders face the federal restrictions, and anyone unlawfully present is barred.",
+        "zh": "合法永久居民可以申请 LTCF；在费城须附上绿卡复印件并提供外国人登记号或 I-94 号码。非移民签证持有人受联邦法律限制，非法居留者被禁止。"
+      },
+      "sources": [
+        {
+          "label": "PSP: Carrying Firearms in Pennsylvania",
+          "url": "https://www.pa.gov/agencies/psp/programs/firearms/carrying-firearms-in-pennsylvania"
+        },
+        {
+          "label": "PSP: Firearms Information (PICS, fees)",
+          "url": "https://www.pa.gov/agencies/psp/programs/firearms/firearms-information"
+        },
+        {
+          "label": "PSP SP4-135 Information for Firearm Purchasers",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psp/documents/firearms/firearms-forms/SP4-135_Information_For_Firearm_Purchasers.pdf"
+        },
+        {
+          "label": "Philadelphia Police Gun Permits Unit",
+          "url": "https://www.phillypolice.com/about/gun-permits-unit/"
+        },
+        {
+          "label": "18 Pa.C.S. 6109 Licenses",
+          "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.061.009.000..HTM"
+        },
+        {
+          "label": "18 Pa.C.S. 6111 Sale or transfer of firearms",
+          "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.061.011.000..HTM"
+        }
+      ],
+      "uncertain": "Philadelphia street-carry rule (18 Pa.C.S. 6108) was held unconstitutional as applied to unlicensed open carry by the Superior Court in Commonwealth v. Sumpter (2025); no PA Supreme Court ruling found, so treat a license as required. LTCF fee: PSP says $19 total, statute adds $1 (about $20); counties may differ. Did not confirm SEPTA's own rule on licensed carry, or court-facility (913) and casino rules from official pages. Nonresident issuance varies by county. Lara (3d Cir.) on 18-20 year olds carrying during declared emergencies not checked."
+    },
+    {
+      "id": "fl",
+      "name": {
+        "en": "Florida",
+        "zh": "佛罗里达州"
+      },
+      "level": "moderate",
+      "highlight": {
+        "en": "You must be 21 to buy any firearm in Florida, and there is a 3-business-day waiting period on all firearm purchases unless you hold a Florida concealed weapon license. Since July 1, 2023, eligible adults may carry concealed without a license, but only US citizens and green card holders qualify.",
+        "zh": "在佛州购买任何枪支须年满21岁，且所有购枪都有3个工作日的等待期，持有佛州 concealed weapon license 者除外。自2023年7月1日起，符合条件的成年人可免证隐蔽携枪，但仅限美国公民和绿卡持有人。"
+      },
+      "handgun": {
+        "en": "No permit or registration is needed. At a dealer, FDLE runs the background check, and you wait 3 days (excluding weekends and holidays) or until the check clears, whichever is later; a Florida concealed weapon license holder is exempt. Counties may require a background check and a 3 to 5 day wait for private sales on property open to the public.",
+        "zh": "无需许可证或登记。在枪店购买时由 FDLE 进行背景调查，须等待3天（不含周末和法定假日）或直到调查完成，以较晚者为准；持佛州 concealed weapon license 者豁免。各县可要求在公众可进入场所进行的私人交易做背景调查并设3至5天等待期。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns follow the same rules: minimum age 21, FDLE background check at dealers, and the 3-day waiting period. The wait does not apply to license holders, trade-ins, or buyers with a hunter safety certification card or a valid Florida hunting license (for rifles and shotguns).",
+        "zh": "步枪和霰弹枪规则相同：须年满21岁、在枪店由 FDLE 做背景调查，并有3天等待期。持证者、以旧换新，以及持有狩猎安全证书或有效佛州狩猎执照者（购买步枪和霰弹枪时）不受等待期限制。"
+      },
+      "carry": {
+        "en": "Permitless concealed carry is allowed for people who meet the license criteria, and after a 2025 appeals court ruling the Attorney General says open carry is also legal. The optional license from FDACS costs $55 plus $42 fingerprinting (renewal $45), requires a firearms safety course with live fire, and must be decided within 90 days. After the June 2026 Eubanks ruling, FDACS issues licenses to eligible applicants 18 and older; nonresidents may also apply.",
+        "zh": "符合持证条件的人可免证隐蔽携枪；2025年上诉法院判决后，州总检察长表示公开携枪也合法。FDACS 签发的可选执照费用为$55加$42指纹费（续期$45），须完成含实弹射击的枪支安全课程，审批须在90天内完成。2026年6月 Eubanks 案判决后，FDACS 向年满18岁的合格申请人发证；非佛州居民也可申请。"
+      },
+      "weapons": {
+        "en": "Florida has no state assault weapons ban, magazine limit, ammunition background check or handgun roster. Bump-fire stocks are banned under state law, and federal NFA rules still apply.",
+        "zh": "佛州没有州级攻击性武器禁令、弹匣限制、弹药背景调查或手枪名录。州法禁止撞火枪托，联邦 NFA 规定仍然适用。"
+      },
+      "places": {
+        "en": "Even with a license you may not carry in polling places, courthouses, police stations, jails, meetings of government bodies, schools and school events, colleges, professional sports events, the bar area of places that serve alcohol, airport secure areas, or anywhere federal law forbids guns. Florida law does not list public transit among these banned places.",
+        "zh": "即使持证，也不得在以下场所携枪：投票站、法院、警察局、监狱、政府机构会议、学校及校方活动、大学、职业体育赛事、售酒场所的吧台区域、机场安检区，以及联邦法律禁枪的任何地方。佛州法律未将公共交通列入上述禁区。"
+      },
+      "status": {
+        "en": "Both the concealed weapon license and permitless carry require being a US citizen or permanent resident (green card holder), so H-1B and F-1 holders cannot carry in Florida. Buying is governed by federal law, which generally bars nonimmigrant visa holders.",
+        "zh": "隐蔽携枪执照和免证携枪都要求是美国公民或永久居民（绿卡持有人），因此 H-1B 和 F-1 持有人不能在佛州携枪。购枪受联邦法律管辖，联邦法律一般禁止非移民签证持有人购枪。"
+      },
+      "sources": [
+        {
+          "label": "Florida Statutes 790.0655 - Purchase and delivery of firearms; mandatory waiting period",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2024/790.0655"
+        },
+        {
+          "label": "Florida Statutes 790.065 - Sale and delivery of firearms (FDLE check, age 21)",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2025/790.065"
+        },
+        {
+          "label": "Florida Statutes 790.06 - License to carry concealed weapon or firearm",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2025/790.06"
+        },
+        {
+          "label": "Florida Statutes 790.01 - Unlicensed carrying of concealed weapons",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2025/790.01"
+        },
+        {
+          "label": "FDACS - Concealed Weapon License (Eubanks notice, fees)",
+          "url": "https://www.fdacs.gov/Consumer-Resources/Concealed-Weapon-License"
+        }
+      ],
+      "uncertain": "The age-21 purchase law (790.065(13)) was upheld by the 11th Circuit en banc (NRA v. Glass/Bondi); a cert petition to the US Supreme Court was filed and its outcome was not confirmed. The Florida House voted again in 2026 to lower the long-gun purchase age to 18, but no Senate passage was found. Open carry legality rests on the 1st DCA McDaniels decision (2025) and AG guidance, not a statute change. Bump-stock ban (790.222) stated from knowledge, not re-read. Fee amounts read from the FDACS fee schedule via search results. The Attorney General's open carry guidance page (myfloridalegal.com) returned 403, so the open carry statement relies on news reports of that guidance."
+    },
+    {
+      "id": "hi",
+      "name": {
+        "en": "Hawaii",
+        "zh": "夏威夷州"
+      },
+      "level": "strict",
+      "highlight": {
+        "en": "Before you buy any gun in Hawaii, even from a private seller, you need a permit to acquire from your county police chief, and you must register the gun within 5 days. Carrying requires a Hawaii license to carry, and carry is banned on public transit, including buses, trains, stations and airports (sidewalk bus stops excepted).",
+        "zh": "在夏威夷买任何枪（包括向私人购买）之前，都必须先向所在县警察局长申请购枪许可证（permit to acquire），买到后5天内必须登记。携枪须持有夏威夷携枪执照，且禁止在公共交通上携枪，包括公交车、火车、车站和机场（人行道上的公交站除外）。"
+      },
+      "handgun": {
+        "en": "Apply in person to your county police (for example, the Honolulu Police Firearms Unit) for a permit to acquire; you must be 21 and a U.S. citizen, national or green card holder, and have taken an approved handgun safety course (at least 4 hours of classroom and 2 hours of range firing) within the last 4 years. Police run the background check; the permit is issued no sooner than 14 days after you apply, covers one handgun only, and must be used within 30 days. Private sales need the same permit, and the gun must then be registered within 5 days.",
+        "zh": "须亲自向县警察局（如 Honolulu Police Firearms Unit）申请购枪许可证；申请人须年满21岁，为美国公民、美国国民或绿卡持有人，并在过去4年内完成认可的手枪安全课程（至少4小时课堂和2小时靶场射击）。背景审查由警方进行；许可证最早在申请14天后签发，每张只能购买一支手枪，且必须在30天内使用。私人交易也需要同样的许可证，购得后5天内必须登记。"
+      },
+      "long_gun": {
+        "en": "Rifles and shotguns also require a permit to acquire from the county police chief, with the same 14-day wait, and you need a hunter education certificate (or an approved firearms course) from the last 4 years. One long-gun permit lets you buy rifles or shotguns for one year. Each gun must be registered within 5 days.",
+        "zh": "步枪和霰弹枪同样需要向县警察局长申请购枪许可证，同样等待14天，并需在过去4年内取得狩猎教育证书（或完成认可的枪支课程）。一张长枪许可证在一年内可用于多次购买步枪或霰弹枪。每支枪都必须在5天内登记。"
+      },
+      "carry": {
+        "en": "Apply to your county police chief for a license to carry concealed; you must be 21, a Hawaii resident, and a U.S. citizen, national or green card holder. Training must include in-person instruction, a mental health component, live fire with each gun and a written exam (score of 70% or higher); Honolulu requires a lecture of at least 4 hours. The fee is $150 ($50 to renew), the license lasts 4 years and is valid statewide, and an application with no decision after 120 days counts as denied; Hawaii does not issue concealed carry licenses to nonresidents.",
+        "zh": "隐蔽携枪执照向所在县警察局长申请；申请人须年满21岁、为夏威夷居民，并且是美国公民、美国国民或绿卡持有人。培训须包括面授课程、心理健康内容、每支枪的实弹考核及笔试（70分以上）；Honolulu 要求至少4小时讲课。申请费150美元（续期50美元），有效期4年，全州通用；如提交后120天未获决定，视为被拒。夏威夷不向非本州居民签发隐蔽携枪执照。"
+      },
+      "weapons": {
+        "en": "Hawaii bans assault pistols, pistol magazines holding more than 10 rounds, rifles with barrels under 16 inches, and armor-piercing coated or exploding ammunition. There is no separate state permit to buy ammunition that we could confirm.",
+        "zh": "夏威夷禁止攻击性手枪、容量超过10发的手枪弹匣、枪管短于16英寸的步枪，以及带穿甲涂层或爆裂型弹药。我们未能确认夏威夷有单独的购买弹药许可证要求。"
+      },
+      "places": {
+        "en": "License holders may not carry in 15 kinds of places, including government buildings, hospitals and clinics, bars and restaurants serving alcohol, stadiums and theaters, libraries, schools and colleges, beaches and parks, polling places, public transit and airports, museums and zoos, and permitted rallies, plus their adjacent parking. Courts have blocked (for now) the ban on banks and their parking lots. The U.S. Supreme Court struck down Hawaii's rule banning carry on private property open to the public without the owner's express permission (Wolford v. Lopez, June 2026), but owners can still prohibit guns on their property.",
+        "zh": "持证人不得在15类场所携枪，包括政府建筑、医院和诊所、供应酒精的酒吧和餐厅、体育场和剧院、图书馆、中小学和大学、海滩和公园、投票站、公共交通和机场、博物馆和动物园，以及经许可的集会，连同其相邻停车场。法院目前暂停执行银行及其停车场的禁令。美国最高法院在 Wolford v. Lopez 案（2026年6月）中推翻了夏威夷“未经业主明确许可不得在对公众开放的私人场所携枪”的规定，但业主仍可禁止在其场所携枪。"
+      },
+      "status": {
+        "en": "Permits to acquire and licenses to carry are limited to U.S. citizens, nationals and green card holders, and Honolulu asks foreign-born applicants for proof of citizenship or a Permanent Resident Card. Other non-citizens (such as H-1B or F-1 holders) can get only narrow permits: rifles and shotguns for up to 60 days at age 18+ with a Hawaii hunting license, or firearms for up to 6 months at age 21+ when training for a specific organized shooting contest. Federal law still applies on top of these rules.",
+        "zh": "购枪许可证和携枪执照只发给美国公民、美国国民和绿卡持有人；Honolulu 要求在美国境外出生的申请人提供公民身份证明或绿卡。其他非公民（如 H-1B、F-1 持有人）只能获得范围很窄的许可：年满18岁且持夏威夷狩猎证者可获最长60天的步枪/霰弹枪许可；年满21岁且为特定正式射击比赛训练者可获最长6个月的许可。在此之上仍须遵守联邦法律。"
+      },
+      "sources": [
+        {
+          "label": "Hawaii Revised Statutes 134-2 (permits to acquire)",
+          "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0002.htm"
+        },
+        {
+          "label": "Hawaii Revised Statutes 134-9 (licenses to carry)",
+          "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0009.htm"
+        },
+        {
+          "label": "Hawaii Revised Statutes 134-9.1 (prohibited locations)",
+          "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0009_0001.htm"
+        },
+        {
+          "label": "Honolulu Police Department – Firearms",
+          "url": "https://www.honolulupd.org/information/firearms/"
+        },
+        {
+          "label": "Ninth Circuit – Wolford v. Lopez (Sept. 6, 2024)",
+          "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/09/06/23-16164.pdf"
+        },
+        {
+          "label": "U.S. Supreme Court docket 24-1046, Wolford v. Lopez",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-1046.html"
+        }
+      ],
+      "uncertain": "Status of SB 401 (assault rifle/.50 cal ban and broader magazine limits) in the 2026 session could not be confirmed: one tracker says enacted, another says it died; left out of 'weapons'. The bank/financial-institution injunction (and shared government/non-government parking) is a preliminary injunction from Sept 2024; post-Wolford remand proceedings may change it. Honolulu's HPD page gives conflicting permit pickup windows (26 days vs. days 14-40); the statute says handgun permits are void if not used within 30 days. Processing details, fees and documents vary by county (Honolulu figures used). Could not confirm any Hawaii ammunition purchase check or under-21 ammunition law."
+    }
+  ]
+}

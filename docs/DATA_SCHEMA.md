@@ -138,6 +138,30 @@ Each entry has:
 - `id` and `date` (`YYYY-MM-DD`, or `YYYY-MM` when the exact day is unknown). An optional `date_text` overrides the date shown.
 - `place` and `title`: text in every language.
 - `text`: two or three sentences in every language covering what happened, the victim's outcome and the suspect's case. Never name a suspect who is a minor.
-- `hate`: `convicted`, `charged`, `investigated`, `none` or `unknown`. `investigated` and `unknown` show no label. The value follows the charges and court rulings.
+- `hate`: `convicted`, `charged`, `investigated`, `none` or `unknown`. Only `convicted` and `charged` show a label. The value follows the charges and court rulings.
 - `sources`: `[{ outlet, url }]`, news reports that were opened and checked.
 - `video`: `{ youtube, by, date }`, a news outlet's video. It is folded behind the violence warning and loads only on click.
+
+## Firearm guide (`data/firearms.json`)
+
+Site-wide, not tied to an incident. Shown above Contact as "Legal firearm guide": federal law first, then a
+status picker (citizen, green card, H-1B, F-1) and a state picker. Facts only, not scored. Legal text is in
+English and Chinese (`{ "en", "zh" }`); other languages show the English text with a note. Every fact must
+come from an official source (state police, attorney general, statute, ATF, U.S. Code); news and advocacy
+sites only help find it. Readers act on this page, so leave out what cannot be confirmed.
+
+| Field | Type | Notes |
+|---|---|---|
+| `checked` | `YYYY-MM-DD` | When the whole file was last checked against its sources (US Eastern). |
+| `federal` | object | `who`, `age`, `process`, `prohibited`, `visa`, `travel` (text), `sources`. `visa` is also the warning shown when H-1B or F-1 is picked. |
+| `states[]` | object | One per state, in picker order. |
+| `states[].id` | string | Postal code, lower case. |
+| `states[].name` | text | |
+| `states[].level` | `strict` \| `moderate` \| `permissive` | Overall regulation level, shown as a tag. |
+| `states[].highlight` | text | The one thing a new buyer must know, highlighted. Transit bans go here. |
+| `states[].handgun`, `long_gun`, `carry`, `weapons`, `places` | text | Buying a handgun; buying a rifle or shotgun; concealed carry license; restricted weapons and magazines; places where carry is banned. |
+| `states[].status` | text | State rules for green card or visa holders, shown when the reader is not a citizen. Empty if none. |
+| `states[].sources` | `{label, url}[]` | Official pages the facts came from. |
+| `states[].uncertain` | string | Not shown. What could not be confirmed, for the next check. |
+
+States not in the file show as "Other states (coming)" in the picker.

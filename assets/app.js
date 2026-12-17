@@ -4,7 +4,7 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const link = (u, text, cls = "") => `<a class="${cls}" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${text}</a>`;
 
-const state = { inc: null, cat: "politician", party: false, asian: false, other: false, sel: null };
+const state = { inc: null, cat: "politician", party: false, asian: false, other: false, sel: null, guns: null, gunStatus: "c", gunState: "" };
 
 async function load() {
   I18n.init();
@@ -12,6 +12,9 @@ async function load() {
   const id = new URLSearchParams(location.search).get("i") || idx.incidents[0];
   state.inc = await (await fetch(`data/incidents/${encodeURIComponent(id)}.json`, { cache: "no-cache" })).json();
   state.sel = new URLSearchParams(location.hash.slice(1)).get("p");
+  // The firearm guide is site-wide, not tied to an incident; the page works without it.
+  state.guns = await fetch("data/firearms.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  state.gunState = state.guns?.states?.[0]?.id || "";
 
   document.getElementById("tabs").onclick = (e) => {
     const cat = e.target.dataset?.cat;
@@ -52,6 +55,12 @@ async function load() {
   };
   document.getElementById("incident").onclick = playVideo;
   document.getElementById("similar").onclick = playVideo;
+  const guns = document.getElementById("guns");
+  guns.onclick = (e) => {
+    const b = e.target.closest("button[data-gs]");
+    if (b) { state.gunStatus = b.dataset.gs; renderGuns(); }
+  };
+  guns.onchange = (e) => { if (e.target.id === "gunState") { state.gunState = e.target.value; renderGuns(); } };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && state.sel) select(null); });
   let resizing;
   window.addEventListener("resize", () => { clearTimeout(resizing); resizing = setTimeout(fitBoxes, 150); });
@@ -313,6 +322,7 @@ function render() {
 
   renderLaws();
   renderSimilar();
+  renderGuns();
   renderToc();
 }
 
@@ -371,11 +381,11 @@ function renderSimilar() {
   el.hidden = !list.length;
   if (!list.length) return;
   const t = (k) => I18n.t(k), pick = (x) => I18n.pick(x);
-  // "investigated" and "unknown" get no label: only charges and rulings are shown.
-  const hate = { convicted: "hateConvicted", charged: "hateCharged", none: "hateNone" };
+  // Only hate crime charges and convictions get a label; "none", "investigated" and "unknown" show nothing.
+  const hate = { convicted: "hateConvicted", charged: "hateCharged" };
   const card = (x) => `<article class="sim">
       <p class="lhead"><span class="muted">${esc(x.date_text || x.date)} · ${esc(pick(x.place))}</span>
-        ${hate[x.hate] ? `<span class="lstate ${x.hate === "none" ? "" : "pending"}">${esc(t(hate[x.hate]))}</span>` : ""}</p>
+        ${hate[x.hate] ? `<span class="lstate pending">${esc(t(hate[x.hate]))}</span>` : ""}</p>
       <h3>${esc(pick(x.title))}</h3>
       <p class="lsum">${esc(pick(x.text))}</p>
       <p class="llinks"><span class="muted">${esc(t("similarSources"))}</span>${(x.sources || []).map((s) => link(s.url, esc(s.outlet))).join("")}</p>
@@ -385,13 +395,53 @@ function renderSimilar() {
     ${list.map(card).join("")}`;
 }
 
+// Legal firearm guide: federal law first, then one state at a time, with a warning for nonimmigrant visas.
+// Legal text exists in English and Chinese only; other languages show the English text.
+function renderGuns() {
+  const el = document.getElementById("guns");
+  const g = state.guns;
+  el.hidden = !g?.federal;
+  if (el.hidden) return;
+  const t = (k) => I18n.t(k), pick = (x) => I18n.pick(x);
+  const field = (k, v) => (pick(v) ? `<div><p class="gk">${esc(t("gunF")[k] || k)}</p><p>${esc(pick(v))}</p></div>` : "");
+  const sources = (list) => `<p class="llinks"><span class="muted">${esc(t("similarSources"))}</span>${(list || []).map((s) => link(s.url, esc(s.label))).join("")}</p>`;
+  const f = g.federal;
+  const visa = state.gunStatus === "h" || state.gunStatus === "f";
+  const st = g.states.find((x) => x.id === state.gunState) || g.states[0];
+  const statuses = ["c", "g", "h", "f"].map((k) =>
+    `<button type="button" data-gs="${k}" aria-pressed="${state.gunStatus === k}">${esc(t("gunStatuses")[k])}</button>`).join("");
+  const options = g.states.map((x) => `<option value="${esc(x.id)}"${x.id === st.id ? " selected" : ""}>${esc(pick(x.name))}</option>`).join("")
+    + `<option disabled>${esc(t("gunMore"))}</option>`;
+  el.innerHTML = `<h2>${esc(t("gunTitle"))}</h2>
+    <p class="muted">${esc(t("gunIntro").replace("{date}", g.checked || ""))}${I18n.lang === "zh" || I18n.lang === "en" ? "" : " " + esc(t("gunEnOnly"))}</p>
+    <article class="sim gcard">
+      <p class="lhead"><b>${esc(t("gunFederal"))}</b><span class="lstate">${esc(t("gunAllUS"))}</span></p>
+      <div class="ggrid">${["who", "age", "process", "prohibited"].map((k) => field(k, f[k])).join("")}</div>
+      ${visa ? "" : `<div class="ggrid">${field("visa", f.visa)}${field("travel", f.travel)}</div>`}
+      ${sources(f.sources)}
+    </article>
+    <div class="gpick">
+      <span class="muted">${esc(t("gunStatus"))}</span><span class="tabs gstatus">${statuses}</span>
+      <label class="muted" for="gunState">${esc(t("gunState"))}</label><select id="gunState">${options}</select>
+    </div>
+    ${visa ? `<div class="gbad"><b>${esc(t("gunVisaTitle"))}</b><br>${esc(pick(f.visa))}</div>` : ""}
+    <article class="sim gcard${visa ? " gdim" : ""}">
+      <p class="lhead"><b>${esc(pick(st.name))}</b><span class="lstate${st.level === "strict" ? " pending" : ""}">${esc(t("gunLevel")[st.level] || "")}</span></p>
+      ${pick(st.highlight) ? `<p class="lrel">${esc(pick(st.highlight))}</p>` : ""}
+      ${state.gunStatus !== "c" && pick(st.status) ? `<p class="lrel">${esc(pick(st.status))}</p>` : ""}
+      <div class="ggrid">${["handgun", "long_gun", "carry", "weapons", "places"].map((k) => field(k, st[k])).join("")}</div>
+      ${sources(st.sources)}
+    </article>
+    <p class="muted gnote">${esc(t("gunNote"))}</p>`;
+}
+
 // Section index: fixed on the left on wide screens, a sticky strip on top on narrow ones.
 let tocObserver;
 function renderToc() {
   const t = (k) => I18n.t(k);
   const items = [
     ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
-    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["laws", t("lawsTitle")], ["similar", t("similarTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
+    ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["laws", t("lawsTitle")], ["similar", t("similarTitle")], ["guns", t("gunTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
   ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
   const nav = document.getElementById("toc");
   nav.setAttribute("aria-label", t("navTitle"));
