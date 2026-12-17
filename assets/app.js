@@ -454,7 +454,7 @@ function renderToc() {
     const kids = subs(id);
     if (kids.length < 2) return `<li><a href="#${id}" data-id="${id}">${esc(label)}</a></li>`;
     const open = tocOpen.has(id);
-    return `<li class="has-sub"><span class="toc-row"><a href="#${id}" data-id="${id}">${esc(label)}</a><button type="button" class="tsub" data-sub="${id}" aria-expanded="${open}" aria-controls="toc-${id}" aria-label="${esc(label)}">${kids.length}</button></span>
+    return `<li class="has-sub"><span class="toc-row"><button type="button" class="tsub" data-sub="${id}" aria-expanded="${open}" aria-controls="toc-${id}" aria-label="${esc(label)} (${kids.length})"></button><a href="#${id}" data-id="${id}">${esc(label)}</a></span>
       <ul class="sub" id="toc-${id}"${open ? "" : " hidden"}>${kids.map(([k, l]) => `<li><a href="#${k}" data-id="${k}" data-parent="${id}">${esc(l)}</a></li>`).join("")}</ul></li>`;
   }).join("")}</ul>`;
   nav.onclick = (e) => {

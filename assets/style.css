@@ -179,16 +179,15 @@ html { scroll-behavior: smooth; }
 @media (min-width: 1100px) {
   /* Leave a left column for the index; content stays centered once there is room. */
   header, main { margin-left: max(210px, calc((100vw - 1040px) / 2)); margin-right: auto; }
-  #toc { position: fixed; top: 96px; left: max(16px, calc((100vw - 1040px) / 2 - 200px)); width: 180px; max-height: calc(100vh - 120px); overflow-y: auto; font-size: .88rem; }
+  #toc { position: fixed; top: 96px; left: max(0px, calc((100vw - 1040px) / 2 - 218px)); width: 198px; padding-left: 18px; max-height: calc(100vh - 120px); overflow-y: auto; font-size: .88rem; }
   #toc li { margin: 2px 0; }
   #toc a { padding: 3px 0 3px 10px; border-left: 2px solid var(--line); }
   #toc a.on { border-left-color: var(--fg); }
-  #toc .toc-row { display: flex; align-items: center; gap: 4px; }
-  #toc .toc-row a { flex: 1; min-width: 0; }
-  #toc .tsub { font: inherit; font-size: .72rem; line-height: 1; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 2px 7px; color: var(--muted); cursor: pointer; }
-  #toc .tsub::after { content: " ▸"; }
-  #toc .tsub[aria-expanded="true"]::after { content: " ▾"; }
-  #toc .tsub:hover { color: var(--fg); }
+  #toc .toc-row { position: relative; display: block; }
+  #toc .tsub { position: absolute; left: -18px; top: 50%; transform: translateY(-50%); width: 16px; height: 20px; padding: 0; font: inherit; font-size: .8rem; line-height: 20px; text-align: center; background: none; border: 0; color: var(--muted); cursor: pointer; }
+  #toc .tsub::before { content: "▸"; }
+  #toc .tsub[aria-expanded="true"]::before { content: "▾"; }
+  #toc .tsub:hover, #toc .tsub:focus-visible { color: var(--fg); }
   #toc .sub { margin: 2px 0 6px 10px; font-size: .8rem; }
   #toc .sub a { padding: 2px 0 2px 10px; line-height: 1.35; }
 }
