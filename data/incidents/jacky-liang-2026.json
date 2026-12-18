@@ -141,16 +141,17 @@
   {
    "date": "2026-12-17",
    "sources": [
-    "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+    "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+    "https://www.cbsnews.com/newyork/news/jacky-liang-murder-parole-court-hearing-teen-charged/"
    ],
    "text": {
-    "zh": "13 岁和 15 岁两名嫌犯的案件再次在家事法庭开庭。",
-    "en": "The 13-year-old and 15-year-old suspects' cases return to Family Court.",
-    "es": "Los casos de los sospechosos de 13 y 15 años vuelven al tribunal de familia.",
-    "fr": "Les dossiers des suspects de 13 et 15 ans reviennent devant le tribunal des affaires familiales.",
-    "ko": "13세와 15세 용의자의 사건이 다시 가정법원에 회부된다.",
-    "ja": "13歳と15歳の容疑者の審理が再び家庭裁判所で開かれる。",
-    "vi": "Vụ của hai nghi phạm 13 tuổi và 15 tuổi trở lại tòa gia đình."
+    "zh": "家事法庭法官 Raymi Ramseur-Usher 不顾检方反对，把 15 岁嫌犯交给母亲看管：居家、在家上课、远程监督。13 岁嫌犯仍留在非封闭式拘留所。两人下次开庭为 2027 年 1 月 11 日。",
+    "en": "Over prosecutors' objection, Family Court Judge Raymi Ramseur-Usher releases the 15-year-old suspect to her mother: confined to home, schooled at home and monitored remotely. The 13-year-old stays in a non-secure facility. Both return to court on Jan. 11, 2027.",
+    "es": "Pese a la oposición de la fiscalía, la jueza del Tribunal de Familia Raymi Ramseur-Usher entrega a la sospechosa de 15 años a su madre: confinada en casa, con clases en casa y supervisión a distancia. El de 13 años sigue en un centro no cerrado. Ambos vuelven al tribunal el 11 de enero de 2027.",
+    "fr": "Malgré l'opposition du parquet, la juge du tribunal des affaires familiales Raymi Ramseur-Usher confie la suspecte de 15 ans à sa mère : assignée à domicile, scolarisée à la maison et surveillée à distance. Le garçon de 13 ans reste dans un centre ouvert. Tous deux reviennent au tribunal le 11 janvier 2027.",
+    "ko": "가정법원 레이미 람서-어셔 판사가 검찰의 반대에도 15세 용의자를 어머니에게 인계했다. 자택 외출 제한, 재택 수업, 원격 감독 조건이다. 13세 용의자는 비폐쇄형 시설에 남는다. 두 사람의 다음 재판은 2027년 1월 11일.",
+    "ja": "家庭裁判所のレイミ・ラムサー＝アッシャー判事は、検察の反対を退け、15歳の容疑者を母親に引き渡した。自宅待機、自宅学習、遠隔での監視が条件。13歳の容疑者は非閉鎖型施設にとどまる。2人の次回審理は2027年1月11日。",
+    "vi": "Bất chấp phản đối của công tố, thẩm phán Tòa Gia đình Raymi Ramseur-Usher giao nghi phạm 15 tuổi cho mẹ: ở yên tại nhà, học tại nhà và bị giám sát từ xa. Nghi phạm 13 tuổi vẫn ở cơ sở không khép kín. Cả hai trở lại tòa ngày 11/1/2027."
    }
   },
   {
@@ -168,6 +169,22 @@
     "https://www.newsweek.com/lil-tjay-releases-music-video-defending-jacky-liang-murder-suspect-12825650"
    ],
    "drafted": true,
+   "upcoming": true
+  },
+  {
+   "date": "2027-01-11",
+   "sources": [
+    "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170"
+   ],
+   "text": {
+    "zh": "13 岁和 15 岁嫌犯的下次家事法庭开庭。",
+    "en": "The 13- and 15-year-old suspects' next Family Court date.",
+    "es": "Próxima audiencia en el Tribunal de Familia de los sospechosos de 13 y 15 años.",
+    "fr": "Prochaine audience des suspects de 13 et 15 ans au tribunal des affaires familiales.",
+    "ko": "13세·15세 용의자의 다음 가정법원 재판.",
+    "ja": "13歳と15歳の容疑者の次回の家庭裁判所審理。",
+    "vi": "Phiên Tòa Gia đình tiếp theo của hai nghi phạm 13 và 15 tuổi."
+   },
    "upcoming": true
   },
   {
