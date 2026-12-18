@@ -11938,5 +11938,224 @@
    }
   }
  ],
- "other_checked": "2026-12-15"
+ "other_checked": "2026-12-15",
+ "judges": {
+  "checked": "2026-12-17",
+  "list": [
+   {
+    "id": "judge-ramseur-usher",
+    "name": "Raymi Ramseur-Usher",
+    "court": {
+     "zh": "布鲁克林家事法庭法官，审理 13 岁和 15 岁嫌犯",
+     "en": "Brooklyn Family Court judge, hearing the 13- and 15-year-old suspects' cases",
+     "es": "Jueza del Tribunal de Familia de Brooklyn, a cargo de los casos de los sospechosos de 13 y 15 años",
+     "fr": "Juge au tribunal des affaires familiales de Brooklyn, chargée des dossiers des suspects de 13 et 15 ans",
+     "ko": "브루클린 가정법원 판사. 13세·15세 용의자 사건 담당",
+     "ja": "ブルックリン家庭裁判所判事。13歳と15歳の容疑者の審理を担当",
+     "vi": "Thẩm phán Tòa Gia đình Brooklyn, xét xử nghi phạm 13 và 15 tuổi"
+    },
+    "note": {
+     "zh": "部分报道只写“家事法庭法官”，未写姓名。",
+     "en": "Some reports say only \"a Family Court judge\" without a name.",
+     "es": "Algunas noticias solo dicen \"una jueza del Tribunal de Familia\", sin nombre.",
+     "fr": "Certains articles parlent seulement d'« une juge du tribunal des affaires familiales », sans la nommer.",
+     "ko": "일부 보도는 이름 없이 \"가정법원 판사\"라고만 씀.",
+     "ja": "一部の報道は名前を挙げず「家庭裁判所の判事」とだけ書いている。",
+     "vi": "Một số bài chỉ viết \"thẩm phán Tòa Gia đình\", không nêu tên."
+    },
+    "next": "2027-01-11",
+    "rulings": [
+     {
+      "date": "2026-12-07",
+      "sources": [
+       "https://abc7.com/story/youngest-suspect-killing-brooklyn-chef-jacky-liang-due-family-court-monday/20127979/",
+       "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+      ],
+      "asked": {
+       "zh": "检方：把 13 岁嫌犯转到封闭式拘留所",
+       "en": "Prosecutors: move the 13-year-old to a secure facility",
+       "es": "Fiscalía: trasladar al de 13 años a un centro cerrado",
+       "fr": "Parquet : placer le garçon de 13 ans dans un centre fermé",
+       "ko": "검찰: 13세 용의자를 폐쇄형 시설로 이송",
+       "ja": "検察：13歳の容疑者を閉鎖型施設へ移す",
+       "vi": "Công tố: chuyển nghi phạm 13 tuổi vào cơ sở khép kín"
+      },
+      "ruled": {
+       "zh": "驳回，他留在非封闭式拘留所",
+       "en": "Denied; he stays in a non-secure facility",
+       "es": "Denegado; sigue en un centro no cerrado",
+       "fr": "Refusé ; il reste dans un centre ouvert",
+       "ko": "기각. 비폐쇄형 시설에 그대로 머묾",
+       "ja": "却下。非閉鎖型施設にとどまる",
+       "vi": "Bác; cậu bé vẫn ở cơ sở không khép kín"
+      }
+     },
+     {
+      "date": "2026-12-07",
+      "sources": [
+       "https://abc7.com/story/youngest-suspect-killing-brooklyn-chef-jacky-liang-due-family-court-monday/20127979/",
+       "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+      ],
+      "asked": {
+       "zh": "辩方：把 15 岁嫌犯交母亲看管",
+       "en": "Defense: release the 15-year-old to her mother",
+       "es": "Defensa: entregar a la de 15 años a su madre",
+       "fr": "Défense : confier la jeune fille de 15 ans à sa mère",
+       "ko": "변호인: 15세 용의자를 어머니에게 인계",
+       "ja": "弁護側：15歳の容疑者を母親に引き渡す",
+       "vi": "Bào chữa: giao nghi phạm 15 tuổi cho mẹ"
+      },
+      "ruled": {
+       "zh": "驳回，她继续羁押",
+       "en": "Denied; she stays in custody",
+       "es": "Denegado; sigue detenida",
+       "fr": "Refusé ; elle reste détenue",
+       "ko": "기각. 계속 구금",
+       "ja": "却下。勾留が続く",
+       "vi": "Bác; cô vẫn bị tạm giữ"
+      }
+     },
+     {
+      "date": "2026-12-10",
+      "sources": [
+       "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
+      ],
+      "asked": {
+       "zh": "检方：再次请求把 13 岁嫌犯转到封闭式拘留所",
+       "en": "Prosecutors: again asked to move the 13-year-old to locked detention",
+       "es": "Fiscalía: volvió a pedir detención cerrada para el de 13 años",
+       "fr": "Parquet : a de nouveau demandé une détention fermée pour le garçon de 13 ans",
+       "ko": "검찰: 13세 용의자의 폐쇄형 구금을 다시 요청",
+       "ja": "検察：13歳の容疑者の閉鎖型施設への移送を再び求めた",
+       "vi": "Công tố: lại xin giam giữ khép kín nghi phạm 13 tuổi"
+      },
+      "ruled": {
+       "zh": "驳回；并准许他当天不出庭",
+       "en": "Denied; also excused him from appearing that day",
+       "es": "Denegado; además lo eximió de comparecer ese día",
+       "fr": "Refusé ; l'a aussi dispensé de comparaître ce jour-là",
+       "ko": "기각. 그날 출석도 면제",
+       "ja": "却下。その日の出廷も免除した",
+       "vi": "Bác; đồng thời cho phép cậu bé vắng mặt hôm đó"
+      }
+     },
+     {
+      "date": "2026-12-11",
+      "sources": [
+       "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/",
+       "https://www.fox5ny.com/news/brooklyn-subway-murder-jacky-liang-suspects-due-in-nyc-family-court"
+      ],
+      "asked": {
+       "zh": "市府律师：认定 15 岁嫌犯挑起了导致梁死亡的冲突；审理推迟两周",
+       "en": "City lawyers: find that the 15-year-old set in motion the confrontation that led to Liang's death; delay the trial two weeks",
+       "es": "Abogados de la ciudad: declarar que la de 15 años desencadenó el enfrentamiento que llevó a la muerte de Liang; aplazar el juicio dos semanas",
+       "fr": "Avocats de la ville : reconnaître que la jeune fille de 15 ans a déclenché l'affrontement ayant mené à la mort de Liang ; reporter le procès de deux semaines",
+       "ko": "시 변호인: 15세 용의자가 량 씨의 죽음으로 이어진 충돌을 촉발했다고 인정해 달라, 재판을 2주 연기해 달라",
+       "ja": "市側弁護士：15歳の容疑者が梁さんの死につながる衝突を引き起こしたと認定し、審理を2週間延期するよう求めた",
+       "vi": "Luật sư thành phố: xác định nghi phạm 15 tuổi đã khơi mào cuộc xung đột dẫn đến cái chết của Liang; hoãn phiên xử hai tuần"
+      },
+      "ruled": {
+       "zh": "认定市府未能证明这一点，她没有犯下导致梁死亡的罪行；只准推迟一周",
+       "en": "Found the city had not shown this and that she did not commit a crime that led to his death; granted a one-week delay only",
+       "es": "Concluyó que la ciudad no lo demostró y que ella no cometió un delito que causara su muerte; concedió solo una semana",
+       "fr": "A estimé que la ville ne l'avait pas démontré et qu'elle n'avait pas commis de crime ayant causé sa mort ; n'a accordé qu'une semaine",
+       "ko": "시가 이를 입증하지 못했고 그녀가 량 씨의 죽음에 이른 범죄를 저지르지 않았다고 판단. 1주 연기만 허용",
+       "ja": "市はそれを示せておらず、彼女は梁さんの死につながる罪を犯していないと判断。延期は1週間のみ認めた",
+       "vi": "Kết luận thành phố chưa chứng minh được, cô không phạm tội dẫn đến cái chết của Liang; chỉ cho hoãn một tuần"
+      }
+     },
+     {
+      "date": "2026-12-14",
+      "sources": [
+       "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/"
+      ],
+      "asked": {
+       "zh": "辩方：释放 15 岁嫌犯",
+       "en": "Defense: release the 15-year-old",
+       "es": "Defensa: liberar a la de 15 años",
+       "fr": "Défense : libérer la jeune fille de 15 ans",
+       "ko": "변호인: 15세 용의자 석방",
+       "ja": "弁護側：15歳の容疑者の釈放",
+       "vi": "Bào chữa: thả nghi phạm 15 tuổi"
+      },
+      "ruled": {
+       "zh": "暂不释放，她继续羁押",
+       "en": "Not yet; she stays in custody",
+       "es": "Todavía no; sigue detenida",
+       "fr": "Pas encore ; elle reste détenue",
+       "ko": "아직 불허. 계속 구금",
+       "ja": "まだ認めず、勾留が続く",
+       "vi": "Chưa; cô vẫn bị tạm giữ"
+      }
+     },
+     {
+      "date": "2026-12-17",
+      "sources": [
+       "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+       "https://www.cbsnews.com/newyork/news/jacky-liang-murder-parole-court-hearing-teen-charged/"
+      ],
+      "asked": {
+       "zh": "辩方：释放 15 岁嫌犯；检方反对",
+       "en": "Defense: release the 15-year-old; prosecutors objected",
+       "es": "Defensa: liberar a la de 15 años; la fiscalía se opuso",
+       "fr": "Défense : libérer la jeune fille de 15 ans ; le parquet s'y est opposé",
+       "ko": "변호인: 15세 용의자 석방, 검찰은 반대",
+       "ja": "弁護側：15歳の容疑者の釈放。検察は反対",
+       "vi": "Bào chữa: thả nghi phạm 15 tuổi; công tố phản đối"
+      },
+      "ruled": {
+       "zh": "准许，交母亲看管：留在家中、居家上课、远程监督",
+       "en": "Granted: released to her mother, confined to home, schooled at home and monitored remotely",
+       "es": "Concedido: entregada a su madre, confinada en casa, con clases en casa y supervisión a distancia",
+       "fr": "Accordé : confiée à sa mère, assignée à domicile, scolarisée à la maison et surveillée à distance",
+       "ko": "허용. 어머니에게 인계, 자택 외출 제한, 재택 수업, 원격 감독",
+       "ja": "認めた。母親に引き渡し、自宅待機、自宅学習、遠隔での監視",
+       "vi": "Chấp thuận: giao cho mẹ, ở yên tại nhà, học tại nhà và bị giám sát từ xa"
+      }
+     }
+    ]
+   },
+   {
+    "id": "judge-walker",
+    "name": "Craig Walker",
+    "court": {
+     "zh": "布鲁克林州最高法院（少年庭）法官，审理 17 岁嫌犯",
+     "en": "Brooklyn Supreme Court justice (Youth Part), hearing the 17-year-old suspect's case",
+     "es": "Juez del Tribunal Supremo de Brooklyn (sala juvenil), a cargo del caso del sospechoso de 17 años",
+     "fr": "Juge à la Cour suprême de Brooklyn (chambre des mineurs), chargé du dossier du suspect de 17 ans",
+     "ko": "브루클린 주 대법원(소년부) 판사. 17세 용의자 사건 담당",
+     "ja": "ブルックリン州最高裁判所（少年部）判事。17歳の容疑者の審理を担当",
+     "vi": "Thẩm phán Tòa Thượng thẩm Brooklyn (phân tòa vị thành niên), xét xử nghi phạm 17 tuổi"
+    },
+    "next": "2027-02-08",
+    "rulings": [
+     {
+      "date": "2026-12-14",
+      "sources": [
+       "https://www.amny.com/new-york/jacky-liang-murder-teen-suspect-charged-adult/",
+       "https://www.yahoo.com/news/us/articles/17-old-suspect-jacky-liang-170900284.html"
+      ],
+      "asked": {
+       "zh": "辩方：把案件移交家事法庭",
+       "en": "Defense: move the case to Family Court",
+       "es": "Defensa: trasladar el caso al Tribunal de Familia",
+       "fr": "Défense : renvoyer l'affaire au tribunal des affaires familiales",
+       "ko": "변호인: 사건을 가정법원으로 이송",
+       "ja": "弁護側：事件を家庭裁判所へ移す",
+       "vi": "Bào chữa: chuyển vụ án sang Tòa Gia đình"
+      },
+      "ruled": {
+       "zh": "驳回，按成人受审；理由是梁先生受到十次重击，案情太严重，不适合家事法庭",
+       "en": "Denied; he will be tried as an adult. The judge cited ten severe blows to Liang and said the case is too serious for Family Court",
+       "es": "Denegado; será juzgado como adulto. El juez citó diez golpes graves a Liang y dijo que el caso es demasiado grave para el Tribunal de Familia",
+       "fr": "Refusé ; il sera jugé comme un adulte. Le juge a cité dix coups violents portés à Liang et jugé l'affaire trop grave pour le tribunal des affaires familiales",
+       "ko": "기각. 성인으로 재판받음. 판사는 량 씨가 열 차례 심한 타격을 받았다며 가정법원에서 다루기엔 너무 중대한 사건이라고 함",
+       "ja": "却下。成人として裁かれる。判事は梁さんが10回の激しい打撃を受けたことを挙げ、家庭裁判所で扱うには重大すぎると述べた",
+       "vi": "Bác; bị xét xử như người lớn. Thẩm phán nêu việc Liang bị đánh mạnh mười lần và cho rằng vụ án quá nghiêm trọng để đưa sang Tòa Gia đình"
+      }
+     }
+    ]
+   }
+  ]
+ }
 }

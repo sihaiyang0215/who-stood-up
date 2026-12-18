@@ -165,3 +165,15 @@ sites only help find it. Readers act on this page, so leave out what cannot be c
 | `states[].uncertain` | string | Not shown. What could not be confirmed, for the next check. |
 
 States not in the file show as "Other states (coming)" in the picker.
+
+## What the judges did (`judges` on the incident)
+
+Each judge's rulings in this case, shown under the case timeline. Facts only: no rating, no score, nothing about
+the judge's past. Never name minor suspects; refer to them by age.
+
+- `checked`: the date the list was last checked by hand. The collector does not update this section.
+- `list[]`: one entry per judge, in the order the cases reached them.
+  - `id` (page anchor, e.g. `judge-walker`), `name`, `court` (text: the court and which suspects' cases they hear),
+    optional `note` (text, e.g. when some reports do not name the judge), optional `next` (next court date).
+  - `rulings[]`, oldest first: `date`, `asked` (text: who asked for what), `ruled` (text: what the judge decided,
+    with the reason when one was reported), `sources` (urls). The last two show; earlier ones fold away.

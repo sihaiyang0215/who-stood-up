@@ -171,7 +171,7 @@ blockquote .qtr { display: block; margin-top: .3em; font-style: normal; color: v
 
 /* Section index */
 html { scroll-behavior: smooth; }
-#incident, #timeline, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 16px; }
+#incident, #timeline, #judges, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 16px; }
 #toc ul { list-style: none; margin: 0; padding: 0; }
 #toc a { color: var(--muted); text-decoration: none; display: block; }
 #toc a:hover, #toc a.on { color: var(--fg); }
@@ -200,7 +200,7 @@ html { scroll-behavior: smooth; }
   #toc .tsub, #toc .sub, #toc .tcount { display: none; }
   #toc .toc-row { display: contents; }
   #toc ul { display: flex; gap: 18px; overflow-x: auto; white-space: nowrap; max-width: 1040px; margin: 0 auto; padding: 10px 20px; font-size: .88rem; scrollbar-width: none; }
-  #incident, #timeline, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 56px; }
+  #incident, #timeline, #judges, #ranking, #notyet, #method, #contact, #photo-credits { scroll-margin-top: 56px; }
 }
 
 .method mark, #method mark { background: #fde68a; color: #1a1a1a; padding: 0 .2em; border-radius: 3px; font-weight: 600; }
@@ -286,3 +286,11 @@ html { scroll-behavior: smooth; }
 .guns .gdim { opacity: .55; }
 .guns .gstatus button[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: var(--bg); }
 .guns .gnote { font-size: .8rem; }
+
+/* What the judges did: one block per judge under the case timeline. */
+.judges > p { margin: 0 0 .5rem; font-size: .78rem; }
+.judges article { margin: 0 0 .8rem; scroll-margin-top: 70px; }
+.judges article h3 { font-size: .86rem; margin: 0; }
+.judges .jcourt { margin: .1rem 0 .4rem; font-size: .78rem; }
+.judges .jasked { display: block; color: var(--muted); }
+.judges .jruled { display: block; }

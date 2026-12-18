@@ -120,6 +120,26 @@ function timeline(list) {
   return `<section class="timeline" id="timeline"><h3>${esc(t("timelineTitle"))}</h3>${more}<ol>${late.map(li).join("")}</ol></section>`;
 }
 
+// What each judge did in this case: who asked for what, and how the judge ruled. Facts only, not scored.
+function judges(j) {
+  if (!j?.list?.length) return "";
+  const t = (k) => I18n.t(k), pick = (v) => I18n.pick(v);
+  const ruling = (r) => `<li>
+      <span class="tdate">${esc(r.date)}</span>
+      <span class="ttext"><span class="jasked">${esc(t("judgeAsked"))}${esc(pick(r.asked))}</span>
+        <span class="jruled">${esc(t("judgeRuled"))}${esc(pick(r.ruled))}</span>
+        ${(r.sources || []).map((u) => link(u, esc(host(u)), "src")).join(" ")}</span>
+    </li>`;
+  const card = (x) => `<article id="${esc(x.id)}">
+      <h3>${esc(x.name)}</h3>
+      <p class="muted jcourt">${esc(pick(x.court))}${x.note ? ` ${esc(pick(x.note))}` : ""}</p>
+      ${x.rulings.length > 2 ? `<details class="tearly"><summary>${esc(t("timelineEarlier").replace("{n}", x.rulings.length - 2))}</summary><ol>${x.rulings.slice(0, -2).map(ruling).join("")}</ol></details>` : ""}
+      <ol>${x.rulings.slice(-2).map(ruling).join("")}${x.next ? `<li class="upcoming"><span class="tdate">${esc(x.next)} · ${esc(t("upcoming"))}</span><span class="ttext">${esc(t("judgeNext"))}</span></li>` : ""}</ol>
+    </article>`;
+  return `<section class="timeline judges" id="judges"><h3>${esc(t("judgesTitle"))}</h3>
+    <p class="muted">${esc(t("judgesIntro").replace("{date}", j.checked))}</p>${j.list.map(card).join("")}</section>`;
+}
+
 // The side rail: pending laws people can still act on, then friend sites. A narrow column fixed in the
 // right margin on wide screens, below the case summary on narrow ones.
 function rail(inc) {
@@ -277,6 +297,7 @@ function render() {
         <p class="muted">${esc(inc.date)} · ${esc(I18n.pick(inc.location))}</p>
         <p>${esc(I18n.pick(inc.summary))}</p>
         ${timeline(inc.timeline)}
+        ${judges(inc.judges)}
         ${videos(inc.videos)}
         ${inc.sources?.length ? `<details><summary>${esc(t("incidentSources"))}</summary><ul>${inc.sources.map((x) =>
           `<li>${link(x.url, esc(x.outlet))} <span class="muted">${esc(x.date)}</span></li>`).join("")}</ul></details>` : ""}
@@ -447,7 +468,7 @@ const tocOpen = new Set();
 function renderToc() {
   const t = (k) => I18n.t(k);
   const items = [
-    ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["ranking", t("navRanking")],
+    ["incident", t("navIncident")], ["timeline", t("timelineTitle")], ["judges", t("judgesTitle")], ["ranking", t("navRanking")],
     ["notyet", t("notYetTitle")], ["method", t("methodTitle")], ["laws", t("lawsTitle")], ["similar", t("similarTitle")], ["guns", t("gunTitle")], ["contact", t("contactTitle")], ["photo-credits", t("creditsTitle")],
   ].filter(([id]) => { const el = document.getElementById(id); return el && !el.hidden; });
   // Sections made of several cards list each card underneath, folded until the reader opens them.
