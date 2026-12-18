@@ -115,7 +115,9 @@ function timeline(list) {
       <span class="ttext">${esc(I18n.pick(e.text))} ${(e.sources || []).map((u) => link(u, esc(host(u)), "src")).join(" ")}</span>
     </li>`;
   // Only the latest entries show; earlier ones fold away so the rankings stay near the top.
-  const shown = 3, early = list.slice(0, -shown), late = list.slice(-shown);
+  // Dates still ahead always show, after the latest three past entries.
+  const past = list.filter((e) => !e.upcoming), ahead = list.filter((e) => e.upcoming);
+  const shown = 3, early = past.slice(0, -shown), late = [...past.slice(-shown), ...ahead];
   const more = early.length ? `<details class="tearly"><summary>${esc(t("timelineEarlier").replace("{n}", early.length))}</summary><ol>${early.map(li).join("")}</ol></details>` : "";
   return `<section class="timeline" id="timeline"><h3>${esc(t("timelineTitle"))}</h3>${more}<ol>${late.map(li).join("")}</ol></section>`;
 }
