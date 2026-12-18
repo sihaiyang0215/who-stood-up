@@ -1156,6 +1156,20 @@
  ],
  "videos": [
   {
+   "youtube": "6se_sixG1xg",
+   "by": "ABC News",
+   "date": "2026-12-15",
+   "title": {
+    "zh": "车厢监控放大版：殴打发生前车厢内的冲突（法庭证物，全屏放大）",
+    "en": "Train car footage, enlarged: the confrontation in the car before the beating (court exhibit, shown full screen)",
+    "es": "Video del vagón ampliado: el enfrentamiento antes de la golpiza (prueba judicial, a pantalla completa)",
+    "fr": "Vidéo de la rame agrandie : l'altercation avant le passage à tabac (pièce à conviction, plein écran)",
+    "ko": "객차 영상 확대본: 폭행 전 객차 안의 대치 (법정 증거, 전체 화면)",
+    "ja": "車内映像の拡大版：暴行前の車内でのもみ合い（法廷証拠、全画面表示）",
+    "vi": "Video trong toa phóng to: xung đột trước khi bị đánh (tang vật tại tòa, toàn màn hình)"
+   }
+  },
+  {
    "youtube": "5FeTrFM65FU",
    "by": "Eyewitness News ABC7NY",
    "date": "2026-12-14",
@@ -1168,20 +1182,6 @@
     "ko": "지하철 영상: 폭행 전 객차 안의 대치 (브루클린 검찰 공개)",
     "ja": "地下鉄の映像：暴行前の車内でのもみ合い（ブルックリン地区検察局が公開）",
     "vi": "Video tàu điện ngầm: xung đột trong toa trước khi bị đánh (Văn phòng Công tố Brooklyn công bố)"
-   }
-  },
-  {
-   "youtube": "6se_sixG1xg",
-   "by": "ABC News",
-   "date": "2026-12-15",
-   "title": {
-    "zh": "车厢监控放大版：殴打发生前车厢内的冲突（法庭证物，全屏放大）",
-    "en": "Train car footage, enlarged: the confrontation in the car before the beating (court exhibit, shown full screen)",
-    "es": "Video del vagón ampliado: el enfrentamiento antes de la golpiza (prueba judicial, a pantalla completa)",
-    "fr": "Vidéo de la rame agrandie : l'altercation avant le passage à tabac (pièce à conviction, plein écran)",
-    "ko": "객차 영상 확대본: 폭행 전 객차 안의 대치 (법정 증거, 전체 화면)",
-    "ja": "車内映像の拡大版：暴行前の車内でのもみ合い（法廷証拠、全画面表示）",
-    "vi": "Video trong toa phóng to: xung đột trước khi bị đánh (tang vật tại tòa, toàn màn hình)"
    }
   },
   {
