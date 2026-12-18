@@ -168,8 +168,7 @@
    "sources": [
     "https://www.newsweek.com/lil-tjay-releases-music-video-defending-jacky-liang-murder-suspect-12825650"
    ],
-   "drafted": true,
-   "upcoming": true
+   "drafted": true
   },
   {
    "date": "2027-01-11",
@@ -1254,7 +1253,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-17",
+ "last_collected": "2026-12-18",
  "officials": [
   {
    "id": "mamdani",
