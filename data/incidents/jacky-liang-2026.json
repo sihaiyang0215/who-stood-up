@@ -139,6 +139,22 @@
    }
   },
   {
+   "date": "2026-12-16",
+   "text": {
+    "zh": "15岁女嫌犯的新任律师提出动议，要求释放她、撤销指控，或尽快启动事实认定听证会。",
+    "en": "The 15-year-old female suspect's new lawyer filed a motion seeking her release, dismissal of the charges, or a prompt fact-finding hearing.",
+    "es": "El nuevo abogado de la sospechosa de 15 años presentó una moción para pedir su liberación, la desestimación de los cargos o una pronta audiencia de determinación de hechos.",
+    "fr": "Le nouvel avocat de la suspecte de 15 ans a déposé une requête demandant sa libération, l'abandon des charges ou une audience rapide d'établissement des faits.",
+    "ko": "15세 여성 용의자의 새 변호인이 석방, 기소 취하 또는 신속한 사실인정 청문회를 요구하는 신청을 제출했다.",
+    "ja": "15歳の女性容疑者の新しい弁護人が、釈放、訴追の取り下げ、または速やかな事実認定審問を求める申立てを行った。",
+    "vi": "Luật sư mới của nghi phạm nữ 15 tuổi nộp đơn yêu cầu thả cô, bác bỏ các cáo buộc hoặc sớm mở phiên điều trần xác định sự việc."
+   },
+   "sources": [
+    "https://finance.sina.com.cn/wm/2026-12-18/doc-inkepahu6100423.shtml"
+   ],
+   "drafted": true
+  },
+  {
    "date": "2026-12-17",
    "sources": [
     "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
@@ -171,6 +187,23 @@
     "https://www.fox5ny.com/live-blog/news/jacky-liang-funeral-coverage-brooklyn"
    ],
    "drafted": true
+  },
+  {
+   "date": "2026-12-24",
+   "text": {
+    "zh": "17岁嫌犯预计下周首次到庭提审。",
+    "en": "The 17-year-old suspect is expected to make his first court appearance the following week.",
+    "es": "Se espera que el sospechoso de 17 años comparezca por primera vez ante el tribunal la semana siguiente.",
+    "fr": "Le suspect de 17 ans devrait comparaître pour la première fois la semaine suivante.",
+    "ko": "17세 용의자는 다음 주 처음 법정에 출석할 예정이다.",
+    "ja": "17歳の容疑者は翌週に初めて出廷する見込み。",
+    "vi": "Nghi phạm 17 tuổi dự kiến ra tòa lần đầu vào tuần sau."
+   },
+   "sources": [
+    "https://finance.sina.com.cn/wm/2026-12-18/doc-inkepahu6100423.shtml"
+   ],
+   "drafted": true,
+   "upcoming": true
   },
   {
    "date": "2027-01-11",
@@ -1255,7 +1288,7 @@
   }
  ],
  "tracking": true,
- "last_collected": "2026-12-18",
+ "last_collected": "2026-12-19",
  "officials": [
   {
    "id": "mamdani",
@@ -9585,6 +9618,402 @@
     "vi": "Đăng ảnh từ lễ tưởng niệm ở Brooklyn"
    },
    "review_note": "Posted 16:08 ET with crowd photos: \"A lot of people out in Brooklyn today for a vigil.\" He does not say he attended and no report places him there, so it is kept as a claim and not scored."
+  },
+  {
+   "official": "gonzalez",
+   "type": "W",
+   "date": "2026-12-14",
+   "summary": {
+    "zh": "Gonzalez在法庭外表示，两名少年共同行动，因此谁给予致命一击在法律上并不重要。",
+    "en": "Outside court, Gonzalez said the two teens acted in concert, so legally it does not matter who gave the fatal blow.",
+    "es": "Fuera del tribunal, Gonzalez dijo que los dos jóvenes actuaron en conjunto, por lo que legalmente no importa quién dio el golpe fatal.",
+    "fr": "Devant le tribunal, Gonzalez a dit que les deux adolescents avaient agi de concert, donc peu importe légalement qui a porté le coup fatal.",
+    "ko": "Gonzalez는 법원 밖에서 두 10대가 공동으로 행동했으므로 법적으로 누가 치명타를 가했는지는 중요하지 않다고 말했다.",
+    "ja": "Gonzalezは法廷外で、2人の少年が共謀して行動したため、致命的な一撃を誰が加えたかは法的に問題ではないと述べた。",
+    "vi": "Bên ngoài tòa, Gonzalez nói hai thiếu niên hành động đồng phạm nên về mặt pháp lý không quan trọng ai giáng đòn chí mạng."
+   },
+   "source": "https://www.kten.com/news/national/here-s-what-prosecutors-allege-the-3-suspects-did-in-the-fatal-beating-of-jacky/article_94996542-d6a9-53a5-85f5-a72502243368.html",
+   "quote": "it does not matter which person gave the fatal blow",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Legal argument that the two teens acted in concert; no moral condemnation or demand."
+  },
+  {
+   "official": "mamdani",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Mamdani出席了梁杰财的葬礼。",
+    "en": "Mamdani attended Liang's funeral in Brooklyn.",
+    "es": "Mamdani asistió al funeral de Liang en Brooklyn.",
+    "fr": "Mamdani a assisté aux obsèques de Liang à Brooklyn.",
+    "ko": "Mamdani는 브루클린에서 열린 량의 장례식에 참석했다.",
+    "ja": "Mamdaniはブルックリンでのリャン氏の葬儀に出席した。",
+    "vi": "Mamdani tham dự tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Seen entering Liang's funeral; attended the funeral with the family and community."
+  },
+  {
+   "official": "hochul",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Hochul出席了梁杰财的葬礼。",
+    "en": "Hochul attended Liang's funeral in Brooklyn.",
+    "es": "Hochul asistió al funeral de Liang en Brooklyn.",
+    "fr": "Hochul a assisté aux obsèques de Liang à Brooklyn.",
+    "ko": "Hochul은 브루클린에서 열린 량의 장례식에 참석했다.",
+    "ja": "Hochulはブルックリンでのリャン氏の葬儀に出席した。",
+    "vi": "Hochul tham dự tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Seen entering Liang's funeral; attended the funeral with the family and community."
+  },
+  {
+   "official": "james",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "James出席了梁杰财的葬礼。",
+    "en": "James attended Liang's funeral in Brooklyn.",
+    "es": "James asistió al funeral de Liang en Brooklyn.",
+    "fr": "James a assisté aux obsèques de Liang à Brooklyn.",
+    "ko": "James는 브루클린에서 열린 량의 장례식에 참석했다.",
+    "ja": "Jamesはブルックリンでのリャン氏の葬儀に出席した。",
+    "vi": "James tham dự tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://www.foxnews.com/live-news/nyc-subway-victim-jacky-liang-laid-to-rest-as-family-community-and-political-leaders-gather",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Seen entering Liang's funeral; attended the funeral with the family and community."
+  },
+  {
+   "official": "menin",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Julie Menin 出席了梁杰财的葬礼。",
+    "en": "Julie Menin attended Jacky Liang's funeral.",
+    "es": "Julie Menin asistió al funeral de Jacky Liang.",
+    "fr": "Julie Menin a assisté aux obsèques de Jacky Liang.",
+    "ko": "Julie Menin은 Jacky Liang의 장례식에 참석했다.",
+    "ja": "Julie Menin は Jacky Liang の葬儀に参列した。",
+    "vi": "Julie Menin đã dự tang lễ của Jacky Liang."
+   },
+   "source": "https://nypost.com/2026/12/18/us-news/jacky-liang-funeral-live-updates-photos-reactions-more/",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Attended Liang's funeral."
+  },
+  {
+   "official": "meng",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "孟昭文出席梁傑財的葬禮。",
+    "en": "Grace Meng attended Liang's funeral.",
+    "es": "Grace Meng asistió al funeral de Liang.",
+    "fr": "Grace Meng a assisté aux obsèques de Liang.",
+    "ko": "Grace Meng은 량의 장례식에 참석했다.",
+    "ja": "Grace Meng は梁さんの葬儀に出席した。",
+    "vi": "Grace Meng đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "chan",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "陳學理出席梁傑財的葬禮。",
+    "en": "Stephen Chan attended Liang's funeral.",
+    "es": "Stephen Chan asistió al funeral de Liang.",
+    "fr": "Stephen Chan a assisté aux obsèques de Liang.",
+    "ko": "Stephen Chan은 량의 장례식에 참석했다.",
+    "ja": "Stephen Chan は梁さんの葬儀に出席した。",
+    "vi": "Stephen Chan đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "chang",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "鄭永佳出席梁傑財的葬禮。",
+    "en": "Lester Chang attended Liang's funeral.",
+    "es": "Lester Chang asistió al funeral de Liang.",
+    "fr": "Lester Chang a assisté aux obsèques de Liang.",
+    "ko": "Lester Chang은 량의 장례식에 참석했다.",
+    "ja": "Lester Chang は梁さんの葬儀に出席した。",
+    "vi": "Lester Chang đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral (photo caption shows him there)"
+  },
+  {
+   "official": "aviles",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "阿維萊斯出席梁傑財的葬禮。",
+    "en": "Alexa Avilés attended Liang's funeral.",
+    "es": "Alexa Avilés asistió al funeral de Liang.",
+    "fr": "Alexa Avilés a assisté aux obsèques de Liang.",
+    "ko": "Alexa Avilés는 량의 장례식에 참석했다.",
+    "ja": "Alexa Avilés は梁さんの葬儀に出席した。",
+    "vi": "Alexa Avilés đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "zhuang",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "莊文怡出席梁傑財的葬禮。",
+    "en": "Susan Zhuang attended Liang's funeral.",
+    "es": "Susan Zhuang asistió al funeral de Liang.",
+    "fr": "Susan Zhuang a assisté aux obsèques de Liang.",
+    "ko": "Susan Zhuang은 량의 장례식에 참석했다.",
+    "ja": "Susan Zhuang は梁さんの葬儀に出席した。",
+    "vi": "Susan Zhuang đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "levine",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "李文出席梁傑財的葬禮。",
+    "en": "Mark Levine attended Liang's funeral.",
+    "es": "Mark Levine asistió al funeral de Liang.",
+    "fr": "Mark Levine a assisté aux obsèques de Liang.",
+    "ko": "Mark Levine은 량의 장례식에 참석했다.",
+    "ja": "Mark Levine は梁さんの葬儀に出席した。",
+    "vi": "Mark Levine đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "gonzalez",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "蔣沙樂出席梁傑財的葬禮。",
+    "en": "Eric Gonzalez attended Liang's funeral.",
+    "es": "Eric Gonzalez asistió al funeral de Liang.",
+    "fr": "Eric Gonzalez a assisté aux obsèques de Liang.",
+    "ko": "Eric Gonzalez는 량의 장례식에 참석했다.",
+    "ja": "Eric Gonzalez は梁さんの葬儀に出席した。",
+    "vi": "Eric Gonzalez đã dự tang lễ của Liang."
+   },
+   "source": "https://www.worldjournal.com/wj/story/121172/9950036",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Listed as attending the funeral"
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "马姆达尼在葬礼致辞中说梁杰财本应受到更好的对待，并用中文向家属说“请节哀”。",
+    "en": "In his funeral eulogy Mamdani said Liang deserved better treatment, and told the family in Chinese to accept his condolences.",
+    "es": "En su discurso en el funeral, Mamdani dijo que Liang merecía un mejor trato y expresó sus condolencias a la familia en chino.",
+    "fr": "Dans son éloge funèbre, Mamdani a dit que Liang méritait un meilleur traitement et a présenté ses condoléances à la famille en chinois.",
+    "ko": "Mamdani는 장례식 추도사에서 량이 더 나은 대우를 받았어야 한다고 말하고 중국어로 유족에게 조의를 전했다.",
+    "ja": "Mamdaniは葬儀の弔辞で、リャンさんはもっと良い扱いを受けるべきだったと述べ、中国語で遺族にお悔やみを伝えた。",
+    "vi": "Trong điếu văn tại tang lễ, Mamdani nói Liang lẽ ra phải được đối xử tốt hơn và nói lời chia buồn với gia đình bằng tiếng Trung."
+   },
+   "source": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_19_913119.shtml",
+   "quote": "梁杰财本应受到更好的对待。",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Mourning only; no violence named and no demand."
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Mamdani 在葬礼上致辞，说 Liang 对纽约的付出却换来如此残忍的对待，他本应得到更好的对待。",
+    "en": "In his funeral speech, Mamdani said he was heartbroken that Liang's devotion to New York City was repaid with cruelty and that Liang deserved much better.",
+    "es": "En su discurso en el funeral, Mamdani dijo que estaba desconsolado porque la entrega de Liang a Nueva York fue pagada con crueldad y que merecía mucho más.",
+    "fr": "Dans son discours lors des obsèques, Mamdani a dit être navré que le dévouement de Liang envers New York ait été payé de cruauté et qu'il méritait bien mieux.",
+    "ko": "Mamdani는 장례식 연설에서 뉴욕에 대한 Liang의 헌신이 잔혹함으로 돌아온 데 대해 가슴이 무너진다며 그가 훨씬 더 나은 대우를 받을 자격이 있었다고 말했다.",
+    "ja": "Mamdani は葬儀での演説で、Liang のニューヨークへの献身が残酷な仕打ちで報われたことに胸が張り裂ける思いだと述べ、彼はもっと良い扱いを受けるべきだったと語った。",
+    "vi": "Trong bài phát biểu tại tang lễ, Mamdani nói ông đau lòng vì sự cống hiến của Liang cho New York bị đáp lại bằng sự tàn nhẫn và rằng Liang xứng đáng được đối xử tốt hơn nhiều."
+   },
+   "source": "https://www.yahoo.com/news/us/articles/mayor-zohran-mamdani-says-jacky-180131924.html",
+   "quote": "I am so heartbroken that his devotion to New York City was repaid with such cruelty. Jacky deserved so much better",
+   "condemn": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Speech at the funeral. He mourns and calls the harm 'cruelty', which is descriptive and does not call it a crime or murder (C2). No demand."
+  },
+  {
+   "official": "gu",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Gu 在回复一位批评她的网络红人时说，她一直在“哀悼和消化”，并指责对方在亚裔社群遭遇悲剧之际欺凌、攻击其他华人。",
+    "en": "Replying to an influencer who criticized her, Gu said she had been taking time to mourn and process, and accused him of bullying other Chinese people in the wake of tragedy in the Asian community.",
+    "es": "Al responder a un influencer que la criticó, Gu dijo que se había tomado tiempo para el duelo y para asimilar lo ocurrido, y lo acusó de acosar a otros chinos tras la tragedia en la comunidad asiática.",
+    "fr": "En réponse à un influenceur qui la critiquait, Gu a dit avoir pris le temps de faire son deuil et de réfléchir, et l'a accusé de harceler d'autres Chinois après la tragédie survenue dans la communauté asiatique.",
+    "ko": "Gu는 자신을 비판한 인플루언서에게 답글을 달아, 애도하고 정리할 시간을 가졌다고 말하면서 아시아계 공동체의 비극 속에서 다른 중국인을 괴롭힌다고 비판했다.",
+    "ja": "Gu は自身を批判したインフルエンサーへの返信で、悼み、気持ちを整理する時間を取っていたと述べ、アジア系コミュニティの悲劇のさなかに他の中国人を攻撃していると非難した。",
+    "vi": "Khi trả lời một influencer chỉ trích mình, Gu nói cô đã dành thời gian để tưởng nhớ và suy ngẫm, đồng thời cáo buộc anh này bắt nạt người Hoa khác sau bi kịch trong cộng đồng châu Á."
+   },
+   "source": "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk",
+   "quote": "In the wake of tragedy within the Asian community, your choice to bully, harass, and criticize other Chinese is confusing at best and vicious at worst",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5; article reports public pressure before this response, check under_pressure. Reply to an influencer's criticism, written after the backlash. It mentions the 'tragedy' but names no violence and makes no demand, so C1. The article gives only 'last week' for the date, so 2026-12-"
+  },
+  {
+   "official": "gu",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "Gu 在回应 CNN 时鼓励人们就 Jacky Liang 之死发出强有力、团结的“停止仇恨亚裔”信息。",
+    "en": "In a response to CNN, Gu encouraged people to send a strong, unified message to Stop Asian Hate after Jacky Liang's killing.",
+    "es": "En una respuesta a CNN, Gu animó a la gente a enviar un mensaje fuerte y unido de \"Stop Asian Hate\" tras el asesinato de Jacky Liang.",
+    "fr": "Dans une réponse à CNN, Gu a encouragé chacun à envoyer un message fort et uni de « Stop Asian Hate » après le meurtre de Jacky Liang.",
+    "ko": "Gu는 CNN에 보낸 답변에서 Jacky Liang 사망 이후 '아시안 혐오를 멈추자'는 강하고 단합된 메시지를 보내자고 촉구했다.",
+    "ja": "Gu は CNN への回答で、Jacky Liang の殺害を受けて「Stop Asian Hate」という強く団結したメッセージを発信しようと呼びかけた。",
+    "vi": "Trong phản hồi với CNN, Gu kêu gọi mọi người gửi thông điệp mạnh mẽ, đoàn kết \"Stop Asian Hate\" sau vụ sát hại Jacky Liang."
+   },
+   "source": "https://www.cnn.com/2026/12/19/china/eileen-gu-controversy-jacky-liang-death-intl-hnk",
+   "quote": "send a strong, unified message to Stop Asian Hate",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5; article reports public pressure before this response, check under_pressure. Slogan-style appeal for unity in a CNN response. It names no violence and makes no demand, so it is a platitude. The date is not given in the article, so 2026-12-18 is used."
+  },
+  {
+   "official": "chan",
+   "type": "A",
+   "date": "2026-12-16",
+   "summary": {
+    "zh": "陈学理（Stephen Chan）在12月16日前后提交了取消少年犯和青少年犯身份的修正案，命名为“梁杰财法”。",
+    "en": "Stephen Chan submitted an amendment, named 'Jackie's Law', that would eliminate the juvenile and youth offender designations, around Dec. 16.",
+    "es": "Stephen Chan presentó hacia el 16 de diciembre una enmienda, llamada 'Ley de Jackie', que eliminaría las categorías de delincuente juvenil y joven infractor.",
+    "fr": "Stephen Chan a déposé vers le 16 décembre un amendement, nommé « loi de Jackie », qui supprimerait les statuts de délinquant mineur et de jeune délinquant.",
+    "ko": "Stephen Chan은 12월 16일경 소년범·청소년범 신분을 없애는 수정안을 제출하고 '재키법(Jackie's Law)'이라고 명명했다.",
+    "ja": "Stephen Chanは12月16日ごろ、少年犯・青少年犯の区分を撤廃する修正案を提出し、「ジャッキー法（Jackie's Law）」と名付けた。",
+    "vi": "Stephen Chan đã đệm nộp vào khoảng ngày 16/12 một dự luật sửa đổi, đặt tên là 'Luật Jackie', nhằm bãi bỏ tư cách người phạm tội vị thành niên và thanh thiếu niên."
+   },
+   "source": "https://news.qq.com/rain/a/20261219A0FKZT00",
+   "kind": "formal",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Submitted an amendment, named 'Jackie's Law', two days before Dec. 18, which is a bill-type formal act within his powers as a legislator."
+  },
+  {
+   "official": "chan",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "陈学理在葬礼上称此事荒唐、令人作呕、非常愤怒，并表示“梁杰财法”是为纪念梁杰财、因这场悲剧而推动。",
+    "en": "At the funeral Stephen Chan called what happened absurd, a disaster and disgusting, said he was very angry, and said 'Jackie's Law' was written in Liang's memory and pushed because of the tragedy.",
+    "es": "En el funeral, Stephen Chan calificó lo ocurrido de absurdo, desastre y repugnante, dijo estar muy furioso y afirmó que la 'Ley de Jackie' se redactó en memoria de Liang.",
+    "fr": "Aux funérailles, Stephen Chan a qualifié les faits d'absurdes, de catastrophe et de dégoûtants, s'est dit très en colère et a dit que la « loi de Jackie » est écrite à la mémoire de Liang.",
+    "ko": "Stephen Chan은 장례식에서 이번 일이 터무니없고 재앙이며 역겹다고 말하고 매우 분노했다고 했으며, '재키법'은 량을 기리기 위해 만든 것이라고 밝혔다.",
+    "ja": "Stephen Chanは葬儀で、この件は馬鹿げており惨事で吐き気がすると述べ、強い怒りを示し、「ジャッキー法」は梁氏を追悼して作られたと語った。",
+    "vi": "Tại tang lễ, Stephen Chan nói sự việc thật vô lý, là thảm họa, ghê tởm, ông rất phẫn nộ, và 'Luật Jackie' được soạn để tưởng nhớ Liang."
+   },
+   "source": "https://news.qq.com/rain/a/20261219A0FKZT00",
+   "quote": "它是为纪念梁杰财而写的，也是因为这场悲剧而推动的",
+   "condemn": 3,
+   "demand": 2,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. At the funeral he called the case absurd, a disaster and disgusting (per article) and tied his specific bill to it, so C3 and Dm2."
+  },
+  {
+   "official": "wong",
+   "type": "P",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "黄友兴（Phil Wong）出席了梁杰财在布鲁克林的葬礼并发言。",
+    "en": "Phil Wong attended and spoke at Liang's funeral in Brooklyn.",
+    "es": "Phil Wong asistió al funeral de Liang en Brooklyn y habló allí.",
+    "fr": "Phil Wong a assisté aux funérailles de Liang à Brooklyn et y a pris la parole.",
+    "ko": "Phil Wong은 브루클린에서 열린 량의 장례식에 참석해 발언했다.",
+    "ja": "Phil Wongはブルックリンでの梁氏の葬儀に参列し、発言した。",
+    "vi": "Phil Wong đã dự và phát biểu tại tang lễ của Liang ở Brooklyn."
+   },
+   "source": "https://news.qq.com/rain/a/20261219A0FKZT00",
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Spoke at Liang's funeral in Brooklyn, so attended."
+  },
+  {
+   "official": "mamdani",
+   "type": "W",
+   "date": "2026-12-18",
+   "summary": {
+    "zh": "曼達尼在葬禮上致詞悼念梁傑財，說「他愛這裡，我們也愛他」，並呼籲讓每名市民工作後都能平安回家。",
+    "en": "At the funeral, Mamdani eulogized Liang, saying 'he loved it here, and we love him,' and called for every resident to be able to get home safely after work.",
+    "es": "En el funeral, Mamdani rindió homenaje a Liang y pidió que todos los residentes puedan volver a casa sanos y salvos tras el trabajo.",
+    "fr": "Lors des obsèques, Mamdani a rendu hommage à Liang et demandé que chaque habitant puisse rentrer chez lui en sécurité après le travail.",
+    "ko": "Mamdani는 장례식에서 Liang을 추모하며 모든 시민이 일 후 안전하게 귀가할 수 있어야 한다고 말했다.",
+    "ja": "Mamdaniは葬儀でLiangを追悼し、すべての市民が仕事の後に安全に帰宅できるようにすべきだと述べた。",
+    "vi": "Tại tang lễ, Mamdani tưởng niệm Liang và kêu gọi mọi người dân đều có thể về nhà an toàn sau giờ làm việc."
+   },
+   "source": "https://udn.com/news/story/6813/9950037",
+   "quote": "他愛這裡，我們也愛他。",
+   "condemn": 1,
+   "status": "unverified",
+   "collected_by": "auto",
+   "retrieved": "2026-12-19",
+   "review_note": "Drafted by claude-sonnet-5-5. Funeral eulogy that mourns Liang and names no violence or demand, so C1 mourning. Calling for everyone to get home safely is a general appeal, not a specific demand."
   }
  ],
  "silence_checked": [],
